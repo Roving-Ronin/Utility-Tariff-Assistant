@@ -1736,6 +1736,19 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlus-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus",
+      "plan_id": "RED552465MBE12",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlus-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -1747,6 +1760,97 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus (CL1 + CL2)",
+      "plan_id": "RED552469MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus (CL1)",
+      "plan_id": "RED552467MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus (CL2)",
+      "plan_id": "RED552468MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusCapacityDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus (Capacity Demand)",
+      "plan_id": "RED758385MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus Demand",
+      "plan_id": "RED758391MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus Demand (CL1)",
+      "plan_id": "RED758392MBE11",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaver-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver",
+      "plan_id": "RED552588MBE12",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaver-ACT-Evoenergy-20261117.json",
@@ -1762,6 +1866,97 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver (CL1 + CL2)",
+      "plan_id": "RED552586MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver (CL1)",
+      "plan_id": "RED552587MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver (CL2)",
+      "plan_id": "RED552585MBE13",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverCapacityDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver (Capacity Demand)",
+      "plan_id": "RED758386MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver Demand",
+      "plan_id": "RED758393MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver Demand (CL1)",
+      "plan_id": "RED758394MBE11",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaver-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver",
+      "plan_id": "RED552193MBE11",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaver-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -1775,6 +1970,84 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverCL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver (CL1 + CL2)",
+      "plan_id": "RED552190MBE12",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver (CL1)",
+      "plan_id": "RED552195MBE12",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver (CL2)",
+      "plan_id": "RED552192MBE12",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverCapacityDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver (Capacity Demand)",
+      "plan_id": "RED758383MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver Demand",
+      "plan_id": "RED758387MBE8",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-BusinessSaverDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver Demand (CL1)",
+      "plan_id": "RED758388MBE11",
+      "customer_type": "business",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-StandingOffer-ACT-Evoenergy-20261016.json",
       "country": "AU",
       "region": "ACT",
@@ -1784,7 +2057,7 @@
       "plan_id": "RED21230SBE17",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1797,7 +2070,7 @@
       "plan_id": "RED67712SBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1810,7 +2083,7 @@
       "plan_id": "RED21233SBE18",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1823,7 +2096,7 @@
       "plan_id": "RED21231SBE18",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1836,7 +2109,7 @@
       "plan_id": "RED21232SBE18",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1849,7 +2122,7 @@
       "plan_id": "RED758384SBE9",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1862,7 +2135,7 @@
       "plan_id": "RED758389SBE9",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1875,7 +2148,7 @@
       "plan_id": "RED758390SBE12",
       "customer_type": "business",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -1888,7 +2161,7 @@
       "plan_id": "RED1038219SBE5",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     }
   ]
