@@ -9,7 +9,7 @@
   "plan_id": "RED21233SBE18",
   "customer_type": "business",
   "effective_from": "2026-10-16",
-  "effective_to": null,
+  "effective_to": "2026-12-13",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED21233SBE18",
@@ -89,5 +89,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED21233SBE18@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED21233SBE18@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. Not on Energy Made Easy any more (checked 2026-12-13)."
 }

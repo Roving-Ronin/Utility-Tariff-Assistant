@@ -1,15 +1,15 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-13T06:13:37Z",
+  "updated_at": "2026-12-13T08:05:58Z",
   "parts": [
     {
       "country": "AU",
       "region": "ACT",
       "customer_type": "business",
       "file": "plans/index/AU-ACT-business.json",
-      "plans": 145,
-      "ongoing": 126,
+      "plans": 166,
+      "ongoing": 117,
       "last_end": "2027-07-01",
       "dnsps": [
         "Evoenergy"
