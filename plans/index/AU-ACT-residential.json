@@ -3097,6 +3097,110 @@
       "source_checked": "2026-11-21"
     },
     {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShift-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Night Shift",
+      "plan_id": "ORI1225552MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL1CL2-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Night Shift (CL1 + CL2)",
+      "plan_id": "ORI1225551MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL1-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Night Shift (CL1)",
+      "plan_id": "ORI1225550MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL2-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Night Shift (CL2)",
+      "plan_id": "ORI1225549MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShift-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekday Shift",
+      "plan_id": "ORI1225548MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL1CL2-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekday Shift (CL1 + CL2)",
+      "plan_id": "ORI1225547MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL1-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekday Shift (CL1)",
+      "plan_id": "ORI1225545MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL2-ACT-Evoenergy-20261207.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Weekday Shift (CL2)",
+      "plan_id": "ORI1225546MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-07",
+      "effective_to": null,
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekendShift-ORI1221954MRE1-ACT-Evoenergy-20261201.json",
       "country": "AU",
       "region": "ACT",
@@ -3162,6 +3266,84 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver010-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (010)",
+      "plan_id": "RED552185MRE14",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver010CL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (010) (CL1 + CL2)",
+      "plan_id": "RED552191MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver010CL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (010) (CL1)",
+      "plan_id": "RED552187MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver010CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (010) (CL2)",
+      "plan_id": "RED552194MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver020-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (020)",
+      "plan_id": "RED552189MRE14",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaver030-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (030)",
+      "plan_id": "RED552196MRE14",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaverCL1-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -3186,6 +3368,45 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaverSunSoakDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (SunSoak Demand)",
+      "plan_id": "RED758416MRE9",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaverSunSoakDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (SunSoak Demand) (CL1)",
+      "plan_id": "RED758417MRE12",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaverSunSoakDemandCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Living Energy Saver (SunSoak Demand) (CL2)",
+      "plan_id": "RED758418MRE12",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-LivingEnergySaverSunSoak-ACT-Evoenergy-20261117.json",
@@ -3240,6 +3461,84 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver010-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (010)",
+      "plan_id": "RED552322MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver010CL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (010) (CL1 + CL2)",
+      "plan_id": "RED552321MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver010CL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (010) (CL1)",
+      "plan_id": "RED552324MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver010CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (010) (CL2)",
+      "plan_id": "RED552325MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver020-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (020)",
+      "plan_id": "RED552320MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaver030-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (030)",
+      "plan_id": "RED552319MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverCL1-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -3264,6 +3563,45 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverSunSoakDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (SunSoak Demand)",
+      "plan_id": "RED758431MRE9",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverSunSoakDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (SunSoak Demand) (CL1)",
+      "plan_id": "RED758432MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverSunSoakDemandCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver (SunSoak Demand) (CL2)",
+      "plan_id": "RED758433MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverSunSoak-ACT-Evoenergy-20261117.json",
@@ -3344,6 +3682,123 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled010-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(010)",
+      "plan_id": "RED552408MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled010CL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(010) (CL1 + CL2)",
+      "plan_id": "RED552406MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled010CL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(010) (CL1)",
+      "plan_id": "RED552403MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled010CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(010) (CL2)",
+      "plan_id": "RED552405MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled020-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(020)",
+      "plan_id": "RED552407MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled030-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(030)",
+      "plan_id": "RED552404MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundledSunSoakDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(SunSoak Demand)",
+      "plan_id": "RED758434MRE9",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundledSunSoakDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(SunSoak Demand) (CL1)",
+      "plan_id": "RED758435MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundledSunSoakDemandCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Saver Bundled(SunSoak Demand) (CL2)",
+      "plan_id": "RED758436MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-QantasRedSaverBundledSunSoak-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -3392,7 +3847,7 @@
       "plan_id": "RED552779MRE18",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3405,7 +3860,7 @@
       "plan_id": "RED552780MRE16",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3418,7 +3873,7 @@
       "plan_id": "RED552776MRE17",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3431,7 +3886,7 @@
       "plan_id": "RED552775MRE17",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3444,7 +3899,7 @@
       "plan_id": "RED552777MRE17",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3457,7 +3912,7 @@
       "plan_id": "RED552773MRE16",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3470,7 +3925,7 @@
       "plan_id": "RED552774MRE16",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3483,7 +3938,7 @@
       "plan_id": "RED552778MRE19",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3496,7 +3951,7 @@
       "plan_id": "RED552732MRE19",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3509,7 +3964,7 @@
       "plan_id": "RED758422MRE10",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3522,7 +3977,7 @@
       "plan_id": "RED758423MRE13",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3535,7 +3990,7 @@
       "plan_id": "RED758424MRE13",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3548,7 +4003,7 @@
       "plan_id": "RED758404MRE11",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3561,7 +4016,7 @@
       "plan_id": "RED758405MRE14",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3574,7 +4029,7 @@
       "plan_id": "RED758406MRE15",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3589,6 +4044,84 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver010-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (010)",
+      "plan_id": "RED899405MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver010CL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (010) (CL1 + CL2)",
+      "plan_id": "RED899402MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver010CL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (010) (CL1)",
+      "plan_id": "RED899373MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver010CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (010) (CL2)",
+      "plan_id": "RED899456MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver020-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (020)",
+      "plan_id": "RED899462MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815Saver030-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (030)",
+      "plan_id": "RED899421MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815SaverCL1-ACT-Evoenergy-20261117.json",
@@ -3615,6 +4148,45 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815SaverSunSoakDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (SunSoak Demand)",
+      "plan_id": "RED899423MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815SaverSunSoakDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (SunSoak Demand) (CL1)",
+      "plan_id": "RED899458MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815SaverSunSoakDemandCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815 Saver (SunSoak Demand) (CL2)",
+      "plan_id": "RED899438MRE6",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-RotaryD9815SaverSunSoak-ACT-Evoenergy-20261117.json",
@@ -3669,6 +4241,84 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver010-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (010)",
+      "plan_id": "RED552660MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver010CL1CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (010) (CL1 + CL2)",
+      "plan_id": "RED552685MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver010CL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (010) (CL1)",
+      "plan_id": "RED552674MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver010CL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (010) (CL2)",
+      "plan_id": "RED552673MRE16",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver020-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (020)",
+      "plan_id": "RED552655MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver030-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (030)",
+      "plan_id": "RED552676MRE15",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaverCL1-ACT-Evoenergy-20261117.json",
       "country": "AU",
       "region": "ACT",
@@ -3693,6 +4343,45 @@
       "effective_from": "2026-11-17",
       "effective_to": null,
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaverSunSoakDemand-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (SunSoak Demand)",
+      "plan_id": "RED758428MRE9",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaverSunSoakDemandCL1-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (SunSoak Demand) (CL1)",
+      "plan_id": "RED758429MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
+    },
+    {
+      "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaverSunSoakDemandCL2-ACT-Evoenergy-20260915.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Red Energy",
+      "plan": "Red Wildlife Saver (SunSoak Demand) (CL2)",
+      "plan_id": "RED758430MRE11",
+      "customer_type": "residential",
+      "effective_from": "2026-09-15",
+      "effective_to": "2026-12-15",
+      "source_checked": "2026-12-13"
     },
     {
       "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaverSunSoak-ACT-Evoenergy-20261117.json",
@@ -3743,7 +4432,7 @@
       "plan_id": "RED21549SRE20",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3756,7 +4445,7 @@
       "plan_id": "RED21224SRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3769,7 +4458,7 @@
       "plan_id": "RED21227SRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3782,7 +4471,7 @@
       "plan_id": "RED21225SRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3795,7 +4484,7 @@
       "plan_id": "RED21226SRE19",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3808,7 +4497,7 @@
       "plan_id": "RED21228SRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3821,7 +4510,7 @@
       "plan_id": "RED21229SRE18",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3834,7 +4523,7 @@
       "plan_id": "RED144276SRE19",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3847,7 +4536,7 @@
       "plan_id": "RED144281SRE20",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3860,7 +4549,7 @@
       "plan_id": "RED758419SRE9",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3873,7 +4562,7 @@
       "plan_id": "RED758420SRE12",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3886,7 +4575,7 @@
       "plan_id": "RED758421SRE12",
       "customer_type": "residential",
       "effective_from": "2026-10-16",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3899,7 +4588,7 @@
       "plan_id": "RED758413SRE10",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3912,7 +4601,7 @@
       "plan_id": "RED758414SRE13",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3925,7 +4614,7 @@
       "plan_id": "RED758415SRE13",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3938,7 +4627,7 @@
       "plan_id": "RED1038229SRE5",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3951,7 +4640,7 @@
       "plan_id": "RED1038221SRE5",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3964,7 +4653,7 @@
       "plan_id": "RED1038224SRE5",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -3977,7 +4666,7 @@
       "plan_id": "RED1038220SRE6",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-11-21"
     },
     {
@@ -3990,7 +4679,7 @@
       "plan_id": "RED1038217SRE6",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     },
     {
@@ -4003,7 +4692,7 @@
       "plan_id": "RED1038222SRE6",
       "customer_type": "residential",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-13",
       "source_checked": "2026-12-02"
     }
   ]

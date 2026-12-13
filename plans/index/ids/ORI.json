@@ -8805,6 +8805,126 @@
         "source_checked": "2026-12-05"
       }
     ],
+    "ORI1225545MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL1-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift (CL1)",
+        "plan_id": "ORI1225545MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225546MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL2-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift (CL2)",
+        "plan_id": "ORI1225546MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225547MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShiftCL1CL2-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift (CL1 + CL2)",
+        "plan_id": "ORI1225547MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225548MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-WeekdayShift-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Weekday Shift",
+        "plan_id": "ORI1225548MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225549MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL2-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift (CL2)",
+        "plan_id": "ORI1225549MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225550MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL1-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift (CL1)",
+        "plan_id": "ORI1225550MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225551MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShiftCL1CL2-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift (CL1 + CL2)",
+        "plan_id": "ORI1225551MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1225552MRE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-NightShift-ACT-Evoenergy-20261207.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Night Shift",
+        "plan_id": "ORI1225552MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-07",
+        "effective_to": null,
+        "source_checked": "2026-12-13"
+      }
+    ],
     "ORI724727MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnectCL1CL2-ORI724727MRE20-NSW-Ausgrid-20261015.json",
