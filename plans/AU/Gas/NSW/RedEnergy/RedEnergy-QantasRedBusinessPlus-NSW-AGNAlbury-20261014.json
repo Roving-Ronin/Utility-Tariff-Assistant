@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "AGN Albury",
+  "retailer": "Red Energy",
+  "plan": "Qantas Red Business Plus",
+  "plan_id": "RED552453MBG14",
+  "customer_type": "business",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552453MBG14",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.012,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 27.4,
+            "rate": 0.0363
+          },
+          {
+            "up_to_mj": 49.3,
+            "rate": 0.03058
+          },
+          {
+            "rate": 0.02618
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552453MBG14@EME; charges include GST (CDR ex GST x1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+}

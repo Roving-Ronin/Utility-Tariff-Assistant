@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "Red Energy",
+  "plan": "Qantas Red Business Saver",
+  "plan_id": "RED552544MBG14",
+  "customer_type": "business",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552544MBG14",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.825,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.712,
+            "rate": 0.0495
+          },
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.0363
+          },
+          {
+            "up_to_mj": 90.411,
+            "rate": 0.033
+          },
+          {
+            "up_to_mj": 2745.205,
+            "rate": 0.0308
+          },
+          {
+            "rate": 0.0297
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552544MBG14@EME; charges include GST (CDR ex GST x1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+}

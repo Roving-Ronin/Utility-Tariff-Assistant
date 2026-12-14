@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena - Capital Region",
+  "retailer": "ActewAGL",
+  "plan": "Capital Business Rewards Gas - 10% off usage",
+  "plan_id": "ACT202797MBG14",
+  "customer_type": "business",
+  "effective_from": "2026-11-03",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT202797MBG14",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.9856,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.7123,
+            "rate": 0.06092
+          },
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.042216
+          },
+          {
+            "up_to_mj": 90.411,
+            "rate": 0.041872
+          },
+          {
+            "up_to_mj": 2745.2055,
+            "rate": 0.041525
+          },
+          {
+            "up_to_mj": 13709.5891,
+            "rate": 0.040085
+          },
+          {
+            "rate": 0.03696
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT202797MBG14@EME; charges include GST (CDR ex GST x1.1). Discount: Discount off usage charges (guaranteed, percentOfUse 0.1). Fees: DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

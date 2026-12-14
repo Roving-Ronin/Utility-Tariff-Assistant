@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy ACT",
+  "retailer": "ActewAGL",
+  "plan": "Business Rewards Gas - 5% off supply & usage",
+  "plan_id": "ACT666083MBG6",
+  "customer_type": "business",
+  "effective_from": "2026-11-06",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT666083MBG6",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.617,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.04565
+          },
+          {
+            "up_to_mj": 483.2877,
+            "rate": 0.04103
+          },
+          {
+            "up_to_mj": 1972.6028,
+            "rate": 0.040865
+          },
+          {
+            "rate": 0.0407
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT666083MBG6@EME; charges include GST (CDR ex GST x1.1). Discount: Discount off supply and usage charges (guaranteed, percentOfBill 0.05). Fees: DISCONNECTION, DISCONNECTION, DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

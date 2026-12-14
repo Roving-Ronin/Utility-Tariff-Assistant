@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Brisbane and Riverview",
+  "retailer": "CovaU",
+  "plan": "CovaU Basics Business Gas AGN",
+  "plan_id": "COV1174503SBG1",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV1174503SBG1",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.86735,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.07095
+          },
+          {
+            "up_to_mj": 7000.0,
+            "rate": 0.0649
+          },
+          {
+            "rate": 0.0561
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV1174503SBG1@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR.",
+  "excluded_postcodes": [
+    "4052",
+    "4344"
+  ]
+}

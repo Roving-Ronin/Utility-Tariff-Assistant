@@ -36,6 +36,40 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "SUM1141216MBG4": [
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-Forge-NSW-JemenaCoastalNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141216MBG4",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-Forge-NSW-JemenaCountryNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Forge",
+        "plan_id": "SUM1141216MBG4",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
     "SUM986570SRG3": [
       {
         "file": "plans/AU/Gas/NSW/Sumo/Sumo-StandingOffer-NSW-JemenaCoastalNetwork-20261119.json",
@@ -59,6 +93,40 @@
         "plan": "Sumo Standing Offer",
         "plan_id": "SUM986570SRG3",
         "customer_type": "residential",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "SUM986571SBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-StandingOffer-SUM986571SBG3-NSW-JemenaCoastalNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM986571SBG3",
+        "customer_type": "business",
+        "effective_from": "2026-11-19",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/Sumo/Sumo-StandingOffer-SUM986571SBG3-NSW-JemenaCountryNetwork-20261119.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Sumo",
+        "plan": "Sumo Standing Offer",
+        "plan_id": "SUM986571SBG3",
+        "customer_type": "business",
         "effective_from": "2026-11-19",
         "effective_to": null,
         "excluded_postcodes": [

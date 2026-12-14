@@ -1,0 +1,142 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Australian Gas Networks",
+  "retailer": "Perpetual Energy",
+  "plan": "AGN VIC Central Zone Standing Offer - Non residential",
+  "plan_id": "PER743188SS",
+  "customer_type": "business",
+  "effective_from": "2026-06-30",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.3464,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.064305
+          },
+          {
+            "up_to_mj": 550.0,
+            "rate": 0.056911
+          },
+          {
+            "up_to_mj": 1370.0,
+            "rate": 0.055141
+          },
+          {
+            "rate": 0.053089
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan PER743188SS@VEC; charges include GST (CDR ex GST x1.1). Fees: DD_DISHONOUR, LATE_PAYMENT, PAYMENT_PROCESSING, CC_PROCESSING, CC_PROCESSING, CONNECTION, RECONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "3001",
+    "3064",
+    "3496",
+    "3498",
+    "3500",
+    "3501",
+    "3521",
+    "3522",
+    "3523",
+    "3561",
+    "3564",
+    "3607",
+    "3608",
+    "3612",
+    "3614",
+    "3616",
+    "3617",
+    "3618",
+    "3619",
+    "3620",
+    "3621",
+    "3622",
+    "3623",
+    "3624",
+    "3629",
+    "3630",
+    "3631",
+    "3633",
+    "3636",
+    "3638",
+    "3640",
+    "3641",
+    "3644",
+    "3646",
+    "3658",
+    "3659",
+    "3660",
+    "3662",
+    "3663",
+    "3664",
+    "3665",
+    "3666",
+    "3669",
+    "3670",
+    "3672",
+    "3673",
+    "3675",
+    "3676",
+    "3677",
+    "3678",
+    "3682",
+    "3683",
+    "3685",
+    "3687",
+    "3688",
+    "3689",
+    "3690",
+    "3691",
+    "3694",
+    "3722",
+    "3726",
+    "3730",
+    "3747",
+    "3749",
+    "3753",
+    "3756",
+    "3758",
+    "3763",
+    "3764",
+    "3775",
+    "3854",
+    "3856",
+    "3857",
+    "3859",
+    "3862",
+    "3869",
+    "3873",
+    "3875",
+    "3878",
+    "3880",
+    "8002",
+    "8012"
+  ]
+}

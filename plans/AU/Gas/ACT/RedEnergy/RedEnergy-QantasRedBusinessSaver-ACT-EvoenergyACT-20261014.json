@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy ACT",
+  "retailer": "Red Energy",
+  "plan": "Qantas Red Business Saver",
+  "plan_id": "RED552540MBG15",
+  "customer_type": "business",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552540MBG15",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.682,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.044
+          },
+          {
+            "up_to_mj": 483.288,
+            "rate": 0.03795
+          },
+          {
+            "up_to_mj": 1972.603,
+            "rate": 0.0341
+          },
+          {
+            "rate": 0.033
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552540MBG15@EME; charges include GST (CDR ex GST x1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2616",
+    "2620"
+  ]
+}

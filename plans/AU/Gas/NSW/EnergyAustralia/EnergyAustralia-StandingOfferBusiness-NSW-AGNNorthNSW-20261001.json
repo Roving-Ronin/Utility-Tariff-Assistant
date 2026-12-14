@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "AGN North (NSW)",
+  "retailer": "EnergyAustralia",
+  "plan": "Standing Offer Business",
+  "plan_id": "ENE278250SBG19",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE278250SBG19",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.2507,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.044913
+          },
+          {
+            "up_to_mj": 550.0,
+            "rate": 0.041899
+          },
+          {
+            "up_to_mj": 1370.0,
+            "rate": 0.037026
+          },
+          {
+            "rate": 0.031515
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE278250SBG19@EME; charges include GST (CDR ex GST x1.1). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION, OTHER."
+}

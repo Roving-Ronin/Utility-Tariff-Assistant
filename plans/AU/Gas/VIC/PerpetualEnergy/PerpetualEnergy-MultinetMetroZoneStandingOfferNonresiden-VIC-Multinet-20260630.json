@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Perpetual Energy",
+  "plan": "Multinet Metro Zone Standing Offer - Non residential",
+  "plan_id": "PER743239SS",
+  "customer_type": "business",
+  "effective_from": "2026-06-30",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.52328,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.057444
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.054733
+          },
+          {
+            "up_to_mj": 1500.0,
+            "rate": 0.053258
+          },
+          {
+            "up_to_mj": 5000.0,
+            "rate": 0.052604
+          },
+          {
+            "rate": 0.051984
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan PER743239SS@VEC; charges include GST (CDR ex GST x1.1). Fees: DD_DISHONOUR, LATE_PAYMENT, PAYMENT_PROCESSING, CC_PROCESSING, CC_PROCESSING, CONNECTION, RECONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

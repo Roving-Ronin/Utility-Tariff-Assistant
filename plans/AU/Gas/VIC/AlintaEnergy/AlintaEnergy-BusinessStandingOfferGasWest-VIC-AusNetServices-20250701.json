@@ -1,0 +1,189 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Alinta Energy",
+  "plan": "Business Standing Offer Gas - Ausnet West",
+  "plan_id": "ALI665258SS",
+  "customer_type": "business",
+  "effective_from": "2025-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "off_peak": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.27611,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03135
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03113
+          },
+          {
+            "rate": 0.02783
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "off_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03223
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03135
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.02959
+          },
+          {
+            "rate": 0.02915
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI665258SS@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION.",
+  "excluded_postcodes": [
+    "3003",
+    "3008",
+    "3011",
+    "3012",
+    "3013",
+    "3015",
+    "3016",
+    "3018",
+    "3019",
+    "3020",
+    "3021",
+    "3022",
+    "3023",
+    "3024",
+    "3025",
+    "3026",
+    "3027",
+    "3028",
+    "3029",
+    "3030",
+    "3031",
+    "3032",
+    "3033",
+    "3034",
+    "3036",
+    "3037",
+    "3038",
+    "3039",
+    "3040",
+    "3041",
+    "3042",
+    "3043",
+    "3044",
+    "3045",
+    "3046",
+    "3047",
+    "3048",
+    "3049",
+    "3055",
+    "3058",
+    "3059",
+    "3060",
+    "3061",
+    "3062",
+    "3063",
+    "3064",
+    "3073",
+    "3211",
+    "3212",
+    "3213",
+    "3214",
+    "3215",
+    "3216",
+    "3217",
+    "3218",
+    "3219",
+    "3220",
+    "3221",
+    "3222",
+    "3223",
+    "3224",
+    "3225",
+    "3226",
+    "3227",
+    "3228",
+    "3301",
+    "3331",
+    "3335",
+    "3336",
+    "3337",
+    "3338",
+    "3345",
+    "3374",
+    "3377",
+    "3380",
+    "3400",
+    "3401",
+    "3427",
+    "3428",
+    "3429",
+    "3441",
+    "3462",
+    "3467",
+    "3552"
+  ]
+}

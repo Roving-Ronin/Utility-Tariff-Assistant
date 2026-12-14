@@ -2,6 +2,42 @@
   "format": "ha_tariff_plan_ids",
   "version": 1,
   "plans": {
+    "LUM19142SBG14": [
+      {
+        "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM19142SBG14-SA-AGNMetroBarossaPeterborough-20260901.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Standing Offer",
+        "plan_id": "LUM19142SBG14",
+        "customer_type": "business",
+        "effective_from": "2026-09-01",
+        "effective_to": "2026-12-15",
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
     "LUM19151SRG15": [
       {
         "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-AGNMetroBarossaPeterborough-20260901.json",
@@ -48,6 +84,42 @@
         "plan": "Lumo Basic",
         "plan_id": "LUM538763MRG23",
         "customer_type": "residential",
+        "effective_from": "2026-10-14",
+        "effective_to": "2026-12-15",
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "LUM538764MBG21": [
+      {
+        "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-Basic-LUM538764MBG21-SA-AGNMetroBarossaPeterborough-20261014.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Lumo Energy (SA)",
+        "plan": "Lumo Basic",
+        "plan_id": "LUM538764MBG21",
+        "customer_type": "business",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "excluded_postcodes": [

@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "AGN Albury",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Affinity Variable Ongoing - Field Sales",
+  "plan_id": "ORI1125640MBG5",
+  "customer_type": "business",
+  "effective_from": "2026-12-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1125640MBG5",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.97999,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.01,
+            "rate": 0.041173
+          },
+          {
+            "rate": 0.025333
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1125640MBG5@EME; charges include GST (CDR ex GST x1.1). Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT."
+}
