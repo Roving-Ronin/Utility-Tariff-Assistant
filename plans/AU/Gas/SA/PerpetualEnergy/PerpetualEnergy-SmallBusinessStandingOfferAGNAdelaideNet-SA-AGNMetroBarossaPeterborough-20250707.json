@@ -1,0 +1,68 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Metro/Barossa/Peterborough",
+  "retailer": "Perpetual Energy",
+  "plan": "Small Business Standing Offer AGN SA Adelaide Network",
+  "plan_id": "PER975010SBG1",
+  "customer_type": "business",
+  "effective_from": "2025-07-07",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PER975010SBG1",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.63834,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 986.3,
+            "rate": 0.074388
+          },
+          {
+            "up_to_mj": 5260.3,
+            "rate": 0.05757
+          },
+          {
+            "up_to_mj": 16438.3,
+            "rate": 0.05296
+          },
+          {
+            "rate": 0.052457
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan PER975010SBG1@EME; charges include GST (CDR ex GST x1.1). Fees: LATE_PAYMENT, CONNECTION, RECONNECTION, DISCONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, DD_DISHONOUR, PAYMENT_PROCESSING, CC_PROCESSING, OTHER.",
+  "excluded_postcodes": [
+    "5253",
+    "5290",
+    "5343",
+    "5344",
+    "5540",
+    "5600",
+    "5608",
+    "5609"
+  ]
+}

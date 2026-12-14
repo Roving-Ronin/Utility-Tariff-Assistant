@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Metro/Barossa/Peterborough",
+  "retailer": "Lumo Energy (SA)",
+  "plan": "Standing Offer",
+  "plan_id": "LUM19142SBG14",
+  "customer_type": "business",
+  "effective_from": "2026-09-01",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LUM19142SBG14",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.189,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 986.3,
+            "rate": 0.05093
+          },
+          {
+            "up_to_mj": 5260.27,
+            "rate": 0.03487
+          },
+          {
+            "rate": 0.02871
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan LUM19142SBG14@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "5005",
+    "5110",
+    "5120",
+    "5253",
+    "5290",
+    "5291",
+    "5343",
+    "5344",
+    "5352",
+    "5353",
+    "5355",
+    "5372",
+    "5400",
+    "5422",
+    "5501",
+    "5540",
+    "5600",
+    "5608",
+    "5609"
+  ]
+}

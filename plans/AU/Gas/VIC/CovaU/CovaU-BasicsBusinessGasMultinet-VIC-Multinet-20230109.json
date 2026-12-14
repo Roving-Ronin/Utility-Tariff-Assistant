@@ -1,0 +1,128 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "CovaU",
+  "plan": "CovaU Basics Business Gas Multinet",
+  "plan_id": "COV803108SS",
+  "customer_type": "business",
+  "effective_from": "2023-01-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "non_summer": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "summer": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.188,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_nov_apr",
+        "name": "Usage (Nov – Apr)",
+        "tiers": [
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.04587
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.04389
+          },
+          {
+            "up_to_mj": 1500.0,
+            "rate": 0.04257
+          },
+          {
+            "up_to_mj": 5000.0,
+            "rate": 0.04202
+          },
+          {
+            "rate": 0.04125
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_may_oct",
+        "name": "Usage (May – Oct)",
+        "tiers": [
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.05302
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.05049
+          },
+          {
+            "up_to_mj": 1500.0,
+            "rate": 0.04906
+          },
+          {
+            "up_to_mj": 5000.0,
+            "rate": 0.04818
+          },
+          {
+            "rate": 0.04752
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV803108SS@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

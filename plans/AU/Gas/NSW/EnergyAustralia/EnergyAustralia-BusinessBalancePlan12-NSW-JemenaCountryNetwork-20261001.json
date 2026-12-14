@@ -1,0 +1,64 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Country Network",
+  "retailer": "EnergyAustralia",
+  "plan": "Business Balance Plan 12",
+  "plan_id": "ENE211801MBG29",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE211801MBG29",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.1264,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.712,
+            "rate": 0.064691
+          },
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.046134
+          },
+          {
+            "up_to_mj": 2739.726,
+            "rate": 0.042394
+          },
+          {
+            "rate": 0.041294
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE211801MBG29@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount (guaranteed, percentOfBill 0.2). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "2580",
+    "2582",
+    "2586",
+    "2594"
+  ]
+}

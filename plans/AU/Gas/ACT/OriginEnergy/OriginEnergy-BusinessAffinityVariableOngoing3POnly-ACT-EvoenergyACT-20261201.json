@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy ACT",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Affinity Variable Ongoing - 3P Only",
+  "plan_id": "ORI931592MBG5",
+  "customer_type": "business",
+  "effective_from": "2026-12-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI931592MBG5",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.49567,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.01,
+            "rate": 0.044
+          },
+          {
+            "up_to_mj": 483.01,
+            "rate": 0.03795
+          },
+          {
+            "rate": 0.034111
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI931592MBG5@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL."
+}

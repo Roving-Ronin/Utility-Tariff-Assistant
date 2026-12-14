@@ -1,0 +1,159 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "AGL",
+  "plan": "Business Multi Property",
+  "plan_id": "AGD802883MS",
+  "customer_type": "business",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "jan_apr": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "may_oct": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "nov_dec": [
+      11,
+      12
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.00818,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 110000.0,
+            "rate": 0.026808
+          },
+          {
+            "up_to_mj": 600000.0,
+            "rate": 0.021358
+          },
+          {
+            "rate": 0.017381
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD802883MS@VEC; charges include GST (CDR ex GST x1.1). Energy Made Easy gives the usage blocks per two months (two-monthly meter reads): they're counted per bill period, so set Active Tariff's bill periods to your meter reads. Fees: RECONNECTION, DISCONNECTION, OTHER, OTHER.",
+  "excluded_postcodes": [
+    "3000",
+    "3004",
+    "3006",
+    "3008",
+    "3020",
+    "3072",
+    "3097",
+    "3101",
+    "3102",
+    "3103",
+    "3104",
+    "3105",
+    "3106",
+    "3107",
+    "3108",
+    "3109",
+    "3111",
+    "3113",
+    "3114",
+    "3115",
+    "3116",
+    "3122",
+    "3123",
+    "3124",
+    "3125",
+    "3126",
+    "3127",
+    "3128",
+    "3129",
+    "3130",
+    "3131",
+    "3132",
+    "3133",
+    "3134",
+    "3135",
+    "3136",
+    "3137",
+    "3138",
+    "3139",
+    "3140",
+    "3141",
+    "3142",
+    "3143",
+    "3144",
+    "3145",
+    "3146",
+    "3147",
+    "3148",
+    "3149",
+    "3151",
+    "3153",
+    "3154",
+    "3155",
+    "3159",
+    "3181",
+    "3201",
+    "3765",
+    "3766",
+    "3767",
+    "3770",
+    "3781",
+    "3782",
+    "3783",
+    "3787",
+    "3788",
+    "3789",
+    "3791",
+    "3792",
+    "3793",
+    "3795",
+    "3796",
+    "3797",
+    "3799",
+    "3804",
+    "3805",
+    "3936",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

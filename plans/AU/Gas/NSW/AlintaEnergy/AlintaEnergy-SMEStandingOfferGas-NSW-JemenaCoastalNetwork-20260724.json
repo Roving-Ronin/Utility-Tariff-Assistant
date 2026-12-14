@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "Alinta Energy",
+  "plan": "SME Standing Offer Gas",
+  "plan_id": "ALI1144887SBG2",
+  "customer_type": "business",
+  "effective_from": "2026-07-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1144887SBG2",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.89233,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.712,
+            "rate": 0.05115
+          },
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.03982
+          },
+          {
+            "up_to_mj": 90.411,
+            "rate": 0.03883
+          },
+          {
+            "up_to_mj": 2745.205,
+            "rate": 0.03894
+          },
+          {
+            "up_to_mj": 13709.589,
+            "rate": 0.03729
+          },
+          {
+            "rate": 0.0363
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1144887SBG2@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT."
+}

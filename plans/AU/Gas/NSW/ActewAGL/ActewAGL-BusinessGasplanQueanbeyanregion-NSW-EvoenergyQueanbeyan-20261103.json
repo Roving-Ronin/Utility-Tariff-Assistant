@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Evoenergy Queanbeyan",
+  "retailer": "ActewAGL",
+  "plan": "Business Gas plan - Queanbeyan region",
+  "plan_id": "ACT64473SBG12",
+  "customer_type": "business",
+  "effective_from": "2026-11-03",
+  "effective_to": "2027-07-01",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ACT64473SBG12",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.2144,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.04609
+          },
+          {
+            "up_to_mj": 483.2877,
+            "rate": 0.04147
+          },
+          {
+            "up_to_mj": 1972.6028,
+            "rate": 0.039875
+          },
+          {
+            "rate": 0.03916
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ACT64473SBG12@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, DISCONNECTION, DISCONNECTION, RECONNECTION, OTHER, LATE_PAYMENT, DD_DISHONOUR."
+}

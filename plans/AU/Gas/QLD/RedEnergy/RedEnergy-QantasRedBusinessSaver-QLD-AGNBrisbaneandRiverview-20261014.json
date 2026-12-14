@@ -1,0 +1,70 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Brisbane and Riverview",
+  "retailer": "Red Energy",
+  "plan": "Qantas Red Business Saver",
+  "plan_id": "RED552559MBG15",
+  "customer_type": "business",
+  "effective_from": "2026-10-14",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552559MBG15",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.012,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.05148
+          },
+          {
+            "up_to_mj": 500.0,
+            "rate": 0.0495
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.0473
+          },
+          {
+            "up_to_mj": 2000.0,
+            "rate": 0.04565
+          },
+          {
+            "rate": 0.044
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552559MBG15@EME; charges include GST (CDR ex GST x1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "4029",
+    "4052",
+    "4072",
+    "4344",
+    "4347",
+    "4551"
+  ]
+}

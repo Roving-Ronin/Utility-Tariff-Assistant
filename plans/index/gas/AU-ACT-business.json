@@ -1,0 +1,200 @@
+{
+  "format": "ha_tariff_index",
+  "version": 1,
+  "plans": [
+    {
+      "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessGasplanregion-ACT-EvoenergyACT-20261106.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "ActewAGL",
+      "plan": "Business Gas plan - ACT region",
+      "plan_id": "ACT64471SBG14",
+      "customer_type": "business",
+      "effective_from": "2026-11-06",
+      "effective_to": "2027-07-01",
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessRewardsGas5offsupplyusage-ACT-EvoenergyACT-20261106.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "ActewAGL",
+      "plan": "Business Rewards Gas - 5% off supply & usage",
+      "plan_id": "ACT666083MBG6",
+      "customer_type": "business",
+      "effective_from": "2026-11-06",
+      "effective_to": "2027-07-01",
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessSaver-ACT-EvoenergyACT-20261106.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "ActewAGL",
+      "plan": "Business Saver",
+      "plan_id": "ACT304047MBG12",
+      "customer_type": "business",
+      "effective_from": "2026-11-06",
+      "effective_to": "2027-07-01",
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/CovaU/CovaU-BasicsBusinessGas-ACT-EvoenergyACT-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "CovaU",
+      "plan": "CovaU Basics Business Gas",
+      "plan_id": "COV1174504SBG1",
+      "customer_type": "business",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12-ACT-EvoenergyACT-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "EnergyAustralia",
+      "plan": "Business Balance Plan 12",
+      "plan_id": "ENE211806MBG25",
+      "customer_type": "business",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-BusinessRateFix-ACT-EvoenergyACT-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "EnergyAustralia",
+      "plan": "Business Rate Fix",
+      "plan_id": "ENE234154MBG21",
+      "customer_type": "business",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/EnergyAustralia/EnergyAustralia-StandingOfferBusiness-ACT-EvoenergyACT-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "EnergyAustralia",
+      "plan": "Standing Offer Business",
+      "plan_id": "ENE32439SBG19",
+      "customer_type": "business",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing3POnly-ACT-EvoenergyACT-20261201.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Affinity Variable Ongoing - 3P Only",
+      "plan_id": "ORI931592MBG5",
+      "customer_type": "business",
+      "effective_from": "2026-12-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/OriginEnergy/OriginEnergy-BusinessGoVariableOngoing-ACT-EvoenergyACT-20261020.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Go Variable Ongoing",
+      "plan_id": "ORI430612MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/PerpetualEnergy/PerpetualEnergy-SmallBusinessStandingOfferNetwork-ACT-EvoenergyACT-20250707.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Perpetual Energy",
+      "plan": "Small Business Standing Offer Evoenergy ACT Network",
+      "plan_id": "PER975008SBG1",
+      "customer_type": "business",
+      "effective_from": "2025-07-07",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/PerpetualEnergy/PerpetualEnergy-SmallBusinessStandingOfferNetwork-ACT-EvoenergyACT-20261001.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Perpetual Energy",
+      "plan": "Small Business Standing Offer Evoenergy ACT Network",
+      "plan_id": "PER1063797SBG2",
+      "customer_type": "business",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasRedBusinessPlus-ACT-EvoenergyACT-20261014.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Plus",
+      "plan_id": "RED552450MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasRedBusinessSaver-ACT-EvoenergyACT-20261014.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Qantas Red Business Saver",
+      "plan_id": "RED552540MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-BusinessSaver-ACT-EvoenergyACT-20261014.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Business Saver",
+      "plan_id": "RED552111MBG14",
+      "customer_type": "business",
+      "effective_from": "2026-10-14",
+      "effective_to": "2026-12-15",
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
+    }
+  ]
+}

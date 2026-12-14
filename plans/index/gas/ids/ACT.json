@@ -47,6 +47,51 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ACT202797MBG14": [
+      {
+        "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-CapitalBusinessRewardsGas10offusage-NSW-JemenaCapitalRegion-20261103.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ActewAGL",
+        "plan": "Capital Business Rewards Gas - 10% off usage",
+        "plan_id": "ACT202797MBG14",
+        "customer_type": "business",
+        "effective_from": "2026-11-03",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "ACT202798MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-QueanbeyanBusinessRewardsGas10offusage-NSW-EvoenergyQueanbeyan-20261103.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "ActewAGL",
+        "plan": "Queanbeyan Business Rewards Gas - 10% off usage",
+        "plan_id": "ACT202798MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-11-03",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "ACT304047MBG12": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessSaver-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Business Saver",
+        "plan_id": "ACT304047MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
     "ACT529900MRG8": [
       {
         "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-QueanbeyanHomeSaverMAXGas-NSW-EvoenergyQueanbeyan-20261104.json",
@@ -137,6 +182,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ACT64471SBG14": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessGasplanregion-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Business Gas plan - ACT region",
+        "plan_id": "ACT64471SBG14",
+        "customer_type": "business",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
     "ACT64472SRG12": [
       {
         "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-HomeGasplanQueanbeyanregion-NSW-EvoenergyQueanbeyan-20261104.json",
@@ -150,6 +210,21 @@
         "effective_from": "2026-11-04",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT64473SBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-BusinessGasplanQueanbeyanregion-NSW-EvoenergyQueanbeyan-20261103.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "ActewAGL",
+        "plan": "Business Gas plan - Queanbeyan region",
+        "plan_id": "ACT64473SBG12",
+        "customer_type": "business",
+        "effective_from": "2026-11-03",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
       }
     ],
     "ACT64474SRG12": [
@@ -167,6 +242,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ACT64475SBG15": [
+      {
+        "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-BusinessGasplanCapitalregion-NSW-JemenaCapitalRegion-20261103.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ActewAGL",
+        "plan": "Business Gas plan - Capital region",
+        "plan_id": "ACT64475SBG15",
+        "customer_type": "business",
+        "effective_from": "2026-11-03",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
     "ACT64476SRG12": [
       {
         "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-HomeGasplanShoalhavenregion-NSW-EvoenergyShoalhaven-20261030.json",
@@ -180,6 +270,36 @@
         "effective_from": "2026-10-30",
         "effective_to": "2027-07-01",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ACT64477SBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-BusinessGasplanShoalhavenregion-NSW-EvoenergyShoalhaven-20261030.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Shoalhaven",
+        "retailer": "ActewAGL",
+        "plan": "Business Gas plan - Shoalhaven region",
+        "plan_id": "ACT64477SBG12",
+        "customer_type": "business",
+        "effective_from": "2026-10-30",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "ACT666083MBG6": [
+      {
+        "file": "plans/AU/Gas/ACT/ActewAGL/ActewAGL-BusinessRewardsGas5offsupplyusage-ACT-EvoenergyACT-20261106.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "ActewAGL",
+        "plan": "Business Rewards Gas - 5% off supply & usage",
+        "plan_id": "ACT666083MBG6",
+        "customer_type": "business",
+        "effective_from": "2026-11-06",
+        "effective_to": "2027-07-01",
+        "source_checked": "2026-12-14"
       }
     ],
     "ACT669139MRG8": [

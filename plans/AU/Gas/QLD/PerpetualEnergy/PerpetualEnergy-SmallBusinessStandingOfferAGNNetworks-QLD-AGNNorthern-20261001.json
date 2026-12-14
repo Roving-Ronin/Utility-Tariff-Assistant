@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Northern",
+  "retailer": "Perpetual Energy",
+  "plan": "Small Business Standing Offer AGN QLD Networks",
+  "plan_id": "PER1063805SBG2",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=PER1063805SBG2",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.04962,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.07724
+          },
+          {
+            "up_to_mj": 500.0,
+            "rate": 0.074867
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.074031
+          },
+          {
+            "up_to_mj": 2000.0,
+            "rate": 0.072515
+          },
+          {
+            "up_to_mj": 7000.0,
+            "rate": 0.069467
+          },
+          {
+            "rate": 0.064304
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan PER1063805SBG2@EME; charges include GST (CDR ex GST x1.1). Fees: LATE_PAYMENT, CONNECTION, RECONNECTION, DISCONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, DD_DISHONOUR, PAYMENT_PROCESSING, CC_PROCESSING, OTHER."
+}

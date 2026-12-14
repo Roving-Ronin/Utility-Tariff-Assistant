@@ -1,0 +1,41 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Central Ranges Pipeline Tamworth",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Affinity Variable Ongoing - 3P Only",
+  "plan_id": "ORI931600MBG7",
+  "customer_type": "business",
+  "effective_from": "2026-12-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI931600MBG7",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.42483,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.050028,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI931600MBG7@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING."
+}

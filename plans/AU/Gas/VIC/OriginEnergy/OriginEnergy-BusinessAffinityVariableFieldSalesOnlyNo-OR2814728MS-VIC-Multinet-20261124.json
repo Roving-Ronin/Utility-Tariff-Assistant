@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Affinity Variable - Field Sales Only - Nov'26",
+  "plan_id": "OR2814728MS",
+  "customer_type": "business",
+  "effective_from": "2026-11-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.50513,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 250.01,
+            "rate": 0.03267
+          },
+          {
+            "rate": 0.028479
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OR2814728MS@VEC; charges include GST (CDR ex GST x1.1). Incentive: Account Credit. Fees: DISCONNECTION, OTHER, PAYMENT_PROCESSING.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

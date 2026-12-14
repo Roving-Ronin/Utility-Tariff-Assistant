@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Coastal Network",
+  "retailer": "Sumo",
+  "plan": "Sumo Forge",
+  "plan_id": "SUM1141216MBG4",
+  "customer_type": "business",
+  "effective_from": "2026-11-19",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1141216MBG4",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.6435,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.71,
+            "rate": 0.04796
+          },
+          {
+            "up_to_mj": 41.1,
+            "rate": 0.03036
+          },
+          {
+            "up_to_mj": 90.41,
+            "rate": 0.02937
+          },
+          {
+            "up_to_mj": 2745.0,
+            "rate": 0.02926
+          },
+          {
+            "rate": 0.02695
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1141216MBG4@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION."
+}

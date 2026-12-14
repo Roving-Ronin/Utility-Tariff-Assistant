@@ -1,0 +1,200 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Alinta Energy",
+  "plan": "Business Standing Offer Gas - Multinet 2",
+  "plan_id": "ALI665260SS",
+  "customer_type": "business",
+  "effective_from": "2025-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.43088,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_nov_apr",
+        "name": "Usage (Nov – Apr)",
+        "tiers": [
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.03674
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.03091
+          },
+          {
+            "up_to_mj": 1500.0,
+            "rate": 0.02849
+          },
+          {
+            "up_to_mj": 5000.0,
+            "rate": 0.02717
+          },
+          {
+            "rate": 0.02563
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "off_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_may_oct",
+        "name": "Usage (May – Oct)",
+        "tiers": [
+          {
+            "up_to_mj": 250.0,
+            "rate": 0.03806
+          },
+          {
+            "up_to_mj": 1000.0,
+            "rate": 0.03113
+          },
+          {
+            "up_to_mj": 1500.0,
+            "rate": 0.02904
+          },
+          {
+            "up_to_mj": 5000.0,
+            "rate": 0.02739
+          },
+          {
+            "rate": 0.02563
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI665260SS@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION.",
+  "excluded_postcodes": [
+    "3000",
+    "3004",
+    "3006",
+    "3008",
+    "3020",
+    "3072",
+    "3097",
+    "3101",
+    "3102",
+    "3103",
+    "3104",
+    "3105",
+    "3106",
+    "3107",
+    "3108",
+    "3109",
+    "3111",
+    "3113",
+    "3114",
+    "3115",
+    "3116",
+    "3122",
+    "3123",
+    "3124",
+    "3125",
+    "3126",
+    "3127",
+    "3128",
+    "3129",
+    "3130",
+    "3131",
+    "3132",
+    "3133",
+    "3134",
+    "3135",
+    "3136",
+    "3137",
+    "3138",
+    "3139",
+    "3140",
+    "3141",
+    "3142",
+    "3143",
+    "3144",
+    "3145",
+    "3146",
+    "3147",
+    "3148",
+    "3149",
+    "3151",
+    "3153",
+    "3154",
+    "3155",
+    "3159",
+    "3181",
+    "3201",
+    "3765",
+    "3766",
+    "3767",
+    "3770",
+    "3781",
+    "3782",
+    "3783",
+    "3787",
+    "3788",
+    "3789",
+    "3791",
+    "3792",
+    "3793",
+    "3795",
+    "3796",
+    "3797",
+    "3799",
+    "3804",
+    "3805",
+    "3936",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "AGN Murray Valley (NSW)",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Go Variable Ongoing",
+  "plan_id": "ORI430598MBG15",
+  "customer_type": "business",
+  "effective_from": "2026-10-20",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI430598MBG15",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.16402,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.01,
+            "rate": 0.04246
+          },
+          {
+            "rate": 0.027093
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI430598MBG15@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING.",
+  "excluded_postcodes": [
+    "2644"
+  ]
+}

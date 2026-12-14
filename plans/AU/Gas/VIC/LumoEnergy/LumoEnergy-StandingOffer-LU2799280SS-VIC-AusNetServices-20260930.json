@@ -1,0 +1,205 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Lumo Energy",
+  "plan": "Standing Offer",
+  "plan_id": "LU2799280SS",
+  "customer_type": "business",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "winter": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.562,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage_jun_sep",
+        "name": "Usage (Jun – Sep)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03685
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03465
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.03278
+          },
+          {
+            "rate": 0.03168
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "winter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usage_oct_may",
+        "name": "Usage (Oct – May)",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03278
+          },
+          {
+            "up_to_mj": 200.0,
+            "rate": 0.03168
+          },
+          {
+            "up_to_mj": 1400.0,
+            "rate": 0.02882
+          },
+          {
+            "rate": 0.02772
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan LU2799280SS@VEC; charges include GST (CDR ex GST x1.1).",
+  "excluded_postcodes": [
+    "3003",
+    "3008",
+    "3011",
+    "3012",
+    "3013",
+    "3015",
+    "3016",
+    "3018",
+    "3019",
+    "3020",
+    "3021",
+    "3022",
+    "3023",
+    "3024",
+    "3025",
+    "3026",
+    "3027",
+    "3028",
+    "3029",
+    "3030",
+    "3031",
+    "3032",
+    "3033",
+    "3034",
+    "3036",
+    "3037",
+    "3038",
+    "3039",
+    "3040",
+    "3041",
+    "3042",
+    "3043",
+    "3044",
+    "3045",
+    "3046",
+    "3047",
+    "3048",
+    "3049",
+    "3055",
+    "3058",
+    "3059",
+    "3060",
+    "3061",
+    "3062",
+    "3063",
+    "3064",
+    "3073",
+    "3211",
+    "3212",
+    "3213",
+    "3214",
+    "3215",
+    "3216",
+    "3217",
+    "3218",
+    "3219",
+    "3220",
+    "3221",
+    "3222",
+    "3223",
+    "3224",
+    "3225",
+    "3226",
+    "3227",
+    "3228",
+    "3260",
+    "3284",
+    "3301",
+    "3331",
+    "3335",
+    "3336",
+    "3337",
+    "3338",
+    "3345",
+    "3351",
+    "3363",
+    "3364",
+    "3374",
+    "3377",
+    "3380",
+    "3400",
+    "3401",
+    "3427",
+    "3428",
+    "3429",
+    "3431",
+    "3434",
+    "3435",
+    "3437",
+    "3438",
+    "3440",
+    "3441",
+    "3442",
+    "3462",
+    "3467",
+    "3552"
+  ]
+}

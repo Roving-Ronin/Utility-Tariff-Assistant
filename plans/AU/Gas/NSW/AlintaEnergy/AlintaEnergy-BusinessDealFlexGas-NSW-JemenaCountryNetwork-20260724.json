@@ -1,0 +1,76 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Country Network",
+  "retailer": "Alinta Energy",
+  "plan": "BusinessDeal Flex - Gas",
+  "plan_id": "ALI1114269MBG3",
+  "customer_type": "business",
+  "effective_from": "2026-07-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1114269MBG3",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.4003,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.71,
+            "rate": 0.03784
+          },
+          {
+            "up_to_mj": 41.09,
+            "rate": 0.02948
+          },
+          {
+            "up_to_mj": 90.41,
+            "rate": 0.02871
+          },
+          {
+            "up_to_mj": 2745.2,
+            "rate": 0.02882
+          },
+          {
+            "up_to_mj": 13709.58,
+            "rate": 0.02761
+          },
+          {
+            "rate": 0.02684
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1114269MBG3@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECT_MOVE_OUT, RECONNECTION, RECONNECTION, DISCONNECTION, OTHER, OTHER, OTHER, LATE_PAYMENT. One plan for ALI1114269MBG3, ALI1114279MBG3: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "excluded_postcodes": [
+    "2580",
+    "2582",
+    "2586",
+    "2594"
+  ],
+  "plan_ids": [
+    "ALI1114269MBG3",
+    "ALI1114279MBG3"
+  ]
+}

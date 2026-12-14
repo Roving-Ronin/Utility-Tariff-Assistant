@@ -1,0 +1,61 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "AGN Murray Valley (NSW)",
+  "retailer": "AGL",
+  "plan": "Business Smart Saver - 3rd Party",
+  "plan_id": "AGL907649MBG12",
+  "customer_type": "business",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL907649MBG12",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.997414,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 50.0,
+            "rate": 0.029513
+          },
+          {
+            "up_to_mj": 550.0,
+            "rate": 0.027093
+          },
+          {
+            "up_to_mj": 1370.0,
+            "rate": 0.024673
+          },
+          {
+            "rate": 0.022143
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL907649MBG12@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, LATE_PAYMENT, RECONNECTION.",
+  "excluded_postcodes": [
+    "2644"
+  ]
+}

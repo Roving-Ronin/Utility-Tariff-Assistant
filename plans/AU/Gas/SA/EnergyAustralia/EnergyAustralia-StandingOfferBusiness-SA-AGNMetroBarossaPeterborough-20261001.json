@@ -1,0 +1,64 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Metro/Barossa/Peterborough",
+  "retailer": "EnergyAustralia",
+  "plan": "Standing Offer Business",
+  "plan_id": "ENE32438SBG23",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE32438SBG23",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.7171,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 986.3,
+            "rate": 0.053801
+          },
+          {
+            "up_to_mj": 5260.300001,
+            "rate": 0.03619
+          },
+          {
+            "rate": 0.029557
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE32438SBG23@EME; charges include GST (CDR ex GST x1.1). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "5253",
+    "5290",
+    "5343",
+    "5344",
+    "5540",
+    "5600",
+    "5608",
+    "5609"
+  ]
+}

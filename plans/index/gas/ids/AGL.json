@@ -807,6 +807,215 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "AGL1059350MBG3": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessMultiProperty-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059350MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059354MBG3": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-BusinessMultiPropertyNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Business Multi Property (No Exit Fee)",
+        "plan_id": "AGL1059354MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059358MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059358MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059363MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-AGNMurrayValleyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059363MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059364MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-AGNAlbury-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059364MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059375MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-AllgasEnergyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059375MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059384MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059384MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-JemenaCountryNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059384MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1059387MBG3": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessMultiProperty-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1059387MBG3",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL1189586MBG1": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessMultiProperty-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Business Multi Property",
+        "plan_id": "AGL1189586MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15165SBG33": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessStandingOffer-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15165SBG33",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15166SBG33": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessStandingOffer-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15166SBG33",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
     "AGL15285SRG33": [
       {
         "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialStandingOffer-QLD-AGNBrisbaneandRiverview-20261001.json",
@@ -841,6 +1050,103 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "AGL15354SBG34": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-AGNAlbury-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15354SBG34",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15355SBG34": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-AGNMurrayValleyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15355SBG34",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15357SBG32": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15357SBG32",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15358SBG32": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-AllgasEnergyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15358SBG32",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15359SBG33": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15359SBG33",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-JemenaCountryNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL15359SBG33",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
     "AGL15384SRG33": [
       {
         "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialStandingOfferNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -851,6 +1157,32 @@
         "plan": "Residential Standing Offer - No Exit Fee",
         "plan_id": "AGL15384SRG33",
         "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL15389SBG33": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-BusinessStandingOfferNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer (No Exit Fee)",
+        "plan_id": "AGL15389SBG33",
+        "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
         "excluded_postcodes": [
@@ -1107,6 +1439,243 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "AGL886719SBG8": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessStandingOffer-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Business Standing Offer",
+        "plan_id": "AGL886719SBG8",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907632MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-AGNWaggaWagga-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907632MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907634MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-AGNAlbury-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907634MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907636MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907636MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907639MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-AGNMurrayValleyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907639MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907640MBG13": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-JemenaCoastalNetwork-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907640MBG13",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-JemenaCountryNetwork-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907640MBG13",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907643MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907643MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907644MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907644MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-JemenaCountryNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907644MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907647MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-AGNWaggaWagga-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907647MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907649MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-AGNMurrayValleyNSW-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907649MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907650MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-AGNAlbury-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907650MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907653MBG12": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessSmartSaver3rdParty-QLD-AGNBrisbaneandRiverview-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907653MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
     "AGL907655MRG12": [
       {
         "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver-QLD-AllgasEnergyQLD-20261209.json",
@@ -1160,6 +1729,21 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "AGL907686MBG12": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessSmartSaver3rdParty-QLD-AllgasEnergyQLD-20261209.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907686MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
     "AGL907688MRG13": [
       {
         "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-QLD-AllgasEnergyQLD-20261209.json",
@@ -1175,6 +1759,70 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "AGL907708MBG11": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessSmartSaver-QLD-AGNBrisbaneandRiverview-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907708MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907710MBG11": [
+      {
+        "file": "plans/AU/Gas/QLD/AGL/AGL-BusinessSmartSaver-QLD-AllgasEnergyQLD-20261001.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907710MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907748MBG12": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver3rdParty-NSW-AllgasEnergyNSW-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party",
+        "plan_id": "AGL907748MBG12",
+        "customer_type": "business",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907756MBG11": [
+      {
+        "file": "plans/AU/Gas/NSW/AGL/AGL-BusinessSmartSaver-NSW-AllgasEnergyNSW-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver",
+        "plan_id": "AGL907756MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
     "AGL907771MRG13": [
       {
         "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -1185,6 +1833,58 @@
         "plan": "Residential Smart Saver - 3rd Party",
         "plan_id": "AGL907771MRG13",
         "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907773MBG11": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-BusinessSmartSaverNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver (No Exit Fee)",
+        "plan_id": "AGL907773MBG11",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "AGL907791MBG12": [
+      {
+        "file": "plans/AU/Gas/SA/AGL/AGL-BusinessSmartSaver3rdPartyNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "AGL",
+        "plan": "Business Smart Saver - 3rd Party (No Exit Fee)",
+        "plan_id": "AGL907791MBG12",
+        "customer_type": "business",
         "effective_from": "2026-12-09",
         "effective_to": null,
         "excluded_postcodes": [

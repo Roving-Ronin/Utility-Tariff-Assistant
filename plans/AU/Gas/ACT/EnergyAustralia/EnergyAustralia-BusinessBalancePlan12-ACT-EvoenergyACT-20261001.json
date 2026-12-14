@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy ACT",
+  "retailer": "EnergyAustralia",
+  "plan": "Business Balance Plan 12",
+  "plan_id": "ENE211806MBG25",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE211806MBG25",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.7424,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.055
+          },
+          {
+            "rate": 0.04345
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE211806MBG25@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount (guaranteed, percentOfBill 0.05). Fees: LATE_PAYMENT, DISCONNECTION, RECONNECTION, CONNECTION."
+}

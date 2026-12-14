@@ -1,8 +1,20 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-14T16:01:23Z",
+  "updated_at": "2026-12-14T22:43:52Z",
   "parts": [
+    {
+      "country": "AU",
+      "region": "ACT",
+      "customer_type": "business",
+      "file": "plans/index/gas/AU-ACT-business.json",
+      "plans": 14,
+      "ongoing": 8,
+      "last_end": "2027-07-01",
+      "dnsps": [
+        "Evoenergy ACT"
+      ]
+    },
     {
       "country": "AU",
       "region": "ACT",
@@ -13,6 +25,31 @@
       "last_end": "2027-07-01",
       "dnsps": [
         "Evoenergy ACT"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "NSW",
+      "customer_type": "business",
+      "file": "plans/index/gas/AU-NSW-business.json",
+      "plans": 158,
+      "ongoing": 120,
+      "last_end": "2027-07-01",
+      "dnsps": [
+        "AGN Adelong, Gundagai and Tumut",
+        "AGN Albury",
+        "AGN Bombala and Cooma",
+        "AGN Murray Valley (NSW)",
+        "AGN North (NSW)",
+        "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "AGN Wagga Wagga",
+        "Allgas Energy NSW",
+        "Central Ranges Pipeline Tamworth",
+        "Evoenergy Queanbeyan",
+        "Evoenergy Shoalhaven",
+        "Jemena - Capital Region",
+        "Jemena Coastal Network",
+        "Jemena Country Network"
       ]
     },
     {
@@ -43,6 +80,21 @@
     {
       "country": "AU",
       "region": "QLD",
+      "customer_type": "business",
+      "file": "plans/index/gas/AU-QLD-business.json",
+      "plans": 43,
+      "ongoing": 37,
+      "last_end": "2026-12-15",
+      "dnsps": [
+        "AGN - Brisbane and Riverview",
+        "AGN - Northern",
+        "AGN - Wide Bay (Unregulated)",
+        "Allgas Energy QLD"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "QLD",
       "customer_type": "residential",
       "file": "plans/index/gas/AU-QLD-residential.json",
       "plans": 75,
@@ -53,6 +105,22 @@
         "AGN - Northern",
         "AGN - Wide Bay (Unregulated)",
         "Allgas Energy QLD"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "SA",
+      "customer_type": "business",
+      "file": "plans/index/gas/AU-SA-business.json",
+      "plans": 41,
+      "ongoing": 36,
+      "last_end": "2026-12-15",
+      "dnsps": [
+        "AGN Metro/Barossa/Peterborough",
+        "AGN Mount Gambier",
+        "AGN Port Pirie",
+        "AGN Riverland/Murray Bridge",
+        "AGN Whyalla"
       ]
     },
     {
@@ -69,6 +137,20 @@
         "AGN Port Pirie",
         "AGN Riverland/Murray Bridge",
         "AGN Whyalla"
+      ]
+    },
+    {
+      "country": "AU",
+      "region": "VIC",
+      "customer_type": "business",
+      "file": "plans/index/gas/AU-VIC-business.json",
+      "plans": 216,
+      "ongoing": 199,
+      "last_end": "2027-06-29",
+      "dnsps": [
+        "AusNet Services",
+        "Australian Gas Networks",
+        "Multinet"
       ]
     },
     {

@@ -21,6 +21,59 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "PSH1060209MBG2": [
+      {
+        "file": "plans/AU/Gas/NSW/Powershop/Powershop-PowerBusiness-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "PSH1060209MBG2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060209MBG2",
+          "PSH1060211MBG2"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "PSH1060210SBG2": [
+      {
+        "file": "plans/AU/Gas/NSW/Powershop/Powershop-StandingOffer-PSH1060210SBG2-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Powershop",
+        "plan": "Standing Offer",
+        "plan_id": "PSH1060210SBG2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "source_checked": "2026-12-14"
+      }
+    ],
+    "PSH1060211MBG2": [
+      {
+        "file": "plans/AU/Gas/NSW/Powershop/Powershop-PowerBusiness-NSW-JemenaCoastalNetwork-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Powershop",
+        "plan": "Power Business",
+        "plan_id": "PSH1060209MBG2",
+        "customer_type": "business",
+        "effective_from": "2026-10-01",
+        "effective_to": null,
+        "plan_ids": [
+          "PSH1060209MBG2",
+          "PSH1060211MBG2"
+        ],
+        "source_checked": "2026-12-14"
+      }
+    ],
     "PSH1060212SRG2": [
       {
         "file": "plans/AU/Gas/NSW/Powershop/Powershop-StandingOffer-NSW-JemenaCoastalNetwork-20261001.json",

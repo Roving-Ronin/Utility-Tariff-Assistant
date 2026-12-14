@@ -1,0 +1,66 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena Country Network",
+  "retailer": "CovaU",
+  "plan": "Freedom Business Gas",
+  "plan_id": "COV940480MBG2",
+  "customer_type": "business",
+  "effective_from": "2026-10-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=COV940480MBG2",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.7249,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.7123,
+            "rate": 0.04389
+          },
+          {
+            "up_to_mj": 41.0959,
+            "rate": 0.03795
+          },
+          {
+            "up_to_mj": 90.411,
+            "rate": 0.03729
+          },
+          {
+            "up_to_mj": 2745.2055,
+            "rate": 0.03619
+          },
+          {
+            "up_to_mj": 13709.589,
+            "rate": 0.03311
+          },
+          {
+            "rate": 0.02992
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan COV940480MBG2@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount on total usages (guaranteed, percentOfUse 0.05). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR."
+}

@@ -1,0 +1,64 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Metro/Barossa/Peterborough",
+  "retailer": "Alinta Energy",
+  "plan": "SME Standing Offer Gas",
+  "plan_id": "ALI1144884SBG2",
+  "customer_type": "business",
+  "effective_from": "2026-07-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ALI1144884SBG2",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.55474,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 986.3,
+            "rate": 0.05335
+          },
+          {
+            "up_to_mj": 5260.3,
+            "rate": 0.04873
+          },
+          {
+            "rate": 0.04411
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ALI1144884SBG2@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, CONNECTION.",
+  "excluded_postcodes": [
+    "5253",
+    "5290",
+    "5343",
+    "5344",
+    "5540",
+    "5600",
+    "5608",
+    "5609"
+  ]
+}
