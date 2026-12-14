@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1055996MRG6",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -50,5 +50,8 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGL1055996MRG6@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, LATE_PAYMENT, RECONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1055996MRG6@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, LATE_PAYMENT, RECONNECTION.",
+  "excluded_postcodes": [
+    "2644"
+  ]
 }

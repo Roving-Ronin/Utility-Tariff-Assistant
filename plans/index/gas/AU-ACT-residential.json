@@ -260,7 +260,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasRedSaver-ACT-EvoenergyACT-20261014.json",
@@ -273,7 +277,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasRedSaverBundled-ACT-EvoenergyACT-20261014.json",
@@ -286,7 +294,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-RotaryD9815Saver-ACT-EvoenergyACT-20261014.json",
@@ -299,7 +311,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-14"
     }
   ]
 }

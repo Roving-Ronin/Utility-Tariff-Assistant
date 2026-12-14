@@ -52,7 +52,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
@@ -65,7 +68,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-AGNWaggaWagga-20261110.json",
@@ -117,7 +123,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNAlbury-20261110.json",
@@ -143,7 +155,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
@@ -156,7 +171,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver-NSW-AGNWaggaWagga-20261110.json",
@@ -208,7 +226,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNAlbury-20261209.json",
@@ -234,7 +258,10 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261209.json",
@@ -247,7 +274,10 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaver3rdParty-NSW-AGNWaggaWagga-20261209.json",
@@ -299,7 +329,13 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNAlbury-20261110.json",
@@ -325,7 +361,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
@@ -338,7 +377,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-AGNWaggaWagga-20261110.json",
@@ -390,7 +432,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNAlbury-20261110.json",
@@ -416,7 +464,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
@@ -429,7 +480,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-AGNWaggaWagga-20261110.json",
@@ -481,7 +535,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNAlbury-20261110.json",
@@ -507,7 +567,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261110.json",
@@ -520,7 +583,10 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-AGNWaggaWagga-20261110.json",
@@ -572,7 +638,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-10",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNAlbury-20261001.json",
@@ -598,7 +670,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
@@ -611,7 +686,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AGL/AGL-ResidentialStandingOffer-NSW-AGNWaggaWagga-20261001.json",
@@ -663,7 +741,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ActewAGL/ActewAGL-CapitalGasPowerSaverplanCIMET-NSW-JemenaCapitalRegion-20261104.json",
@@ -858,7 +942,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-HomeDealBrightGas-NSW-JemenaCountryNetwork-20261030.json",
@@ -871,7 +958,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/AlintaEnergy/AlintaEnergy-StandingOfferGas-NSW-JemenaCoastalNetwork-20260724.json",
@@ -897,7 +990,13 @@
       "customer_type": "residential",
       "effective_from": "2026-07-24",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/CovaU/CovaU-BasicsResidentialGas-NSW-AGNWaggaWagga-20261001.json",
@@ -1040,7 +1139,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1053,7 +1158,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1066,7 +1175,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1079,7 +1228,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1092,7 +1247,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EVFlexChargeGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1105,7 +1264,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1118,7 +1317,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1131,7 +1336,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-EverydayGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1144,7 +1353,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1157,7 +1406,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1170,7 +1425,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessMoversGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1183,7 +1442,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1196,7 +1495,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1209,7 +1514,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1222,7 +1531,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1235,7 +1584,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1248,7 +1603,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoviePerksGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1261,7 +1620,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1274,7 +1673,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1287,7 +1692,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMASolarGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1300,7 +1709,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1313,7 +1762,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1326,7 +1781,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessEverydayGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1339,7 +1798,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1352,7 +1851,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1365,7 +1870,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessNRMAGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1378,7 +1887,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCapitalRegion-20261201.json",
@@ -1391,7 +1940,13 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCoastalNetwork-20261201.json",
@@ -1404,7 +1959,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksPlusGas-NSW-JemenaCountryNetwork-20261201.json",
@@ -1417,7 +1976,47 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1430,7 +2029,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1443,7 +2048,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SeniorsGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1456,7 +2065,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1469,7 +2118,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1482,7 +2137,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-SolarGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1495,7 +2154,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1508,7 +2207,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1521,7 +2226,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1534,7 +2243,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1547,7 +2296,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1560,7 +2315,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1573,7 +2332,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCapitalRegion-20261027.json",
@@ -1586,7 +2385,13 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCoastalNetwork-20261027.json",
@@ -1599,7 +2404,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2319",
+        "2571"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEGas-NSW-JemenaCountryNetwork-20261027.json",
@@ -1612,7 +2421,47 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2571",
+        "2572",
+        "2573",
+        "2574",
+        "2575",
+        "2576",
+        "2577",
+        "2578",
+        "2579",
+        "2580",
+        "2582",
+        "2586",
+        "2590",
+        "2594",
+        "2663",
+        "2671",
+        "2680",
+        "2681",
+        "2700",
+        "2701",
+        "2702",
+        "2703",
+        "2705",
+        "2706",
+        "2787",
+        "2790",
+        "2794",
+        "2795",
+        "2798",
+        "2799",
+        "2800",
+        "2820",
+        "2821",
+        "2830",
+        "2831",
+        "2845",
+        "2870",
+        "2871"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-NSW-AGNAlbury-20261001.json",
@@ -1638,7 +2487,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-NSW-AGNNorthNSW-20261001.json",
@@ -1729,7 +2581,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-NSW-AGNNorthNSW-20261001.json",
@@ -1820,7 +2675,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-NSW-AGNNorthNSW-20261001.json",
@@ -1911,7 +2769,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-NSW-AGNNorthNSW-20261001.json",
@@ -2002,7 +2863,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-AGNNorthNSW-20261001.json",
@@ -2093,7 +2957,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-AGNNorthNSW-20261001.json",
@@ -2184,7 +3051,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-AGNNorthNSW-20261001.json",
@@ -2275,7 +3145,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-StandingOfferHome-NSW-AGNNorthNSW-20261001.json",
@@ -2483,7 +3356,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261005.json",
@@ -2496,7 +3372,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNWaggaWagga-20261005.json",
@@ -2665,7 +3544,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNWaggaWagga-20261001.json",
@@ -2756,7 +3638,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-JemenaCapitalRegion-20261001.json",
@@ -2847,7 +3732,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261005.json",
@@ -2860,7 +3748,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNWaggaWagga-20261005.json",
@@ -3003,7 +3894,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
@@ -3016,7 +3910,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNWaggaWagga-20261001.json",
@@ -3146,7 +4043,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-15",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2644"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnect-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261015.json",
@@ -3159,7 +4059,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-15",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnect-NSW-AGNWaggaWagga-20261015.json",
@@ -3263,7 +4166,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNWaggaWagga-20261001.json",
@@ -3423,7 +4329,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-AllgasEnergyNSW-20261014.json",
@@ -3566,7 +4475,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-AllgasEnergyNSW-20261014.json",
@@ -3709,7 +4621,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-AllgasEnergyNSW-20261014.json",
@@ -3852,7 +4767,10 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2661"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-AllgasEnergyNSW-20261014.json",
@@ -3943,7 +4861,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/NSW/Sumo/Sumo-WinterSaver-NSW-JemenaCoastalNetwork-20261119.json",
@@ -3969,7 +4893,13 @@
       "customer_type": "residential",
       "effective_from": "2026-11-19",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "2580",
+        "2582",
+        "2586",
+        "2594"
+      ],
+      "source_checked": "2026-12-14"
     }
   ]
 }

@@ -11,7 +11,7 @@
   "plan_id": "LU2809886MR",
   "customer_type": "residential",
   "effective_from": "2026-10-13",
-  "effective_to": null,
+  "effective_to": "2026-12-14",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -68,5 +68,5 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LU2809886MR@VEC; charges include GST (CDR ex GST x1.1)."
+  "notes": "Converted from Energy Made Easy (CDR) plan LU2809886MR@VEC; charges include GST (CDR ex GST x1.1). Not on Energy Made Easy any more (checked 2026-12-14)."
 }

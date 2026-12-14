@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1207798MRG2",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -54,5 +54,45 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207798MRG2@EME; charges include GST (CDR ex GST x1.1). Discount: 19% Guaranteed Discount (guaranteed, percentOfBill 0.19). Incentive: Once Off Join and Stay - $100. Fees: LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207798MRG2@EME; charges include GST (CDR ex GST x1.1). Discount: 19% Guaranteed Discount (guaranteed, percentOfBill 0.19). Incentive: Once Off Join and Stay - $100. Fees: LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2571",
+    "2572",
+    "2573",
+    "2574",
+    "2575",
+    "2576",
+    "2577",
+    "2578",
+    "2579",
+    "2580",
+    "2582",
+    "2586",
+    "2590",
+    "2594",
+    "2663",
+    "2671",
+    "2680",
+    "2681",
+    "2700",
+    "2701",
+    "2702",
+    "2703",
+    "2705",
+    "2706",
+    "2787",
+    "2790",
+    "2794",
+    "2795",
+    "2798",
+    "2799",
+    "2800",
+    "2820",
+    "2821",
+    "2830",
+    "2831",
+    "2845",
+    "2870",
+    "2871"
+  ]
 }

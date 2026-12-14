@@ -11,7 +11,7 @@
   "plan_id": "LU2809880MR",
   "customer_type": "residential",
   "effective_from": "2026-10-13",
-  "effective_to": null,
+  "effective_to": "2026-12-14",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -103,7 +103,7 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LU2809880MR@VEC; charges include GST (CDR ex GST x1.1). One plan for LU2809880MR, LU2809881MR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan LU2809880MR@VEC; charges include GST (CDR ex GST x1.1). One plan for LU2809880MR, LU2809881MR: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-14).",
   "plan_ids": [
     "LU2809880MR",
     "LU2809881MR"

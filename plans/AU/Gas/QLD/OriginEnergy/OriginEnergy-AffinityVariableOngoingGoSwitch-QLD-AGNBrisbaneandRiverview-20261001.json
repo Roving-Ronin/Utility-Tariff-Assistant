@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1133415MRG3",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -50,5 +50,9 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ORI1133415MRG3@EME; charges include GST (CDR ex GST x1.1). Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL."
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1133415MRG3@EME; charges include GST (CDR ex GST x1.1). Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL.",
+  "excluded_postcodes": [
+    "4052",
+    "4344"
+  ]
 }

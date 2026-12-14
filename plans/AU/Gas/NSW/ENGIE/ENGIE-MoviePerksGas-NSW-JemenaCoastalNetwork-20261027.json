@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1207802MRG2",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -54,5 +54,9 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207802MRG2@EME; charges include GST (CDR ex GST x1.1). Discount: 14% Guaranteed Discount (guaranteed, percentOfBill 0.14). Incentive: ENGIE Movie Perks. Fees: LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207802MRG2@EME; charges include GST (CDR ex GST x1.1). Discount: 14% Guaranteed Discount (guaranteed, percentOfBill 0.14). Incentive: ENGIE Movie Perks. Fees: LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2319",
+    "2571"
+  ]
 }
