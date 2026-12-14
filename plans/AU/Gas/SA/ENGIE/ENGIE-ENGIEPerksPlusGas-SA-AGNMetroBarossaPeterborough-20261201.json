@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1220967MRG1",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -50,5 +50,16 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220967MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: 10% Guaranteed Discount (guaranteed, percentOfBill 0.1). Incentive: My NRMA membership. Incentive: Once Off First Bill $260. Fees: DISCONNECTION, PAPER_BILL, LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220967MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: 10% Guaranteed Discount (guaranteed, percentOfBill 0.1). Incentive: My NRMA membership. Incentive: Once Off First Bill $260. Fees: DISCONNECTION, PAPER_BILL, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "5120",
+    "5157",
+    "5291",
+    "5344",
+    "5352",
+    "5353",
+    "5372",
+    "5400",
+    "5609"
+  ]
 }

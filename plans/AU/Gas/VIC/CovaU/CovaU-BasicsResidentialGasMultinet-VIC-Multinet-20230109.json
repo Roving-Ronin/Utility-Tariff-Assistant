@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Melbourne",
@@ -111,5 +111,18 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan COV803099SR@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan COV803099SR@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
 }

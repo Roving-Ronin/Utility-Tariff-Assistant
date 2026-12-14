@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENE670166MRG14",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -50,5 +50,8 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENE670166MRG14@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed discount (guaranteed, percentOfBill 0.23). Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE670166MRG14@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed discount (guaranteed, percentOfBill 0.23). Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, OTHER.",
+  "excluded_postcodes": [
+    "2644"
+  ]
 }

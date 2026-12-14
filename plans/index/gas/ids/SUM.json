@@ -27,7 +27,13 @@
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "SUM986570SRG3": [
@@ -55,7 +61,13 @@
         "customer_type": "residential",
         "effective_from": "2026-11-19",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-14"
       }
     ]
   }

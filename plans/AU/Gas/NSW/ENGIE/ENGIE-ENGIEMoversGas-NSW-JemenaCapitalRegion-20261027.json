@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1207803MRG3",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -54,5 +54,11 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207803MRG3@EME; charges include GST (CDR ex GST x1.1). Discount: 16% Guaranteed Discount (guaranteed, percentOfBill 0.16). Incentive: ENGIE Easy Move Guarantee. Incentive: Once Off Join and Stay - $100. Fees: LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207803MRG3@EME; charges include GST (CDR ex GST x1.1). Discount: 16% Guaranteed Discount (guaranteed, percentOfBill 0.16). Incentive: ENGIE Easy Move Guarantee. Incentive: Once Off Join and Stay - $100. Fees: LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2580",
+    "2582",
+    "2586",
+    "2594"
+  ]
 }

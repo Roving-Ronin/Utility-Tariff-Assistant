@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552127MRG15",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -54,5 +54,9 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552127MRG15@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552127MRG15@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2616",
+    "2620"
+  ]
 }

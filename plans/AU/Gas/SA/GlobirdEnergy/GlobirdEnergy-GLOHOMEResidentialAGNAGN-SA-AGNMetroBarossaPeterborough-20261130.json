@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1221508MRG1",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -64,5 +64,23 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221508MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Fees: CONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1221508MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Discount: Pay-on-time Discount (conditional, percentOfBill 0.02). Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "5110",
+    "5117",
+    "5120",
+    "5121",
+    "5253",
+    "5291",
+    "5343",
+    "5352",
+    "5353",
+    "5355",
+    "5372",
+    "5501",
+    "5540",
+    "5600",
+    "5608",
+    "5609"
+  ]
 }

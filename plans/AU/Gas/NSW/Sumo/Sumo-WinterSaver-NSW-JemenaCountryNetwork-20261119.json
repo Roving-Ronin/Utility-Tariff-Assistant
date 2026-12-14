@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1140926MRG6",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",
@@ -58,5 +58,11 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SUM1140926MRG6@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1140926MRG6@EME; charges include GST (CDR ex GST x1.1). Fees: CONNECTION.",
+  "excluded_postcodes": [
+    "2580",
+    "2582",
+    "2586",
+    "2594"
+  ]
 }

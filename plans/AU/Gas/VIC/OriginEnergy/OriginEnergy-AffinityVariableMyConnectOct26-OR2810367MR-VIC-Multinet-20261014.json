@@ -1,0 +1,146 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "Origin Energy",
+  "plan": "Origin Affinity Variable - My Connect - Oct'26",
+  "plan_id": "OR2810367MR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "peak": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "off_peak": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.978153,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.041635
+          },
+          {
+            "rate": 0.027852
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan OR2810367MR@VEC; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, PAYMENT_PROCESSING, OTHER.",
+  "excluded_postcodes": [
+    "3004",
+    "3006",
+    "3097",
+    "3101",
+    "3102",
+    "3103",
+    "3104",
+    "3105",
+    "3106",
+    "3107",
+    "3108",
+    "3109",
+    "3111",
+    "3113",
+    "3114",
+    "3115",
+    "3116",
+    "3122",
+    "3123",
+    "3124",
+    "3125",
+    "3126",
+    "3127",
+    "3128",
+    "3129",
+    "3130",
+    "3131",
+    "3132",
+    "3133",
+    "3134",
+    "3135",
+    "3136",
+    "3137",
+    "3138",
+    "3139",
+    "3140",
+    "3141",
+    "3142",
+    "3143",
+    "3144",
+    "3145",
+    "3146",
+    "3147",
+    "3148",
+    "3149",
+    "3151",
+    "3153",
+    "3154",
+    "3155",
+    "3159",
+    "3181",
+    "3765",
+    "3766",
+    "3767",
+    "3770",
+    "3775",
+    "3781",
+    "3782",
+    "3783",
+    "3787",
+    "3788",
+    "3789",
+    "3791",
+    "3792",
+    "3793",
+    "3795",
+    "3796",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

@@ -152,7 +152,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133253MRG3": [
@@ -208,7 +211,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133258MRG3": [
@@ -451,7 +458,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133414MRG3": [
@@ -466,7 +476,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133415MRG3": [
@@ -481,7 +494,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133416MRG3": [
@@ -511,7 +528,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1133419MRG3": [
@@ -799,7 +819,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1165388MRG1": [
@@ -1001,7 +1024,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1165444MRG1": [
@@ -1016,7 +1042,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1165448MRG1": [
@@ -1128,7 +1157,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1165482MRG1": [
@@ -1188,7 +1220,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1202344MRG1": [
@@ -1345,7 +1381,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI1202370MRG1": [
@@ -1420,7 +1460,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI724786MRG13": [
@@ -1510,7 +1553,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI724792MRG13": [
@@ -1555,7 +1602,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI724795MRG13": [
@@ -1693,7 +1743,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI909061MRG9": [
@@ -1723,7 +1776,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ORI909069MRG9": [

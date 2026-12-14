@@ -13,7 +13,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-20",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSeniors-QLD-AllgasEnergyQLD-20261020.json",
@@ -39,7 +43,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver-QLD-AllgasEnergyQLD-20261209.json",
@@ -65,7 +73,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaver3rdParty-QLD-AllgasEnergyQLD-20261209.json",
@@ -91,7 +103,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverBPFuel-QLD-AllgasEnergyQLD-20261209.json",
@@ -117,7 +133,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverVelocity-QLD-AllgasEnergyQLD-20261209.json",
@@ -143,7 +163,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialSmartSaverWestpac-QLD-AllgasEnergyQLD-20261209.json",
@@ -169,7 +193,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/AGL/AGL-ResidentialStandingOffer-QLD-AllgasEnergyQLD-20261001.json",
@@ -294,7 +322,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/CovaU/CovaU-BasicsResidentialGasAGN-QLD-AGNNorthern-20261001.json",
@@ -346,7 +378,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/CovaU/CovaU-FreedomResidentialGasAGN-QLD-AGNNorthern-20261001.json",
@@ -385,7 +421,11 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
@@ -424,7 +464,11 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
@@ -463,7 +507,11 @@
       "customer_type": "residential",
       "effective_from": "2026-07-03",
       "effective_to": "2027-06-30",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesAGNNorthernAGN-QLD-AGNNorthern-20260703.json",
@@ -502,7 +550,11 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNNorthernAGN-QLD-AGNNorthern-20261130.json",
@@ -541,7 +593,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNNorthern-20261005.json",
@@ -593,7 +649,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNNorthern-20261001.json",
@@ -658,7 +718,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-05",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNNorthern-20261005.json",
@@ -710,7 +774,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNNorthern-20261001.json",
@@ -749,7 +817,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-15",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnect-QLD-AGNNorthern-20261015.json",
@@ -801,7 +873,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySaver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -814,7 +890,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -827,7 +911,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -840,7 +932,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -853,7 +953,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSaver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -866,7 +974,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -879,7 +995,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -892,7 +1016,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-QLD-AllgasEnergyQLD-20261014.json",
@@ -905,7 +1037,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -918,7 +1058,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -931,7 +1079,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -944,7 +1100,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-QLD-AllgasEnergyQLD-20261014.json",
@@ -957,7 +1121,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815Saver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -970,7 +1142,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815Saver-QLD-AllgasEnergyQLD-20261014.json",
@@ -983,7 +1163,15 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-14"
     }
   ]
 }

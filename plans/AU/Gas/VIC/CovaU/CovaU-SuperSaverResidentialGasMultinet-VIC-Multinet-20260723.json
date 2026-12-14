@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Melbourne",
@@ -73,6 +73,19 @@
   },
   "needs_review": true,
   "notes": "Converted from Energy Made Easy (CDR) plan COV804104MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Guaranteed Discount on total usages (guaranteed, percentOfUse 0.23). Discount: Online Bonus 12 (conditional, fixedAmount 50.00). Discount: Online Bonus 6 (conditional, fixedAmount 50.00). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER. One plan for COV804104MR, COV816217MR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ],
   "plan_ids": [
     "COV804104MR",
     "COV816217MR"

@@ -13,7 +13,18 @@
       "customer_type": "residential",
       "effective_from": "2026-10-20",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -26,7 +37,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -39,7 +61,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverBPFuel-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -52,7 +85,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverVelocityNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -65,7 +109,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialSmartSaverWestpacNoExitFee-SA-AGNMetroBarossaPeterborough-20261209.json",
@@ -78,7 +133,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-09",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AGL/AGL-ResidentialStandingOfferNoExitFee-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -91,7 +157,18 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AlintaEnergy/AlintaEnergy-HomeDealFlowGas-SA-AGNMetroBarossaPeterborough-20261030.json",
@@ -104,7 +181,20 @@
       "customer_type": "residential",
       "effective_from": "2026-10-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5171",
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AlintaEnergy/AlintaEnergy-HomeDealSmartGas-SA-AGNMetroBarossaPeterborough-20260724.json",
@@ -117,7 +207,20 @@
       "customer_type": "residential",
       "effective_from": "2026-07-24",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5171",
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/AlintaEnergy/AlintaEnergy-StandingOfferGas-SA-AGNMetroBarossaPeterborough-20260724.json",
@@ -130,7 +233,20 @@
       "customer_type": "residential",
       "effective_from": "2026-07-24",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5171",
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/CovaU/CovaU-BasicsResidentialGas-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -273,7 +389,18 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-EVFlexChargeGas-SA-AGNMountGambier-20261027.json",
@@ -286,7 +413,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-EVFlexChargeGas-SA-AGNPortPirie-20261027.json",
@@ -299,7 +430,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-EVFlexChargeGas-SA-AGNRiverlandMurrayBridge-20261027.json",
@@ -312,7 +447,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-EVFlexChargeGas-SA-AGNWhyalla-20261027.json",
@@ -325,7 +464,11 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMetroBarossaPeterborough-20261201.json",
@@ -338,7 +481,18 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMountGambier-20261201.json",
@@ -351,7 +505,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNPortPirie-20261201.json",
@@ -364,7 +522,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNRiverlandMurrayBridge-20261201.json",
@@ -377,7 +539,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNWhyalla-20261201.json",
@@ -390,7 +556,11 @@
       "customer_type": "residential",
       "effective_from": "2026-12-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanConnectNow-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -403,7 +573,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanMyConnect-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -416,7 +596,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanResidentialConnections-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -429,7 +619,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BalancePlanThirdPartyOffer-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -442,7 +642,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -455,7 +665,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-RateFix-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -468,7 +688,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-StandingOfferHome-SA-AGNMetroBarossaPeterborough-20261001.json",
@@ -481,7 +711,17 @@
       "customer_type": "residential",
       "effective_from": "2026-10-01",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5290",
+        "5343",
+        "5344",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNAGN-SA-AGNMetroBarossaPeterborough-20261130.json",
@@ -494,7 +734,25 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5110",
+        "5117",
+        "5120",
+        "5121",
+        "5253",
+        "5291",
+        "5343",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNAGN-SA-AGNMountGambier-20261130.json",
@@ -507,7 +765,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNAGN-SA-AGNPortPirie-20261130.json",
@@ -520,7 +786,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNAGN-SA-AGNRiverlandMurrayBridge-20261130.json",
@@ -533,7 +807,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-FULLHOUSEResidentialAGNAGN-SA-AGNWhyalla-20261130.json",
@@ -546,7 +828,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNAGN-SA-AGNMetroBarossaPeterborough-20261130.json",
@@ -559,7 +849,25 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5110",
+        "5117",
+        "5120",
+        "5121",
+        "5253",
+        "5291",
+        "5343",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNAGN-SA-AGNMountGambier-20261130.json",
@@ -572,7 +880,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNAGN-SA-AGNPortPirie-20261130.json",
@@ -585,7 +901,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNAGN-SA-AGNRiverlandMurrayBridge-20261130.json",
@@ -598,7 +922,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-GLOHOMEResidentialAGNAGN-SA-AGNWhyalla-20261130.json",
@@ -611,7 +943,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-ResiStandingOfferPricesAGNAGN-SA-AGNMetroBarossaPeterborough-20260703.json",
@@ -689,7 +1029,25 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5110",
+        "5117",
+        "5120",
+        "5121",
+        "5253",
+        "5291",
+        "5343",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNAGN-SA-AGNMountGambier-20261130.json",
@@ -702,7 +1060,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNAGN-SA-AGNPortPirie-20261130.json",
@@ -715,7 +1081,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNAGN-SA-AGNRiverlandMurrayBridge-20261130.json",
@@ -728,7 +1102,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/GlobirdEnergy/GlobirdEnergy-ULTRAEASYResidentialAGNAGN-SA-AGNWhyalla-20261130.json",
@@ -741,7 +1123,15 @@
       "customer_type": "residential",
       "effective_from": "2026-11-30",
       "effective_to": null,
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5253",
+        "5343",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-Basic-SA-AGNMetroBarossaPeterborough-20261014.json",
@@ -754,7 +1144,28 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-AGNMetroBarossaPeterborough-20260901.json",
@@ -767,7 +1178,28 @@
       "customer_type": "residential",
       "effective_from": "2026-09-01",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-SA-AGNMetroBarossaPeterborough-20261005.json",
@@ -1170,7 +1602,28 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasRedSaver-SA-AGNMetroBarossaPeterborough-20261014.json",
@@ -1183,7 +1636,28 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasRedSaverBundled-SA-AGNMetroBarossaPeterborough-20261014.json",
@@ -1196,7 +1670,28 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     },
     {
       "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-RotaryD9815Saver-SA-AGNMetroBarossaPeterborough-20261014.json",
@@ -1209,7 +1704,28 @@
       "customer_type": "residential",
       "effective_from": "2026-10-14",
       "effective_to": "2026-12-15",
-      "source_checked": "2026-12-10"
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-14"
     }
   ]
 }

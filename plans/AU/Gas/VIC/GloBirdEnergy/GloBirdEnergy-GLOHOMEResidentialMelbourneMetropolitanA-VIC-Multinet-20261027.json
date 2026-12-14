@@ -15,7 +15,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   "currency": "AUD",
   "timezone": "Australia/Melbourne",
@@ -64,5 +64,18 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO811915MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Incentive: $100 Online Signup Bonus. Fees: CONNECTION, OTHER, DISCONNECTION, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO811915MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Incentive: $100 Online Signup Bonus. Fees: CONNECTION, OTHER, DISCONNECTION, OTHER.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3977",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
 }

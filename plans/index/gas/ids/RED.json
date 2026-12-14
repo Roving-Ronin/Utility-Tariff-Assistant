@@ -44,7 +44,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552119MRG14": [
@@ -119,7 +122,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552129MRG14": [
@@ -164,7 +171,28 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552153MRG14": [
@@ -194,7 +222,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552156MRG14": [
@@ -224,7 +260,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552284MRG15": [
@@ -299,7 +343,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552289MRG15": [
@@ -314,7 +362,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552290MRG15": [
@@ -389,7 +440,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552304MRG18": [
@@ -404,7 +463,28 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552305MRG15": [
@@ -449,7 +529,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552367MRG15": [
@@ -554,7 +642,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552374MRG15": [
@@ -584,7 +675,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552385MRG18": [
@@ -599,7 +694,28 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552386MRG15": [
@@ -659,7 +775,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED552390MRG16": [
@@ -674,7 +798,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED636154MRG15": [
@@ -689,7 +821,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED636155MRG15": [
@@ -704,7 +844,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED689571MRG14": [
@@ -719,7 +867,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED689586MRG14": [
@@ -734,7 +890,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED689592MRG14": [
@@ -749,7 +913,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED689615MRG14": [
@@ -764,7 +936,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED899372MRG8": [
@@ -854,7 +1034,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED899404MRG8": [
@@ -899,7 +1087,11 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED899425MRG8": [
@@ -929,7 +1121,15 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED899444MRG8": [
@@ -944,7 +1144,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "RED899452MRG8": [
@@ -989,7 +1192,28 @@
         "customer_type": "residential",
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ]
   }

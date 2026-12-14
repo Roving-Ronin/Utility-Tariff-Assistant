@@ -87,7 +87,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE1000073MRG4": [
@@ -190,7 +193,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE1000079MRG4": [
@@ -250,7 +256,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE19233SRG36": [
@@ -310,7 +319,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE19254SRG37": [
@@ -411,7 +430,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE379614MRG28": [
@@ -486,7 +508,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE477573MRG16": [
@@ -589,7 +621,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE477660MRG16": [
@@ -604,7 +639,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE477669MRG12": [
@@ -722,7 +767,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE676775MRG11": [
@@ -737,7 +785,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE681355MRG13": [
@@ -780,7 +838,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE681363MRG13": [
@@ -870,7 +931,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE682976MRG9": [
@@ -900,7 +971,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE831699MRG10": [
@@ -1033,7 +1107,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ],
     "ENE996205MRG4": [
@@ -1048,7 +1132,17 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
-        "source_checked": "2026-12-10"
+        "excluded_postcodes": [
+          "5253",
+          "5290",
+          "5343",
+          "5344",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-14"
       }
     ]
   }
