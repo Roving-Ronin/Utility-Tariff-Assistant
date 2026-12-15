@@ -1,0 +1,77 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Red Energy",
+  "plan": "Red Qantas Business Plus (Controlled Load)",
+  "plan_id": "RED817033MS",
+  "customer_type": "business",
+  "effective_from": "2026-12-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-15"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.05875,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "rate",
+        "name": "Rate",
+        "tiers": [
+          {
+            "up_to_kwh": 27.397,
+            "rate": 0.31504
+          },
+          {
+            "rate": 0.29997
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.21571,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED817033MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: Qantas Points."
+}

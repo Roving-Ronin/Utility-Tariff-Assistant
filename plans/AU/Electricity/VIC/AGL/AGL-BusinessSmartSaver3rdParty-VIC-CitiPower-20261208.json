@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "CitiPower",
+  "retailer": "AGL",
+  "plan": "Business Smart Saver - 3rd Party",
+  "plan_id": "AGD815253MS",
+  "customer_type": "business",
+  "effective_from": "2026-12-08",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-15"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.36961,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_1",
+        "name": "Tariff 1",
+        "rate": 0.27797,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "09:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "rate",
+        "name": "Rate",
+        "rate": 0.15763,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0055,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD815253MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION, OTHER, OTHER. New meters (no matching period in the previous plan): import Tariff 1."
+}

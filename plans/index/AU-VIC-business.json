@@ -1273,8 +1273,21 @@
       "plan_id": "AGD802554MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817254MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD802800MS-VIC-CitiPower-20260930.json",
@@ -1286,7 +1299,7 @@
       "plan_id": "AGD802800MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1299,8 +1312,34 @@
       "plan_id": "AGD802551MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817387MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817387MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817251MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD802802MS-VIC-Jemena-20260930.json",
@@ -1312,7 +1351,7 @@
       "plan_id": "AGD802802MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1325,8 +1364,34 @@
       "plan_id": "AGD802552MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817389MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817389MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817252MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD802804MS-VIC-Powercor-20260930.json",
@@ -1338,7 +1403,7 @@
       "plan_id": "AGD802804MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1351,8 +1416,34 @@
       "plan_id": "AGD802553MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817391MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817391MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817253MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD802806MS-VIC-UnitedEnergy-20260930.json",
@@ -1364,7 +1455,7 @@
       "plan_id": "AGD802806MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1377,8 +1468,34 @@
       "plan_id": "AGD802555MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817393MS-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817393MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver",
+      "plan_id": "AGD817255MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802801MS-VIC-CitiPower-20260930.json",
@@ -1390,8 +1507,21 @@
       "plan_id": "AGD802801MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD817388MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802803MS-VIC-Jemena-20260930.json",
@@ -1403,8 +1533,21 @@
       "plan_id": "AGD802803MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD817390MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802805MS-VIC-Powercor-20260930.json",
@@ -1416,8 +1559,21 @@
       "plan_id": "AGD802805MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD817392MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802807MS-VIC-UnitedEnergy-20260930.json",
@@ -1429,8 +1585,21 @@
       "plan_id": "AGD802807MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD817394MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-AusNetServices-20260930.json",
@@ -1442,8 +1611,21 @@
       "plan_id": "AGD802559MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+      "plan_id": "AGD817259MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-CitiPower-20260930.json",
@@ -1455,8 +1637,21 @@
       "plan_id": "AGD802556MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817256MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+      "plan_id": "AGD817256MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Jemena-20260930.json",
@@ -1468,8 +1663,21 @@
       "plan_id": "AGD802557MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817257MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+      "plan_id": "AGD817257MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Powercor-20260930.json",
@@ -1481,8 +1689,21 @@
       "plan_id": "AGD802558MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817258MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+      "plan_id": "AGD817258MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-UnitedEnergy-20260930.json",
@@ -1494,8 +1715,21 @@
       "plan_id": "AGD802560MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817260MS-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (Applicable to customers that have controlled load)",
+      "plan_id": "AGD817260MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802812MS-VIC-AusNetServices-20260930.json",
@@ -1507,7 +1741,7 @@
       "plan_id": "AGD802812MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1520,8 +1754,34 @@
       "plan_id": "AGD802561MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817399MS-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817399MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817261MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802808MS-VIC-CitiPower-20260930.json",
@@ -1533,7 +1793,7 @@
       "plan_id": "AGD802808MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1546,8 +1806,34 @@
       "plan_id": "AGD802562MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817395MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817395MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817262MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802809MS-VIC-Jemena-20260930.json",
@@ -1559,7 +1845,7 @@
       "plan_id": "AGD802809MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1572,8 +1858,34 @@
       "plan_id": "AGD802563MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817396MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817396MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817263MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802810MS-VIC-Powercor-20260930.json",
@@ -1585,7 +1897,7 @@
       "plan_id": "AGD802810MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1598,8 +1910,34 @@
       "plan_id": "AGD802564MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817397MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817397MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817264MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-UnitedEnergy-20260930.json",
@@ -1611,8 +1949,34 @@
       "plan_id": "AGD802811MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver (demand)",
+      "plan_id": "AGD817398MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815256MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD802785MS-VIC-CitiPower-20260930.json",
@@ -1624,7 +1988,7 @@
       "plan_id": "AGD802785MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1637,8 +2001,34 @@
       "plan_id": "AGD802537MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815267MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815267MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815253MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Jemena-20260930.json",
@@ -1650,8 +2040,34 @@
       "plan_id": "AGD802787MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815269MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815269MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815254MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Powercor-20260930.json",
@@ -1663,8 +2079,34 @@
       "plan_id": "AGD802789MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815271MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815271MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815255MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-UnitedEnergy-20260930.json",
@@ -1676,8 +2118,34 @@
       "plan_id": "AGD802791MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815273MS-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815273MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party",
+      "plan_id": "AGD815257MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-CitiPower-20260930.json",
@@ -1689,8 +2157,21 @@
       "plan_id": "AGD802786MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD815268MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD802788MS-VIC-Jemena-20260930.json",
@@ -1702,8 +2183,21 @@
       "plan_id": "AGD802788MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD815270MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Powercor-20260930.json",
@@ -1715,8 +2209,21 @@
       "plan_id": "AGD802790MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD815272MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD802792MS-VIC-UnitedEnergy-20260930.json",
@@ -1728,8 +2235,21 @@
       "plan_id": "AGD802792MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load consumption)",
+      "plan_id": "AGD815274MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-AusNetServices-20260930.json",
@@ -1741,8 +2261,34 @@
       "plan_id": "AGD802545MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+      "plan_id": "AGD815261MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815258MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+      "plan_id": "AGD815258MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Jemena-20260930.json",
@@ -1754,8 +2300,34 @@
       "plan_id": "AGD802543MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815259MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+      "plan_id": "AGD815259MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815260MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+      "plan_id": "AGD815260MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-UnitedEnergy-20260930.json",
@@ -1767,8 +2339,21 @@
       "plan_id": "AGD802546MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815262MS-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (Applicable to customers that have controlled load)",
+      "plan_id": "AGD815262MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802797MS-VIC-AusNetServices-20260930.json",
@@ -1780,7 +2365,7 @@
       "plan_id": "AGD802797MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1793,8 +2378,34 @@
       "plan_id": "AGD802547MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815279MS-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815279MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-AusNetServices-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815263MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-CitiPower-20260930.json",
@@ -1806,8 +2417,34 @@
       "plan_id": "AGD802793MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815275MS-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815275MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-CitiPower-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815264MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802794MS-VIC-Jemena-20260930.json",
@@ -1819,7 +2456,7 @@
       "plan_id": "AGD802794MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1832,8 +2469,34 @@
       "plan_id": "AGD802549MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815276MS-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815276MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Jemena-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815265MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802795MS-VIC-Powercor-20260930.json",
@@ -1845,7 +2508,7 @@
       "plan_id": "AGD802795MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
     },
     {
@@ -1858,8 +2521,34 @@
       "plan_id": "AGD802550MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815277MS-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815277MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Powercor-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815266MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-UnitedEnergy-20260930.json",
@@ -1871,8 +2560,21 @@
       "plan_id": "AGD802796MS",
       "customer_type": "business",
       "effective_from": "2026-09-30",
-      "effective_to": null,
+      "effective_to": "2026-12-07",
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-UnitedEnergy-20261208.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "AGL",
+      "plan": "Business Smart Saver - 3rd Party (demand)",
+      "plan_id": "AGD815278MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-08",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/AGL/AGL-BusinessStandingOffer-VIC-AusNetServices-20261123.json",
@@ -3535,7 +4237,7 @@
       "plan_id": "BLU782083MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "plan_ids": [
         "BLU782083MS",
         "BLU782084MS"
@@ -3552,7 +4254,7 @@
       "plan_id": "BLU782073MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3565,7 +4267,7 @@
       "plan_id": "BLU782085MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3578,7 +4280,7 @@
       "plan_id": "BLU782074MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3591,7 +4293,7 @@
       "plan_id": "BLU782087MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3604,7 +4306,7 @@
       "plan_id": "BLU782075MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3617,7 +4319,7 @@
       "plan_id": "BLU782089MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3630,7 +4332,7 @@
       "plan_id": "BLU782076MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3643,7 +4345,7 @@
       "plan_id": "BLU782091MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3656,7 +4358,7 @@
       "plan_id": "BLU782077MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3669,7 +4371,7 @@
       "plan_id": "BLU782088MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3682,7 +4384,7 @@
       "plan_id": "BLU782086MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3695,7 +4397,7 @@
       "plan_id": "BLU782078MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3708,7 +4410,7 @@
       "plan_id": "BLU782079MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3721,7 +4423,7 @@
       "plan_id": "BLU782080MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3734,7 +4436,7 @@
       "plan_id": "BLU782081MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3747,7 +4449,7 @@
       "plan_id": "BLU782082MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3760,7 +4462,7 @@
       "plan_id": "BLU782090MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -3773,7 +4475,7 @@
       "plan_id": "BLU782092MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4530,6 +5232,270 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817554MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU817554MS",
+        "BLU817555MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817556MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817556MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817544MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817558MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817558MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817545MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817560MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817560MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817546MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817562MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817562MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817564MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817564MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU817547MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (A180)",
+      "plan_id": "BLU817559MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (CDS)",
+      "plan_id": "BLU817557MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (Controlled load)",
+      "plan_id": "BLU817548MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (Controlled load)",
+      "plan_id": "BLU817549MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (Controlled load)",
+      "plan_id": "BLU817550MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (Controlled load)",
+      "plan_id": "BLU817551MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (Controlled load)",
+      "plan_id": "BLU817552MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (DD1)",
+      "plan_id": "BLU817561MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (LVDED)",
+      "plan_id": "BLU817563MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026 (demand)",
+      "plan_id": "BLU817553MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2560-BLU789616MS-VIC-AusNetServices-20260831.json",
       "country": "AU",
       "region": "VIC",
@@ -4539,7 +5505,7 @@
       "plan_id": "BLU789616MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "plan_ids": [
         "BLU789616MS",
         "BLU789617MS"
@@ -4556,7 +5522,7 @@
       "plan_id": "BLU789606MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4569,7 +5535,7 @@
       "plan_id": "BLU789618MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4582,7 +5548,7 @@
       "plan_id": "BLU789607MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4595,7 +5561,7 @@
       "plan_id": "BLU789620MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4608,7 +5574,7 @@
       "plan_id": "BLU789608MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4621,7 +5587,7 @@
       "plan_id": "BLU789622MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4634,7 +5600,7 @@
       "plan_id": "BLU789609MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4647,7 +5613,7 @@
       "plan_id": "BLU789624MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4660,7 +5626,7 @@
       "plan_id": "BLU789610MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4673,7 +5639,7 @@
       "plan_id": "BLU789621MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4686,7 +5652,7 @@
       "plan_id": "BLU789619MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4699,7 +5665,7 @@
       "plan_id": "BLU789611MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4712,7 +5678,7 @@
       "plan_id": "BLU789612MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4725,7 +5691,7 @@
       "plan_id": "BLU789613MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4738,7 +5704,7 @@
       "plan_id": "BLU789614MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4751,7 +5717,7 @@
       "plan_id": "BLU789615MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4764,7 +5730,7 @@
       "plan_id": "BLU789623MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -4777,7 +5743,7 @@
       "plan_id": "BLU789625MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5032,6 +5998,1391 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818261MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818261MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU818261MS",
+        "BLU818262MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818217MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818263MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818263MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818218MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818265MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818265MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818219MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818267MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818267MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818220MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818269MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818269MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818271MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818271MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU818221MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (A180)",
+      "plan_id": "BLU818266MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (CDS)",
+      "plan_id": "BLU818264MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (Controlled load)",
+      "plan_id": "BLU818222MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (Controlled load)",
+      "plan_id": "BLU818223MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (Controlled load)",
+      "plan_id": "BLU818224MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (Controlled load)",
+      "plan_id": "BLU818225MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (Controlled load)",
+      "plan_id": "BLU818226MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (DD1)",
+      "plan_id": "BLU818268MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (LVDED)",
+      "plan_id": "BLU818270MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10 (demand)",
+      "plan_id": "BLU818227MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818294MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818294MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU818294MS",
+        "BLU818295MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818250MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818296MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818296MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818251MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818298MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818298MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818252MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818300MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818300MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818253MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818302MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818302MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818304MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818304MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU818254MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (A180)",
+      "plan_id": "BLU818299MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (CDS)",
+      "plan_id": "BLU818297MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (Controlled load)",
+      "plan_id": "BLU818255MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (Controlled load)",
+      "plan_id": "BLU818256MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (Controlled load)",
+      "plan_id": "BLU818257MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (Controlled load)",
+      "plan_id": "BLU818258MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (Controlled load)",
+      "plan_id": "BLU818259MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (DD1)",
+      "plan_id": "BLU818301MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (LVDED)",
+      "plan_id": "BLU818303MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160 (demand)",
+      "plan_id": "BLU818260MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818272MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818272MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU818272MS",
+        "BLU818273MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818228MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818274MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818274MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818229MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818276MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818276MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818230MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818278MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818278MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818231MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818280MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818280MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818282MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818282MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU818232MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (A180)",
+      "plan_id": "BLU818277MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (CDS)",
+      "plan_id": "BLU818275MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (Controlled load)",
+      "plan_id": "BLU818233MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (Controlled load)",
+      "plan_id": "BLU818234MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (Controlled load)",
+      "plan_id": "BLU818235MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (Controlled load)",
+      "plan_id": "BLU818236MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (Controlled load)",
+      "plan_id": "BLU818237MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (DD1)",
+      "plan_id": "BLU818279MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (LVDED)",
+      "plan_id": "BLU818281MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40 (demand)",
+      "plan_id": "BLU818238MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818283MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818283MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU818283MS",
+        "BLU818284MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818239MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818285MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818285MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818240MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818287MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818287MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818241MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818289MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818289MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818242MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818291MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818291MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818293MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818293MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU818243MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (A180)",
+      "plan_id": "BLU818288MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (CDS)",
+      "plan_id": "BLU818286MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (Controlled load)",
+      "plan_id": "BLU818244MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (Controlled load)",
+      "plan_id": "BLU818245MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (Controlled load)",
+      "plan_id": "BLU818246MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (Controlled load)",
+      "plan_id": "BLU818247MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (Controlled load)",
+      "plan_id": "BLU818248MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (DD1)",
+      "plan_id": "BLU818290MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (LVDED)",
+      "plan_id": "BLU818292MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100 (demand)",
+      "plan_id": "BLU818249MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818206MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU818206MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817532MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU817532MS",
+        "BLU817533MS"
+      ],
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818207MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU818207MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817534MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818208MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU818208MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817536MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818209MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU818209MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817538MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU817542MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817542MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818210MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU818210MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU817540MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026A180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (A180)",
+      "plan_id": "BLU817537MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026CDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (CDS)",
+      "plan_id": "BLU817535MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (Controlled load)",
+      "plan_id": "BLU818211MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (Controlled load)",
+      "plan_id": "BLU818212MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (Controlled load)",
+      "plan_id": "BLU818213MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (Controlled load)",
+      "plan_id": "BLU818214MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (Controlled load)",
+      "plan_id": "BLU818215MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026DD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (DD1)",
+      "plan_id": "BLU817539MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026LVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (LVDED)",
+      "plan_id": "BLU817541MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026demand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026 (demand)",
+      "plan_id": "BLU818216MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Thunder2026010-BLU799095MS-VIC-AusNetServices-20260831.json",
       "country": "AU",
       "region": "VIC",
@@ -5041,7 +7392,7 @@
       "plan_id": "BLU799095MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "plan_ids": [
         "BLU799095MS",
         "BLU799096MS"
@@ -5058,7 +7409,7 @@
       "plan_id": "BLU799085MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5071,7 +7422,7 @@
       "plan_id": "BLU799097MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5084,7 +7435,7 @@
       "plan_id": "BLU799086MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5097,7 +7448,7 @@
       "plan_id": "BLU799099MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5110,7 +7461,7 @@
       "plan_id": "BLU799087MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5123,7 +7474,7 @@
       "plan_id": "BLU799101MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5136,7 +7487,7 @@
       "plan_id": "BLU799088MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5149,7 +7500,7 @@
       "plan_id": "BLU799103MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5162,7 +7513,7 @@
       "plan_id": "BLU799089MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5175,7 +7526,7 @@
       "plan_id": "BLU799100MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5188,7 +7539,7 @@
       "plan_id": "BLU799098MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5201,7 +7552,7 @@
       "plan_id": "BLU799090MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5214,7 +7565,7 @@
       "plan_id": "BLU799091MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5227,7 +7578,7 @@
       "plan_id": "BLU799092MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5240,7 +7591,7 @@
       "plan_id": "BLU799093MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5253,7 +7604,7 @@
       "plan_id": "BLU799094MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5266,7 +7617,7 @@
       "plan_id": "BLU799102MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5279,7 +7630,7 @@
       "plan_id": "BLU799104MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5292,7 +7643,7 @@
       "plan_id": "BLU799115MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "plan_ids": [
         "BLU799115MS",
         "BLU799116MS"
@@ -5309,7 +7660,7 @@
       "plan_id": "BLU799105MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5322,7 +7673,7 @@
       "plan_id": "BLU799117MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5335,7 +7686,7 @@
       "plan_id": "BLU799106MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5348,7 +7699,7 @@
       "plan_id": "BLU799119MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5361,7 +7712,7 @@
       "plan_id": "BLU799107MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5374,7 +7725,7 @@
       "plan_id": "BLU799121MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5387,7 +7738,7 @@
       "plan_id": "BLU799108MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5400,7 +7751,7 @@
       "plan_id": "BLU799123MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5413,7 +7764,7 @@
       "plan_id": "BLU799109MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5426,7 +7777,7 @@
       "plan_id": "BLU799120MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5439,7 +7790,7 @@
       "plan_id": "BLU799118MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5452,7 +7803,7 @@
       "plan_id": "BLU799110MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5465,7 +7816,7 @@
       "plan_id": "BLU799111MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5478,7 +7829,7 @@
       "plan_id": "BLU799112MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5491,7 +7842,7 @@
       "plan_id": "BLU799113MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5504,7 +7855,7 @@
       "plan_id": "BLU799114MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5517,7 +7868,7 @@
       "plan_id": "BLU799122MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5530,7 +7881,7 @@
       "plan_id": "BLU799124MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5543,7 +7894,7 @@
       "plan_id": "BLU799145MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "plan_ids": [
         "BLU799145MS",
         "BLU799146MS"
@@ -5560,7 +7911,7 @@
       "plan_id": "BLU799125MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5573,7 +7924,7 @@
       "plan_id": "BLU799147MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5586,7 +7937,7 @@
       "plan_id": "BLU799126MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5599,7 +7950,7 @@
       "plan_id": "BLU799149MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5612,7 +7963,7 @@
       "plan_id": "BLU799127MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5625,7 +7976,7 @@
       "plan_id": "BLU799151MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5638,7 +7989,7 @@
       "plan_id": "BLU799128MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5651,7 +8002,7 @@
       "plan_id": "BLU799153MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5664,7 +8015,7 @@
       "plan_id": "BLU799129MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5677,7 +8028,7 @@
       "plan_id": "BLU799150MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5690,7 +8041,7 @@
       "plan_id": "BLU799148MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5703,7 +8054,7 @@
       "plan_id": "BLU799130MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5716,7 +8067,7 @@
       "plan_id": "BLU799131MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5729,7 +8080,7 @@
       "plan_id": "BLU799132MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5742,7 +8093,7 @@
       "plan_id": "BLU799133MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5755,7 +8106,7 @@
       "plan_id": "BLU799134MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5768,7 +8119,7 @@
       "plan_id": "BLU799152MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -5781,7 +8132,7 @@
       "plan_id": "BLU799154MS",
       "customer_type": "business",
       "effective_from": "2026-08-31",
-      "effective_to": null,
+      "effective_to": "2026-12-15",
       "source_checked": "2026-12-03"
     },
     {
@@ -14807,6 +17158,981 @@
       "effective_from": "2026-06-30",
       "effective_to": null,
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED816930MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816930MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817004MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED817004MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816906MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817006MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED817006MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816933MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817008MS-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED817008MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816942MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817010MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED817010MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816948MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817012MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED817012MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED816951MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business (Controlled Load)",
+      "plan_id": "RED817005MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Business (Controlled Load)",
+      "plan_id": "RED817007MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Business (Controlled Load)",
+      "plan_id": "RED817009MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Business (Controlled Load)",
+      "plan_id": "RED817011MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Business (Controlled Load)",
+      "plan_id": "RED817013MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817014MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817014MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817046MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817046MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED816927MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817015MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817015MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED816924MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817016MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817016MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED816945MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817049MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817049MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Business (demand)",
+      "plan_id": "RED817017MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED816932MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816932MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817032MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED817032MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816913MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817034MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED817034MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816935MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817036MS-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED817036MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816944MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817038MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED817038MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816950MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817040MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED817040MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED816953MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (Controlled Load)",
+      "plan_id": "RED817033MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (Controlled Load)",
+      "plan_id": "RED817035MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (Controlled Load)",
+      "plan_id": "RED817037MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (Controlled Load)",
+      "plan_id": "RED817039MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (Controlled Load)",
+      "plan_id": "RED817041MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817029MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817029MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817048MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817048MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED816929MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817031MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817031MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED816926MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817043MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817043MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED816947MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817051MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817051MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (demand)",
+      "plan_id": "RED817045MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED816931MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816931MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817018MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED817018MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816912MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817020MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED817020MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816934MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817022MS-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED817022MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816943MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817024MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED817024MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816949MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817026MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED817026MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED816952MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (Controlled Load)",
+      "plan_id": "RED817019MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (Controlled Load)",
+      "plan_id": "RED817021MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (Controlled Load)",
+      "plan_id": "RED817023MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (Controlled Load)",
+      "plan_id": "RED817025MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (Controlled Load)",
+      "plan_id": "RED817027MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817028MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817028MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817047MS-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817047MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED816928MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817030MS-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817030MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED816925MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817042MS-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817042MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED816946MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817050MS-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817050MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (demand)",
+      "plan_id": "RED817044MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-15"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-BusinessSaver-SPA814852MS-VIC-Jemena-20261031.json",
