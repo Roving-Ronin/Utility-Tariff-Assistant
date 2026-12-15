@@ -9,7 +9,7 @@
   "plan_id": "AGD802563MS",
   "customer_type": "business",
   "effective_from": "2026-09-30",
-  "effective_to": null,
+  "effective_to": "2026-12-07",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -96,5 +96,6 @@
   ],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGD802563MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: OTHER, OTHER, RECONNECTION, DISCONNECTION."
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD802563MS@VEC; charges include GST (CDR ex GST x1.1). Demand charge 'Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: OTHER, OTHER, RECONNECTION, DISCONNECTION.",
+  "replaced_by": "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817396MS-VIC-Jemena-20261208.json"
 }

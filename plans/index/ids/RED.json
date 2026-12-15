@@ -17229,6 +17229,1131 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "RED816906MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816906MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816912MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816912MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816913MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816913MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816924MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED816924MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816925MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED816925MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816926MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED816926MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816927MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED816927MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816928MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED816928MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816929MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED816929MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816930MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED816930MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816930MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816931MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED816931MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816931MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816932MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED816932MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816932MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816933MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816933MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816934MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816934MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816935MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816935MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816942MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816942MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816943MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816943MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816944MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816944MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816945MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED816945MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816946MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED816946MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816947MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED816947MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816948MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816948MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816949MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816949MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816950MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816950MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816951MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED816951MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816952MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED816952MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED816953MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED816953MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817004MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817004MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED817004MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817005MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Controlled Load)",
+        "plan_id": "RED817005MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817006MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817006MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED817006MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817007MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Controlled Load)",
+        "plan_id": "RED817007MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817008MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817008MS-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED817008MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817009MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Controlled Load)",
+        "plan_id": "RED817009MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817010MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817010MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED817010MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817011MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Controlled Load)",
+        "plan_id": "RED817011MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817012MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817012MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED817012MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817013MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Controlled Load)",
+        "plan_id": "RED817013MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817014MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817014MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817014MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817015MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817015MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817015MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817016MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817016MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817016MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817017MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817017MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817018MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817018MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED817018MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817019MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Controlled Load)",
+        "plan_id": "RED817019MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817020MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817020MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED817020MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817021MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Controlled Load)",
+        "plan_id": "RED817021MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817022MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817022MS-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED817022MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817023MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Controlled Load)",
+        "plan_id": "RED817023MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817024MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817024MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED817024MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817025MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Controlled Load)",
+        "plan_id": "RED817025MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817026MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817026MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED817026MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817027MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Controlled Load)",
+        "plan_id": "RED817027MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817028MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817028MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817028MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817029MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817029MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817029MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817030MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817030MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817030MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817031MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817031MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817031MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817032MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817032MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED817032MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817033MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Controlled Load)",
+        "plan_id": "RED817033MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817034MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817034MS-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED817034MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817035MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Controlled Load)",
+        "plan_id": "RED817035MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817036MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817036MS-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED817036MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817037MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Controlled Load)",
+        "plan_id": "RED817037MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817038MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817038MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED817038MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817039MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Controlled Load)",
+        "plan_id": "RED817039MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817040MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817040MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED817040MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817041MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Controlled Load)",
+        "plan_id": "RED817041MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817042MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817042MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817042MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817043MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817043MS-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817043MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817044MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817044MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817045MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817045MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817046MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817046MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817046MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817047MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817047MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817047MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817048MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817048MS-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817048MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817049MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817049MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Business (demand)",
+        "plan_id": "RED817049MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817050MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817050MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (demand)",
+        "plan_id": "RED817050MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817051MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817051MS-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (demand)",
+        "plan_id": "RED817051MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-15"
+      }
+    ],
     "RED836070MRE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1-QLD-Energex-20260701.json",

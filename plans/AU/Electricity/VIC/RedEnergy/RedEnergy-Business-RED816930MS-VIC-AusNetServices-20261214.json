@@ -1,0 +1,140 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Red Energy",
+  "plan": "Red Business",
+  "plan_id": "RED816930MS",
+  "customer_type": "business",
+  "effective_from": "2026-12-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-15"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "dec_mar": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "sep_nov": [
+      9,
+      10,
+      11
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.42505,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak_dec_mar",
+        "name": "PEAK (Dec – Mar)",
+        "rate": 0.4202,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "18:00",
+            "seasons": [
+              "dec_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.37378,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "12:00",
+            "end": "14:00",
+            "seasons": [
+              "dec_mar"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "18:00",
+            "end": "20:00",
+            "seasons": [
+              "dec_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peak_jun_aug",
+        "name": "PEAK (Jun – Aug)",
+        "rate": 0.37378,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "jun_aug"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "offpeak",
+        "name": "OFFPEAK",
+        "rate": 0.2849,
+        "windows": [
+          {
+            "days": "all",
+            "all_day": true,
+            "seasons": [
+              "apr_may"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "OFF PEAK",
+        "rate": 0.2849,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED816930MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy."
+}
