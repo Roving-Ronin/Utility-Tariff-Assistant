@@ -79,13 +79,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
           AUTO_MERGE: ${{ github.event_name == 'schedule' || inputs.auto_merge }}
         run: |
           if [ -z "$(git status --porcelain -- plans)" ]; then
             echo "No changes."
             exit 0
           fi
-          branch="horizon/$RUN_ID"
+          branch="horizon/$RUN_ID-$RUN_ATTEMPT"  # a re-run gets its own branch
           git switch -q -c "$branch"
           git add plans
           # When this run merges the PR itself, its checks already ran above: [skip ci] stops the PR's own
@@ -95,11 +96,5 @@ jobs:
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -q -m "Plans: Horizon Power (WA) price update$skip"
           git push -q origin "$branch"
-          gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
-            --title "Plans: Horizon Power (WA) price update" --body-file "$RUNNER_TEMP/summary.md"
-          if [ "$AUTO_MERGE" = "true" ]; then
-            # The checks passed in the step before: merge, then ask for the plan browser by name
-            # (a merge with the workflow token doesn't start other workflows)
-            gh pr merge "$branch" --merge --delete-branch
-            gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
-          fi
+          scripts/open_pull_request.sh "$branch" "$DEFAULT_BRANCH" "Plans: Horizon Power (WA) price update" \
+            "$RUNNER_TEMP/summary.md" "$AUTO_MERGE"

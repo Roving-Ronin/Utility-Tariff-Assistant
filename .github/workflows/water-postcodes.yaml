@@ -39,6 +39,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
         run: |
           same=$(python -c 'import json, subprocess, sys
           new = json.load(open("plans/AU/Water/postcodes.json"))["postcodes"]
@@ -48,7 +49,7 @@ jobs:
             echo "The water postcode table is current."
             exit 0
           fi
-          branch="water-postcodes/abs-$RUN_ID"
+          branch="water-postcodes/abs-$RUN_ID-$RUN_ATTEMPT"  # a re-run gets its own branch
           git switch -q -c "$branch"
           git add plans/AU/Water/postcodes.json
           git -c user.name="github-actions[bot]" \
