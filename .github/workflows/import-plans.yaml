@@ -142,12 +142,13 @@ jobs:
           FUEL: ${{ inputs.fuel }}
           AUTO_MERGE: ${{ inputs.auto_merge }}
           RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
         run: |
           if [ -z "$(git status --porcelain -- plans)" ]; then
             echo "No new plans."
             exit 0
           fi
-          branch="import/eme-$RUN_ID"
+          branch="import/eme-$RUN_ID-$RUN_ATTEMPT"  # a re-run gets its own branch
           [ "$STATE" = "ALL" ] && STATE="all states"  # the weekly gas run
           what="$STATE $CUSTOMER"; [ "${FUEL:-electricity}" = "gas" ] && what="$STATE $CUSTOMER gas"
           [ -z "$(echo "$DNSPS" | xargs)" ] && DNSPS="every network"
@@ -160,12 +161,5 @@ jobs:
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -q -m "Plans: import $what from Energy Made Easy ($DNSPS)$skip"
           git push -q origin "$branch"
-          gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
-            --title "Plans: import $what from Energy Made Easy ($DNSPS)" \
-            --body-file "$RUNNER_TEMP/summary.md"
-          if [ "$AUTO_MERGE" = "true" ]; then
-            # The checks passed in the step before: merge, then ask for the plan browser by name
-            # (a merge with the workflow token doesn't start other workflows)
-            gh pr merge "$branch" --merge --delete-branch
-            gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
-          fi
+          scripts/open_pull_request.sh "$branch" "$DEFAULT_BRANCH" "Plans: import $what from Energy Made Easy ($DNSPS)" \
+            "$RUNNER_TEMP/summary.md" "$AUTO_MERGE"
