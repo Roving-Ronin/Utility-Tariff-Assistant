@@ -1,7 +1,7 @@
 {
   "format": "eta_eme_checks",
   "version": 1,
-  "updated_at": "2026-12-15T09:36:17Z",
+  "updated_at": "2026-12-15T13:35:52Z",
   "source": "Library plans checked against the AER's Energy Product Reference Data (Energy Made Easy)",
   "plans": {
     "plans/AU/Electricity/ACT/1stEnergy/1stEnergy-BusinessChoice-ACT-Evoenergy-20261001.json": {
@@ -33168,44 +33168,116 @@
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817387MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817389MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817391MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-AGD817393MS-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-AusNetServices-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Jemena-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Jemena-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD802785MS-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815267MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815269MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815271MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-AGD815273MS-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-CitiPower-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Jemena-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdParty-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD802788MS-VIC-Jemena-20260930.json": {
@@ -33216,24 +33288,60 @@
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815258MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815259MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815260MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-AGD815262MS-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-AusNetServices-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Jemena-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Jemena-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartyApplicabletocu-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD802794MS-VIC-Jemena-20260930.json": {
@@ -33248,24 +33356,60 @@
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815275MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815276MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815277MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-AGD815279MS-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-AusNetServices-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Jemena-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Jemena-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaver3rdPartydemand-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD802801MS-VIC-CitiPower-20260930.json": {
@@ -33284,24 +33428,60 @@
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817256MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817257MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817258MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-AGD817260MS-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-AusNetServices-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Jemena-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Jemena-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverApplicabletocustomerst-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD802808MS-VIC-CitiPower-20260930.json": {
@@ -33320,24 +33500,60 @@
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817395MS-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817396MS-VIC-Jemena-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817397MS-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-AGD817399MS-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-AusNetServices-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-AusNetServices-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-CitiPower-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-CitiPower-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Jemena-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Jemena-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Powercor-20260930.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-Powercor-20261208.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-UnitedEnergy-20260930.json": {
       "status": "not_listed",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-BusinessSmartSaverdemand-VIC-UnitedEnergy-20261208.json": {
+      "status": "matches",
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-BusinessStandingOffer-AGD815616SS-VIC-CitiPower-20261123.json": {
@@ -36032,6 +36248,86 @@
       "status": "matches",
       "checked": "2026-12-15"
     },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817556MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817558MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817560MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817562MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU817564MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026demand-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
     "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2560-BLU789616MS-VIC-AusNetServices-20260831.json": {
       "status": "not_listed",
       "checked": "2026-12-15"
@@ -36181,6 +36477,426 @@
       "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-NEOLVDED-VIC-UnitedEnergy-20260930.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818261MS-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818263MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818265MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818267MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818269MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-BLU818271MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse010demand-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818294MS-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818296MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818298MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818300MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818302MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-BLU818304MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse101160demand-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818272MS-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818274MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818276MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818278MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818280MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-BLU818282MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse1140demand-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818283MS-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818285MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818287MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818289MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818291MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-BLU818293MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Pulse41100demand-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU817542MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818206MS-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818207MS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818208MS-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818209MS-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-BLU818210MS-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026A180-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026CDS-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-AusNetServices-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-CitiPower-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-Jemena-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026Controlledload-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026DD1-VIC-Powercor-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026LVDED-VIC-UnitedEnergy-20261130.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Sprint2026demand-VIC-UnitedEnergy-20261130.json": {
       "status": "matches",
       "checked": "2026-12-15"
     },
@@ -44279,6 +44995,306 @@
     "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BCNAControlledLoad-VIC-UnitedEnergy-20261026.json": {
       "status": "matches",
       "checked": "2026-12-08"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED816930MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817004MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817006MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817008MS-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817010MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817012MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-BusinessControlledLoad-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817014MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817015MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817016MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817046MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-RED817049MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Businessdemand-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED816932MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817032MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817034MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817036MS-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817038MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-RED817040MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlus-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusControlledLoad-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817029MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817031MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817043MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817048MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-RED817051MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasBusinessPlusdemand-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED816931MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817018MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817020MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817022MS-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817024MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-RED817026MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusiness-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Jemena-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessControlledLoad-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817028MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817030MS-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817042MS-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817047MS-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-RED817050MS-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-AusNetServices-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-CitiPower-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-Powercor-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
+    },
+    "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasHomeBusinessdemand-VIC-UnitedEnergy-20261214.json": {
+      "status": "matches",
+      "checked": "2026-12-15"
     },
     "plans/AU/Electricity/VIC/Sumo/Sumo-BusinessSaver-SPA814852MS-VIC-Jemena-20261031.json": {
       "status": "matches",
