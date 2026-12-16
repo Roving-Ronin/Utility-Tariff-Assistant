@@ -1,0 +1,112 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "AGL",
+  "plan": "Business Smart Saver (CL1 + CL2)",
+  "plan_id": "AGL907744MBE7",
+  "customer_type": "business",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL907744MBE7",
+    "checked": "2026-12-16"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 3.4881,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "transitional_business_peak",
+        "name": "Transitional Business Peak",
+        "rate": 0.48719,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "transitional_business_off_peak",
+        "name": "Transitional Business Off-Peak",
+        "rate": 0.16918,
+        "windows": [
+          {
+            "days": "all",
+            "start": "22:00",
+            "end": "07:00"
+          }
+        ]
+      },
+      {
+        "id": "transitional_business_shoulder",
+        "name": "Transitional Business Shoulder",
+        "rate": 0.24277,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.04114,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.17369,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.07986,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.20702,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL907744MBE7@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

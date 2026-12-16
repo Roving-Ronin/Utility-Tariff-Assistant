@@ -1,0 +1,103 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "AGL",
+  "plan": "Business Multi Property (demand)",
+  "plan_id": "AGL1059355MBE5",
+  "customer_type": "business",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1059355MBE5",
+    "checked": "2026-12-16"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 6.73046,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "loadsmart_business_peak",
+        "name": "LoadSmart Business Peak",
+        "rate": 0.44704,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "loadsmart_business_shoulder",
+        "name": "LoadSmart Business Shoulder",
+        "rate": 0.37928,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "14:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "loadsmart_business_off_peak",
+        "name": "LoadSmart Business Off-Peak",
+        "rate": 0.23056,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "loadsmart_business_demand_charge",
+      "name": "LoadSmart Business Demand Charge",
+      "rate": 0.53163,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "rolling_12_months"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1059355MBE5@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

@@ -9,7 +9,7 @@
   "plan_id": "BLU1155540MBE1",
   "customer_type": "business",
   "effective_from": "2026-08-10",
-  "effective_to": null,
+  "effective_to": "2026-12-16",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1155540MBE1",
@@ -123,7 +123,7 @@
   ],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan BLU1155540MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': listed in a tariff period for Nov – Mar, but its text says Nov – Mar and Jun – Aug: the text was used. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, CC_PROCESSING, CC_PROCESSING, LATE_PAYMENT.",
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1155540MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': listed in a tariff period for Nov – Mar, but its text says Nov – Mar and Jun – Aug: the text was used. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, CC_PROCESSING, CC_PROCESSING, LATE_PAYMENT. Not on Energy Made Easy any more (checked 2026-12-16).",
   "excluded_postcodes": [
     "2109",
     "2314"
