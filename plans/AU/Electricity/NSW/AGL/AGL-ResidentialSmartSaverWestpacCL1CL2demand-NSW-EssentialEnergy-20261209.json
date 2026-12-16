@@ -1,0 +1,176 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "AGL",
+  "plan": "Residential Smart Saver - Westpac (CL1 + CL2, demand)",
+  "plan_id": "AGL1055877MRE4",
+  "customer_type": "residential",
+  "effective_from": "2026-12-09",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=AGL1055877MRE4",
+    "checked": "2026-12-16"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.5586,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.28974,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "09:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.28325,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.25806,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "peak_demand",
+      "name": "Peak Demand",
+      "rate": 0.18777,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "07:00",
+          "end": "09:00"
+        },
+        {
+          "days": "weekdays",
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.14718,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.18689,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.14718,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.22539,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1055877MRE4@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Peak Demand': the data says per month, but 0.1707 is a daily price: per day was used. Demand charge 'Peak Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Peak Demand': measured in the plan's Peak period's times. Feed-in is called 'AGL Retailer Feed-in Tariff (exc GST if any)' on Energy Made Easy. Incentive: Bonus $50 Digital Mastercard. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, RECONNECTION, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2536",
+    "2537",
+    "2545",
+    "2546",
+    "2548",
+    "2549",
+    "2550",
+    "2551",
+    "2580",
+    "2581",
+    "2582",
+    "2583",
+    "2584",
+    "2586",
+    "2587",
+    "2594",
+    "2611",
+    "2618",
+    "2619",
+    "2620",
+    "2621",
+    "2622",
+    "2623",
+    "2624",
+    "2625",
+    "2626",
+    "2627",
+    "2628",
+    "2630",
+    "2631",
+    "2632",
+    "2720"
+  ]
+}

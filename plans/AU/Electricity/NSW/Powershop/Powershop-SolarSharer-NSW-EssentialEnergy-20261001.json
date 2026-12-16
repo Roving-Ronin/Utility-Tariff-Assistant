@@ -9,7 +9,7 @@
   "plan_id": "PSH1060366MRE4",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
-  "effective_to": null,
+  "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060366MRE4",
@@ -76,5 +76,6 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060366MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan PSH1060366MRE4@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Voluntary FIT' on Energy Made Easy. Fees: OTHER, DISCONNECTION, DISCONNECTION, CONNECTION, CONNECTION, OTHER, OTHER.",
+  "replaced_by": "plans/AU/Electricity/NSW/Powershop/Powershop-SolarSharer-NSW-EssentialEnergy-20261210.json"
 }
