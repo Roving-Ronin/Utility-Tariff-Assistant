@@ -11253,7 +11253,7 @@
         "plan_id": "FEA1174528MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11310,7 +11310,7 @@
         "plan_id": "FEA1174531MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11520,6 +11520,44 @@
         "plan": "Anytime Switched On 2.5!",
         "plan_id": "FEA1226535MRE1",
         "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "FEA1226536MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn24ControlledLoa-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.4! Controlled Load",
+        "plan_id": "FEA1226536MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "FEA1226537MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn24-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Business Freedom Switched On 2.4!",
+        "plan_id": "FEA1226537MBE1",
+        "customer_type": "business",
         "effective_from": "2026-12-10",
         "effective_to": null,
         "excluded_postcodes": [

@@ -1,0 +1,79 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Flipped Energy",
+  "plan": "Business Freedom Switched On 2.4!",
+  "plan_id": "FEA1226537MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-10",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=FEA1226537MBE1",
+    "checked": "2026-12-16"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 3.08,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "day",
+        "name": "Day",
+        "rate": 0.187,
+        "windows": [
+          {
+            "days": "all",
+            "start": "08:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.495,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.231,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FEA1226537MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar feed-in tariff' on Energy Made Easy. Discount: Referral credit (conditional, fixedAmount 30.00).",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}
