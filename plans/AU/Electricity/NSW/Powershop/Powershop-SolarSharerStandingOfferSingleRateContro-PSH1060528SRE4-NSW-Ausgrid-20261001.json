@@ -9,7 +9,7 @@
   "plan_id": "PSH1060528SRE4",
   "customer_type": "residential",
   "effective_from": "2026-10-01",
-  "effective_to": null,
+  "effective_to": "2026-12-09",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=PSH1060528SRE4",
@@ -92,5 +92,6 @@
   "excluded_postcodes": [
     "2109",
     "2314"
-  ]
+  ],
+  "replaced_by": "plans/AU/Electricity/NSW/Powershop/Powershop-SolarSharerStandingOfferSingleRateContro-PSH1221621SRE1-NSW-Ausgrid-20261210.json"
 }

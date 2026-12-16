@@ -613,7 +613,7 @@
         "plan_id": "AGL1055759MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -649,6 +649,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055759MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLdem-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (demand)",
+        "plan_id": "AGL1055759MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055769MRE5": [
@@ -662,7 +711,7 @@
         "plan_id": "AGL1055769MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -698,6 +747,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055769MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLdema-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (demand)",
+        "plan_id": "AGL1055769MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055772MRE5": [
@@ -711,7 +809,7 @@
         "plan_id": "AGL1055772MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -747,6 +845,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055772MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1C-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1 + CL2, demand)",
+        "plan_id": "AGL1055772MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055776MRE5": [
@@ -760,7 +907,7 @@
         "plan_id": "AGL1055776MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -796,6 +943,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055776MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLdeman-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (demand)",
+        "plan_id": "AGL1055776MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055777MRE5": [
@@ -809,7 +1005,7 @@
         "plan_id": "AGL1055777MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -845,6 +1041,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055777MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (CL1 + CL2, demand)",
+        "plan_id": "AGL1055777MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055794MRE5": [
@@ -858,7 +1103,7 @@
         "plan_id": "AGL1055794MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -894,6 +1139,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055794MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLCL1CL-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (CL1 + CL2, demand)",
+        "plan_id": "AGL1055794MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055851MRE3": [
@@ -907,7 +1201,7 @@
         "plan_id": "AGL1055851MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -943,6 +1237,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055851MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (CL1 + CL2, demand)",
+        "plan_id": "AGL1055851MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055861MRE3": [
@@ -956,7 +1299,7 @@
         "plan_id": "AGL1055861MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -992,6 +1335,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055861MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverdemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (demand)",
+        "plan_id": "AGL1055861MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055877MRE3": [
@@ -1005,7 +1397,7 @@
         "plan_id": "AGL1055877MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1041,6 +1433,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055877MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (CL1 + CL2, demand)",
+        "plan_id": "AGL1055877MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055882MRE3": [
@@ -1054,7 +1495,7 @@
         "plan_id": "AGL1055882MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1090,6 +1531,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055882MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacdemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (demand)",
+        "plan_id": "AGL1055882MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055893MRE3": [
@@ -1103,7 +1593,7 @@
         "plan_id": "AGL1055893MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1139,6 +1629,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055893MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityCL1CL2deman-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (CL1 + CL2, demand)",
+        "plan_id": "AGL1055893MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055900MRE3": [
@@ -1152,7 +1691,7 @@
         "plan_id": "AGL1055900MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1188,6 +1727,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055900MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocitydemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (demand)",
+        "plan_id": "AGL1055900MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055910MRE3": [
@@ -1201,7 +1789,7 @@
         "plan_id": "AGL1055910MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1237,6 +1825,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055910MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFueldemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (demand)",
+        "plan_id": "AGL1055910MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055921MRE3": [
@@ -1250,7 +1887,7 @@
         "plan_id": "AGL1055921MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1286,6 +1923,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055921MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (CL1 + CL2, demand)",
+        "plan_id": "AGL1055921MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055929MRE4": [
@@ -1299,7 +1985,7 @@
         "plan_id": "AGL1055929MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1335,6 +2021,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055929MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniorsdemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (demand)",
+        "plan_id": "AGL1055929MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055937MRE4": [
@@ -1348,7 +2083,7 @@
         "plan_id": "AGL1055937MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1384,6 +2119,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055937MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniorsCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (CL1 + CL2, demand)",
+        "plan_id": "AGL1055937MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055950MRE3": [
@@ -1397,7 +2181,7 @@
         "plan_id": "AGL1055950MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1433,6 +2217,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055950MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlanCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (CL1 + CL2, demand)",
+        "plan_id": "AGL1055950MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055955MRE3": [
@@ -1446,7 +2279,7 @@
         "plan_id": "AGL1055955MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1482,6 +2315,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055955MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlandemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (demand)",
+        "plan_id": "AGL1055955MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055961MRE3": [
@@ -1495,12 +2377,31 @@
         "plan_id": "AGL1055961MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055961MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1055961MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055962MRE3": [
@@ -1514,7 +2415,7 @@
         "plan_id": "AGL1055962MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -1523,6 +2424,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055962MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2)",
+        "plan_id": "AGL1055962MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055963MRE3": [
@@ -1536,7 +2459,7 @@
         "plan_id": "AGL1055963MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1573,6 +2496,56 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055963MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2)",
+        "plan_id": "AGL1055963MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2629",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055964MRE3": [
@@ -1586,7 +2559,7 @@
         "plan_id": "AGL1055964MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1625,6 +2598,56 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1055964MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1055964MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2629",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
     "AGL1055971MRE3": [
       {
         "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-NSW-EndeavourEnergy-20261001.json",
@@ -1636,7 +2659,7 @@
         "plan_id": "AGL1055971MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -1645,6 +2668,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055971MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1055971MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055972MRE3": [
@@ -1658,7 +2703,7 @@
         "plan_id": "AGL1055972MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1714,6 +2759,75 @@
           "2880"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055972MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2demand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2, demand)",
+        "plan_id": "AGL1055972MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2648",
+          "2715",
+          "2717",
+          "2720",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055973MRE3": [
@@ -1727,7 +2841,7 @@
         "plan_id": "AGL1055973MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -1785,6 +2899,75 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1055973MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversdemand-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (demand)",
+        "plan_id": "AGL1055973MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2648",
+          "2715",
+          "2717",
+          "2720",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
     "AGL1055974MRE3": [
       {
         "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-NSW-Ausgrid-20261001.json",
@@ -1796,12 +2979,31 @@
         "plan_id": "AGL1055974MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1055974MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2)",
+        "plan_id": "AGL1055974MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1055983SRE3": [
@@ -3703,12 +4905,31 @@
         "plan_id": "AGL1067124MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067124MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1067124MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067131MRE3": [
@@ -3722,12 +4943,31 @@
         "plan_id": "AGL1067131MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067131MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLCL1CL-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1067131MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067132MRE3": [
@@ -3741,7 +4981,7 @@
         "plan_id": "AGL1067132MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -3750,6 +4990,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067132MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1067132MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067133MRE3": [
@@ -3763,7 +5025,7 @@
         "plan_id": "AGL1067133MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -3772,6 +5034,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067133MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLCL1CL-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1067133MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067142MRE3": [
@@ -3785,12 +5069,31 @@
         "plan_id": "AGL1067142MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067142MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1067142MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067143MRE3": [
@@ -3804,7 +5107,7 @@
         "plan_id": "AGL1067143MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -3813,6 +5116,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067143MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1067143MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067149MRE3": [
@@ -3826,12 +5151,31 @@
         "plan_id": "AGL1067149MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067149MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniorsCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (CL1 + CL2)",
+        "plan_id": "AGL1067149MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067154MRE2": [
@@ -3845,12 +5189,31 @@
         "plan_id": "AGL1067154MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067154MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (CL1 + CL2)",
+        "plan_id": "AGL1067154MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067157MRE2": [
@@ -3864,7 +5227,7 @@
         "plan_id": "AGL1067157MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -3873,6 +5236,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067157MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (CL1 + CL2)",
+        "plan_id": "AGL1067157MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067162MRE2": [
@@ -3886,7 +5271,7 @@
         "plan_id": "AGL1067162MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -3895,6 +5280,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067162MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1067162MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067165MRE2": [
@@ -3908,12 +5315,31 @@
         "plan_id": "AGL1067165MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067165MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067165MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067170MRE2": [
@@ -4110,12 +5536,31 @@
         "plan_id": "AGL1067177MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067177MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlan-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGL1067177MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067178MRE2": [
@@ -4299,7 +5744,7 @@
         "plan_id": "AGL1067186MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -4308,6 +5753,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067186MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-AGL1067186MRE3-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2)",
+        "plan_id": "AGL1067186MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067187MRE2": [
@@ -4599,7 +6066,7 @@
         "plan_id": "AGL1067209MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4635,6 +6102,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067209MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-AGL1067209MRE4-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1067209MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067215MRE3": [
@@ -4648,7 +6164,7 @@
         "plan_id": "AGL1067215MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4684,6 +6200,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067215MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGLCL1CL-AGL1067215MRE4-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1067215MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067216MRE3": [
@@ -4697,7 +6262,7 @@
         "plan_id": "AGL1067216MRE3",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4733,6 +6298,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067216MRE4": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1C-AGL1067216MRE4-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1 + CL2)",
+        "plan_id": "AGL1067216MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067220MRE2": [
@@ -4746,7 +6360,7 @@
         "plan_id": "AGL1067220MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4782,6 +6396,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067220MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (CL1 + CL2)",
+        "plan_id": "AGL1067220MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067222MRE2": [
@@ -4795,7 +6458,7 @@
         "plan_id": "AGL1067222MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4831,6 +6494,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067222MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1067222MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067223MRE2": [
@@ -4844,7 +6556,7 @@
         "plan_id": "AGL1067223MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4880,6 +6592,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067223MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1067223MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067225MRE2": [
@@ -4893,7 +6654,7 @@
         "plan_id": "AGL1067225MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4929,6 +6690,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067225MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1067225MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067226MRE2": [
@@ -4942,7 +6752,7 @@
         "plan_id": "AGL1067226MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -4978,6 +6788,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067226MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (CL1 + CL2)",
+        "plan_id": "AGL1067226MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067228MRE2": [
@@ -4991,7 +6850,7 @@
         "plan_id": "AGL1067228MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -5029,17 +6888,17 @@
         "source_checked": "2026-12-02"
       }
     ],
-    "AGL1067229MRE2": [
+    "AGL1067228MRE3": [
       {
-        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaver-NSW-EssentialEnergy-20261001.json",
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacCL1CL2-NSW-EssentialEnergy-20261209.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "AGL",
-        "plan": "Residential Smart Saver",
-        "plan_id": "AGL1067229MRE2",
+        "plan": "Residential Smart Saver - Westpac (CL1 + CL2)",
+        "plan_id": "AGL1067228MRE3",
         "customer_type": "residential",
-        "effective_from": "2026-10-01",
+        "effective_from": "2026-12-09",
         "effective_to": null,
         "excluded_postcodes": [
           "2536",
@@ -5075,7 +6934,105 @@
           "2632",
           "2720"
         ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "AGL1067229MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaver-NSW-EssentialEnergy-20261001.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1067229MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2026-12-08",
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067229MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaver-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1067229MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067230MRE2": [
@@ -5855,7 +7812,7 @@
         "plan_id": "AGL1067241MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -5911,6 +7868,75 @@
           "2880"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1067241MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSaversCL1CL2-AGL1067241MRE3-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers (CL1 + CL2)",
+        "plan_id": "AGL1067241MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2648",
+          "2715",
+          "2717",
+          "2720",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1067249MBE3": [
@@ -8574,12 +10600,31 @@
         "plan_id": "AGL1123050SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1123050SRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSharerOffer-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Solar Sharer Offer",
+        "plan_id": "AGL1123050SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175149SRE2": [
@@ -8593,12 +10638,31 @@
         "plan_id": "AGL1175149SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175149SRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSharerOfferCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Solar Sharer Offer (CL1 + CL2)",
+        "plan_id": "AGL1175149SRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175224MRE1": [
@@ -8612,12 +10676,31 @@
         "plan_id": "AGL1175224MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175224MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFree-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free",
+        "plan_id": "AGL1175224MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175225MRE1": [
@@ -8631,7 +10714,7 @@
         "plan_id": "AGL1175225MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8640,6 +10723,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175225MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFree-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free",
+        "plan_id": "AGL1175225MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175226MRE1": [
@@ -8653,7 +10758,7 @@
         "plan_id": "AGL1175226MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -8689,6 +10794,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175226MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFree-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free",
+        "plan_id": "AGL1175226MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175227MRE1": [
@@ -8770,12 +10924,31 @@
         "plan_id": "AGL1175229MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175229MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFreeCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free (CL1 + CL2)",
+        "plan_id": "AGL1175229MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175230MRE1": [
@@ -8789,7 +10962,7 @@
         "plan_id": "AGL1175230MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8798,6 +10971,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175230MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFreeCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free (CL1 + CL2)",
+        "plan_id": "AGL1175230MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175231MRE1": [
@@ -8811,7 +11006,7 @@
         "plan_id": "AGL1175231MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -8847,6 +11042,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1175231MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialThreeforFreeCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Three for Free (CL1 + CL2)",
+        "plan_id": "AGL1175231MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1175232MRE1": [
@@ -8958,12 +11202,31 @@
         "plan_id": "AGL1189544MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189544MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1189544MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189546MRE1": [
@@ -8977,7 +11240,7 @@
         "plan_id": "AGL1189546MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -8986,6 +11249,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189546MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (CL1 + CL2)",
+        "plan_id": "AGL1189546MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189548MRE3": [
@@ -9059,12 +11344,31 @@
         "plan_id": "AGL1189552MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189552MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1C-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1 + CL2)",
+        "plan_id": "AGL1189552MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189553MRE3": [
@@ -9138,7 +11442,7 @@
         "plan_id": "AGL1189556MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9147,6 +11451,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189556MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189556MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189560MRE2": [
@@ -9160,12 +11486,31 @@
         "plan_id": "AGL1189560MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189560MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1189560MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189562MRE3": [
@@ -9209,12 +11554,31 @@
         "plan_id": "AGL1189563MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189563MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpac-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac",
+        "plan_id": "AGL1189563MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189564MRE2": [
@@ -9258,7 +11622,7 @@
         "plan_id": "AGL1189566MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9267,6 +11631,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189566MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlanCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (CL1 + CL2)",
+        "plan_id": "AGL1189566MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189568MRE2": [
@@ -9280,7 +11666,7 @@
         "plan_id": "AGL1189568MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9289,6 +11675,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189568MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGLCL1C-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac New to AGL (CL1 + CL2)",
+        "plan_id": "AGL1189568MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189569MRE2": [
@@ -9302,7 +11710,7 @@
         "plan_id": "AGL1189569MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9311,6 +11719,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189569MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189569MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189572MRE1": [
@@ -9324,12 +11754,31 @@
         "plan_id": "AGL1189572MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189572MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaver-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1189572MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189576MRE2": [
@@ -9463,7 +11912,7 @@
         "plan_id": "AGL1189585MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9472,6 +11921,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189585MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (CL1 + CL2)",
+        "plan_id": "AGL1189585MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189587MRE1": [
@@ -9485,7 +11956,7 @@
         "plan_id": "AGL1189587MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9494,6 +11965,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189587MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaver-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver",
+        "plan_id": "AGL1189587MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189589MRE1": [
@@ -9507,7 +12000,7 @@
         "plan_id": "AGL1189589MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9516,6 +12009,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189589MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Westpac (CL1 + CL2)",
+        "plan_id": "AGL1189589MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189590MRE2": [
@@ -9529,12 +12044,31 @@
         "plan_id": "AGL1189590MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189590MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGLCL1-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL (CL1 + CL2)",
+        "plan_id": "AGL1189590MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189592MRE1": [
@@ -9548,12 +12082,31 @@
         "plan_id": "AGL1189592MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189592MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity (CL1 + CL2)",
+        "plan_id": "AGL1189592MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189594MRE1": [
@@ -9567,7 +12120,7 @@
         "plan_id": "AGL1189594MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9576,6 +12129,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189594MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuel-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel",
+        "plan_id": "AGL1189594MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189595SRE1": [
@@ -9813,12 +12388,31 @@
         "plan_id": "AGL1189603MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189603MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (CL1 + CL2)",
+        "plan_id": "AGL1189603MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189604SBE1": [
@@ -9900,12 +12494,31 @@
         "plan_id": "AGL1189607MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189607MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel (CL1 + CL2)",
+        "plan_id": "AGL1189607MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189608SRE1": [
@@ -9968,7 +12581,7 @@
         "plan_id": "AGL1189610MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -9977,6 +12590,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189610MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniorsCL1CL2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (CL1 + CL2)",
+        "plan_id": "AGL1189610MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189611MBE1": [
@@ -10012,7 +12647,7 @@
         "plan_id": "AGL1189613MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10068,6 +12703,75 @@
           "2880"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189613MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-AGL1189613MRE2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1189613MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2648",
+          "2715",
+          "2717",
+          "2720",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189614MBE1": [
@@ -10198,7 +12902,7 @@
         "plan_id": "AGL1189617MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10236,17 +12940,17 @@
         "source_checked": "2026-12-02"
       }
     ],
-    "AGL1189618MRE2": [
+    "AGL1189617MRE3": [
       {
-        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EssentialEnergy-20261110.json",
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverWestpacNewtoAGL-NSW-EssentialEnergy-20261209.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
         "retailer": "AGL",
-        "plan": "Residential Smart Saver - BP Fuel New To AGL",
-        "plan_id": "AGL1189618MRE2",
+        "plan": "Residential Smart Saver - Westpac New to AGL",
+        "plan_id": "AGL1189617MRE3",
         "customer_type": "residential",
-        "effective_from": "2026-11-10",
+        "effective_from": "2026-12-09",
         "effective_to": null,
         "excluded_postcodes": [
           "2536",
@@ -10282,7 +12986,105 @@
           "2632",
           "2720"
         ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "AGL1189618MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EssentialEnergy-20261110.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1189618MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-11-10",
+        "effective_to": "2026-12-08",
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189618MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverBPFuelNewToAGL-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - BP Fuel New To AGL",
+        "plan_id": "AGL1189618MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189620SBE1": [
@@ -10438,12 +13240,31 @@
         "plan_id": "AGL1189625MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189625MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlanCL1CL2-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (CL1 + CL2)",
+        "plan_id": "AGL1189625MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189626MRE2": [
@@ -10457,7 +13278,7 @@
         "plan_id": "AGL1189626MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10495,6 +13316,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1189626MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniorsCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors (CL1 + CL2)",
+        "plan_id": "AGL1189626MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
     "AGL1189628MRE2": [
       {
         "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniors-NSW-Ausgrid-20261020.json",
@@ -10506,12 +13376,31 @@
         "plan_id": "AGL1189628MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2109",
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189628MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniors-NSW-Ausgrid-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1189628MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189630SRE1": [
@@ -10618,7 +13507,7 @@
         "plan_id": "AGL1189633MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10654,6 +13543,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189633MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlanCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan (CL1 + CL2)",
+        "plan_id": "AGL1189633MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189634MRE1": [
@@ -10667,7 +13605,7 @@
         "plan_id": "AGL1189634MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -10676,6 +13614,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189634MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSolarSavers-AGL1189634MRE2-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Solar Savers",
+        "plan_id": "AGL1189634MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189635MRE1": [
@@ -10689,7 +13649,7 @@
         "plan_id": "AGL1189635MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10725,6 +13685,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189635MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlan-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGL1189635MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189636MRE1": [
@@ -10738,7 +13747,7 @@
         "plan_id": "AGL1189636MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10774,6 +13783,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189636MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverCL1CL2-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver (CL1 + CL2)",
+        "plan_id": "AGL1189636MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189637MRE2": [
@@ -10787,7 +13845,7 @@
         "plan_id": "AGL1189637MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10823,6 +13881,55 @@
           "2720"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189637MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniors-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1189637MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189638MRE2": [
@@ -10836,7 +13943,7 @@
         "plan_id": "AGL1189638MRE2",
         "customer_type": "residential",
         "effective_from": "2026-11-10",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2536",
           "2537",
@@ -10874,6 +13981,55 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "AGL1189638MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocityNewToAGL-NSW-EssentialEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity New To AGL",
+        "plan_id": "AGL1189638MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2536",
+          "2537",
+          "2545",
+          "2546",
+          "2548",
+          "2549",
+          "2550",
+          "2551",
+          "2580",
+          "2581",
+          "2582",
+          "2583",
+          "2584",
+          "2586",
+          "2587",
+          "2594",
+          "2611",
+          "2618",
+          "2619",
+          "2620",
+          "2621",
+          "2622",
+          "2623",
+          "2624",
+          "2625",
+          "2626",
+          "2627",
+          "2628",
+          "2630",
+          "2631",
+          "2632",
+          "2720"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
     "AGL1189639MRE1": [
       {
         "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlan-NSW-EndeavourEnergy-20261001.json",
@@ -10885,7 +14041,7 @@
         "plan_id": "AGL1189639MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -10894,6 +14050,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189639MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialNetflixPlan-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Netflix Plan",
+        "plan_id": "AGL1189639MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189640SRE1": [
@@ -10945,7 +14123,7 @@
         "plan_id": "AGL1189641MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-20",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -10954,6 +14132,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189641MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSeniors-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Seniors",
+        "plan_id": "AGL1189641MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL1189642MRE1": [
@@ -10967,7 +14167,7 @@
         "plan_id": "AGL1189642MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-08",
         "excluded_postcodes": [
           "2535",
           "2538",
@@ -10976,6 +14176,28 @@
           "2541"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "AGL1189642MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/AGL/AGL-ResidentialSmartSaverVelocity-NSW-EndeavourEnergy-20261209.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "AGL",
+        "plan": "Residential Smart Saver - Velocity",
+        "plan_id": "AGL1189642MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-09",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2535",
+          "2538",
+          "2539",
+          "2540",
+          "2541"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "AGL15028SBE35": [

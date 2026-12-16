@@ -133,7 +133,7 @@
         "plan_id": "KOG1060192MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -148,7 +148,7 @@
         "plan_id": "KOG1060193MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -163,7 +163,7 @@
         "plan_id": "KOG1060194MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -178,7 +178,7 @@
         "plan_id": "KOG1060195MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -853,7 +853,7 @@
         "plan_id": "KOG1060360MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -868,7 +868,7 @@
         "plan_id": "KOG1060361MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -883,7 +883,7 @@
         "plan_id": "KOG1060362MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -898,7 +898,7 @@
         "plan_id": "KOG1060363MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "source_checked": "2026-12-02"
       }
     ],
@@ -1702,7 +1702,7 @@
         "plan_id": "KOG1060529MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1721,7 +1721,7 @@
         "plan_id": "KOG1060530MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1740,7 +1740,7 @@
         "plan_id": "KOG1060531MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1759,7 +1759,7 @@
         "plan_id": "KOG1060532MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-09",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2593,6 +2593,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "KOG1221632MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-NSW-EndeavourEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1221632MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221633MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-NSW-EndeavourEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221633MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221634MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharer-NSW-EndeavourEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1221634MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221635MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1221635MRE1-NSW-EndeavourEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221635MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221636MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharer-NSW-EssentialEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1221636MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
     "KOG1221637MRE1": [
       {
         "file": "plans/AU/Electricity/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-QLD-Energex-20261210.json",
@@ -2606,6 +2681,21 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "source_checked": "2026-12-10"
+      }
+    ],
+    "KOG1221638MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-NSW-EssentialEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221638MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
       }
     ],
     "KOG1221639MRE1": [
@@ -2623,6 +2713,78 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "KOG1221640MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharer-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer",
+        "plan_id": "KOG1221640MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221641MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221641MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221642MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-NSW-EssentialEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1221642MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "KOG1221643MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load + Single Rate Controlled Load)",
+        "plan_id": "KOG1221643MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
     "KOG1221644MRE1": [
       {
         "file": "plans/AU/Electricity/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoadSingl-QLD-Energex-20261210.json",
@@ -2638,6 +2800,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "KOG1221645MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1221645MRE1-NSW-EssentialEnergy-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221645MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "source_checked": "2026-12-16"
+      }
+    ],
     "KOG1221646MRE1": [
       {
         "file": "plans/AU/Electricity/QLD/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1221646MRE1-QLD-Energex-20261210.json",
@@ -2651,6 +2828,25 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "source_checked": "2026-12-10"
+      }
+    ],
+    "KOG1221647MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/KoganEnergy/KoganEnergy-SolarSharerSingleRateControlledLoad-KOG1221647MRE1-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Kogan Energy",
+        "plan": "Kogan Solar Sharer (Single Rate Controlled Load)",
+        "plan_id": "KOG1221647MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ],
     "KOG1221648MRE1": [

@@ -11170,7 +11170,7 @@
         "plan_id": "FEA1174523MRE1",
         "customer_type": "residential",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11219,7 +11219,7 @@
         "plan_id": "FEA1174526MRE1",
         "customer_type": "residential",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11272,7 +11272,7 @@
         "plan_id": "FEA1174529MRE1",
         "customer_type": "residential",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11344,7 +11344,7 @@
         "plan_id": "FEA1174533MRE1",
         "customer_type": "residential",
         "effective_from": "2026-09-22",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -11470,6 +11470,82 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "source_checked": "2026-12-02"
+      }
+    ],
+    "FEA1226533MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn24ControlledLoad-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.4! Controlled Load",
+        "plan_id": "FEA1226533MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "FEA1226534MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-FreedomSwitchedOn24-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Freedom Switched On 2.4!",
+        "plan_id": "FEA1226534MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "FEA1226535MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn25-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.5!",
+        "plan_id": "FEA1226535MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
+      }
+    ],
+    "FEA1226538MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/FlippedEnergy/FlippedEnergy-AnytimeSwitchedOn25-FEA1226538MRE1-NSW-Ausgrid-20261210.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Flipped Energy",
+        "plan": "Anytime Switched On 2.5!",
+        "plan_id": "FEA1226538MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-10",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-16"
       }
     ]
   }
