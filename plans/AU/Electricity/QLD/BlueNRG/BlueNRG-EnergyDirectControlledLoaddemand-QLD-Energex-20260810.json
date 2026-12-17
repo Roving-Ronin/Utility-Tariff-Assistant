@@ -9,7 +9,7 @@
   "plan_id": "BLU1155521MBE1",
   "customer_type": "business",
   "effective_from": "2026-08-10",
-  "effective_to": null,
+  "effective_to": "2026-12-17",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1155521MBE1",
@@ -83,7 +83,7 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan BLU1155521MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Maximum Demand': the data says per day, but 7.00 is a monthly price: per month was used. Demand charge 'Maximum Demand': times read from its description. Demand charge 'Maximum Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, CC_PROCESSING, CC_PROCESSING, PAPER_BILL, LATE_PAYMENT. One plan for BLU1155521MBE1, BLU1155525MBE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1155521MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Maximum Demand': the data says per day, but 7.00 is a monthly price: per month was used. Demand charge 'Maximum Demand': times read from its description. Demand charge 'Maximum Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, CC_PROCESSING, CC_PROCESSING, PAPER_BILL, LATE_PAYMENT. One plan for BLU1155521MBE1, BLU1155525MBE1: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-17).",
   "plan_ids": [
     "BLU1155521MBE1",
     "BLU1155525MBE1"
