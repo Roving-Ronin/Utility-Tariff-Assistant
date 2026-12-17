@@ -5232,6 +5232,296 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818387MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818387MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "plan_ids": [
+        "BLU818387MS",
+        "BLU818388MS"
+      ],
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818376MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818389MS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818389MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818377MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818391MS-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818391MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818378MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818393MS-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818393MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818379MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818395MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818395MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-BLU818397MS-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818397MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Lite-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite",
+      "plan_id": "BLU818380MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteA180-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (A180)",
+      "plan_id": "BLU818392MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteCDS-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (CDS)",
+      "plan_id": "BLU818390MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteControlledload-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (Controlled load)",
+      "plan_id": "BLU818381MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteControlledload-VIC-CitiPower-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (Controlled load)",
+      "plan_id": "BLU818382MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteControlledload-VIC-Jemena-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (Controlled load)",
+      "plan_id": "BLU818383MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteControlledload-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (Controlled load)",
+      "plan_id": "BLU818384MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteControlledload-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (Controlled load)",
+      "plan_id": "BLU818385MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteDD1-VIC-Powercor-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (DD1)",
+      "plan_id": "BLU818394MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-LiteLVDED-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (LVDED)",
+      "plan_id": "BLU818396MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Litedemand-VIC-UnitedEnergy-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Blue NRG",
+      "plan": "Blue Lite (demand)",
+      "plan_id": "BLU818386MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-BLU818361MS-VIC-AusNetServices-20261130.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU818361MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-30",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/BlueNRG/BlueNRG-Megawatt2026-VIC-AusNetServices-20261130.json",
       "country": "AU",
       "region": "VIC",
@@ -9549,7 +9839,7 @@
       "plan_id": "FLI804592MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9562,7 +9852,7 @@
       "plan_id": "FLI804589MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9575,7 +9865,7 @@
       "plan_id": "FLI804596MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9588,7 +9878,7 @@
       "plan_id": "FLI804582MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9601,7 +9891,7 @@
       "plan_id": "FLI804581MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9614,7 +9904,7 @@
       "plan_id": "FLI804587MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9627,7 +9917,7 @@
       "plan_id": "FLI804590MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9640,7 +9930,7 @@
       "plan_id": "FLI804591MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9653,7 +9943,7 @@
       "plan_id": "FLI804597MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9666,7 +9956,7 @@
       "plan_id": "FLI804593MS",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9809,7 +10099,7 @@
       "plan_id": "FLI814564MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9822,7 +10112,7 @@
       "plan_id": "FLI814550MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9835,7 +10125,7 @@
       "plan_id": "FLI814571MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9848,7 +10138,7 @@
       "plan_id": "FLI814569MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9861,7 +10151,7 @@
       "plan_id": "FLI814546MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9874,7 +10164,7 @@
       "plan_id": "FLI814567MS",
       "customer_type": "business",
       "effective_from": "2026-03-31",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9887,7 +10177,7 @@
       "plan_id": "FLI814548MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9900,7 +10190,7 @@
       "plan_id": "FLI814555MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9913,7 +10203,7 @@
       "plan_id": "FLI814547MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -9926,7 +10216,7 @@
       "plan_id": "FLI814549MS",
       "customer_type": "business",
       "effective_from": "2026-11-08",
-      "effective_to": "2027-06-29",
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -16489,6 +16779,71 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-AusNetServices-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+      "plan_id": "OR2818541MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-CitiPower-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+      "plan_id": "OR2818542MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-Jemena-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+      "plan_id": "OR2818543MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-Powercor-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+      "plan_id": "OR2818544MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-UnitedEnergy-20261214.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+      "plan_id": "OR2818545MS",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "source_checked": "2026-12-17"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Powershop/Powershop-PowerBusiness-POD797477MS-VIC-AusNetServices-20260930.json",
       "country": "AU",
       "region": "VIC",
@@ -18222,7 +18577,7 @@
       "plan_id": "SPA808777MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18235,7 +18590,7 @@
       "plan_id": "SPA808778MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18248,7 +18603,7 @@
       "plan_id": "SPA808755MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18261,7 +18616,7 @@
       "plan_id": "SPA808780MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18274,7 +18629,7 @@
       "plan_id": "SPA808759MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18287,7 +18642,7 @@
       "plan_id": "SPA808782MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18300,7 +18655,7 @@
       "plan_id": "SPA808764MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18313,7 +18668,7 @@
       "plan_id": "SPA808784MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18326,7 +18681,7 @@
       "plan_id": "SPA808767MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18339,7 +18694,7 @@
       "plan_id": "SPA808786MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18352,7 +18707,7 @@
       "plan_id": "SPA808773MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18365,7 +18720,7 @@
       "plan_id": "SPA808756MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18378,7 +18733,7 @@
       "plan_id": "SPA808781MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18391,7 +18746,7 @@
       "plan_id": "SPA808760MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18404,7 +18759,7 @@
       "plan_id": "SPA808783MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18417,7 +18772,7 @@
       "plan_id": "SPA808765MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18430,7 +18785,7 @@
       "plan_id": "SPA808785MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18443,7 +18798,7 @@
       "plan_id": "SPA808768MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18456,7 +18811,7 @@
       "plan_id": "SPA808787MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18469,7 +18824,7 @@
       "plan_id": "SPA808775MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18482,7 +18837,7 @@
       "plan_id": "SPA808762MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18495,7 +18850,7 @@
       "plan_id": "SPA808758MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18508,7 +18863,7 @@
       "plan_id": "SPA808770MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18521,7 +18876,7 @@
       "plan_id": "SPA808766MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18534,7 +18889,7 @@
       "plan_id": "SPA808774MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18547,7 +18902,7 @@
       "plan_id": "SPA808776MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18560,7 +18915,7 @@
       "plan_id": "SPA808757MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18573,7 +18928,7 @@
       "plan_id": "SPA808763MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18586,7 +18941,7 @@
       "plan_id": "SPA808761MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18599,7 +18954,7 @@
       "plan_id": "SPA808771MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18612,7 +18967,7 @@
       "plan_id": "SPA808769MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18625,7 +18980,7 @@
       "plan_id": "SPA808772MS",
       "customer_type": "business",
       "effective_from": "2026-07-31",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18638,7 +18993,7 @@
       "plan_id": "SPA808721SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18651,7 +19006,7 @@
       "plan_id": "SPA808691SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18664,7 +19019,7 @@
       "plan_id": "SPA808723SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18677,7 +19032,7 @@
       "plan_id": "SPA808693SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18690,7 +19045,7 @@
       "plan_id": "SPA808725SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18703,7 +19058,7 @@
       "plan_id": "SPA808695SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18716,7 +19071,7 @@
       "plan_id": "SPA808727SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18729,7 +19084,7 @@
       "plan_id": "SPA808697SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18742,7 +19097,7 @@
       "plan_id": "SPA808729SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18755,7 +19110,7 @@
       "plan_id": "SPA808699SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18768,7 +19123,7 @@
       "plan_id": "SPA808722SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18781,7 +19136,7 @@
       "plan_id": "SPA808692SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18794,7 +19149,7 @@
       "plan_id": "SPA808724SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18807,7 +19162,7 @@
       "plan_id": "SPA808694SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18820,7 +19175,7 @@
       "plan_id": "SPA808726SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18833,7 +19188,7 @@
       "plan_id": "SPA808696SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18846,7 +19201,7 @@
       "plan_id": "SPA808728SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18859,7 +19214,7 @@
       "plan_id": "SPA808698SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18872,7 +19227,7 @@
       "plan_id": "SPA808730SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
@@ -18885,7 +19240,7 @@
       "plan_id": "SPA808700SS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-17",
       "source_checked": "2026-12-03"
     },
     {
