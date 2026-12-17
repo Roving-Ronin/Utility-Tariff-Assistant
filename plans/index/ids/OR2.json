@@ -4592,6 +4592,81 @@
         "effective_to": null,
         "source_checked": "2026-12-17"
       }
+    ],
+    "OR2818541MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+        "plan_id": "OR2818541MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "OR2818542MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+        "plan_id": "OR2818542MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "OR2818543MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+        "plan_id": "OR2818543MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "OR2818544MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+        "plan_id": "OR2818544MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "OR2818545MS": [
+      {
+        "file": "plans/AU/Electricity/VIC/OriginEnergy/OriginEnergy-BusinessSteadyDec26SingleRate-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+        "plan_id": "OR2818545MS",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
     ]
   }
 }

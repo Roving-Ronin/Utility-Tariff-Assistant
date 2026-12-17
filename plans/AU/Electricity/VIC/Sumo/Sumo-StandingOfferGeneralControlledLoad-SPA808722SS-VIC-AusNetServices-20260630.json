@@ -9,7 +9,7 @@
   "plan_id": "SPA808722SS",
   "customer_type": "business",
   "effective_from": "2026-06-30",
-  "effective_to": null,
+  "effective_to": "2026-12-17",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -76,5 +76,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SPA808722SS@VEC; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0."
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA808722SS@VEC; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Not on Energy Made Easy any more (checked 2026-12-17)."
 }

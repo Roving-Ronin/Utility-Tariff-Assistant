@@ -9,7 +9,7 @@
   "plan_id": "FLI814547MS",
   "customer_type": "business",
   "effective_from": "2026-11-08",
-  "effective_to": "2027-06-29",
+  "effective_to": "2026-12-17",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -88,5 +88,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan FLI814547MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 33.00)."
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI814547MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 33.00). Not on Energy Made Easy any more (checked 2026-12-17)."
 }
