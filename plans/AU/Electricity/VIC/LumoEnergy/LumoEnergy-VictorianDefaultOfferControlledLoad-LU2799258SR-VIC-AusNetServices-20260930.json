@@ -9,7 +9,7 @@
   "plan_id": "LU2799258SR",
   "customer_type": "residential",
   "effective_from": "2026-09-30",
-  "effective_to": null,
+  "effective_to": "2026-12-13",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -64,5 +64,6 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan LU2799258SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan LU2799258SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy.",
+  "replaced_by": "plans/AU/Electricity/VIC/LumoEnergy/LumoEnergy-VictorianDefaultOfferControlledLoad-LU2817648SR-VIC-AusNetServices-20261214.json"
 }

@@ -19592,6 +19592,756 @@
         "source_checked": "2026-12-15"
       }
     ],
+    "RED816954MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED816954MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816955MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED816955MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816956MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED816956MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816957MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED816957MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816958MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED816958MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816959MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED816959MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816960MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED816960MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816961MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED816961MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816962MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED816962MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816963MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED816963MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816964MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED816964MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816965MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED816965MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816966MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED816966MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816967MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED816967MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816968MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED816968MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816969MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED816969MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816970MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED816970MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816971MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED816971MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816972MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED816972MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816973MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED816973MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816974MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED816974MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816975MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED816975MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816976MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED816976MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816977MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED816977MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816978MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED816978MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816979MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED816979MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816980MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED816980MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816981MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED816981MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816982MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED816982MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816983MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED816983MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816984MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED816984MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816985MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED816985MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816986MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED816986MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816987MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED816987MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816988MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED816988MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816989MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED816989MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816990MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED816990MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816991MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED816991MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816992MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED816992MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816993MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED816993MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816994MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED816994MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816995MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED816995MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816996MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED816996MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816997MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED816997MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816998MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED816998MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED816999MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED816999MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817000MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817000MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817001MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817001MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817002MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817002MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817003MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817003MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
     "RED817004MS": [
       {
         "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Business-RED817004MS-VIC-AusNetServices-20261214.json",
@@ -20310,6 +21060,756 @@
         "effective_from": "2026-12-14",
         "effective_to": null,
         "source_checked": "2026-12-15"
+      }
+    ],
+    "RED817052MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-RED817052MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED817052MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817053MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-RED817053MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED817053MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817054MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-RED817054MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED817054MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817055MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-RED817055MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED817055MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817056MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-RED817056MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED817056MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817057MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-RED817057MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED817057MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817058MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-RED817058MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED817058MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817059MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-RED817059MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED817059MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817060MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergy-RED817060MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED817060MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817061MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-LivingEnergyControlledLoad-RED817061MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (Controlled Load)",
+        "plan_id": "RED817061MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817062MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-RED817062MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED817062MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817063MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-RED817063MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED817063MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817064MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-RED817064MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED817064MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817065MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-RED817065MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED817065MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817066MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-RED817066MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED817066MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817067MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-RED817067MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED817067MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817068MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-RED817068MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED817068MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817069MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-RED817069MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED817069MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817070MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-Wildlife-RED817070MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED817070MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817071MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-WildlifeControlledLoad-RED817071MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (Controlled Load)",
+        "plan_id": "RED817071MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817072MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-RED817072MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED817072MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817073MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-RED817073MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED817073MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817074MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-RED817074MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED817074MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817075MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-RED817075MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED817075MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817076MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-RED817076MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED817076MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817077MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-RED817077MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED817077MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817078MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-RED817078MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED817078MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817079MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-RED817079MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED817079MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817080MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-RED817080MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED817080MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817081MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-RED817081MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED817081MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817082MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-RED817082MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED817082MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817083MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-RED817083MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED817083MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817084MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-RED817084MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED817084MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817085MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-RED817085MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED817085MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817086MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-RED817086MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED817086MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817087MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-RED817087MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED817087MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817088MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundled-RED817088MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED817088MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817089MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanBundledControlledLoad-RED817089MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (Controlled Load)",
+        "plan_id": "RED817089MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817090MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlan-RED817090MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED817090MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817091MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-QantasPlanControlledLoad-RED817091MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (Controlled Load)",
+        "plan_id": "RED817091MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817092MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-RED817092MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817092MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817093MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-RED817093MR-VIC-AusNetServices-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "AusNet Services",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817093MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817094MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-RED817094MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817094MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817095MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-RED817095MR-VIC-CitiPower-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "CitiPower",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817095MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817096MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-RED817096MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817096MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817097MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-RED817097MR-VIC-Jemena-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Jemena",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817097MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817098MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-RED817098MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817098MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817099MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-RED817099MR-VIC-Powercor-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817099MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817100MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815-RED817100MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED817100MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
+      }
+    ],
+    "RED817101MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/RedEnergy/RedEnergy-RotaryD9815ControlledLoad-RED817101MR-VIC-UnitedEnergy-20261214.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "United Energy",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (Controlled Load)",
+        "plan_id": "RED817101MR",
+        "customer_type": "residential",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "source_checked": "2026-12-17"
       }
     ],
     "RED836070MRE7": [

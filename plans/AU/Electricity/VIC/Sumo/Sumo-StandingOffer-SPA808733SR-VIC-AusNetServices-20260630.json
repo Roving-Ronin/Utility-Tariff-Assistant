@@ -9,7 +9,7 @@
   "plan_id": "SPA808733SR",
   "customer_type": "residential",
   "effective_from": "2026-06-30",
-  "effective_to": null,
+  "effective_to": "2026-12-17",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -71,5 +71,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SPA808733SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA808733SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. Not on Energy Made Easy any more (checked 2026-12-17)."
 }
