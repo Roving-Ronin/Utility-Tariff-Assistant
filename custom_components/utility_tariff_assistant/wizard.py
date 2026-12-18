@@ -15,6 +15,7 @@ from typing import Any
 
 from .engine.plan_ids import clean_plan_id, plan_family, plan_version
 from .engine.plan_names import short_plan_name as engine_short_plan_name
+from .engine.plan_types import CONTROLLED_LOAD, DEMAND, PLAN_TYPES, SINGLE_RATE, TIME_OF_USE, types_match
 from .engine.postcodes import state_of
 
 COUNTRIES = ("AU",)
@@ -253,6 +254,22 @@ def sold_at(entries: list[dict[str, Any]], postcode: str | None) -> list[dict[st
 def filter_entries(entries: list[dict[str, Any]], **criteria: str) -> list[dict[str, Any]]:
     """Index entries matching every given field (dnsp "" matches entries without one)."""
     return [e for e in entries if all(str(e.get(k) or "") == v for k, v in criteria.items())]
+
+
+# The Plan type step's option keys (selector keys are lower case) -> the index's names
+PLAN_TYPE_KEYS = {"single_rate": SINGLE_RATE, "time_of_use": TIME_OF_USE, "demand": DEMAND,
+                  "controlled_load": CONTROLLED_LOAD}
+
+
+def types_present(entries: list[dict[str, Any]]) -> list[str]:
+    """The plan types these index entries have, in the usual order."""
+    found = {t for e in entries for t in e.get("plan_types") or []}
+    return [t for t in PLAN_TYPES if t in found]
+
+
+def of_types(entries: list[dict[str, Any]], wanted: list[str]) -> list[dict[str, Any]]:
+    """Index entries of the wanted plan types (as the plan browser's filter); all when none are wanted."""
+    return [e for e in entries if types_match(e.get("plan_types") or [], wanted)]
 
 
 def dnsps(entries: list[dict[str, Any]], country: str, region: str) -> list[str]:

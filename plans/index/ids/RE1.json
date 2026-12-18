@@ -14,6 +14,9 @@
         "customer_type": "business",
         "effective_from": "2026-06-30",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -29,6 +32,9 @@
         "customer_type": "residential",
         "effective_from": "2026-06-30",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -44,6 +50,9 @@
         "customer_type": "business",
         "effective_from": "2026-06-30",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -59,6 +68,9 @@
         "customer_type": "business",
         "effective_from": "2026-06-30",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ]

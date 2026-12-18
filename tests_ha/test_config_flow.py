@@ -176,6 +176,64 @@ async def test_library_flow(hass, sydney, aioclient_mock):
     assert "problems" not in result["options"][CONF_PLAN]
 
 
+TYPE_INDEX = [
+    {"file": "plans/AU/Electricity/NSW/Other/Other-Flat-NSW-Ausgrid-20260701.json", "country": "AU", "region": "NSW",
+     "dnsp": "Ausgrid", "retailer": "Other", "plan": "Flat", "effective_from": "2026-07-01",
+     "plan_types": ["Single rate"]},
+    {"file": "plans/AU/Electricity/NSW/Other/Other-TOUCL1-NSW-Ausgrid-20260701.json", "country": "AU",
+     "region": "NSW", "dnsp": "Ausgrid", "retailer": "Other", "plan": "TOU (CL1)", "effective_from": "2026-07-01",
+     "plan_types": ["Time of use", "Controlled load"]},
+    {"file": "plans/AU/Electricity/NSW/Other/Other-TOU-NSW-Ausgrid-20260701.json", "country": "AU",
+     "region": "NSW", "dnsp": "Ausgrid", "retailer": "Other", "plan": "TOU", "effective_from": "2026-07-01",
+     "plan_types": ["Time of use"]},
+    {"file": "plans/AU/Electricity/NSW/Same/Same-TOU-NSW-Ausgrid-20260701.json", "country": "AU",
+     "region": "NSW", "dnsp": "Ausgrid", "retailer": "Same", "plan": "TOU", "effective_from": "2026-07-01",
+     "plan_types": ["Time of use"]},
+]
+
+
+async def _to_retailer(hass, aioclient_mock, entries):
+    mock_library(aioclient_mock, entries)
+    result = await _start(hass, SOURCE_LIBRARY)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"customer_type": "residential", "country": "au"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})  # no postcode
+    if result["step_id"] == "library_region":
+        result = await hass.config_entries.flow.async_configure(result["flow_id"], {"region": "NSW"})
+    if result["step_id"] == "library_dnsp":
+        result = await hass.config_entries.flow.async_configure(result["flow_id"], {"dnsp": "Ausgrid"})
+    assert result["step_id"] == "library_retailer"
+    return result
+
+
+async def test_library_plan_type_step(hass, sydney, aioclient_mock):
+    """After the retailer, Plan type (the plan browser's filter) lists only the types its plans have; the plan list
+    follows it, a choice with nothing left says so, and nothing ticked lists every plan."""
+    result = await _to_retailer(hass, aioclient_mock, TYPE_INDEX)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "Other"})
+    assert result["step_id"] == "library_plan_type"
+    assert _options(result, "plan_types") == ["single_rate", "time_of_use", "controlled_load"]
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"plan_types": ["single_rate", "controlled_load"]})
+    assert result["errors"] == {"plan_types": "library_no_plan_type"}
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"plan_types": ["time_of_use"]})
+    assert result["step_id"] == "library_plan"
+    assert sorted(_options(result, CONF_LIBRARY_FILE)) == sorted(e["file"] for e in TYPE_INDEX[1:3])
+
+
+async def test_library_plan_type_skipped(hass, sydney, aioclient_mock):
+    """A retailer whose plans are all one kind goes straight to its plans; nothing ticked lists them all."""
+    result = await _to_retailer(hass, aioclient_mock, TYPE_INDEX)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "Same"})
+    assert result["step_id"] == "library_plan"
+    hass.config_entries.flow.async_abort(result["flow_id"])
+    aioclient_mock.clear_requests()
+    result = await _to_retailer(hass, aioclient_mock, TYPE_INDEX)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "Other"})
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
+    assert len(_options(result, CONF_LIBRARY_FILE)) == 3
+
+
 async def test_library_unreachable(hass, sydney, aioclient_mock):
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_MANIFEST, status=500)
     result = await _start(hass, SOURCE_LIBRARY)

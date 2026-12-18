@@ -14,6 +14,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -33,6 +36,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -52,6 +58,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -67,6 +76,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -82,6 +94,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -97,6 +112,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -112,6 +130,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -127,6 +148,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -142,6 +166,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -157,6 +184,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-22",
         "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ]

@@ -69,3 +69,14 @@ def test_the_committed_lookup_is_current():
     """Every library plan with a plan ID is in its lookup file (build_index --check covers the rest)."""
     stale = [s for s in build_index.check(build_index.build_entries()) if "/ids/" in s]
     assert stale == []
+
+
+def test_entries_carry_the_plan_types():
+    """Home Assistant's Plan type step reads `plan_types` from the index, as the plan browser derives them."""
+    import json  # noqa: PLC0415
+
+    from engine.plan_types import plan_types  # noqa: PLC0415
+
+    for item in build_index.build_entries()[:300]:
+        plan = json.loads((INDEX_DIR.parent.parent / item["file"]).read_text(encoding="utf-8"))
+        assert item.get("plan_types") == (plan_types(plan) or None)

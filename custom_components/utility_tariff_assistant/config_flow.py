@@ -441,6 +441,7 @@ class PlanSteps:
     _zones: list[str] | None = None  # gas: the pricing zones at the postcode, merged by `wizard.one_zone`
     _postcode_dnsps: dict[str, str] | None = None  # the distributors at that postcode -> their plans' state
     _id_match: wizard.PlanIdMatch | None = None  # what a plan ID typed on the library step found
+    _types: list[str] = []  # the Plan type step's choice (electricity; none = every plan)
     _lib: dict[str, str]
     _entries: list[dict[str, Any]]
     _draft: Draft
@@ -720,7 +721,8 @@ class PlanSteps:
     async def async_step_library_retailer(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         if user_input is not None:
             self._lib["retailer"] = user_input["retailer"]
-            return await self.async_step_library_plan()
+            self._types = []
+            return await self.async_step_library_plan_type()
         sold = wizard.sold_at(self._entries, self._postcode)
         if "dnsp" in self._lib:
             values = wizard.retailers(sold, self._lib["country"], self._lib["region"], self._lib["dnsp"])
@@ -738,9 +740,34 @@ class PlanSteps:
             description_placeholders={"region": self._lib["region"], "dnsp": network or "-"},
         )
 
+    def _retailer_plans(self) -> list[dict[str, Any]]:
+        return wizard.filter_entries(wizard.sold_at(self._entries, self._postcode), **self._lib)
+
+    async def async_step_library_plan_type(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """Plan type (maintainer 2026-12-18), as the plan browser's filter: Single rate / Time of use / Demand /
+        Controlled load, from the index's `plan_types`. Only the types the retailer's plans have; skipped when
+        they're all the same kind (gas and water have none)."""
+        plans = self._retailer_plans()
+        present = wizard.types_present(plans)
+        if len({tuple(e.get("plan_types") or ()) for e in plans}) < 2:
+            return await self.async_step_library_plan()
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            wanted = [wizard.PLAN_TYPE_KEYS[key] for key in user_input.get("plan_types") or []]
+            if wizard.of_types(plans, wanted):
+                self._types = wanted
+                return await self.async_step_library_plan()
+            errors["plan_types"] = "library_no_plan_type"
+        return self.async_show_form(
+            step_id="library_plan_type",
+            data_schema=vol.Schema({vol.Optional("plan_types", default=[]): _select(
+                [key for key, name in wizard.PLAN_TYPE_KEYS.items() if name in present], "plan_type", multiple=True)}),
+            errors=errors,
+            description_placeholders={"retailer": self._lib["retailer"]},
+        )
+
     async def async_step_library_plan(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        entries = wizard.plans_newest_first(wizard.filter_entries(wizard.sold_at(self._entries, self._postcode),
-                                                                  **self._lib))
+        entries = wizard.plans_newest_first(wizard.of_types(self._retailer_plans(), self._types))
         options = [
             selector.SelectOptionDict(value=e["file"], label=wizard.plan_label(e)) for e in entries
         ]

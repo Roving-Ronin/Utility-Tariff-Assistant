@@ -13,6 +13,9 @@
       "customer_type": "business",
       "effective_from": "2026-07-01",
       "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
       "source_checked": "2026-11-21"
     },
     {
@@ -26,6 +29,9 @@
       "customer_type": "business",
       "effective_from": "2026-07-01",
       "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
       "source_checked": "2026-11-21"
     }
   ]

@@ -21,6 +21,7 @@ from datetime import UTC, datetime
 
 from _common import INDEX_DIR, PLANS_DIR, dump_json, load_json, plan_files
 from engine.plan_ids import plan_id_key, plan_ids_of
+from engine.plan_types import plan_types
 
 INDEX_FIELDS = (
     "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
@@ -43,6 +44,8 @@ def build_entries(fuel: str = "Electricity") -> list[dict]:
             entry["feed_in_option"] = plan["feed_in_option"]
         if plan.get("plan_ids"):  # only merged siblings have one (every ID they stand for)
             entry["plan_ids"] = plan["plan_ids"]
+        if types := plan_types(plan):  # electricity: Home Assistant's Plan type step (as the plan browser's filter)
+            entry["plan_types"] = types
         if plan.get("excluded_postcodes"):  # postcodes on its network where it isn't sold
             entry["excluded_postcodes"] = plan["excluded_postcodes"]
         entry["source_checked"] = (plan.get("source") or {}).get("checked")

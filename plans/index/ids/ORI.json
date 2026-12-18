@@ -14,6 +14,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -29,6 +33,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -44,6 +52,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -59,6 +71,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -74,6 +90,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -89,6 +108,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -104,6 +127,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -119,6 +146,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -134,6 +164,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -149,6 +183,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -164,6 +202,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -200,6 +242,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-09",
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -236,6 +281,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-03",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -251,6 +300,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -287,6 +340,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -306,6 +363,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-10",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -321,6 +382,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -357,6 +422,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -376,6 +445,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -391,6 +463,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -427,6 +503,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -463,6 +543,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -478,6 +562,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -493,6 +581,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -512,6 +604,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "4352"
         ],
@@ -530,6 +626,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -545,6 +645,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -560,6 +664,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -579,6 +686,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -615,6 +725,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -630,6 +743,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -666,6 +783,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -681,6 +802,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -696,6 +821,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -711,6 +839,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -726,6 +858,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -741,6 +876,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -756,6 +895,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -775,6 +918,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -790,6 +936,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -805,6 +955,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -820,6 +974,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -839,6 +996,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -854,6 +1015,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -869,6 +1034,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -884,6 +1053,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -903,6 +1076,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -918,6 +1094,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -933,6 +1113,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -952,6 +1136,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -967,6 +1155,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -982,6 +1174,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -997,6 +1192,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1012,6 +1211,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1027,6 +1229,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1042,6 +1247,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1057,6 +1266,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1072,6 +1285,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1108,6 +1325,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1123,6 +1344,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1138,6 +1363,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1174,6 +1402,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1210,6 +1442,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1246,6 +1482,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1261,6 +1500,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1276,6 +1519,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1291,6 +1538,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1306,6 +1557,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1321,6 +1575,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1336,6 +1594,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1372,6 +1634,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1408,6 +1674,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1444,6 +1713,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1480,6 +1753,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -1495,6 +1772,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1510,6 +1791,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -1525,6 +1809,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1540,6 +1828,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1559,6 +1851,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1578,6 +1874,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1593,6 +1893,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1608,6 +1911,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -1623,6 +1929,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1642,6 +1951,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1657,6 +1969,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1672,6 +1988,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1687,6 +2007,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1702,6 +2026,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1738,6 +2066,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1774,6 +2106,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1810,6 +2145,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1825,6 +2164,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1840,6 +2183,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1855,6 +2202,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1891,6 +2242,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -1927,6 +2282,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -1946,6 +2305,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -1961,6 +2323,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1976,6 +2342,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -1991,6 +2361,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2010,6 +2383,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2029,6 +2406,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2044,6 +2424,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2063,6 +2447,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -2078,6 +2466,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2093,6 +2485,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2108,6 +2503,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2123,6 +2522,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2138,6 +2541,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2153,6 +2560,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2168,6 +2579,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2311",
           "2312",
@@ -2467,6 +2882,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2482,6 +2901,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2311",
           "2312",
@@ -2781,6 +3204,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2796,6 +3223,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2406",
           "4352",
@@ -2831,6 +3262,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2406",
           "4352",
@@ -2866,6 +3300,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2881,6 +3319,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -2896,6 +3337,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2915,6 +3360,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2930,6 +3379,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -2945,6 +3398,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2964,6 +3421,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -2979,6 +3440,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -2998,6 +3463,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3013,6 +3482,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3028,6 +3500,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -3043,6 +3518,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3062,6 +3541,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3081,6 +3563,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3100,6 +3586,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3119,6 +3609,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3138,6 +3631,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3157,6 +3654,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3176,6 +3677,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3195,6 +3700,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3214,6 +3723,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3233,6 +3745,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3252,6 +3768,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3271,6 +3791,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3290,6 +3814,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3309,6 +3836,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3328,6 +3859,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3347,6 +3882,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3366,6 +3905,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3385,6 +3927,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3404,6 +3949,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3423,6 +3972,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3442,6 +3995,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3461,6 +4018,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3476,6 +4037,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3491,6 +4056,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3506,6 +4074,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3521,6 +4093,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -3557,6 +4133,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3572,6 +4152,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3587,6 +4170,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3606,6 +4193,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -3621,6 +4211,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3636,6 +4230,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -3672,6 +4270,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -3708,6 +4309,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -3744,6 +4349,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3763,6 +4372,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3782,6 +4394,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3801,6 +4417,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3820,6 +4440,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3835,6 +4459,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3850,6 +4478,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3865,6 +4496,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3880,6 +4515,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3895,6 +4534,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -3931,6 +4574,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3946,6 +4593,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3961,6 +4612,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -3980,6 +4635,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -3995,6 +4654,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-16",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4031,6 +4694,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4067,6 +4733,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4082,6 +4752,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4097,6 +4771,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4112,6 +4789,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4127,6 +4808,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4142,6 +4826,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4157,6 +4845,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4172,6 +4864,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4187,6 +4883,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -4202,6 +4902,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4217,6 +4920,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4236,6 +4943,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4272,6 +4982,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4291,6 +5005,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4306,6 +5024,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4342,6 +5064,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4378,6 +5104,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4393,6 +5123,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4412,6 +5146,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4427,6 +5165,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4463,6 +5205,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4482,6 +5227,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4497,6 +5246,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4512,6 +5264,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4527,6 +5283,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -4542,6 +5301,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4557,6 +5319,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4576,6 +5342,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4612,6 +5381,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4631,6 +5404,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4646,6 +5423,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4682,6 +5463,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4718,6 +5503,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4733,6 +5522,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4752,6 +5545,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4767,6 +5564,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4782,6 +5583,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -4801,6 +5605,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4816,6 +5624,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4831,6 +5642,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4846,6 +5661,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -4861,6 +5679,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -4876,6 +5698,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -4891,6 +5717,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -4927,6 +5756,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4942,6 +5774,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -4957,6 +5793,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4972,6 +5812,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -4987,6 +5831,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -5002,6 +5850,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5017,6 +5869,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5036,6 +5891,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5051,6 +5910,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5066,6 +5929,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5081,6 +5948,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5096,6 +5967,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5111,6 +5986,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5126,6 +6005,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -5141,6 +6025,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5156,6 +6044,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5192,6 +6084,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5207,6 +6102,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5222,6 +6121,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5237,6 +6139,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5252,6 +6158,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5271,6 +6181,9 @@
           "ORI1160830MRE3",
           "ORI724759MRE16"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -5286,6 +6199,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-02",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -5301,6 +6218,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-02",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -5316,6 +6237,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-02",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -5331,6 +6256,9 @@
         "customer_type": "business",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5367,6 +6295,9 @@
         "customer_type": "business",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -5382,6 +6313,9 @@
         "customer_type": "business",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5401,6 +6335,9 @@
         "customer_type": "business",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5416,6 +6353,9 @@
         "customer_type": "business",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5431,6 +6371,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5467,6 +6410,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -5482,6 +6428,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5501,6 +6450,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5516,6 +6468,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-23",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5531,6 +6486,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5546,6 +6505,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5561,6 +6523,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5576,6 +6542,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5591,6 +6561,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5606,6 +6580,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5642,6 +6620,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5657,6 +6638,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5676,6 +6660,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5691,6 +6679,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5706,6 +6698,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5721,6 +6717,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5736,6 +6736,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5751,6 +6754,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5787,6 +6794,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5802,6 +6812,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5821,6 +6834,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5836,6 +6852,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5851,6 +6871,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5866,6 +6889,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5885,6 +6911,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -5921,6 +6951,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -5936,6 +6970,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5955,6 +6993,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5974,6 +7016,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -5993,6 +7039,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6012,6 +7062,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6031,6 +7085,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6046,6 +7104,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6065,6 +7126,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6080,6 +7144,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6095,6 +7163,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6110,6 +7182,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6125,6 +7201,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6144,6 +7224,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6180,6 +7264,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6220,6 +7307,9 @@
           "ORI1165464MRE1",
           "ORI1202379MRE1"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6235,6 +7325,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6275,6 +7369,9 @@
           "ORI1165466MRE1",
           "ORI1202310MRE1"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6290,6 +7387,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6305,6 +7406,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6324,6 +7429,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6339,6 +7448,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6354,6 +7467,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6369,6 +7486,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6405,6 +7525,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6420,6 +7544,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6435,6 +7562,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6450,6 +7581,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6486,6 +7621,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6501,6 +7640,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6516,6 +7658,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6535,6 +7681,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -6550,6 +7700,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -6565,6 +7719,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -6580,6 +7737,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6599,6 +7760,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6618,6 +7783,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6637,6 +7806,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6656,6 +7828,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6671,6 +7847,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6686,6 +7866,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6701,6 +7885,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6716,6 +7903,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6731,6 +7922,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6746,6 +7941,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6761,6 +7960,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6776,6 +7978,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6791,6 +7997,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6806,6 +8016,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6821,6 +8035,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -6836,6 +8053,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-02",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6851,6 +8071,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -6866,6 +8090,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6881,6 +8109,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6896,6 +8128,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -6915,6 +8151,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -6951,6 +8191,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -6966,6 +8210,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7002,6 +8249,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7017,6 +8268,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7057,6 +8312,9 @@
           "ORI1165466MRE1",
           "ORI1202310MRE1"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -7072,6 +8330,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7087,6 +8349,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -7102,6 +8367,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7117,6 +8386,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -7136,6 +8409,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7151,6 +8428,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7166,6 +8447,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7181,6 +8466,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7196,6 +8484,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7211,6 +8503,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -7230,6 +8526,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7245,6 +8545,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7260,6 +8563,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7275,6 +8582,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7311,6 +8622,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7326,6 +8640,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7341,6 +8659,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7356,6 +8678,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7371,6 +8697,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7407,6 +8737,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7422,6 +8755,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7437,6 +8774,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7473,6 +8814,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7488,6 +8832,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -7507,6 +8855,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7522,6 +8874,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7541,6 +8897,9 @@
           "ORI1165464MRE1",
           "ORI1202379MRE1"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -7556,6 +8915,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7571,6 +8933,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7586,6 +8952,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7601,6 +8971,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7616,6 +8990,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7631,6 +9009,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7646,6 +9028,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7661,6 +9047,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7676,6 +9066,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7691,6 +9084,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7706,6 +9102,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7721,6 +9121,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7736,6 +9140,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -7751,6 +9159,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -7766,6 +9178,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7802,6 +9217,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -7838,6 +9257,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7853,6 +9276,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7868,6 +9294,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7883,6 +9313,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7898,6 +9332,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7913,6 +9351,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7928,6 +9370,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7943,6 +9389,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-13",
         "effective_to": "2026-12-01",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-11-21"
       }
     ],
@@ -7958,6 +9407,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -7977,6 +9430,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -7996,6 +9453,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8015,6 +9476,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8034,6 +9498,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8049,6 +9516,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8064,6 +9535,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8079,6 +9554,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8094,6 +9573,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8109,6 +9592,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8124,6 +9611,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8139,6 +9629,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8154,6 +9648,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8169,6 +9666,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8184,6 +9685,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8199,6 +9704,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8214,6 +9723,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-27",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -8232,6 +9745,9 @@
         "plan_ids": [
           "ORI1214874MRE1",
           "ORI1214875MRE1"
+        ],
+        "plan_types": [
+          "Time of use"
         ],
         "source_checked": "2026-12-04"
       }
@@ -8252,6 +9768,9 @@
           "ORI1214874MRE1",
           "ORI1214875MRE1"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -8267,6 +9786,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8286,6 +9809,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8305,6 +9831,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8324,6 +9854,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8343,6 +9877,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8358,6 +9895,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8373,6 +9914,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8388,6 +9933,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8403,6 +9952,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8418,6 +9970,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8433,6 +9989,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8448,6 +10008,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8463,6 +10027,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -8499,6 +10067,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -8535,6 +10106,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -8571,6 +10146,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -8607,6 +10186,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8622,6 +10205,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8637,6 +10223,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8652,6 +10242,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8667,6 +10261,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8682,6 +10280,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8697,6 +10298,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8712,6 +10317,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8727,6 +10336,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8742,6 +10355,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8757,6 +10373,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8772,6 +10392,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8787,6 +10411,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8802,6 +10430,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-03",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-05"
       }
     ],
@@ -8817,6 +10448,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8832,6 +10467,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8847,6 +10486,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8862,6 +10505,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8877,6 +10523,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8892,6 +10542,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8907,6 +10561,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8922,6 +10580,9 @@
         "customer_type": "residential",
         "effective_from": "2026-12-07",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-13"
       }
     ],
@@ -8937,6 +10598,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -8956,6 +10621,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -8971,6 +10640,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -8986,6 +10659,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9001,6 +10677,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9020,6 +10699,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9035,6 +10718,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9054,6 +10741,9 @@
           "ORI1160830MRE3",
           "ORI724759MRE16"
         ],
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -9069,6 +10759,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9084,6 +10778,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9103,6 +10801,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9118,6 +10820,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9133,6 +10839,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9148,6 +10857,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9167,6 +10880,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9182,6 +10899,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9197,6 +10918,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -9212,6 +10936,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9227,6 +10955,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-17",
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9242,6 +10975,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9257,6 +10994,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9272,6 +11012,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9287,6 +11031,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9302,6 +11050,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9338,6 +11089,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9374,6 +11128,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9410,6 +11168,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9446,6 +11208,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9482,6 +11248,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-17",
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9497,6 +11268,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9516,6 +11291,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9552,6 +11331,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9588,6 +11370,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9603,6 +11388,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9622,6 +11411,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9658,6 +11451,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9673,6 +11470,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-17",
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9688,6 +11490,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-17",
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9703,6 +11510,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9739,6 +11550,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9754,6 +11569,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9769,6 +11588,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9784,6 +11606,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9803,6 +11628,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9822,6 +11651,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9858,6 +11691,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -9894,6 +11730,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9909,6 +11748,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -9928,6 +11771,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -9943,6 +11790,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9958,6 +11810,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -9973,6 +11830,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10009,6 +11870,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10024,6 +11889,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10043,6 +11912,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10058,6 +11930,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10077,6 +11952,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10096,6 +11975,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10132,6 +12014,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10147,6 +12032,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10166,6 +12055,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10202,6 +12095,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10217,6 +12114,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10232,6 +12134,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10247,6 +12154,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10283,6 +12194,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10298,6 +12213,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10313,6 +12232,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10332,6 +12255,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10347,6 +12273,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10366,6 +12295,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10381,6 +12315,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10417,6 +12355,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10453,6 +12395,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10472,6 +12417,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10491,6 +12440,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10527,6 +12479,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10546,6 +12502,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10561,6 +12521,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10576,6 +12540,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10612,6 +12580,11 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Demand",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10627,6 +12600,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10646,6 +12623,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10661,6 +12641,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10676,6 +12660,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10691,6 +12678,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10706,6 +12697,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-03"
       }
     ],
@@ -10721,6 +12716,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10740,6 +12739,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10755,6 +12758,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10770,6 +12776,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10785,6 +12795,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10800,6 +12813,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10815,6 +12832,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10830,6 +12851,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-04"
       }
     ],
@@ -10845,6 +12869,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2109",
           "2314"
@@ -10864,6 +12892,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10879,6 +12911,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10894,6 +12930,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10909,6 +12949,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10924,6 +12967,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10939,6 +12986,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -10954,6 +13005,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -10990,6 +13045,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11005,6 +13064,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11020,6 +13082,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11035,6 +13101,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11050,6 +13120,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -11086,6 +13160,9 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -11122,6 +13199,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -11158,6 +13239,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-15",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "excluded_postcodes": [
           "2372",
           "2406",
@@ -11194,6 +13279,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11209,6 +13298,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11224,6 +13317,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11239,6 +13336,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11254,6 +13355,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11269,6 +13373,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11284,6 +13392,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11299,6 +13410,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11314,6 +13429,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11329,6 +13448,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11344,6 +13467,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11359,6 +13486,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11374,6 +13505,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11389,6 +13523,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11404,6 +13542,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11419,6 +13560,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11434,6 +13579,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11449,6 +13598,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11464,6 +13617,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11479,6 +13636,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11494,6 +13655,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11509,6 +13673,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11524,6 +13692,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11539,6 +13710,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11554,6 +13729,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11569,6 +13748,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11584,6 +13767,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11599,6 +13786,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11614,6 +13805,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11629,6 +13823,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11644,6 +13842,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11659,6 +13860,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11674,6 +13879,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11689,6 +13898,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11704,6 +13917,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11719,6 +13936,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11734,6 +13955,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11749,6 +13973,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-12",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11764,6 +13992,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11779,6 +14011,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-12",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11794,6 +14030,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11809,6 +14048,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11824,6 +14066,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11839,6 +14084,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11854,6 +14102,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11869,6 +14120,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11884,6 +14138,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11899,6 +14157,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11914,6 +14176,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11929,6 +14195,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": "2026-12-12",
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11944,6 +14213,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11959,6 +14232,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11974,6 +14251,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -11989,6 +14270,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -12004,6 +14289,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -12019,6 +14308,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -12034,6 +14326,10 @@
         "customer_type": "business",
         "effective_from": "2026-10-06",
         "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
         "source_checked": "2026-12-02"
       }
     ],
@@ -12049,6 +14345,9 @@
         "customer_type": "business",
         "effective_from": "2026-10-01",
         "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
         "source_checked": "2026-12-02"
       }
     ]

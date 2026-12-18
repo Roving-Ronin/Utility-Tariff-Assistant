@@ -77,6 +77,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/loads.py` | Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
 | `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
+| `engine/plan_types.py` | Plan types (Single rate, Time of use, Demand, Controlled load): `plan_types` and `types_match`, for the index, the plan browser's filter and the library's Plan type step. Pure |
 | `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure. The library pickers' labels use it too
 (`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
 | `engine/library_paths.py` | Where a plan lives: `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`FUEL_FOLDERS`, `fuel_folder`, `PLAN_PATH`); `current_path` maps the layout before the fuel folders. Shared by the scripts, Home Assistant (update check, Confirm and share links) and the plan browser's `currentPath`. Pure |
@@ -487,6 +488,12 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
   step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
   its own options for `async_step_import`. Diagnostics redact it.
+- **Plan type step** (`library_plan_type`, maintainer 2026-12-18): after the retailer, the plan browser's Plan type
+  filter (Single rate / Time of use / Demand / Controlled load, tick boxes; `engine.plan_types`: `plan_types` and
+  `types_match`, shared with `build_site`): only the types the retailer's plans have, skipped when they're all one kind
+  (and for gas and water). Ticking Single rate and Time of use means either; the rest must all be there; none = every
+  plan (the plan browser's `typesMatch` in `site/app.js` is the same rule: change them together). Index entries carry
+  `plan_types` (electricity, `build_index`). Nothing left re-shows it (`library_no_plan_type`).
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.
