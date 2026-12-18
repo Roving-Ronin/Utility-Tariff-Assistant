@@ -78,12 +78,12 @@
       },
       "library_plan_type": {
         "title": "Plan library: plan type",
-        "description": "Which kinds of {retailer} plan to list. Leave it empty to see them all.",
+        "description": "{retailer} plans. Tick nothing to see them all.",
         "data": {
-          "plan_types": "Plan type"
+          "plan_types": "Select the type of electricity plan"
         },
         "data_description": {
-          "plan_types": "Ticking Single rate and Time of use lists either. Demand and Controlled load list only plans that have them (many plans list controlled load rates even for homes without the circuit)."
+          "plan_types": "Tick Single rate and Time of use to list either. Demand and Controlled load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out."
         }
       },
       "library_plan": {
@@ -438,7 +438,7 @@
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
       "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
-      "library_no_plan_type": "That retailer has no plans of that type here. Tick fewer types, or none."
+      "library_no_plan_type": "That retailer has no plans of that type here. Change the ticks, or untick them all."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -555,12 +555,12 @@
       },
       "library_plan_type": {
         "title": "Plan library: plan type",
-        "description": "Which kinds of {retailer} plan to list. Leave it empty to see them all.",
+        "description": "{retailer} plans. Tick nothing to see them all.",
         "data": {
-          "plan_types": "Plan type"
+          "plan_types": "Select the type of electricity plan"
         },
         "data_description": {
-          "plan_types": "Ticking Single rate and Time of use lists either. Demand and Controlled load list only plans that have them (many plans list controlled load rates even for homes without the circuit)."
+          "plan_types": "Tick Single rate and Time of use to list either. Demand and Controlled load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out."
         }
       },
       "library_plan": {
@@ -939,7 +939,7 @@
       "switch_at_required": "Choose when the switch happens.",
       "switch_in_past": "Choose a time in the future.",
       "switch_same_plan": "That's the plan in use already.",
-      "library_no_plan_type": "That retailer has no plans of that type here. Tick fewer types, or none."
+      "library_no_plan_type": "That retailer has no plans of that type here. Change the ticks, or untick them all."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -1049,8 +1049,8 @@
       "options": {
         "single_rate": "Single rate",
         "time_of_use": "Time of use",
-        "demand": "Demand",
-        "controlled_load": "Controlled load"
+        "demand": "Demand (includes)",
+        "controlled_load": "Controlled load (includes)"
       }
     }
   },

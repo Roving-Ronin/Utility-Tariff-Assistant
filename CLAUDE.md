@@ -488,12 +488,14 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
   step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
   its own options for `async_step_import`. Diagnostics redact it.
-- **Plan type step** (`library_plan_type`, maintainer 2026-12-18): after the retailer, the plan browser's Plan type
-  filter (Single rate / Time of use / Demand / Controlled load, tick boxes; `engine.plan_types`: `plan_types` and
-  `types_match`, shared with `build_site`): only the types the retailer's plans have, skipped when they're all one kind
-  (and for gas and water). Ticking Single rate and Time of use means either; the rest must all be there; none = every
-  plan (the plan browser's `typesMatch` in `site/app.js` is the same rule: change them together). Index entries carry
-  `plan_types` (electricity, `build_index`). Nothing left re-shows it (`library_no_plan_type`).
+- **Plan type step** (`library_plan_type`, maintainer 2026-12-18): after the retailer, tick boxes (`SelectSelectorMode.LIST`,
+  "Select the type of electricity plan"): Single rate, Time of use, Demand (includes), Controlled load (includes);
+  only the types the retailer's plans have, skipped when they're all one kind (and for gas and water). Rule
+  (`engine.plan_types.types_match`; maintainer 2026-12-18, v2.0.0b3): one of the price shapes ticked (both = either,
+  none = either), and Demand and Controlled load **exactly as ticked** (Time of use alone = Time of use plans without
+  demand or controlled load); nothing ticked = every plan. Stricter than the plan browser's filter (`typesMatch`, where
+  unticked extras still list). Index entries carry `plan_types` (electricity, `build_index`, the same
+  `engine.plan_types.plan_types` as `build_site`). Nothing left re-shows it (`library_no_plan_type`).
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.

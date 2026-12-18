@@ -4,6 +4,21 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b3 (2026-12-18)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Plan type step lists exactly what you tick:** Time of use alone now lists Time of use plans without demand or
+  controlled load; tick Demand (includes) or Controlled load (includes) to list plans with them
+- **Tick boxes, not a drop-down**, under "Select the type of electricity plan"
+
+### Fixed
+- The plan library's Plan type step listed controlled load and demand plans when only Time of use (or Single rate) was
+  ticked (Red Energy's Time of use plans came with all their CL variants). Demand and Controlled load now count only
+  when ticked; leaving them unticked leaves those plans out. Nothing ticked still lists every plan.
+- The step showed its types in a drop-down; it now shows tick boxes, with the extras labelled "(includes)".
+
 ## v2.0.0b2 (2026-12-18)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

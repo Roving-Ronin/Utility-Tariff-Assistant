@@ -369,11 +369,15 @@ def test_sold_at_hides_plans_excluded_at_the_postcode():
 
 
 def test_plan_types_filter():
+    """The library step's rule: a price shape ticked, and Demand / Controlled load exactly as ticked."""
     entries = [{"file": "a", "plan_types": ["Single rate"]}, {"file": "b", "plan_types": ["Time of use", "Demand"]},
-               {"file": "c", "plan_types": ["Time of use", "Controlled load"]}, {"file": "gas"}]
+               {"file": "c", "plan_types": ["Time of use", "Controlled load"]}, {"file": "d", "plan_types": ["Time of use"]},
+               {"file": "gas"}]
     assert wizard.types_present(entries) == ["Single rate", "Time of use", "Demand", "Controlled load"]
     files = lambda wanted: [e["file"] for e in wizard.of_types(entries, wanted)]  # noqa: E731
-    assert files([]) == ["a", "b", "c", "gas"]
-    assert files(["Single rate", "Time of use"]) == ["a", "b", "c"]  # either price shape
-    assert files(["Time of use", "Controlled load"]) == ["c"]  # the rest must all be there
+    assert files([]) == ["a", "b", "c", "d", "gas"]
+    assert files(["Time of use"]) == ["d"]  # no demand or controlled load plans
+    assert files(["Single rate", "Time of use"]) == ["a", "d"]  # either price shape
+    assert files(["Time of use", "Controlled load"]) == ["c"]
+    assert files(["Controlled load"]) == ["c"]  # any price shape
     assert files(["Demand", "Controlled load"]) == []
