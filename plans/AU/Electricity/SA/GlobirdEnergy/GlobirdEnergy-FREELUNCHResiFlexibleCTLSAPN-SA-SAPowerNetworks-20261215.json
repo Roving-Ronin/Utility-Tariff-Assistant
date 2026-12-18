@@ -1,0 +1,118 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Globird Energy",
+  "plan": "FREELUNCH Resi (Flexible CTL)-SAPN",
+  "plan_id": "GLO1176090MRE3",
+  "customer_type": "residential",
+  "effective_from": "2026-12-15",
+  "effective_to": "2027-06-30",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1176090MRE3",
+    "checked": "2026-12-18"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.800512,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak_usage",
+        "name": "Off Peak Usage",
+        "rate": 0.351709,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder_usage",
+        "name": "Shoulder Usage",
+        "rate": 0.196632,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "12:00"
+          },
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_share_free",
+        "name": "Solar Share Free",
+        "tiers": [
+          {
+            "up_to_kwh": 24.0,
+            "rate": 0.0
+          },
+          {
+            "rate": 0.196632
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "12:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "peak_usage",
+        "name": "Peak Usage",
+        "rate": 0.58842,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.222497,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1176090MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: Direct Debit Discount (conditional, percentOfBill 0.01). Incentive: Perfect if you love free stuff. Fees: CONNECTION, DISCONNECT_MOVE_OUT."
+}

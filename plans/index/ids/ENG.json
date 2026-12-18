@@ -31105,6 +31105,99 @@
         "source_checked": "2026-12-09"
       }
     ],
+    "ENG1230059MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-BatterySetandForgetExtraelecSingleRateCo-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Battery Set and Forget_Extra elec (Single Rate Controlled Load)",
+        "plan_id": "ENG1230059MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "ENG1230060MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-BatterySetandForgetExtraelec-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Battery Set and Forget_Extra elec",
+        "plan_id": "ENG1230060MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "ENG1230061MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1230061MRE1-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Battery Set and Forget_Extra elec",
+        "plan_id": "ENG1230061MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1230061MRE1",
+          "ENG1230062MRE1"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "ENG1230062MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-BatterySetandForgetExtraelec-ENG1230061MRE1-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE Battery Set and Forget_Extra elec",
+        "plan_id": "ENG1230061MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_ids": [
+          "ENG1230061MRE1",
+          "ENG1230062MRE1"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "5960"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "ENG814139MR": [
       {
         "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusElec-VIC-CitiPower-20261109.json",

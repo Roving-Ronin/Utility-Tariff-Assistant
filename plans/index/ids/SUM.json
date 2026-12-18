@@ -6264,6 +6264,87 @@
         ],
         "source_checked": "2026-12-02"
       }
+    ],
+    "SUM1228261MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/Sumo/Sumo-SummerSaver-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1228261MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "SUM1228262MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/Sumo/Sumo-SummerSaverCL1-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1228262MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "SUM1228263MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/Sumo/Sumo-SummerSaver-SUM1228263MRE1-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1228263MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1228263MRE1",
+          "SUM1228264MRE1"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "SUM1228264MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/Sumo/Sumo-SummerSaver-SUM1228263MRE1-SA-SAPowerNetworks-20261216.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1228263MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_ids": [
+          "SUM1228263MRE1",
+          "SUM1228264MRE1"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
+      }
     ]
   }
 }

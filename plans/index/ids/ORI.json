@@ -561,7 +561,7 @@
         "plan_id": "ORI1133227MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -724,7 +724,7 @@
         "plan_id": "ORI1133234MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -857,7 +857,7 @@
         "plan_id": "ORI1133242MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -935,7 +935,7 @@
         "plan_id": "ORI1133246MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1173,7 +1173,7 @@
         "plan_id": "ORI1133264MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -1752,7 +1752,7 @@
         "plan_id": "ORI1133296MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1790,7 +1790,7 @@
         "plan_id": "ORI1133299MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -1910,7 +1910,7 @@
         "plan_id": "ORI1133314MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -2304,7 +2304,7 @@
         "plan_id": "ORI1133422MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -2446,7 +2446,7 @@
         "plan_id": "ORI1133435MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -3318,7 +3318,7 @@
         "plan_id": "ORI1135009SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -3378,7 +3378,7 @@
         "plan_id": "ORI1135015SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -3499,7 +3499,7 @@
         "plan_id": "ORI1135539SRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -4192,7 +4192,7 @@
         "plan_id": "ORI1145482MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -5282,7 +5282,7 @@
         "plan_id": "ORI1157113MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -5660,7 +5660,7 @@
         "plan_id": "ORI1157130MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -5678,7 +5678,7 @@
         "plan_id": "ORI1157131MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7303,14 +7303,10 @@
         "customer_type": "residential",
         "effective_from": "2026-10-05",
         "effective_to": null,
-        "plan_ids": [
-          "ORI1165464MRE1",
-          "ORI1202379MRE1"
-        ],
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "ORI1165465MRE1": [
@@ -8052,7 +8048,7 @@
         "plan_id": "ORI1202136MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-02",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -8881,28 +8877,6 @@
         "source_checked": "2026-12-02"
       }
     ],
-    "ORI1202379MRE1": [
-      {
-        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-SA-SAPowerNetworks-20261005.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Origin Energy",
-        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
-        "plan_id": "ORI1165464MRE1",
-        "customer_type": "residential",
-        "effective_from": "2026-10-05",
-        "effective_to": null,
-        "plan_ids": [
-          "ORI1165464MRE1",
-          "ORI1202379MRE1"
-        ],
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-04"
-      }
-    ],
     "ORI1202380MRE1": [
       {
         "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202380MRE1-ACT-Evoenergy-20261005.json",
@@ -9158,7 +9132,7 @@
         "plan_id": "ORI1202421MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -12850,7 +12824,7 @@
         "plan_id": "ORI909023MRE10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
