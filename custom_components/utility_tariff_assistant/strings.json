@@ -76,6 +76,16 @@
         },
         "data_description": {}
       },
+      "library_plan_type": {
+        "title": "Plan library: plan type",
+        "description": "Which kinds of {retailer} plan to list. Leave it empty to see them all.",
+        "data": {
+          "plan_types": "Plan type"
+        },
+        "data_description": {
+          "plan_types": "Ticking Single rate and Time of use lists either. Demand and Controlled load list only plans that have them (many plans list controlled load rates even for homes without the circuit)."
+        }
+      },
       "library_plan": {
         "title": "Plan library: plan",
         "description": "{retailer} plans, newest first. Not listed? Build it step by step, and share it with the library afterwards.\n\n{detail}",
@@ -427,7 +437,8 @@
       "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
-      "billing_anchor_required": "Every so many days needs the date one of your bill periods started."
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
+      "library_no_plan_type": "That retailer has no plans of that type here. Tick fewer types, or none."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -541,6 +552,16 @@
           "retailer": "Retailer"
         },
         "data_description": {}
+      },
+      "library_plan_type": {
+        "title": "Plan library: plan type",
+        "description": "Which kinds of {retailer} plan to list. Leave it empty to see them all.",
+        "data": {
+          "plan_types": "Plan type"
+        },
+        "data_description": {
+          "plan_types": "Ticking Single rate and Time of use lists either. Demand and Controlled load list only plans that have them (many plans list controlled load rates even for homes without the circuit)."
+        }
       },
       "library_plan": {
         "title": "Plan library: plan",
@@ -917,7 +938,8 @@
       "controlled_load_slot_twice": "Two of the plan's control loads can't be the same meter.",
       "switch_at_required": "Choose when the switch happens.",
       "switch_in_past": "Choose a time in the future.",
-      "switch_same_plan": "That's the plan in use already."
+      "switch_same_plan": "That's the plan in use already.",
+      "library_no_plan_type": "That retailer has no plans of that type here. Tick fewer types, or none."
     },
     "abort": {
       "cannot_connect": "Could not reach the plan library: {detail}",
@@ -1021,6 +1043,14 @@
         "access": "Usage and water access",
         "sewerage": "Usage, water access and sewerage",
         "all": "Everything on the water notice (drainage and other charges too)"
+      }
+    },
+    "plan_type": {
+      "options": {
+        "single_rate": "Single rate",
+        "time_of_use": "Time of use",
+        "demand": "Demand",
+        "controlled_load": "Controlled load"
       }
     }
   },

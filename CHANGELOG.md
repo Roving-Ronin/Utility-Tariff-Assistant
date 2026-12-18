@@ -4,6 +4,24 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b2 (2026-12-18)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Plan type step in the plan library:** after choosing a retailer, tick Single rate, Time of use, Demand or
+  Controlled load to list only those plans, as the plan browser's Plan type filter does
+
+### Added
+- **Plan library: plan type.** A new step after the retailer offers the plan types that retailer's plans have. Ticking
+  Single rate and Time of use lists either; Demand and Controlled load list only plans that have them; ticking none lists
+  every plan. It's skipped when the retailer's plans are all one kind, and for gas and water. A choice that leaves no
+  plans says so and asks again.
+
+### Changed
+- The library index lists each electricity plan's types (`plan_types`), worked out the same way as the plan browser's
+  filter (now one shared function).
+
 ## v2.0.0b1 (2026-12-16)
 
 Energy Tariff Assistant is now **Utility Tariff Assistant**: it prices electricity, gas and water, not just energy. A

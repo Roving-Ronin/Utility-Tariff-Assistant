@@ -366,3 +366,14 @@ def test_sold_at_hides_plans_excluded_at_the_postcode():
     assert [e["file"] for e in wizard.sold_at(entries, "2580")] == ["a"]
     assert [e["file"] for e in wizard.sold_at(entries, "2650")] == ["a", "b"]
     assert wizard.sold_at(entries, None) == entries
+
+
+def test_plan_types_filter():
+    entries = [{"file": "a", "plan_types": ["Single rate"]}, {"file": "b", "plan_types": ["Time of use", "Demand"]},
+               {"file": "c", "plan_types": ["Time of use", "Controlled load"]}, {"file": "gas"}]
+    assert wizard.types_present(entries) == ["Single rate", "Time of use", "Demand", "Controlled load"]
+    files = lambda wanted: [e["file"] for e in wizard.of_types(entries, wanted)]  # noqa: E731
+    assert files([]) == ["a", "b", "c", "gas"]
+    assert files(["Single rate", "Time of use"]) == ["a", "b", "c"]  # either price shape
+    assert files(["Time of use", "Controlled load"]) == ["c"]  # the rest must all be there
+    assert files(["Demand", "Controlled load"]) == []

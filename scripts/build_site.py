@@ -23,6 +23,7 @@ from pathlib import Path
 from plan_feedback import CONFIRMATIONS_NEEDED, current_confirmations
 from _common import INTEGRATION_DIR, PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files
 from engine.library_paths import FUEL_FOLDERS
+from engine.plan_types import plan_types  # the Plan type filter (Home Assistant reads the same from the index)
 from validate_plans import check_files
 
 SITE_DIR = REPO_ROOT / "site"
@@ -30,20 +31,6 @@ INDEX_FIELDS = (
     "country", "region", "dnsp", "retailer", "plan", "plan_id", "customer_type",
     "effective_from", "effective_to",
 )
-
-
-def plan_types(plan: dict) -> list[str]:
-    """What kind of plan, for the plan browser's Plan type filter (a plan can be several: TOU with demand).
-    Electricity only: the filter isn't shown for gas."""
-    if plan.get("fuel", "electricity") != "electricity":
-        return []
-    periods = (plan.get("import") or {}).get("periods") or []
-    types = ["Time of use" if len(periods) > 1 else "Single rate"]
-    if plan.get("demand"):
-        types.append("Demand")
-    if plan.get("controlled_load"):
-        types.append("Controlled load")
-    return types
 
 
 def eme_checks() -> dict:
