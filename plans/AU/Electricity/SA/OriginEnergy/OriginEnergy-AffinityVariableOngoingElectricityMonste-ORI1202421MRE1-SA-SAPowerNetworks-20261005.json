@@ -9,7 +9,7 @@
   "plan_id": "ORI1202421MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-05",
-  "effective_to": null,
+  "effective_to": "2026-12-18",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1202421MRE1",
@@ -73,5 +73,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ORI1202421MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar FIT' on Energy Made Easy. Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, DISCONNECT_NON_PAY, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1202421MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar FIT' on Energy Made Easy. Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, DISCONNECT_NON_PAY, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL, OTHER. Not on Energy Made Easy any more (checked 2026-12-18)."
 }

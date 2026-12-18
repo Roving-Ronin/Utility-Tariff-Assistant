@@ -9,7 +9,7 @@
   "plan_id": "SLV1213515MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-22",
-  "effective_to": "2028-06-30",
+  "effective_to": "2026-12-17",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=SLV1213515MRE1",
@@ -88,5 +88,6 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SLV1213515MRE1@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, CONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL."
+  "notes": "Converted from Energy Made Easy (CDR) plan SLV1213515MRE1@EME; charges include GST (CDR ex GST x1.1). Fees: DISCONNECTION, CONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL.",
+  "replaced_by": "plans/AU/Electricity/SA/EziPower/EziPower-Peak-SA-SAPowerNetworks-20261218.json"
 }

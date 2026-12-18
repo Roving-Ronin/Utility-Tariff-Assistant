@@ -83,6 +83,24 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "RED1002058SRE6": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferFlatRate-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED1002058SRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED1002059SBE5": [
       {
         "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferFlatRateTOUSeasonal-SA-SAPowerNetworks-20261117.json",
@@ -5992,7 +6010,7 @@
         "plan_id": "RED552132MRE15",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552132MRE15",
           "RED552141MRE14"
@@ -6001,6 +6019,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552132MRE16": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-LivingEnergy-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552132MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552132MRE16",
+          "RED552141MRE15"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552133MRE15": [
@@ -6021,6 +6061,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED552133MRE16": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-LivingEnergyTOUCL-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy (TOUCL)",
+        "plan_id": "RED552133MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552141MRE14": [
       {
         "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-LivingEnergySaver-SA-SAPowerNetworks-20261117.json",
@@ -6032,7 +6090,7 @@
         "plan_id": "RED552132MRE15",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552132MRE15",
           "RED552141MRE14"
@@ -6041,6 +6099,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552141MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-LivingEnergy-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552132MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552132MRE16",
+          "RED552141MRE15"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552148MBE13": [
@@ -7038,6 +7118,24 @@
           "Single rate"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552198MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-LivingEnergy-RED552198MRE15-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552198MRE15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552203MBE15": [
@@ -9149,7 +9247,7 @@
         "plan_id": "RED552294MRE19",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552294MRE19",
           "RED552295MRE17"
@@ -9158,6 +9256,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552294MRE21": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlan-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552294MRE21",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552294MRE21",
+          "RED552295MRE19"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552295MRE17": [
@@ -9171,7 +9291,7 @@
         "plan_id": "RED552294MRE19",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552294MRE19",
           "RED552295MRE17"
@@ -9180,6 +9300,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552295MRE19": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlan-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552294MRE21",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552294MRE21",
+          "RED552295MRE19"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552296MRE17": [
@@ -9234,6 +9376,24 @@
           "Single rate"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552297MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanTOUCL-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (TOUCL)",
+        "plan_id": "RED552297MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552298MRE16": [
@@ -9886,6 +10046,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED552326MRE19": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlan-RED552326MRE19-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552326MRE19",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552327MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-QLD-Energex-20260701.json",
@@ -9939,6 +10117,25 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552328MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanCL1-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan (CL1)",
+        "plan_id": "RED552328MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552329MRE17": [
@@ -11138,7 +11335,7 @@
         "plan_id": "RED552376MRE18",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552376MRE18",
           "RED552384MRE18"
@@ -11147,6 +11344,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552376MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanBundled-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552376MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552376MRE20",
+          "RED552384MRE20"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552377MRE17": [
@@ -11203,6 +11422,24 @@
           "Single rate"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552378MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanBundledTOUCL-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled(TOUCL)",
+        "plan_id": "RED552378MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552379MRE17": [
@@ -11396,7 +11633,7 @@
         "plan_id": "RED552376MRE18",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552376MRE18",
           "RED552384MRE18"
@@ -11405,6 +11642,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552384MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanBundled-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552376MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552376MRE20",
+          "RED552384MRE20"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552391MRE19": [
@@ -11952,6 +12211,25 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED552409MRE20": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanBundledCL1-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled (CL1)",
+        "plan_id": "RED552409MRE20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552410MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-QLD-Energex-20260701.json",
@@ -12078,6 +12356,24 @@
           "Single rate"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552414MRE19": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasPlanBundled-RED552414MRE19-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552414MRE19",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552415MRE17": [
@@ -15886,7 +16182,7 @@
         "plan_id": "RED552636MRE16",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552636MRE16",
           "RED552644MRE16"
@@ -15895,6 +16191,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552636MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-Wildlife-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED552636MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552636MRE17",
+          "RED552644MRE17"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552637MRE20": [
@@ -16036,6 +16354,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED552641MRE16": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-Wildlife-RED552641MRE16-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED552641MRE16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552642MRE23": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-WildlifeSaverTOUSeasonalCL1CL2FITOptionA-NSW-EndeavourEnergy-20261117.json",
@@ -16104,7 +16440,7 @@
         "plan_id": "RED552636MRE16",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED552636MRE16",
           "RED552644MRE16"
@@ -16113,6 +16449,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552644MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-Wildlife-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife",
+        "plan_id": "RED552636MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552636MRE17",
+          "RED552644MRE17"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552645MRE20": [
@@ -16267,6 +16625,25 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED552649MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-WildlifeCL1-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (CL1)",
+        "plan_id": "RED552649MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552650MRE16": [
@@ -16952,6 +17329,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED552675MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-WildlifeTOUCL-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Wildlife (TOUCL)",
+        "plan_id": "RED552675MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552676MRE15": [
       {
         "file": "plans/AU/Electricity/ACT/RedEnergy/RedEnergy-WildlifeSaver030-ACT-Evoenergy-20260915.json",
@@ -17518,6 +17913,25 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "RED552710MRE18": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BCNACL1-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA (CL1)",
+        "plan_id": "RED552710MRE18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552711MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BCNA-RED552711MRE17-QLD-Energex-20261027.json",
@@ -17556,6 +17970,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552712MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BCNA-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552712MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552712MRE17",
+          "RED552772MRE18"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552713MRE18": [
@@ -18863,6 +19299,24 @@
         "source_checked": "2026-12-04"
       }
     ],
+    "RED552771MRE17": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BCNA-RED552771MRE17-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552771MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED552772MRE17": [
       {
         "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BCNA-SA-SAPowerNetworks-20261117.json",
@@ -18883,6 +19337,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED552772MRE18": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BCNA-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552712MRE17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED552712MRE17",
+          "RED552772MRE18"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED552773MRE16": [
@@ -29163,6 +29639,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED899377MRE5": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-RotaryD9815-RED899377MRE5-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899377MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED899378MRE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverCL1CL2-QLD-Energex-20260701.json",
@@ -29536,6 +30030,24 @@
         "source_checked": "2026-12-12"
       }
     ],
+    "RED899396MRE5": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-RotaryD9815TOUCL-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (TOUCL)",
+        "plan_id": "RED899396MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
     "RED899397MRE8": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-RotaryD9815SaverCL1-RED899397MRE8-NSW-Ausgrid-20261014.json",
@@ -29787,6 +30299,25 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-12"
+      }
+    ],
+    "RED899412MRE5": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-RotaryD9815CL1-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815 (CL1)",
+        "plan_id": "RED899412MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED899413MRE11": [
@@ -30220,7 +30751,7 @@
         "plan_id": "RED899433MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED899433MRE5",
           "RED899460MRE5"
@@ -30229,6 +30760,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED899433MRE6": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-RotaryD9815-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899433MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED899433MRE6",
+          "RED899460MRE6"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED899434MRE7": [
@@ -30777,7 +31330,7 @@
         "plan_id": "RED899433MRE5",
         "customer_type": "residential",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_ids": [
           "RED899433MRE5",
           "RED899460MRE5"
@@ -30786,6 +31339,28 @@
           "Time of use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "RED899460MRE6": [
+      {
+        "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-RotaryD9815-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899433MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_ids": [
+          "RED899433MRE6",
+          "RED899460MRE6"
+        ],
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "RED899462MRE6": [
