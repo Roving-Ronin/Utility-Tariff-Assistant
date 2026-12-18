@@ -1,0 +1,118 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Blue NRG",
+  "plan": "Blue Pulse 41-100",
+  "plan_id": "BLU1226486MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1226486MBE1",
+    "checked": "2026-12-18"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "jul_oct": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_jun": [
+      4,
+      5,
+      6
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.98935,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.393921,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "21:00",
+            "seasons": [
+              "apr_jun",
+              "jul_oct"
+            ]
+          },
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.485848,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off peak",
+        "rate": 0.240735,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1226486MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, PAPER_BILL, LATE_PAYMENT."
+}
