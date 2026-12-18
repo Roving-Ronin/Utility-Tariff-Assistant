@@ -10,7 +10,7 @@ import pytest
 from homeassistant import config_entries
 from homeassistant.data_entry_flow import FlowResultType
 
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant.const import (
     CONF_POSTCODE,
     LIBRARY_POSTCODES,
     CONF_ACTIVE_ENTRY,
@@ -55,7 +55,7 @@ async def test_paste_flow_creates_entry(hass, sydney, plan_data):
     result = await through_meters(hass, result, import_sensor=IMPORT, export_sensor=EXPORT)
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert result["title"] == "CovaU - SolarMax TOU"  # retailer - plan, without customer type or network
-    assert result["data"] == {CONF_KIND: KIND_PLAN, CONF_SLUG: "eta_covau_solarmaxtou"}
+    assert result["data"] == {CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_covau_solarmaxtou"}
     assert result["options"][CONF_PLAN]["plan"] == "SolarMax Residential TOU"
     await hass.async_block_till_done()
     # The first plan creates Active tariff, with it in use
@@ -64,7 +64,7 @@ async def test_paste_flow_creates_entry(hass, sydney, plan_data):
     assert hub.options[CONF_ACTIVE_ENTRY] == result["result"].entry_id
     assert hub.options["import_sensor"] == IMPORT and hub.options["export_sensor"] == EXPORT
     assert "backfill" not in hub.data  # backfilled once at setup (here no recorder: nothing to do)
-    assert hass.states.get("sensor.eta_grid_import_price") is not None
+    assert hass.states.get("sensor.uta_grid_import_price") is not None
 
     # A second plan doesn't ask again
     result = await _start(hass, SOURCE_PASTE)
@@ -218,7 +218,7 @@ async def test_library_business_filter(hass, sydney, aioclient_mock):
     assert _options(result, "region") == ["NSW", "SA", "VIC"]
 
 
-NETWORKS = {"format": "eta_postcodes", "version": 1, "postcodes": {
+NETWORKS = {"format": "uta_postcodes", "version": 1, "postcodes": {
     "2580": {"Essential Energy": 900},
     "2620": {"Essential Energy": 2347, "Evoenergy": 755},  # Queanbeyan: a boundary postcode
     "2000": {"Ausgrid": 800},
@@ -434,7 +434,7 @@ async def test_plan_id_not_found(hass, sydney, aioclient_mock):
 # ----- bill periods -----------------------------------------------------------
 
 async def test_active_tariff_bill_periods(hass, sydney, entry, hub):
-    from custom_components.energy_tariff_assistant.engine import BillingCycle
+    from custom_components.utility_tariff_assistant.engine import BillingCycle
 
     assert await hass.config_entries.async_setup(entry.entry_id)
     await hass.async_block_till_done()

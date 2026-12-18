@@ -1,4 +1,4 @@
-// Energy Tariff Assistant plan browser. Plain JavaScript, no build step.
+// Utility Tariff Assistant plan browser. Plain JavaScript, no build step.
 // Data: data/library.json (the list of parts, one per state) and data/library/<CC>-<REGION>.json (index entries +
 // validation, written by scripts/build_site.py; loaded only for the states shown),
 // the plan files themselves, data/coverage.json (from plans/AU/retailers.json) and data/postcodes.json
@@ -6,7 +6,7 @@
 // gas has data/library/gas/, data/gas/coverage.json and data/gas/postcodes.json (from plans/AU/Gas/).
 "use strict";
 
-const REPO = "https://github.com/Roving-Ronin/energy-tariff-assistant";
+const REPO = "https://github.com/Roving-Ronin/Utility-Tariff-Assistant";
 const ISSUE_FORM = `${REPO}/issues/new`;
 const MAX_URL_LENGTH = 7500; // same limit as share.py
 const DAY_NAMES = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
@@ -929,7 +929,7 @@ function finishPlan(view, plan, text) {
   if (plan.notes) view.append(h("div", { class: "card", style: "margin-top:16px" }, h("strong", {}, "Notes: "), plan.notes));
   view.append(h("details", {}, h("summary", {}, "Plan JSON"), h("pre", { class: "json" }, text)));
   app.replaceChildren(view);
-  document.title = `${plan.retailer} ${plan.plan}: Energy Tariff Assistant`;
+  document.title = `${plan.retailer} ${plan.plan}: Utility Tariff Assistant`;
 }
 
 // Gas: one usage rate a season (Victoria's winter), in blocks; the same at any time of day, so no timeline.
@@ -1172,7 +1172,7 @@ function waterCoverage(view, coverage, library, region) {
 
 function render() {
   const { path, params } = route();
-  document.title = "Energy Tariff Assistant: plan library";
+  document.title = "Utility Tariff Assistant: plan library";
   if (path.startsWith("/plan/")) renderPlan(decodeURIComponent(path.slice(6)));
   else if (path === "/coverage") renderCoverage(params);
   else renderList(params);

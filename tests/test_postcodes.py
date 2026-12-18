@@ -11,11 +11,11 @@ import pytest
 from engine import postcodes
 
 ROOT = Path(__file__).resolve().parent.parent
-TABLE = ROOT / "custom_components" / "energy_tariff_assistant" / "data" / "postcodes.json"
+TABLE = ROOT / "custom_components" / "utility_tariff_assistant" / "data" / "postcodes.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 # Two neighbouring boxes and one far away: [lat, lon, south, west, north, east]
-TABLE_SAMPLE = {"format": "eta_postcode_points", "version": 1, "postcodes": {
+TABLE_SAMPLE = {"format": "uta_postcode_points", "version": 1, "postcodes": {
     "2580": [-34.75, 149.72, -35.2, 149.3, -34.4, 150.1],  # Goulburn: a big box
     "2581": [-34.70, 149.40, -34.9, 149.2, -34.5, 149.6],  # overlaps 2580's box
     "4000": [-27.47, 153.02, -27.5, 152.99, -27.44, 153.05],
@@ -69,7 +69,7 @@ def _box(west, south, east, north):
 
 def test_outline_beats_a_nearer_point():
     # Queanbeyan's case: the point is in both boxes and nearer 2609's point, but only inside 2620's outline
-    table = {"format": "eta_postcode_points", "version": 2, "postcodes": {
+    table = {"format": "uta_postcode_points", "version": 2, "postcodes": {
         "2609": [-35.33, 149.20, -35.40, 149.10, -35.30, 149.30, _box(149.10, -35.33, 149.30, -35.30)],
         "2620": [-35.38, 149.29, -35.40, 149.10, -35.30, 149.30, _box(149.10, -35.40, 149.30, -35.33)],
     }}
@@ -79,7 +79,7 @@ def test_outline_beats_a_nearer_point():
 def test_holes_and_collapsed_outlines():
     ring = _box(149.0, -35.0, 150.0, -34.0)[0][0]
     hole = _box(149.4, -34.6, 149.6, -34.4)[0][0]
-    table = {"format": "eta_postcode_points", "version": 2, "postcodes": {
+    table = {"format": "uta_postcode_points", "version": 2, "postcodes": {
         "2580": [-34.9, 149.1, -35.0, 149.0, -34.0, 150.0, [[ring, hole]]],
         "2581": [-34.5, 149.5, -34.6, 149.4, -34.4, 149.6, []],  # collapsed: its box stands in
     }}
@@ -124,3 +124,9 @@ def test_builder_reads_an_abs_style_zip_with_null_shapes():
     table = build.points(build.read_zip(archive.getvalue()))
     assert list(table) == ["2580"] and table["2580"][2:6] == [-35.0, 149.0, -34.0, 150.0]
     assert postcodes.contains(table["2580"], -34.5, 149.5) and not postcodes.contains(table["2580"], -33.9, 149.5)
+
+
+def test_tables_from_before_the_rename_still_load():
+    """Tables written before the rename to Utility Tariff Assistant say eta_postcode_points: still read."""
+    table = dict(TABLE_SAMPLE, format="eta_postcode_points")
+    assert postcodes.find(table, -35.0, 149.0) == postcodes.find(TABLE_SAMPLE, -35.0, 149.0)

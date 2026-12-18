@@ -44,13 +44,13 @@ FALLBACK_BRANDS = Path(__file__).resolve().parent / "eme_brands.json"
 REGISTER_URL = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
 EME_HOST = "https://cdr.energymadeeasy.gov.au"
 PAGE_SIZE = 1000
-USER_AGENT = "energy-tariff-assistant (+https://github.com/Roving-Ronin/energy-tariff-assistant)"
+USER_AGENT = "utility-tariff-assistant (+https://github.com/Roving-Ronin/Utility-Tariff-Assistant)"
 PAUSE_SECONDS = 0.5  # between requests: be polite to a public service
 RETRIES = 4
 GAS_STRAY_SHARE = 10  # gas postcode table: a network with under 1/10 of a postcode's top network's plans goes
 
 # The distributor map is shared with the plan converter (engine/importers/cdr.py)
-sys.path.insert(0, str(REPO_ROOT / "custom_components" / "energy_tariff_assistant"))
+sys.path.insert(0, str(REPO_ROOT / "custom_components" / "utility_tariff_assistant"))
 from engine.importers import cdr  # noqa: E402
 from engine.importers.cdr import DISTRIBUTORS, map_distributor, map_gas_distributor  # noqa: E402,F401
 
@@ -365,7 +365,7 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
     by_dnsp = by_distributor(retailers)
 
     return {
-        "format": "eta_retailers",
+        "format": "uta_retailers",
         "version": 1,
         "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current electricity plans",
         "brand_list": brand_source,
@@ -383,7 +383,7 @@ def build(fetch: Fetcher, pause: float = PAUSE_SECONDS, log=print) -> dict[str, 
         "_postcodes": postcode_index(all_plans),
         # Not part of retailers.json either: plans/AU/Gas/retailers.json and plans/AU/Gas/postcodes.json
         "_gas": {
-            "format": "eta_retailers",
+            "format": "uta_retailers",
             "version": 1,
             "fuel": "gas",
             "source": "AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right), current gas and "
@@ -422,7 +422,7 @@ def write_postcodes(by_area: dict[str, dict[str, int]], fuel: str = "electricity
     path = GAS_POSTCODES_OUTPUT if fuel == "gas" else POSTCODES_OUTPUT
     what = "gas and dual-fuel plans' gas networks" if fuel == "gas" else "electricity plans' distributors"
     body: dict[str, Any] = {
-        "format": "eta_postcodes", "version": 1,
+        "format": "uta_postcodes", "version": 1,
         **({"fuel": "gas"} if fuel == "gas" else {}),
         "source": f"AER Energy Product Reference Data (Energy Made Easy, Consumer Data Right): current {what} "
                   "and included postcodes",

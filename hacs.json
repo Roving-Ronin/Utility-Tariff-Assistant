@@ -1,7 +1,7 @@
 {
-  "name": "Energy Tariff Assistant",
+  "name": "Utility Tariff Assistant",
   "homeassistant": "2026.11.0",
   "render_readme": true,
   "zip_release": true,
-  "filename": "energy_tariff_assistant.zip"
+  "filename": "utility_tariff_assistant.zip"
 }

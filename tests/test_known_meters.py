@@ -8,7 +8,7 @@ TABLE = json.loads((Path(__file__).resolve().parent.parent / "plans" / "meters.j
 
 
 def test_known_meters_file_is_well_formed():
-    assert TABLE["format"] == "eta_known_meters" and TABLE["version"] == 1
+    assert TABLE["format"] == "uta_known_meters" and TABLE["version"] == 1
     names = [s["name"] for s in TABLE["systems"]]
     assert len(names) == len(set(names))
     for system in TABLE["systems"]:

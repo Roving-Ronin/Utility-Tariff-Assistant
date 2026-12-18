@@ -8,7 +8,7 @@ import shutil
 
 import pytest
 
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant.const import (
     ACTIVE_TITLE,
     ACTIVE_UNIQUE_ID,
     CONF_ACTIVE_ENTRY,
@@ -45,7 +45,7 @@ KNOWN_METERS: list[dict] = []  # what the library's plans/meters.json serves in 
 @pytest.fixture(autouse=True)
 def no_known_meters(monkeypatch):
     """Setup's sensor suggestions read the library's known systems: tests never touch the network."""
-    from custom_components.energy_tariff_assistant import meters
+    from custom_components.utility_tariff_assistant import meters
 
     async def fetch(hass):
         return list(KNOWN_METERS)
@@ -61,7 +61,7 @@ HEATING_ZONES: dict[str, dict] = {}  # what the library's AEMO heating values ta
 @pytest.fixture(autouse=True)
 def no_heating_zones(monkeypatch):
     """The gas forms and the Gas Tariff read the library's Victorian heating value zones: never the network."""
-    from custom_components.energy_tariff_assistant import config_flow, plan_source
+    from custom_components.utility_tariff_assistant import config_flow, plan_source
 
     async def fetch(hass):
         return dict(HEATING_ZONES)
@@ -75,7 +75,7 @@ def no_heating_zones(monkeypatch):
 @pytest.fixture(autouse=True)
 def clean_built_plans(hass):
     """The wizard saves plans under the shared test config folder: start and end empty."""
-    folder = Path(hass.config.config_dir) / "energy_tariff_assistant"
+    folder = Path(hass.config.config_dir) / "utility_tariff_assistant"
     shutil.rmtree(folder, ignore_errors=True)
     yield
     shutil.rmtree(folder, ignore_errors=True)
@@ -93,7 +93,7 @@ async def sydney(hass):
     hass.config.country = "AU"
 
 
-SLUG = "eta_covau_solarmaxtou"
+SLUG = "uta_covau_solarmaxtou"
 
 
 @pytest.fixture
@@ -157,7 +157,7 @@ def mock_library(aioclient_mock, entries: list[dict], fuel: str = "electricity")
     import sys
     from pathlib import Path
 
-    from custom_components.energy_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_MANIFESTS
+    from custom_components.utility_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_MANIFESTS
 
     scripts = str(Path(__file__).resolve().parent.parent / "scripts")
     if scripts not in sys.path:

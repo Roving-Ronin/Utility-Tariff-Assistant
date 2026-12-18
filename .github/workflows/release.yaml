@@ -3,7 +3,7 @@ name: Release
 # Runs when a GitHub release is published, or is called by Auto Release (a release a workflow creates doesn't
 # trigger other workflows, so Auto Release calls this one with the tag). The release tag is the version:
 #   1. Takes the version from the tag (v0.3.0 -> 0.3.0).
-#   2. Writes it into manifest.json and builds energy_tariff_assistant.zip from the
+#   2. Writes it into manifest.json and builds utility_tariff_assistant.zip from the
 #      integration folder, then attaches the zip to the release. HACS / the
 #      Marketplace install from this zip (hacs.json zip_release), which is also
 #      what the download badge counts.
@@ -27,11 +27,11 @@ on:
 permissions: {}
 
 env:
-  MANIFEST: custom_components/energy_tariff_assistant/manifest.json
+  MANIFEST: custom_components/utility_tariff_assistant/manifest.json
 
 jobs:
   release:
-    name: Build and attach energy_tariff_assistant.zip
+    name: Build and attach utility_tariff_assistant.zip
     runs-on: ubuntu-latest
     permissions:
       contents: write  # attach the zip to the release
@@ -60,19 +60,19 @@ jobs:
           mv manifest.tmp "$MANIFEST"
           grep '"version"' "$MANIFEST"
 
-      - name: Build energy_tariff_assistant.zip
+      - name: Build utility_tariff_assistant.zip
         run: |
-          cd custom_components/energy_tariff_assistant
-          zip -r -q "$GITHUB_WORKSPACE/energy_tariff_assistant.zip" . -x "*/__pycache__/*" "*.pyc"
+          cd custom_components/utility_tariff_assistant
+          zip -r -q "$GITHUB_WORKSPACE/utility_tariff_assistant.zip" . -x "*/__pycache__/*" "*.pyc"
           cd "$GITHUB_WORKSPACE"
-          unzip -l energy_tariff_assistant.zip
-          unzip -p energy_tariff_assistant.zip manifest.json | grep '"version"'
+          unzip -l utility_tariff_assistant.zip
+          unzip -p utility_tariff_assistant.zip manifest.json | grep '"version"'
 
       - name: Attach the zip to the release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag || github.event.release.tag_name }}
-        run: gh release upload "$TAG" energy_tariff_assistant.zip --clobber
+        run: gh release upload "$TAG" utility_tariff_assistant.zip --clobber
 
   sync-manifest:
     permissions:

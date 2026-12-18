@@ -4,6 +4,35 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b1 (2026-12-16)
+
+Energy Tariff Assistant is now **Utility Tariff Assistant**: it prices electricity, gas and water, not just energy. A
+pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **New name, new integration:** Utility Tariff Assistant (domain `utility_tariff_assistant`). It doesn't take over
+  an Energy Tariff Assistant install: remove that one, install this, and add your plans again
+- **Entity IDs start `uta_`** (`sensor.uta_grid_import_price`...); the plan comparison card is
+  `custom:uta-plan-comparison-card`
+- **New addresses:** the repository is `Roving-Ronin/Utility-Tariff-Assistant` and the plan browser is at
+  https://roving-ronin.github.io/Utility-Tariff-Assistant/ (old repository links redirect; the old plan browser
+  address doesn't)
+
+### Changed
+- The integration's domain, folder and actions (`utility_tariff_assistant.enter_water_bill`...), its stored data,
+  built plans' folder (`utility_tariff_assistant/plans/` in the config folder), entity IDs (`uta_` in place of `eta_`)
+  and the card's name. Unique IDs (`active_tariff_*`, `{entry_id}_*`) are unchanged.
+- The name everywhere: Home Assistant, HACS, the README, the plan browser, the issue forms and the logos.
+- The plan library's tables (postcodes, retailers, heating values, known meters...) name themselves `uta_…` now; tables
+  still marked `eta_…` are read too. Plan files, their format and their paths are unchanged, and the old repository
+  name still serves the library.
+- The downloads badge counts stable releases from v2.0.0 on only.
+
+## Earlier releases (as Energy Tariff Assistant)
+
+Released as Energy Tariff Assistant (domain `energy_tariff_assistant`, entity IDs `eta_`) before the rename on
+2026-12-15. Its v1.x releases are marked as pre-releases on GitHub.
+
 ## v1.5.2 (2026-12-12)
 
 Needs **Home Assistant 2026.11 or newer**. Entries, meters and entity IDs carry over.

@@ -166,10 +166,10 @@ def main(argv: list[str] | None = None) -> int:
     if missing:
         print(f"areas with no postcode: {missing}", file=sys.stderr)
         return 1
-    out = {"format": "eta_postcodes", "version": 1, "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    out = {"format": "uta_postcodes", "version": 1, "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "fuel": "water", "source": SOURCE, "postcodes": table}
     args.out.write_text(json.dumps(out, separators=(",", ":")) + "\n")
-    councils = {"format": "eta_councils", "version": 1, "updated_at": out["updated_at"], "source": SOURCE,
+    councils = {"format": "uta_councils", "version": 1, "updated_at": out["updated_at"], "source": SOURCE,
                 "postcodes": council_table(blocks)}
     args.councils.write_text(json.dumps(councils, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"{len(table)} postcodes, {sum(len(v) > 1 for v in table.values())} with two or more areas")

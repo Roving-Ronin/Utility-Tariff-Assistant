@@ -10,7 +10,7 @@ from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant.const import (
     ACTIVE_TITLE,
     ACTIVE_UNIQUE_ID,
     CONF_GAS_ACTIVE_ENTRY,
@@ -28,10 +28,10 @@ from custom_components.energy_tariff_assistant.const import (
     KIND_PLAN,
     SOURCE_PASTE,
 )
-from custom_components.energy_tariff_assistant import wizard
-from custom_components.energy_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_POSTCODES_BY_FUEL
-from custom_components.energy_tariff_assistant.engine import gas
-from custom_components.energy_tariff_assistant.engine.model import load_plan
+from custom_components.utility_tariff_assistant import wizard
+from custom_components.utility_tariff_assistant.const import LIBRARY_BASE_URL, LIBRARY_POSTCODES_BY_FUEL
+from custom_components.utility_tariff_assistant.engine import gas
+from custom_components.utility_tariff_assistant.engine.model import load_plan
 
 pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed  # noqa: E402
@@ -43,7 +43,7 @@ PLANS = Path(__file__).resolve().parent.parent / "plans"
 GAS_PLAN = PLANS / "AU/Gas/NSW/AGL/AGL-ResidentialSeniors-NSW-JemenaCountryNetwork-20261110.json"
 METER = "sensor.gas_meter"
 M3 = {"unit_of_measurement": "m³", "device_class": "gas", "state_class": "total_increasing"}
-SLUG = "eta_agl_residentialseniors"
+SLUG = "uta_agl_residentialseniors"
 
 
 @pytest.fixture
@@ -105,20 +105,20 @@ async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, fre
     await hass.async_block_till_done()
 
     mj = 10 * 0.9708 * 38.66
-    assert _num(hass, "sensor.eta_gas_usage_m3") == pytest.approx(10.0)
-    assert _num(hass, "sensor.eta_gas_usage_mj") == pytest.approx(mj, abs=0.01)
+    assert _num(hass, "sensor.uta_gas_usage_m3") == pytest.approx(10.0)
+    assert _num(hass, "sensor.uta_gas_usage_mj") == pytest.approx(mj, abs=0.01)
     # This bill so far: 1-3 December, so the blocks are their limits x 3 days
-    assert _num(hass, "sensor.eta_gas_import_cost_total") == pytest.approx(_expected_cost(gas_plan, mj, 3), abs=0.001)
+    assert _num(hass, "sensor.uta_gas_import_cost_total") == pytest.approx(_expected_cost(gas_plan, mj, 3), abs=0.001)
     supply = gas_plan["supply_charge"]["rate"]
-    assert _num(hass, "sensor.eta_gas_supply_charge_total") == pytest.approx(3 * supply, abs=0.0001)
-    assert _num(hass, "sensor.eta_gas_supply_charge_today") == pytest.approx(supply, abs=0.0001)
-    assert _num(hass, "sensor.eta_gas_supply_charge_rate") == pytest.approx(supply)
+    assert _num(hass, "sensor.uta_gas_supply_charge_total") == pytest.approx(3 * supply, abs=0.0001)
+    assert _num(hass, "sensor.uta_gas_supply_charge_today") == pytest.approx(supply, abs=0.0001)
+    assert _num(hass, "sensor.uta_gas_supply_charge_rate") == pytest.approx(supply)
     # 375 MJ is past the first three blocks' limits x 3 days (90.411 x 3 = 271 MJ): the last block's price
     tiers = gas_plan["import"]["periods"][0]["tiers"]
-    assert _num(hass, "sensor.eta_gas_import_price_mj") == pytest.approx(tiers[-1]["rate"])
-    assert _num(hass, "sensor.eta_gas_import_price_m3") == pytest.approx(tiers[-1]["rate"] * 38.66 * 0.9708, abs=1e-6)
-    assert hass.states.get("sensor.eta_gas_cheapest_plan").state == "AGL - Residential Seniors"
-    assert hass.states.get("select.eta_gas_active_tariff_plan").state == "AGL - Residential Seniors"
+    assert _num(hass, "sensor.uta_gas_import_price_mj") == pytest.approx(tiers[-1]["rate"])
+    assert _num(hass, "sensor.uta_gas_import_price_m3") == pytest.approx(tiers[-1]["rate"] * 38.66 * 0.9708, abs=1e-6)
+    assert hass.states.get("sensor.uta_gas_cheapest_plan").state == "AGL - Residential Seniors"
+    assert hass.states.get("select.uta_gas_active_tariff_plan").state == "AGL - Residential Seniors"
     # The plan entry's own figures
     assert _num(hass, f"sensor.{SLUG}_bill_estimate_total") == pytest.approx(
         round(_expected_cost(gas_plan, mj, 3) + 3 * supply, 2))
@@ -128,9 +128,9 @@ async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, fre
     gas_device = _device(hass, "active_gas_tariff")
     assert gas_device.name == "Gas Tariff" and gas_device in dr.async_entries_for_config_entry(dr.async_get(hass), gas_hub.entry_id)
     registry = er.async_get(hass)
-    assert registry.async_get("sensor.eta_gas_import_price_mj").translation_key == "gas_import_price_mj"
-    assert registry.async_get("sensor.eta_gas_usage_m3").unique_id == "active_gas_tariff_usage_m3"
-    assert hass.states.get("sensor.eta_gas_import_price_mj").attributes["friendly_name"] == (
+    assert registry.async_get("sensor.uta_gas_import_price_mj").translation_key == "gas_import_price_mj"
+    assert registry.async_get("sensor.uta_gas_usage_m3").unique_id == "active_gas_tariff_usage_m3"
+    assert hass.states.get("sensor.uta_gas_import_price_mj").attributes["friendly_name"] == (
         "Gas Tariff Import Price (MJ)")
 
 
@@ -175,7 +175,7 @@ async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
     hub = next(e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get(CONF_KIND) == KIND_ACTIVE)
     assert hub.options[CONF_GAS_ACTIVE_ENTRY] == result["result"].entry_id
     assert hub.options[CONF_GAS_SENSOR] == METER and hub.options[CONF_GAS_HEATING_VALUE] == 38.66
-    assert hass.states.get("select.eta_gas_active_tariff_plan") is not None
+    assert hass.states.get("select.uta_gas_active_tariff_plan") is not None
     # No electricity plans: Active Tariff's settings open on gas, and no "no active plan" repair
     from homeassistant.helpers import issue_registry as ir  # noqa: PLC0415
     assert ir.async_get(hass).async_get_issue(DOMAIN, "no_active_plan") is None
@@ -183,14 +183,14 @@ async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
     assert result["step_id"] == "gas"
     hass.config_entries.options.async_abort(result["flow_id"])
     # Gas only: no Electricity Tariff device or sensors (maintainer 2026-12-11)
-    assert hass.states.get("sensor.eta_grid_import_price") is None
-    assert hass.states.get("select.eta_grid_active_tariff_plan") is None
+    assert hass.states.get("sensor.uta_grid_import_price") is None
+    assert hass.states.get("select.uta_grid_active_tariff_plan") is None
     assert _device(hass, ACTIVE_UNIQUE_ID) is None
 
     # The first electricity plan brings the Electricity Tariff, with it in use
     from .conftest import PLAN_FILE  # noqa: PLC0415
     electricity = MockConfigEntry(domain=DOMAIN, version=2, title="CovaU - SolarMax TOU",
-                                  data={CONF_KIND: KIND_PLAN, CONF_SLUG: "eta_covau_solarmaxtou"},
+                                  data={CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_covau_solarmaxtou"},
                                   options={CONF_PLAN: json.loads(PLAN_FILE.read_text()),
                                            CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
     electricity.add_to_hass(hass)
@@ -198,9 +198,9 @@ async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):
     await hass.async_block_till_done()
     hub = hass.config_entries.async_get_entry(hub.entry_id)
     assert hub.options["active_entry"] == electricity.entry_id
-    assert hass.states.get("sensor.eta_grid_import_price") is not None
+    assert hass.states.get("sensor.uta_grid_import_price") is not None
     assert _device(hass, ACTIVE_UNIQUE_ID).name == "Electricity Tariff"
-    assert hass.states.get("sensor.eta_gas_usage_mj") is not None  # gas carries on
+    assert hass.states.get("sensor.uta_gas_usage_mj") is not None  # gas carries on
 
 
 async def test_electricity_keeps_its_entities_on_its_own_device(hass, sydney, freezer, entry, hub):
@@ -211,11 +211,11 @@ async def test_electricity_keeps_its_entities_on_its_own_device(hass, sydney, fr
     device = _device(hass, ACTIVE_UNIQUE_ID)
     assert device.name == "Electricity Tariff"
     registry = er.async_get(hass)
-    assert registry.async_get("sensor.eta_grid_import_price").unique_id == "active_tariff_import_price"
-    assert registry.async_get("sensor.eta_grid_import_price").original_name == "Grid - Import Price"
+    assert registry.async_get("sensor.uta_grid_import_price").unique_id == "active_tariff_import_price"
+    assert registry.async_get("sensor.uta_grid_import_price").original_name == "Grid - Import Price"
     assert _device(hass, "active_gas_tariff") is None  # no gas yet
     # Gas plans aren't offered as the electricity plan
-    assert "AGL" not in str(hass.states.get("select.eta_grid_active_tariff_plan").attributes["options"])
+    assert "AGL" not in str(hass.states.get("select.uta_grid_active_tariff_plan").attributes["options"])
 
 
 # ----- gas in the library steps (stage 3) -----------------------------------------------------------------------
@@ -242,7 +242,7 @@ def _zone_library(gas_plan: dict) -> list[dict]:
 
 
 # Capital Region covers 4 postcodes, Country more: Capital Region is the smaller zone
-GAS_NETWORKS = {"format": "eta_postcodes", "postcodes": {
+GAS_NETWORKS = {"format": "uta_postcodes", "postcodes": {
     "2580": {CAPITAL: 7, COUNTRY: 11}, "2582": {CAPITAL: 7, COUNTRY: 11}, "2586": {CAPITAL: 7, COUNTRY: 11},
     "2594": {CAPITAL: 7, COUNTRY: 11}, "2579": {COUNTRY: 11}, "2650": {COUNTRY: 11}, "2800": {COUNTRY: 11}}}
 
@@ -353,7 +353,7 @@ def test_device_entry_on_old_and_new_home_assistant():
     # Newer Home Assistant gives a device one config entry and refuses config_entries; older ones have only that
     from types import SimpleNamespace  # noqa: PLC0415
 
-    from custom_components.energy_tariff_assistant import _device_entry  # noqa: PLC0415
+    from custom_components.utility_tariff_assistant import _device_entry  # noqa: PLC0415
 
     assert _device_entry(SimpleNamespace(config_entry_id="new")) == "new"
     assert _device_entry(SimpleNamespace(config_entries={"old"})) == "old"

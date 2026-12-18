@@ -1,0 +1,1368 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a tariff plan",
+        "description": "Import a tariff plan. Each plan you add appears under Utility Tariff Assistant with its own import and export price sensors; Active Tariff chooses the one you're on, and `sensor.uta_grid_import_price` / `sensor.uta_grid_export_price` follow it.",
+        "data": {
+          "source": "Plan source"
+        },
+        "data_description": {
+          "source": "The library and Share need internet access during setup only; the plan is stored locally afterwards."
+        }
+      },
+      "library": {
+        "title": "Plan library: country",
+        "description": "Choose the fuel, customer type and country. Only countries with plans in the library are listed. To look through the plans first, with their times and rates, see the [plan browser]({browser_url}).",
+        "data": {
+          "fuel": "Fuel",
+          "country": "Country",
+          "customer_type": "Customer type",
+          "plan_id": "Plan ID (optional)"
+        },
+        "data_description": {
+          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both.",
+          "plan_id": "The plan ID from your bill or Energy Made Easy (for example COV1117612MRE3) goes straight to that plan. Leave it blank to look through the library.",
+          "fuel": "Gas plans become a gas plan entry on the Gas Tariff device (the first asks for your gas meter); water plans the same on the Water Tariff device (the first asks how its charges apply to your home). Water plans have no plan IDs: leave Plan ID blank."
+        }
+      },
+      "library_postcode": {
+        "title": "Plan library: your postcode",
+        "description": "Your postcode tells which distributor (DNSP) supplies you, so you only see the plans sold there. It's pre-filled from your Home zone (or the postcode you gave before): check it, as a home near a postcode's edge can get the neighbour's. It stays in Home Assistant: nothing is sent, the library's postcode list is downloaded whole. Leave it blank to choose the state and distributor yourself.",
+        "data": {
+          "postcode": "Postcode"
+        },
+        "data_description": {
+          "postcode": "Your supply address's postcode, e.g. 2580."
+        }
+      },
+      "paste": {
+        "title": "Paste a plan",
+        "description": "Paste a plan file in ha_tariff_plan format.\n\n{detail}",
+        "data": {
+          "plan_json": "Plan JSON"
+        },
+        "data_description": {}
+      },
+      "file": {
+        "title": "Load a plan file",
+        "description": "Path to a plan file, relative to your Home Assistant config folder (e.g. tariffs/my-plan.json).\n\n{detail}",
+        "data": {
+          "plan_path": "File path"
+        },
+        "data_description": {}
+      },
+      "library_region": {
+        "title": "Plan library: state",
+        "description": "Country: {country}. Only states with plans in the library are listed.",
+        "data": {
+          "region": "State or territory"
+        },
+        "data_description": {}
+      },
+      "library_dnsp": {
+        "title": "Plan library: distributor",
+        "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
+        "data": {
+          "dnsp": "Distributor (DNSP)"
+        },
+        "data_description": {}
+      },
+      "library_retailer": {
+        "title": "Plan library: retailer",
+        "description": "{region}, {dnsp}.",
+        "data": {
+          "retailer": "Retailer"
+        },
+        "data_description": {}
+      },
+      "library_plan": {
+        "title": "Plan library: plan",
+        "description": "{retailer} plans, newest first. Not listed? Build it step by step, and share it with the library afterwards.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "build": {
+        "title": "Build a plan: location",
+        "description": "Build your plan step by step from your bill or the plan's fact sheet (BPID). Rates include GST.",
+        "data": {
+          "country": "Country",
+          "region": "State or territory"
+        },
+        "data_description": {}
+      },
+      "build_details": {
+        "title": "Build a plan: details",
+        "description": "State: {region}. Distributor: {dnsp}.",
+        "data": {
+          "retailer": "Retailer",
+          "plan_name": "Plan name",
+          "plan_id": "Plan ID",
+          "effective_from": "Rates start on",
+          "supply_charge": "Daily supply charge ($/day)",
+          "import_type": "Import rates",
+          "export_type": "Feed-in rates"
+        },
+        "data_description": {
+          "plan_id": "Optional: the Energy Made Easy / BPID plan ID, e.g. COV1117612MRE3.",
+          "supply_charge": "Including GST, e.g. 1.10 for 110c a day.",
+          "import_type": "One rate all the time, or different rates at different times (time of use).",
+          "export_type": "One feed-in rate, or different rates at different times.",
+          "retailer": "Retailers selling on your distributor are listed (from Energy Made Easy); you can also type a name."
+        }
+      },
+      "build_import_flat": {
+        "title": "Import (buying from the grid)",
+        "description": "One rate at all times.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_default": {
+        "title": "Import (buying from the grid)",
+        "description": "First, the rate for **all other times**: the times none of your periods cover (often Shoulder, or the standard feed-in). You add the timed periods next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_period": {
+        "title": "Import (buying from the grid)",
+        "description": "A timed period, e.g. Peak 15:00 to 21:00. If it applies at more than one time (e.g. 07:00-09:00 and 17:00-20:00), add the other times next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST.",
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_window": {
+        "title": "Import (buying from the grid)",
+        "description": "Another time for **{period}**.",
+        "data": {
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends"
+        },
+        "data_description": {
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00."
+        }
+      },
+      "build_import_more": {
+        "title": "Import (buying from the grid)",
+        "description": "Periods so far: {periods}.",
+        "menu_options": {
+          "build_import_window": "Add another time for {period}",
+          "build_import_period": "Add another period",
+          "build_import_done": "Done"
+        }
+      },
+      "build_export_flat": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "One rate at all times.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_default": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "First, the rate for **all other times**: the times none of your periods cover (often Shoulder, or the standard feed-in). You add the timed periods next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_period": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "A timed period, e.g. Peak 15:00 to 21:00. If it applies at more than one time (e.g. 07:00-09:00 and 17:00-20:00), add the other times next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST.",
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_window": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "Another time for **{period}**.",
+        "data": {
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends"
+        },
+        "data_description": {
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00."
+        }
+      },
+      "build_export_more": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "Periods so far: {periods}.",
+        "menu_options": {
+          "build_export_window": "Add another time for {period}",
+          "build_export_period": "Add another period",
+          "build_export_done": "Done"
+        }
+      },
+      "build_review": {
+        "title": "Build a plan: check",
+        "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
+        "data": {
+          "action": "Next"
+        },
+        "data_description": {}
+      },
+      "library_plan_id": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "library_plan_id_newer": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "build_network": {
+        "title": "Build a plan: network",
+        "description": "State: {region}. Your distributor (on your bill, or the poles and wires company for your area) and customer type, so the next step can list the retailers selling there.",
+        "data": {
+          "dnsp": "Distributor (DNSP)",
+          "customer_type": "Customer type"
+        },
+        "data_description": {
+          "dnsp": "Choose from the list or type a name."
+        }
+      },
+      "meters": {
+        "title": "Your energy sensors",
+        "description": "This first plan also sets up **Active Tariff**, which follows the plan you're on. Choose the energy sensors it counts: grid import (bought) and export (fed in), and any control load on its own meter. They price your usage for the cost totals and track capped rates (\"first 50 kWh free\"). You can change them later in Active Tariff's options. Sensors suggested from: {found}.",
+        "data": {
+          "import_sensor": "Grid import energy sensor",
+          "export_sensor": "Grid export energy sensor",
+          "billing_day": "Billing day",
+          "billing_mode": "Bill periods",
+          "billing_every": "Bill length",
+          "billing_anchor": "A bill's start date",
+          "controlled_load_1_sensor": "Control load 1 energy sensor",
+          "controlled_load_2_sensor": "Control load 2 energy sensor",
+          "billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
+          "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
+          "billing_day": "Monthly: the day of the month a bill period starts (1-28).",
+          "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
+          "billing_every": "Every so many days: how long a bill period is.",
+          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
+          "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.uta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one.",
+          "billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+        }
+      },
+      "gas_meter": {
+        "title": "Gas meter",
+        "description": "Gas bills are in MJ: your meter's m³ x correction factor x heat value (both on your bill). Blocks per day are priced over the whole bill, as for a meter read every few months. Meter suggested from: {found}.",
+        "data": {
+          "gas_sensor": "Gas meter",
+          "gas_heating_value": "Heat value",
+          "gas_correction": "Correction factor",
+          "gas_billing_mode": "Bill periods",
+          "gas_billing_day": "Billing day",
+          "gas_billing_every": "Bill length",
+          "gas_billing_anchor": "A bill period's start date",
+          "gas_billing_next_read": "Next scheduled meter read",
+          "gas_heating_zone": "Heating value zone (Victoria)"
+        },
+        "data_description": {
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
+          "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
+          "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
+          "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
+        }
+      },
+      "water_meter": {
+        "title": "Water: your home",
+        "description": "{plan}: how its charges apply to your home. Charges set by property value: {figures}. Only charges on the water notice are counted (a council's rates notice is left out). Meter suggested from: {found}.",
+        "data": {
+          "water_sensor": "Water meter",
+          "water_meter_mm": "Meter size",
+          "water_sewered": "Connected to sewer",
+          "water_optional": "Charges that apply to your home",
+          "water_figure_1": "Your figure for charge 1",
+          "water_figure_2": "Your figure for charge 2",
+          "water_figure_3": "Your figure for charge 3",
+          "water_fixed_billing": "Fixed charges on the notice",
+          "water_billing_mode": "Bill periods",
+          "water_billing_day": "Billing day",
+          "water_billing_every": "Bill length",
+          "water_billing_anchor": "A bill period's start date",
+          "water_billing_next_read": "Next scheduled meter read",
+          "water_bill_includes": "Water bill includes"
+        },
+        "data_description": {
+          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_water_import_price. Don't add sensor.uta_water_usage as well, or it's counted twice.",
+          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
+          "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
+          "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
+          "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
+          "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the plan library. {detail}",
+      "invalid_json": "That isn't valid JSON.",
+      "invalid_plan": "The plan didn't pass validation.",
+      "file_not_found": "Could not read that file.",
+      "file_outside_config": "The file must be inside your config folder.",
+      "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
+      "days_required": "Choose at least one day.",
+      "times_equal": "Start and end can't be the same time.",
+      "file_write_failed": "Couldn't save the plan file. {detail}",
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started."
+    },
+    "abort": {
+      "cannot_connect": "Could not reach the plan library: {detail}",
+      "library_empty": "The plan library has no plans yet.",
+      "library_no_plans": "The plan library has no plans for this customer type yet.",
+      "library_none_at_postcode": "None of the library's plans on {dnsp} are sold at postcode {postcode} yet. Leave the postcode blank to see every plan for the state.",
+      "already_configured": "Active Tariff is already set up.",
+      "unknown": "Something went wrong. Start again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Utility Tariff Assistant",
+        "menu_options": {
+          "plan": "Replace the tariff plan",
+          "share": "Share this plan with the plan library",
+          "confirm": "Confirm this plan matches your bill",
+          "controlled_load": "Match the plan's control loads to your meters",
+          "active": "Electricity",
+          "gas": "Gas",
+          "water": "Water",
+          "report": "Report this area's water prices (confirm or correct them)"
+        }
+      },
+      "plan": {
+        "title": "Replace the tariff plan",
+        "description": "Meter history is kept. Periods with the same id carry on; new periods get new entities.",
+        "data": {
+          "source": "Plan source"
+        },
+        "data_description": {}
+      },
+      "library": {
+        "title": "Plan library: country",
+        "description": "Choose the fuel, customer type and country. Only countries with plans in the library are listed.",
+        "data": {
+          "fuel": "Fuel",
+          "country": "Country",
+          "customer_type": "Customer type",
+          "plan_id": "Plan ID (optional)"
+        },
+        "data_description": {
+          "customer_type": "Residential for homes, Business for business connections. Plans that don't say are shown for both.",
+          "plan_id": "The plan ID from your bill or Energy Made Easy (for example COV1117612MRE3) goes straight to that plan. Leave it blank to look through the library.",
+          "fuel": "Gas plans become a gas plan entry on the Gas Tariff device (the first asks for your gas meter)."
+        }
+      },
+      "library_postcode": {
+        "title": "Plan library: your postcode",
+        "description": "Your postcode tells which distributor (DNSP) supplies you, so you only see the plans sold there. It's pre-filled from your Home zone (or the postcode you gave before): check it, as a home near a postcode's edge can get the neighbour's. It stays in Home Assistant: nothing is sent, the library's postcode list is downloaded whole. Leave it blank to choose the state and distributor yourself.",
+        "data": {
+          "postcode": "Postcode"
+        },
+        "data_description": {
+          "postcode": "Your supply address's postcode, e.g. 2580."
+        }
+      },
+      "paste": {
+        "title": "Paste a plan",
+        "description": "Paste a plan file in ha_tariff_plan format.\n\n{detail}",
+        "data": {
+          "plan_json": "Plan JSON"
+        },
+        "data_description": {}
+      },
+      "file": {
+        "title": "Load a plan file",
+        "description": "Path relative to your config folder.\n\n{detail}",
+        "data": {
+          "plan_path": "File path"
+        },
+        "data_description": {}
+      },
+      "share": {
+        "title": "Share this plan",
+        "description": "Plan: {plan}\n\nThis opens the plan submission form on GitHub with this plan filled in: rates, times, retailer and region only. Nothing about your home, meters or usage is included, and nothing is sent from Home Assistant: check the form, then submit it from your own GitHub account.\n\n**[Open the plan submission form]({url})**\n\nSubmit here to close this window."
+      },
+      "share_paste": {
+        "title": "Share this plan",
+        "description": "Plan: {plan}\n\nThis plan is too long to fit in a link. Copy the plan JSON below, then open the plan submission form (everything else is filled in) and paste it into **Plan JSON**. Nothing about your home, meters or usage is included, and nothing is sent from Home Assistant.\n\n**[Open the plan submission form]({url})**",
+        "data": {
+          "plan_json": "Plan JSON"
+        },
+        "data_description": {}
+      },
+      "confirm": {
+        "title": "Confirm this plan",
+        "description": "Plan: {plan}\n\nIf this plan's rates, times and supply charge match your bill, confirm it: once two people have, it shows as **Confirmed** in the plan library, and the weekly import leaves it alone. If something doesn't match, use **Share this plan** instead to send a correction.\n\n**[Open the filled-in confirmation on GitHub]({url})**, then press **Submit new issue** there. Only the plan's library file and plan ID are in the link: nothing about your home, meters or usage, and nothing is sent from Home Assistant.\n\nSubmit here to close this window."
+      },
+      "library_region": {
+        "title": "Plan library: state",
+        "description": "Country: {country}. Only states with plans in the library are listed.",
+        "data": {
+          "region": "State or territory"
+        },
+        "data_description": {}
+      },
+      "library_dnsp": {
+        "title": "Plan library: distributor",
+        "description": "State: {region}, postcode: {postcode}. Your distributor (DNSP) owns the poles and wires; it's printed on your bill.",
+        "data": {
+          "dnsp": "Distributor (DNSP)"
+        },
+        "data_description": {}
+      },
+      "library_retailer": {
+        "title": "Plan library: retailer",
+        "description": "{region}, {dnsp}.",
+        "data": {
+          "retailer": "Retailer"
+        },
+        "data_description": {}
+      },
+      "library_plan": {
+        "title": "Plan library: plan",
+        "description": "{retailer} plans, newest first. Not listed? Build it step by step, and share it with the library afterwards.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "build": {
+        "title": "Build a plan: location",
+        "description": "Build your plan step by step from your bill or the plan's fact sheet (BPID). Rates include GST.",
+        "data": {
+          "country": "Country",
+          "region": "State or territory"
+        },
+        "data_description": {}
+      },
+      "build_details": {
+        "title": "Build a plan: details",
+        "description": "State: {region}. Distributor: {dnsp}.",
+        "data": {
+          "retailer": "Retailer",
+          "plan_name": "Plan name",
+          "plan_id": "Plan ID",
+          "effective_from": "Rates start on",
+          "supply_charge": "Daily supply charge ($/day)",
+          "import_type": "Import rates",
+          "export_type": "Feed-in rates"
+        },
+        "data_description": {
+          "plan_id": "Optional: the Energy Made Easy / BPID plan ID, e.g. COV1117612MRE3.",
+          "supply_charge": "Including GST, e.g. 1.10 for 110c a day.",
+          "import_type": "One rate all the time, or different rates at different times (time of use).",
+          "export_type": "One feed-in rate, or different rates at different times.",
+          "retailer": "Retailers selling on your distributor are listed (from Energy Made Easy); you can also type a name."
+        }
+      },
+      "build_import_flat": {
+        "title": "Import (buying from the grid)",
+        "description": "One rate at all times.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_default": {
+        "title": "Import (buying from the grid)",
+        "description": "First, the rate for **all other times**: the times none of your periods cover (often Shoulder, or the standard feed-in). You add the timed periods next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_period": {
+        "title": "Import (buying from the grid)",
+        "description": "A timed period, e.g. Peak 15:00 to 21:00. If it applies at more than one time (e.g. 07:00-09:00 and 17:00-20:00), add the other times next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST.",
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_import_window": {
+        "title": "Import (buying from the grid)",
+        "description": "Another time for **{period}**.",
+        "data": {
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends"
+        },
+        "data_description": {
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00."
+        }
+      },
+      "build_import_more": {
+        "title": "Import (buying from the grid)",
+        "description": "Periods so far: {periods}.",
+        "menu_options": {
+          "build_import_window": "Add another time for {period}",
+          "build_import_period": "Add another period",
+          "build_import_done": "Done"
+        }
+      },
+      "build_export_flat": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "One rate at all times.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_default": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "First, the rate for **all other times**: the times none of your periods cover (often Shoulder, or the standard feed-in). You add the timed periods next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST, e.g. 0.30 for 30c.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_period": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "A timed period, e.g. Peak 15:00 to 21:00. If it applies at more than one time (e.g. 07:00-09:00 and 17:00-20:00), add the other times next.",
+        "data": {
+          "name": "Name",
+          "rate": "Rate ($/kWh)",
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends",
+          "cap_kwh": "Cap (kWh)",
+          "after_cap": "After the cap",
+          "rate_after_cap": "Rate after the cap",
+          "cap_reset": "Cap resets every"
+        },
+        "data_description": {
+          "rate": "Per kWh, including GST.",
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00.",
+          "cap_kwh": "Optional. For a rate that only applies to the first so many kWh, e.g. first 50 kWh free.",
+          "after_cap": "Charge a period's rate once the cap is used up, or choose $/kWh to use the rate below.",
+          "rate_after_cap": "Per kWh, including GST.",
+          "cap_reset": "When the cap starts again: each day, each calendar month, or each billing cycle."
+        }
+      },
+      "build_export_window": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "Another time for **{period}**.",
+        "data": {
+          "days": "Days",
+          "custom_days": "Which days",
+          "start": "Starts",
+          "end": "Ends"
+        },
+        "data_description": {
+          "days": "Choose Custom to pick the days yourself.",
+          "custom_days": "Only used with Custom.",
+          "start": "The period starts at this time.",
+          "end": "The period ends just before this time. An end earlier than the start runs past midnight, e.g. 22:00 to 07:00."
+        }
+      },
+      "build_export_more": {
+        "title": "Feed-in (selling to the grid)",
+        "description": "Periods so far: {periods}.",
+        "menu_options": {
+          "build_export_window": "Add another time for {period}",
+          "build_export_period": "Add another period",
+          "build_export_done": "Done"
+        }
+      },
+      "build_review": {
+        "title": "Build a plan: check",
+        "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
+        "data": {
+          "action": "Next"
+        },
+        "data_description": {}
+      },
+      "active": {
+        "title": "Active Tariff",
+        "description": "Choose the plan you're on, the grid energy sensors every plan counts toward its capped rates (\"first 50 kWh free\", \"first 10 kWh at 15c\") and Active Tariff costs toward its totals, and when your bill periods start (caps that reset each bill, and demand charges, follow them).",
+        "data": {
+          "active_entry": "Active plan",
+          "import_sensor": "Grid import energy sensor",
+          "export_sensor": "Grid export energy sensor",
+          "billing_day": "Billing day",
+          "postcode": "Postcode",
+          "billing_mode": "Bill periods",
+          "billing_every": "Bill length",
+          "billing_anchor": "A bill's start date",
+          "controlled_load_1_sensor": "Control load 1 energy sensor",
+          "controlled_load_2_sensor": "Control load 2 energy sensor",
+          "switch_to": "Switch to plan",
+          "switch_at": "Switch at",
+          "billing_next_read": "Next scheduled meter read"
+        },
+        "data_description": {
+          "active_entry": "`sensor.uta_grid_import_price` and `sensor.uta_grid_export_price` follow this plan. You can also change it with `select.uta_grid_active_tariff_plan` or the Set active plan action.",
+          "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
+          "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
+          "billing_day": "Monthly: the day of the month a bill period starts (1-28).",
+          "postcode": "Where you're supplied, so plans added later start at your distributor. It stays in Home Assistant.",
+          "billing_mode": "Monthly on a day (Amber, most retailers); every so many days (GloBird: every 28); or on each meter read (CovaU, Red Energy: start each bill with the Start bill period action, from the read date on your bill).",
+          "billing_every": "Every so many days: how long a bill period is.",
+          "billing_anchor": "Every so many days: the date any one of your bill periods started (from a bill).",
+          "controlled_load_1_sensor": "Only if you have a control load (off-peak hot water, pool pump) on its own meter: a total or total-increasing energy sensor for it. Adds `sensor.uta_grid_controlled_load_1_price` and its cost and supply charge totals. Plans with one control load use this one unless their load says 2.",
+          "controlled_load_2_sensor": "A second control load on its own meter (Ausgrid's and Essential Energy's CL2, say). Plans whose load says 2 use this one.",
+          "switch_to": "Optional: move Active Tariff to another of your plans at a set date and time (a new retailer or price list from a date). Add that plan first. `select.uta_grid_active_tariff_plan` shows the switch while it waits.",
+          "switch_at": "When the switch happens (your local time). If Home Assistant is off then, it switches when it starts.",
+          "billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
+        }
+      },
+      "library_plan_id": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "More than one plan in the library has plan ID {plan_id}: the same plan on different distributors, or with a choice of feed-in. Choose yours.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "library_plan_id_newer": {
+        "title": "Plan library: plan {plan_id}",
+        "description": "The library doesn't have plan {plan_id} itself, but it has newer versions of it: retailers give a plan a new version when its prices change, so your bill may show the older one. Choose the version you're on now.\n\n{detail}",
+        "data": {
+          "library_file": "Plan"
+        },
+        "data_description": {}
+      },
+      "controlled_load": {
+        "title": "Control loads",
+        "description": "Which of your control-load meters (Active Tariff's **Control load 1** and **Control load 2** energy sensors) each of this plan's control loads is. They're matched by the number in their name until you change it here.\n\nThis plan's control loads: {loads}"
+      },
+      "build_network": {
+        "title": "Build a plan: network",
+        "description": "State: {region}. Your distributor (on your bill, or the poles and wires company for your area) and customer type, so the next step can list the retailers selling there.",
+        "data": {
+          "dnsp": "Distributor (DNSP)",
+          "customer_type": "Customer type"
+        },
+        "data_description": {
+          "dnsp": "Choose from the list or type a name."
+        }
+      },
+      "gas": {
+        "title": "Gas Tariff",
+        "description": "The gas plan you're on, your gas meter, the heat value and correction factor from your bill, and when your gas bill periods start. Meter suggested from: {found}.",
+        "data": {
+          "gas_active_entry": "Gas plan",
+          "gas_sensor": "Gas meter",
+          "gas_heating_value": "Heat value",
+          "gas_correction": "Correction factor",
+          "gas_billing_mode": "Bill periods",
+          "gas_billing_day": "Billing day",
+          "gas_billing_every": "Bill length",
+          "gas_billing_anchor": "A bill period's start date",
+          "gas_billing_next_read": "Next scheduled meter read",
+          "gas_heating_zone": "Heating value zone (Victoria)"
+        },
+        "data_description": {
+          "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
+          "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
+          "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
+          "gas_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "gas_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "gas_billing_next_read": "If your bill gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "gas_heating_zone": "Victoria only: AEMO's daily heating value for your zone is used for days no bill you've entered covers. Leave blank elsewhere: the last bill's figures are used."
+        }
+      },
+      "water": {
+        "title": "Water Tariff",
+        "description": "{plan}: the water plan you're on, your water meter, how its charges apply to your home and when your water bill periods start. Charges set by property value: {figures}. Meter suggested from: {found}.",
+        "data": {
+          "water_active_entry": "Water plan",
+          "water_sensor": "Water meter",
+          "water_meter_mm": "Meter size",
+          "water_sewered": "Connected to sewer",
+          "water_optional": "Charges that apply to your home",
+          "water_figure_1": "Your figure for charge 1",
+          "water_figure_2": "Your figure for charge 2",
+          "water_figure_3": "Your figure for charge 3",
+          "water_fixed_billing": "Fixed charges on the notice",
+          "water_billing_mode": "Bill periods",
+          "water_billing_day": "Billing day",
+          "water_billing_every": "Bill length",
+          "water_billing_anchor": "A bill period's start date",
+          "water_billing_next_read": "Next scheduled meter read",
+          "water_bill_includes": "Water bill includes"
+        },
+        "data_description": {
+          "water_active_entry": "The water plan the Water Tariff's prices and totals follow. Save, then reopen to set a new plan's meter size and charges.",
+          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_water_import_price. Don't add sensor.uta_water_usage as well, or it's counted twice.",
+          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
+          "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
+          "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
+          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
+          "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
+          "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
+          "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
+          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
+        }
+      },
+      "report": {
+        "title": "Report water prices",
+        "description": "Plan: {plan}\n\nThis opens the plan browser's water request form on GitHub with this plan's prices, your meter size and sewer connection filled in: change any that your bill shows differently, add your postcode, then submit it from your own GitHub account. Nothing is sent from Home Assistant, and no bill, name or address goes in it.\n\nTo fill it from a bill instead, use the **Read water bill** action: its response has the same link with the bill's figures.\n\n**[Open the water request form]({url})**\n\nSubmit here to close this window."
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the plan library. {detail}",
+      "invalid_json": "That isn't valid JSON.",
+      "invalid_plan": "The plan didn't pass validation.",
+      "file_not_found": "Could not read that file.",
+      "file_outside_config": "The file must be inside your config folder.",
+      "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
+      "days_required": "Choose at least one day.",
+      "times_equal": "Start and end can't be the same time.",
+      "file_write_failed": "Couldn't save the plan file. {detail}",
+      "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
+      "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
+      "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
+      "controlled_load_slot_twice": "Two of the plan's control loads can't be the same meter.",
+      "switch_at_required": "Choose when the switch happens.",
+      "switch_in_past": "Choose a time in the future.",
+      "switch_same_plan": "That's the plan in use already."
+    },
+    "abort": {
+      "cannot_connect": "Could not reach the plan library: {detail}",
+      "library_empty": "The plan library has no plans yet.",
+      "share_done": "Thanks for sharing! The plan will be checked before it's added to the library.",
+      "library_no_plans": "The plan library has no plans for this customer type yet.",
+      "library_none_at_postcode": "None of the library's plans on {dnsp} are sold at postcode {postcode} yet. Leave the postcode blank to see every plan for the state.",
+      "not_from_library": "Only plans from the plan library can be confirmed.",
+      "confirm_done": "Thanks! Once you've submitted it on GitHub, your confirmation is recorded automatically.",
+      "wrong_fuel": "That plan is for another fuel. A gas plan entry takes only gas plans, an electricity one only electricity plans: add the other as a new plan."
+    }
+  },
+  "selector": {
+    "source": {
+      "options": {
+        "library": "Shared plan library",
+        "paste": "Paste plan JSON",
+        "file": "Plan file in my config folder",
+        "build": "Build a plan step by step"
+      }
+    },
+    "country": {
+      "options": {
+        "au": "Australia"
+      }
+    },
+    "rate_type": {
+      "options": {
+        "flat": "One rate all the time",
+        "tou": "Time of use (different rates at different times)"
+      }
+    },
+    "days": {
+      "options": {
+        "all": "Every day",
+        "weekdays": "Weekdays",
+        "weekends": "Weekends",
+        "custom": "Custom"
+      }
+    },
+    "day": {
+      "options": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      }
+    },
+    "cap_reset": {
+      "options": {
+        "day": "Day",
+        "month": "Calendar month",
+        "bill": "Billing cycle"
+      }
+    },
+    "review_action": {
+      "options": {
+        "save": "Save and use this plan",
+        "start_over": "Start again"
+      }
+    },
+    "customer_type": {
+      "options": {
+        "residential": "Residential",
+        "business": "Business"
+      }
+    },
+    "billing_mode": {
+      "options": {
+        "monthly": "Monthly on a day",
+        "days": "Every so many days",
+        "reads": "On each meter read"
+      }
+    },
+    "controlled_load_slot": {
+      "options": {
+        "0": "Not metered",
+        "1": "Control load 1",
+        "2": "Control load 2"
+      }
+    },
+    "fuel": {
+      "options": {
+        "electricity": "Electricity",
+        "gas": "Gas",
+        "water": "Water"
+      }
+    },
+    "water_fixed_billing": {
+      "options": {
+        "daily": "By the day",
+        "quarterly": "A quarter of each yearly charge every calendar quarter, in advance"
+      }
+    },
+    "water_bill_includes": {
+      "options": {
+        "usage": "Usage only",
+        "access": "Usage and water access",
+        "sewerage": "Usage, water access and sewerage",
+        "all": "Everything on the water notice (drainage and other charges too)"
+      }
+    }
+  },
+  "services": {
+    "calibrate": {
+      "name": "Set total",
+      "description": "Set one of Active Tariff's totals, e.g. to match a bill. It carries on counting from this value; the Energy dashboard doesn't count the jump.",
+      "fields": {
+        "value": {
+          "name": "Value",
+          "description": "The total's new value, in dollars."
+        }
+      }
+    },
+    "set_active_plan": {
+      "name": "Set active plan",
+      "description": "Make an imported plan the one you're on: `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price` follow it from now.",
+      "fields": {
+        "config_entry": {
+          "name": "Plan",
+          "description": "The plan entry to use."
+        },
+        "device_id": {
+          "name": "Plan device",
+          "description": "Or the plan's device."
+        }
+      }
+    },
+    "start_bill_period": {
+      "name": "Start bill period",
+      "description": "Start a new bill period for capped rates that reset each bill and for demand charges: today, or from the meter read date on your bill (up to 100 days ago, a quarter's bill; the days since then are counted again). For bills that follow meter reads, or a read a day or two off the usual date.",
+      "fields": {
+        "date": {
+          "name": "Start date",
+          "description": "The day the new bill period started (the meter read date on your bill). Leave it out for today."
+        }
+      }
+    },
+    "schedule_plan_switch": {
+      "name": "Schedule plan switch",
+      "description": "Move Active Tariff to one of your plans at a set date and time.",
+      "fields": {
+        "config_entry": {
+          "name": "Plan",
+          "description": "The plan to switch to."
+        },
+        "device_id": {
+          "name": "Plan device",
+          "description": "Or the plan's device."
+        },
+        "at": {
+          "name": "At",
+          "description": "When to switch (local time)."
+        }
+      }
+    },
+    "cancel_plan_switch": {
+      "name": "Cancel plan switch",
+      "description": "Cancel Active Tariff's scheduled plan switch."
+    },
+    "backfill": {
+      "name": "Backfill from statistics",
+      "description": "Count the bill period so far again from Home Assistant's long-term statistics of your energy sensors: costs, supply charges and capped-rate counters start filled in. Replaces what was counted for the bill period (demand charges aren't rebuilt). Runs once by itself when Active Tariff is set up."
+    },
+    "enter_gas_bill": {
+      "name": "Enter gas bill",
+      "description": "Enter a gas bill's figures: its days are counted again with its heat value and correction factor (and scaled to its meter reads), each plan's bill is priced again, and the day after it ends starts the next gas bill period.",
+      "fields": {
+        "start": {
+          "name": "From",
+          "description": "The bill's first day (the day after the last bill's read)."
+        },
+        "end": {
+          "name": "To",
+          "description": "The bill's last day (its meter read date)."
+        },
+        "heating_value": {
+          "name": "Heat value",
+          "description": "\"Heat Value\" on the bill (MJ/m³)."
+        },
+        "correction": {
+          "name": "Correction factor",
+          "description": "\"Correction\" on the bill."
+        },
+        "start_read": {
+          "name": "Start read",
+          "description": "The bill's start meter reading (m³). With the end read, the bill's days are scaled to what the meter read."
+        },
+        "end_read": {
+          "name": "End read",
+          "description": "The bill's end meter reading (m³)."
+        },
+        "next_read": {
+          "name": "Next scheduled read",
+          "description": "The bill's \"Next Scheduled Meter Read Date\", if it has one: the next bill period starts the day after it."
+        }
+      }
+    },
+    "enter_water_bill": {
+      "name": "Enter water bill",
+      "description": "Enter a water bill: its kL go on its days (the meter's days scaled to the bill, or spread evenly without a meter), it's priced on the water plan in use, and the day after it ends starts the next water bill period.",
+      "fields": {
+        "start": {
+          "name": "From",
+          "description": "The bill's first day (the day after the last meter read)."
+        },
+        "end": {
+          "name": "To",
+          "description": "The bill's last day (its meter read date)."
+        },
+        "usage_kl": {
+          "name": "Water used",
+          "description": "The kL the bill charges for. Or give both meter reads."
+        },
+        "start_read": {
+          "name": "Start read",
+          "description": "The previous meter reading (kL)."
+        },
+        "end_read": {
+          "name": "End read",
+          "description": "This meter reading (kL)."
+        },
+        "next_read": {
+          "name": "Next scheduled read",
+          "description": "The next meter read date, if the bill prints one: the next bill period starts the day after it."
+        }
+      }
+    },
+    "read_water_bill": {
+      "name": "Read water bill",
+      "description": "Read a water bill (a photo or PDF) with your AI Task entity: its period, reads, kL and prices, never a name, address or account number. The response has the figures and a link that pre-fills the plan browser's water request form; turn on Enter to enter the bill too. Check the figures: they're the AI's reading.",
+      "fields": {
+        "bill": {
+          "name": "Bill",
+          "description": "A photo or PDF of the water bill."
+        },
+        "entity_id": {
+          "name": "AI Task entity",
+          "description": "The AI Task entity to read it (your default one if left empty)."
+        },
+        "enter": {
+          "name": "Enter",
+          "description": "Enter the bill as Enter water bill would, once read."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "not_a_total": {
+      "message": "Only Active Tariff's totals can be set (Grid - Import Cost - Total, Export Compensation, Supply Charge, Demand Charge)."
+    },
+    "invalid_plan": {
+      "message": "The stored tariff plan is invalid: {detail}"
+    },
+    "unknown_plan": {
+      "message": "That isn't an imported tariff plan."
+    },
+    "no_active_tariff": {
+      "message": "Active Tariff isn't set up or isn't loaded."
+    },
+    "choose_a_plan": {
+      "message": "Choose one of your imported plans."
+    },
+    "bill_start_out_of_range": {
+      "message": "A bill period can start today or up to {days} days ago, not in the future."
+    },
+    "calibrate_sum": {
+      "message": "Supply Charges adds up the other supply charge totals: calibrate those instead."
+    },
+    "switch_in_past": {
+      "message": "Choose a time in the future for the switch."
+    },
+    "no_recorder": {
+      "message": "Backfilling needs Home Assistant's recorder (its long-term statistics)."
+    },
+    "no_energy_sensors": {
+      "message": "Set Active Tariff's energy sensors first: there's nothing to backfill without them."
+    },
+    "no_gas_tariff": {
+      "message": "The Gas Tariff isn't set up: add a gas plan, or set your gas meter in Active Tariff's settings."
+    },
+    "bad_gas_bill": {
+      "message": "That gas bill can't be used: {detail}."
+    },
+    "no_water_tariff": {
+      "message": "There's no Water Tariff yet: add a water plan first."
+    },
+    "bad_water_bill": {
+      "message": "That water bill can't be used: {detail}."
+    },
+    "no_ai_task": {
+      "message": "Reading a bill needs an AI Task entity (Settings > Devices & services)."
+    }
+  },
+  "issues": {
+    "no_active_plan": {
+      "title": "No active tariff plan",
+      "description": "The plan Active Tariff was using has been removed, so `sensor.uta_grid_import_price`, `sensor.uta_grid_export_price` and the totals have nothing to follow. Choose the plan you're on with `select.uta_grid_active_tariff_plan` (or Active Tariff → Configure)."
+    },
+    "scheduled_plan_missing": {
+      "title": "Scheduled plan switch cancelled",
+      "description": "The plan Active Tariff was due to switch to has been removed, so the switch was cancelled. The plan in use hasn't changed. Schedule another in Active Tariff → Configure, or with the Schedule plan switch action."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "import_price": {
+        "name": "Import Price"
+      },
+      "export_price": {
+        "name": "Export Price"
+      },
+      "import_used": {
+        "name": "Import {period} Used"
+      },
+      "export_used": {
+        "name": "Export {period} Used"
+      },
+      "demand_peak": {
+        "name": "{charge} Peak"
+      },
+      "controlled_load_price": {
+        "name": "Control Load {slot} Price"
+      },
+      "controlled_load_supply_charge": {
+        "name": "Control Load {slot} Supply Charge"
+      },
+      "supply_charge": {
+        "name": "Supply Charge"
+      },
+      "bill_estimate_total": {
+        "name": "Bill Estimate - Total"
+      },
+      "bill_estimate_last_bill": {
+        "name": "Bill Estimate - Last Bill"
+      },
+      "gas_import_price_mj": {
+        "name": "Import Price (MJ)"
+      },
+      "gas_import_price_m3": {
+        "name": "Import Price (m³)"
+      },
+      "gas_usage_mj": {
+        "name": "Usage (MJ)"
+      },
+      "gas_usage_m3": {
+        "name": "Usage (m³)"
+      },
+      "gas_supply_charge_rate": {
+        "name": "Supply Charge Rate"
+      },
+      "gas_cheapest_plan": {
+        "name": "Cheapest Plan"
+      },
+      "gas_import_cost_today": {
+        "name": "Import Cost - Today"
+      },
+      "gas_import_cost_total": {
+        "name": "Import Cost - Total"
+      },
+      "gas_import_cost_lifetime": {
+        "name": "Import Cost - Lifetime"
+      },
+      "gas_supply_charge_today": {
+        "name": "Supply Charge - Today"
+      },
+      "gas_supply_charge_total": {
+        "name": "Supply Charge - Total"
+      },
+      "gas_supply_charge_lifetime": {
+        "name": "Supply Charge - Lifetime"
+      },
+      "gas_plan_import_price_mj": {
+        "name": "Import Price (MJ)"
+      },
+      "gas_plan_import_price_m3": {
+        "name": "Import Price (m³)"
+      },
+      "gas_plan_supply_charge": {
+        "name": "Supply Charge"
+      },
+      "gas_plan_bill_total": {
+        "name": "Bill Estimate - Total"
+      },
+      "gas_plan_bill_last_bill": {
+        "name": "Bill Estimate - Last Bill"
+      },
+      "water_import_price": {
+        "name": "Usage Price"
+      },
+      "water_usage": {
+        "name": "Usage"
+      },
+      "water_fixed_charges_rate": {
+        "name": "Fixed Charges Rate"
+      },
+      "water_usage_cost_today": {
+        "name": "Usage Cost - Today"
+      },
+      "water_usage_cost_total": {
+        "name": "Usage Cost - Total"
+      },
+      "water_usage_cost_lifetime": {
+        "name": "Usage Cost - Lifetime"
+      },
+      "water_fixed_charges_today": {
+        "name": "Fixed Charges - Today"
+      },
+      "water_fixed_charges_total": {
+        "name": "Fixed Charges - Total"
+      },
+      "water_fixed_charges_lifetime": {
+        "name": "Fixed Charges - Lifetime"
+      },
+      "water_bill_today": {
+        "name": "Water Bill - Today"
+      },
+      "water_bill_total": {
+        "name": "Water Bill - Total"
+      },
+      "water_bill_lifetime": {
+        "name": "Water Bill - Lifetime"
+      },
+      "water_plan_import_price": {
+        "name": "Usage Price"
+      },
+      "water_plan_fixed_charges": {
+        "name": "Fixed Charges"
+      }
+    },
+    "update": {
+      "plan": {
+        "name": "Plan"
+      }
+    },
+    "select": {
+      "gas_active_plan": {
+        "name": "Plan"
+      },
+      "water_active_plan": {
+        "name": "Plan"
+      }
+    }
+  }
+}

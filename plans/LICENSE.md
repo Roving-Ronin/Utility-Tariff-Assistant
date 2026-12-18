@@ -6,7 +6,7 @@ The plan library, everything in this `plans/` folder (the plan files, the index,
 <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>).
 
 The same goes for the plan browser's data built from it (`data/` on
-<https://roving-ronin.github.io/energy-tariff-assistant/>).
+<https://roving-ronin.github.io/Utility-Tariff-Assistant/>).
 
 The code that reads and builds it (the integration, `scripts/`, `site/`) stays under the repository's GPL-3.0
 licence (`LICENSE` at the top of the repository).
@@ -15,7 +15,7 @@ licence (`LICENSE` at the top of the repository).
 
 Credit the library as, for example:
 
-> Plan data: Energy Tariff Assistant plan library (https://github.com/Roving-Ronin/energy-tariff-assistant), CC BY 4.0
+> Plan data: Utility Tariff Assistant plan library (https://github.com/Roving-Ronin/Utility-Tariff-Assistant), CC BY 4.0
 
 and say if you changed it.
 

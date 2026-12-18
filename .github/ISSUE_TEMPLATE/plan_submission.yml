@@ -8,9 +8,9 @@ body:
       value: |
         Thanks for helping build the plan library! Rates must **include GST**, per kWh, in dollars (e.g. `0.45331`, not `45.331c`).
 
-        The easiest source is your plan's **Basic Plan Information Document (BPID)** or the plan on [Energy Made Easy](https://www.energymadeeasy.gov.au/). If you can write the plan file yourself, a pull request is even better: see *Adding a plan to the library* in the [README](https://github.com/Roving-Ronin/energy-tariff-assistant/blob/main/README.md).
+        The easiest source is your plan's **Basic Plan Information Document (BPID)** or the plan on [Energy Made Easy](https://www.energymadeeasy.gov.au/). If you can write the plan file yourself, a pull request is even better: see *Adding a plan to the library* in the [README](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/README.md).
 
-        The plan library is shared under [CC BY 4.0](https://github.com/Roving-Ronin/energy-tariff-assistant/blob/main/plans/LICENSE.md): by submitting, you agree that what you add may be shared under that licence.
+        The plan library is shared under [CC BY 4.0](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/plans/LICENSE.md): by submitting, you agree that what you add may be shared under that licence.
   - type: dropdown
     id: kind
     attributes:
@@ -80,7 +80,7 @@ body:
     attributes:
       label: Plan JSON
       description: |
-        If you have the plan as a file (`ha_tariff_plan` format), paste it here. **Share this plan** in Energy Tariff Assistant (Settings → Devices & services → Energy Tariff Assistant → Configure) fills this in for you.
+        If you have the plan as a file (`ha_tariff_plan` format), paste it here. **Share this plan** in Utility Tariff Assistant (Settings → Devices & services → Utility Tariff Assistant → Configure) fills this in for you.
       render: json
     validations:
       required: false

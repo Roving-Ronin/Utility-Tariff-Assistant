@@ -51,7 +51,7 @@ class ReportError(Exception):
 def _get(url: str) -> bytes:
     if not url.startswith(FOLDER):
         raise ReportError(f"not NEMWeb's VicGas folder: {url}")
-    request = urllib.request.Request(url, headers={"User-Agent": "energy-tariff-assistant (heating values)"})  # noqa: S310
+    request = urllib.request.Request(url, headers={"User-Agent": "utility-tariff-assistant (heating values)"})  # noqa: S310
     with urllib.request.urlopen(request, timeout=60) as resp:  # noqa: S310 (only NEMWeb's https folder, checked above)
         return resp.read()
 
@@ -115,7 +115,7 @@ def merge(old: dict[str, dict], new: dict[str, dict], today: date) -> dict[str, 
 
 
 def document(zones: dict[str, dict], report: str) -> dict:
-    return {"format": "eta_heating_values", "version": 1,
+    return {"format": "uta_heating_values", "version": 1,
             "updated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
             "source": SOURCE, "report": report, "unit": "MJ/m3", "states": {"VIC": {"zones": zones}}}
 

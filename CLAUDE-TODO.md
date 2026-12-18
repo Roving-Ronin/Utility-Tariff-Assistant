@@ -7,6 +7,13 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 
 ## Waiting
 
+### Rename to Utility Tariff Assistant
+**Status (2026-12-16):** repo renamed (maintainer 2026-12-15) and v1.x set to pre-releases; the rebrand is the
+v2.0.0b1 PR, with UBA v0.1.0b5 reading the new domain. After both merge: the maintainer removes Energy Tariff
+Assistant from his Home Assistant, installs Utility Tariff Assistant (HACS, "Show beta versions") and adds his plans
+again; update the Energy Manager fork's library address (the old one redirects until then). Remove this item once
+v2.0.0b1 is installed and working.
+
 ### Before telling people to install it
 **Status (2026-12-10):** stable releases are out (v1.0.0, v1.1.0, v1.2.0, the last published from #170). Still left
 from the old "first stable release" list:
@@ -36,11 +43,11 @@ labelled "option 1" with no other option (25: could be read as the only feed-in)
 from the stage 3 PRs (every state, Residential and Business) before deciding.
 
 ### Utility Bill Assistant (the other repo)
-**Status (2026-12-12):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads ETA's entities, attributes and Active
+**Status (2026-12-12):** UBA (`Roving-Ronin/Utility-Bill-Assistant`) reads UTA's entities, attributes and Active
 Tariff's billing options: the list is in CLAUDE.md, "Read by Utility Bill Assistant", and the same list is in UBA's
 CLAUDE.md. Before renaming or changing anything on it, change UBA too (a linked PR there). Gas is released (v1.4.0):
 the Gas Tariff's entities and options are on both lists as **available, not read yet**, for UBA's gas view; UBA
-leaves ETA's gas plan entries out of its electricity choices by their `fuel` (UBA #4). Water (v1.5.0-v1.5.2) is on both
+leaves UTA's gas plan entries out of its electricity choices by their `fuel` (UBA #4). Water (v1.5.0-v1.5.2) is on both
 lists the same way (this repo's #197, UBA #6; water plan entries left out by `fuel` too). UBA's gas and water bill entry
 would call `enter_gas_bill` / `enter_water_bill` rather than keep its own. Findings for UBA
 go in an issue there, linked here.
@@ -59,8 +66,8 @@ plans", "Gas Tariff", "Gas heating values", "Gas coverage and postcodes"). Left:
 - **Dual-fuel plans:** none listed today (checked 2026-12-10).
 - **Entering a bill** (maintainer 2026-12-10, electricity, gas and water): confirm the period's start (suggested:
   the day after the last bill's read date) and the read that made this bill. Gas and water have it (enter_gas_bill,
-  enter_water_bill in v1.5.2). For electricity it's UBA's (`invoices.py`): **with ETA**, UBA sets the start through ETA's
-  `start_bill_period` (one set of periods); **without ETA**, UBA keeps the starts and reads itself. ETA stays
+  enter_water_bill in v1.5.2). For electricity it's UBA's (`invoices.py`): **with UTA**, UBA sets the start through UTA's
+  `start_bill_period` (one set of periods); **without UTA**, UBA keeps the starts and reads itself. UTA stays
   optional for UBA (in UBA's to-do too).
 
 ### Water charges (planned, after gas; v1.5.x)

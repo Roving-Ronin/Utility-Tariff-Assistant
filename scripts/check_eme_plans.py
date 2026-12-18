@@ -148,7 +148,7 @@ def merge(previous: dict[str, Any], results: dict[str, dict[str, Any]]) -> dict[
 def write_checks(results: dict[str, dict[str, Any]]) -> None:
     previous = load_json(CHECKS_PATH) if CHECKS_PATH.exists() else {}
     data = {
-        "format": "eta_eme_checks",
+        "format": "uta_eme_checks",
         "version": 1,
         "updated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "source": "Library plans checked against the AER's Energy Product Reference Data (Energy Made Easy)",

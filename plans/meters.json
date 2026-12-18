@@ -1,5 +1,5 @@
 {
-  "format": "eta_known_meters",
+  "format": "uta_known_meters",
   "version": 1,
   "description": "Grid energy sensors that setup suggests when the Energy dashboard names none. Each system: the Home Assistant platform that makes the sensor and a pattern its unique ID must match in full (Python regular expression). Add a system with a PR; give the source (repository and file) of each unique ID.",
   "systems": [

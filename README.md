@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" alt="Energy Tariff Assistant: Community Tariff Plans &amp; Utility Metering by Roving-Ronin" width="700"></p>
+<p align="center"><img src="images/banner.png" alt="Utility Tariff Assistant: Community Tariff Plans &amp; Utility Metering by Roving-Ronin" width="700"></p>
 
 [![Marketplace][marketplace-badge]][marketplace-url]
 [![release][release-badge]][release-url]
@@ -15,15 +15,16 @@
 ___
 
 > [!WARNING]
-> **Under development: please don't install this yet.** Energy Tariff Assistant is being built and tested.
+> **Under development: please don't install this yet.** Utility Tariff Assistant is being built and tested.
 > Entities, settings and stored meter totals may change or be reset between versions without a migration.
 > Watch or star the repository to hear when the first stable release is out.
 
-A Home Assistant custom integration for Australian electricity tariff plans. Import the plans you're on (or
+A Home Assistant custom integration for Australian electricity, gas and water tariff plans (formerly Energy Tariff
+Assistant). Import the plans you're on (or
 considering) from the shared library, a file or pasted JSON, choose the one you're on, and get **price sensors
 with forecasts** that the Energy dashboard, HAEO, EMHASS and Nimbus read directly:
 
-- `sensor.eta_grid_import_price` and `sensor.eta_grid_export_price`: the price now and the next 48 hours, for
+- `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price`: the price now and the next 48 hours, for
   the plan you're on. Switch plans and these keep their names and history.
 - **Capped rates** ("first 50 kWh free", "first 10 kWh at 15c") tracked against your grid energy sensors, so
   the price changes when the cap is used.
@@ -39,7 +40,7 @@ forecast, and the automations that switch them at every period boundary.
 
 ## Installation
 
-Energy Tariff Assistant isn't in the default list yet, so add it as a custom repository first.
+Utility Tariff Assistant isn't in the default list yet, so add it as a custom repository first.
 
 ### Marketplace (Home Assistant 2026.11 and newer)
 
@@ -48,9 +49,9 @@ Energy Tariff Assistant isn't in the default list yet, so add it as a custom rep
 Or add it manually:
 
 1. Go to **Settings → Marketplace**, open the ⋮ menu and choose **Custom repositories**
-2. Add `https://github.com/Roving-Ronin/energy-tariff-assistant` as an **Integration**
-3. Search for **Energy Tariff Assistant** and click **Download**
-4. Restart Home Assistant, then go to **Settings → Devices & services → Add integration → Energy Tariff Assistant**
+2. Add `https://github.com/Roving-Ronin/Utility-Tariff-Assistant` as an **Integration**
+3. Search for **Utility Tariff Assistant** and click **Download**
+4. Restart Home Assistant, then go to **Settings → Devices & services → Add integration → Utility Tariff Assistant**
 
 ### HACS (Home Assistant 2026.10 and older)
 
@@ -59,15 +60,15 @@ Or add it manually:
 Or add it manually:
 
 1. Open **HACS**, open the ⋮ menu and choose **Custom repositories**
-2. Add `https://github.com/Roving-Ronin/energy-tariff-assistant` as an **Integration**
-3. Search for **Energy Tariff Assistant** and click **Download**
-4. Restart Home Assistant, then go to **Settings → Devices & services → Add integration → Energy Tariff Assistant**
+2. Add `https://github.com/Roving-Ronin/Utility-Tariff-Assistant` as an **Integration**
+3. Search for **Utility Tariff Assistant** and click **Download**
+4. Restart Home Assistant, then go to **Settings → Devices & services → Add integration → Utility Tariff Assistant**
 
 Needs Home Assistant 2026.11 or newer.
 
 ## Setup
 
-1. **Add a plan:** Settings → Devices & services → Add integration → **Energy Tariff Assistant**, then choose
+1. **Add a plan:** Settings → Devices & services → Add integration → **Utility Tariff Assistant**, then choose
    where the plan comes from:
    - **Shared plan library:** browse it first in the [plan browser][plan-browser] if you like. Then narrow it down
      step by step (fuel, customer type and country, your postcode, retailer) and pick the plan, newest first.
@@ -88,7 +89,7 @@ Needs Home Assistant 2026.11 or newer.
      and customer type first (the retailers selling there are then listed, from Energy Made Easy; you can type
      another), then retailer, plan name, start date and daily supply charge; then import and feed-in, each one
      rate all the time or time of use, with caps if the plan has them ("first 50 kWh a day free, then
-     Shoulder"). You check a summary before saving. The plan is saved to `energy_tariff_assistant/plans/` in your
+     Shoulder"). You check a summary before saving. The plan is saved to `utility_tariff_assistant/plans/` in your
      config folder and can be shared with the library afterwards.
    - **Paste plan JSON** or a **plan file in my config folder** (see *Plan format* below).
 
@@ -107,7 +108,7 @@ Needs Home Assistant 2026.11 or newer.
    counts the same readings toward its own caps.
    When Active Tariff is set up it **backfills the bill period so far** from Home Assistant's long-term statistics
    of those sensors, so Today and Total (and capped-rate counters) don't start at zero. Run **Backfill from
-   statistics** (`energy_tariff_assistant.backfill`) after changing the sensors or the bill dates: it counts the
+   statistics** (`utility_tariff_assistant.backfill`) after changing the sensors or the bill dates: it counts the
    bill period again (up to 100 days), replacing what was counted for it. Statistics are hourly, so an hour that
    crosses a :30 boundary is shared half and half; demand charges aren't rebuilt (a peak half hour can't be told
    from hourly figures).
@@ -120,21 +121,21 @@ Needs Home Assistant 2026.11 or newer.
 
 | Entity | What it is |
 | --- | --- |
-| `select.eta_grid_active_tariff_plan` | The plan you're on, from your imported plans ("Plan") |
-| `sensor.eta_grid_import_price` | Price now, `AUD/kWh`, with forecasts (below). **Energy dashboard:** Grid consumption → *Use an entity with current price*. **HAEO, Nimbus:** the import price sensor |
-| `sensor.eta_grid_export_price` | Feed-in price now (positive: what you're paid), with forecasts |
-| `sensor.eta_grid_import_cost_lifetime` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
-| `sensor.eta_grid_export_compensation_lifetime` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
-| `sensor.eta_grid_supply_charge_rate` | The plan in use's daily supply charge ($/day), following it like the grid prices (attribute `active_plan`) |
-| `sensor.eta_grid_supply_charge_lifetime` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
-| `sensor.eta_grid_demand_charge_lifetime` | Only when one of your plans has a demand charge |
-| `sensor.eta_grid_controlled_load_1_price` | Only with a control load 1 energy sensor set: the plan in use's control-load price now, with forecasts (same for `_2`) |
-| `sensor.eta_grid_controlled_load_1_cost_lifetime`, `…_supply_charge_lifetime` | The control load's energy cost, and its own daily supply charge (kept apart from the house's; same for `_2`) |
-| `sensor.eta_grid_controlled_load_1_supply_charge_rate` | The plan in use's daily fee for that control load ($/day; 0 when it has none) |
-| `sensor.eta_grid_supply_charges_lifetime` | With a control load sensor set: the house's and the control loads' supply charges added up (attribute `daily_rate`) |
+| `select.uta_grid_active_tariff_plan` | The plan you're on, from your imported plans ("Plan") |
+| `sensor.uta_grid_import_price` | Price now, `AUD/kWh`, with forecasts (below). **Energy dashboard:** Grid consumption → *Use an entity with current price*. **HAEO, Nimbus:** the import price sensor |
+| `sensor.uta_grid_export_price` | Feed-in price now (positive: what you're paid), with forecasts |
+| `sensor.uta_grid_import_cost_lifetime` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
+| `sensor.uta_grid_export_compensation_lifetime` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
+| `sensor.uta_grid_supply_charge_rate` | The plan in use's daily supply charge ($/day), following it like the grid prices (attribute `active_plan`) |
+| `sensor.uta_grid_supply_charge_lifetime` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
+| `sensor.uta_grid_demand_charge_lifetime` | Only when one of your plans has a demand charge |
+| `sensor.uta_grid_controlled_load_1_price` | Only with a control load 1 energy sensor set: the plan in use's control-load price now, with forecasts (same for `_2`) |
+| `sensor.uta_grid_controlled_load_1_cost_lifetime`, `…_supply_charge_lifetime` | The control load's energy cost, and its own daily supply charge (kept apart from the house's; same for `_2`) |
+| `sensor.uta_grid_controlled_load_1_supply_charge_rate` | The plan in use's daily fee for that control load ($/day; 0 when it has none) |
+| `sensor.uta_grid_supply_charges_lifetime` | With a control load sensor set: the house's and the control loads' supply charges added up (attribute `daily_rate`) |
 
 Every `_lifetime` also comes as `_today` (since midnight, "Import Cost - Today") and `_total` (this bill period so
-far, see **Bill periods**: "Import Cost - Total"), e.g. `sensor.eta_grid_supply_charge_total`. Each plan
+far, see **Bill periods**: "Import Cost - Total"), e.g. `sensor.uta_grid_supply_charge_total`. Each plan
 shows its own rates: `sensor.<plan>_supply_charge` (AUD/day) and, for its control loads,
 `sensor.<plan>_controlled_load_1_price` / `_supply_charge`.
 
@@ -153,18 +154,18 @@ them, so tools built for it work):
 The forecasts aren't recorded in history. For EMHASS, for example:
 
 ```yaml
-"load_cost_forecast": {{ (state_attr('sensor.eta_grid_import_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
-"prod_price_forecast": {{ (state_attr('sensor.eta_grid_export_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
+"load_cost_forecast": {{ (state_attr('sensor.uta_grid_import_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
+"prod_price_forecast": {{ (state_attr('sensor.uta_grid_export_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
 ```
 
-**Switching plans:** choose another in `select.eta_grid_active_tariff_plan`, in Active Tariff → Configure, or with the
-**Set active plan** action (`energy_tariff_assistant.set_active_plan`, by plan entry or device), e.g. from an
+**Switching plans:** choose another in `select.uta_grid_active_tariff_plan`, in Active Tariff → Configure, or with the
+**Set active plan** action (`utility_tariff_assistant.set_active_plan`, by plan entry or device), e.g. from an
 automation on the day you change retailer. From that moment the grid sensors follow the new plan; their names,
 history and the totals carry on. If you remove the plan in use, Active Tariff shows *No active plan* (and a
 repair) until you choose one: it never picks another on its own.
 
 **Switching later:** add the new plan ahead of time, then in Active Tariff → Configure choose **Switch to plan** and
-**Switch at** (or use the **Schedule plan switch** action, `energy_tariff_assistant.schedule_plan_switch`, with a
+**Switch at** (or use the **Schedule plan switch** action, `utility_tariff_assistant.schedule_plan_switch`, with a
 plan and a time). The select shows the waiting switch (`scheduled_plan`, `scheduled_at`); if Home Assistant is off
 at that moment it switches when it starts. **Cancel plan switch** cancels it, and removing the plan it's waiting
 for cancels it with a repair.
@@ -178,14 +179,14 @@ your usage: `sensor.<plan>_bill_estimate_total` ("Bill Estimate - Total": this b
 aren't included. **To compare a plan you're not on, add it**: it doesn't become active, it just counts alongside.
 The backfill fills both from your statistics (from the last bill's start), so they're useful straight away.
 
-`sensor.eta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
+`sensor.uta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
 and every plan ranked in `plans` (`plan`, `entity_id`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`,
 `vs_in_use_last_bill`, `start`, `complete`). Its `actual` attribute is what **Active Tariff** counted, on whichever
 plan was in use each day, so a switch part-way through a bill shows here: `this_bill`, `last_bill`, `start`,
 `complete`, `last_bill_complete`, and `plans_used` / `plans_used_last_bill` (each plan and the day it started).
 
 **Plan comparison card:** the integration ships a dashboard card, loaded for you (no resource to add): Edit
-dashboard → Add card → **Plan comparison** (`type: custom:eta-plan-comparison-card`). Plans cheapest first, with
+dashboard → Add card → **Plan comparison** (`type: custom:uta-plan-comparison-card`). Plans cheapest first, with
 **Cheapest** and **In use** badges, the saving, a bar per plan, this bill and last bill, and ⚠ where not every day
 was counted; click a plan for its estimate. Above them, an **Actual** row: Active Tariff's own figure, listing the
 plans it was on when you switched mid-bill. Options: `title`, `show_actual`, `show_last_bill`, `show_bars`, `sort`
@@ -197,7 +198,7 @@ title: Plan comparison
 content: >-
   | Plan | This bill | Last bill | vs in use |
   |:--|--:|--:|--:|
-  {% for p in state_attr('sensor.eta_grid_cheapest_plan', 'plans') or [] -%}
+  {% for p in state_attr('sensor.uta_grid_cheapest_plan', 'plans') or [] -%}
   | {{ p.plan | replace(' ', '&nbsp;') }}{% if p.in_use %} <ha-icon icon="mdi:check-circle"></ha-icon>&nbsp;**in&nbsp;use**{% endif %}{% if loop.first %} <ha-icon icon="mdi:trophy"></ha-icon>&nbsp;**cheapest**{% endif %} | ${{ '%.2f' % p.this_bill }} | {{ '$%.2f' % p.last_bill if p.last_bill is not none else '-' }} | {{ '%+.2f' % p.vs_in_use if p.vs_in_use and not p.in_use else '-' }} |
   {% endfor %}
 ```
@@ -212,22 +213,22 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 
 | Entity | What it is |
 | --- | --- |
-| `select.eta_gas_active_tariff_plan` | The gas plan you're on |
-| `sensor.eta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
-| `sensor.eta_gas_usage_mj` | Gas used in MJ, ever-increasing. **Energy dashboard:** Gas consumption, with `sensor.eta_gas_import_cost_lifetime` as its cost |
-| `sensor.eta_gas_usage_m3` | The same in your meter's m³ |
-| `sensor.eta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
-| `sensor.eta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
-| `sensor.eta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
+| `select.uta_gas_active_tariff_plan` | The gas plan you're on |
+| `sensor.uta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
+| `sensor.uta_gas_usage_mj` | Gas used in MJ, ever-increasing. **Energy dashboard:** Gas consumption, with `sensor.uta_gas_import_cost_lifetime` as its cost |
+| `sensor.uta_gas_usage_m3` | The same in your meter's m³ |
+| `sensor.uta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
+| `sensor.uta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
+| `sensor.uta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
 
 Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge`, `_bill_estimate_total` /
 `_last_bill` and library updates.
 
 **How gas is priced:** retailers price gas in MJ, and most plans' blocks are per day ("the first 20.7 MJ a day at
 5.1c"). Basic gas meters aren't read daily, so a bill applies a block as its daily limit times the bill's days,
-however the gas was used; Energy Tariff Assistant prices the bill period the same way. MJ = m³ x heat value x
+however the gas was used; Utility Tariff Assistant prices the bill period the same way. MJ = m³ x heat value x
 correction factor, and both change from bill to bill. When the bill comes, run **Enter gas bill**
-(`energy_tariff_assistant.enter_gas_bill`) with its dates, heat value, correction factor and, if you like, the meter
+(`utility_tariff_assistant.enter_gas_bill`) with its dates, heat value, correction factor and, if you like, the meter
 reads and the next scheduled read: its days are priced again with its figures (scaled to the reads), and the next
 gas bill period starts the day after it ends. Until the next bill is entered, its days use the last bill's figures.
 
@@ -245,13 +246,13 @@ periods start (meter reads by default: most are quarterly). Active Tariff then h
 
 | Entity | What it is |
 | --- | --- |
-| `select.eta_water_active_tariff_plan` | The water plan you're on |
-| `sensor.eta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
-| `sensor.eta_water_usage` | Water used in m³ (= kL), ever-increasing. **Energy dashboard:** Water consumption, with `sensor.eta_water_usage_cost_lifetime` as its cost |
-| `sensor.eta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
-| `sensor.eta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
-| `sensor.eta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
-| `sensor.eta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost plus the fixed charges **Water bill includes** names |
+| `select.uta_water_active_tariff_plan` | The water plan you're on |
+| `sensor.uta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
+| `sensor.uta_water_usage` | Water used in m³ (= kL), ever-increasing. **Energy dashboard:** Water consumption, with `sensor.uta_water_usage_cost_lifetime` as its cost |
+| `sensor.uta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
+| `sensor.uta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
+| `sensor.uta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
+| `sensor.uta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost plus the fixed charges **Water bill includes** names |
 
 Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates.
 
@@ -278,8 +279,8 @@ postcode or the bill anywhere: you add the postcode on GitHub, and only figures 
 
 **Already have your water or gas meter in the Energy dashboard?** Setup suggests it, so the Water or Gas Tariff counts
 the same meter. Keep it in the Energy dashboard and set its cost to "Use an entity with current price":
-`sensor.eta_water_import_price` for water, `sensor.eta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ). Don't
-add `sensor.eta_water_usage` or `sensor.eta_gas_usage_mj` as well, or the same water or gas is counted twice.
+`sensor.uta_water_import_price` for water, `sensor.uta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ). Don't
+add `sensor.uta_water_usage` or `sensor.uta_gas_usage_mj` as well, or the same water or gas is counted twice.
 
 ### Each imported plan
 
@@ -287,17 +288,17 @@ With a plan named *CovaU - SolarMax TOU*:
 
 | Entity | What it is |
 | --- | --- |
-| `sensor.eta_covau_solarmaxtou_import_price` / `_export_price` | This plan's prices and forecasts (same attributes as above), whether or not it's the plan in use: handy for comparing |
-| `sensor.eta_covau_solarmaxtou_import_free_used` | One per capped rate: kWh counted toward the cap since it last reset. Attributes `cap_kwh`, `remaining_kwh`, `resets`, `over_cap_rate_from`, `rate_now` |
-| `update.eta_covau_solarmaxtou_plan` | Library plans only: on when the library has newer prices or a new version of this plan. It shows what changes (e.g. *Import Peak: 0.45331 → 0.4621*); **Install** replaces the plan in place |
+| `sensor.uta_covau_solarmaxtou_import_price` / `_export_price` | This plan's prices and forecasts (same attributes as above), whether or not it's the plan in use: handy for comparing |
+| `sensor.uta_covau_solarmaxtou_import_free_used` | One per capped rate: kWh counted toward the cap since it last reset. Attributes `cap_kwh`, `remaining_kwh`, `resets`, `over_cap_rate_from`, `rate_now` |
+| `update.uta_covau_solarmaxtou_plan` | Library plans only: on when the library has newer prices or a new version of this plan. It shows what changes (e.g. *Import Peak: 0.45331 → 0.4621*); **Install** replaces the plan in place |
 
 Entity IDs come from the plan when you add it and never change after: installing an update, or replacing the plan
 (**Configure → Replace the tariff plan**), keeps every name, ID and history.
 
 ### Plan files for other tools
 
-Each plan's JSON is written to `energy_tariff_assistant/active/<entity prefix>.json` in your config folder, and
-the plan in use to `energy_tariff_assistant/active/active.json`, kept up to date when you switch or update. Other
+Each plan's JSON is written to `utility_tariff_assistant/active/<entity prefix>.json` in your config folder, and
+the plan in use to `utility_tariff_assistant/active/active.json`, kept up to date when you switch or update. Other
 tools (Energy Manager, scripts) can read them; see [docs/using-plans.md](docs/using-plans.md).
 
 ## What the numbers mean (and don't)
@@ -323,12 +324,12 @@ The cost and compensation totals show the kWh behind them (`energy_kwh`) and the
 and which grid sensor they count (`source`). Totals are written at most every 30 seconds (every reading still
 counts), so a meter that reports every few seconds doesn't fill the history database.
 
-**Set total** (`energy_tariff_assistant.calibrate`) sets one of the totals, e.g. to match a bill:
+**Set total** (`utility_tariff_assistant.calibrate`) sets one of the totals, e.g. to match a bill:
 
 ```yaml
-action: energy_tariff_assistant.calibrate
+action: utility_tariff_assistant.calibrate
 target:
-  entity_id: sensor.eta_grid_import_cost_lifetime
+  entity_id: sensor.uta_grid_import_cost_lifetime
 data:
   value: 412.37
 ```
@@ -349,7 +350,7 @@ on the first sensor, change it in that plan's options (**Match the plan's contro
 **Demand charges** (plans that charge for your highest half hour in a window, e.g. weekdays 5pm-8pm): each plan
 gets a `sensor.<plan>_demand_<charge>_peak` (kW) per demand charge, measured from the grid import sensor: the
 highest 30-minute reading in the charge's windows this month (or billing cycle, or rolling 12 months, as the plan
-says), with the rate, days counted and the charge so far as attributes. `sensor.eta_grid_demand_charge_lifetime` on
+says), with the rate, days counted and the charge so far as attributes. `sensor.uta_grid_demand_charge_lifetime` on
 Active Tariff is the running $ total for the plan in use: peak kW x rate x days, as Energy Made Easy explains it. A
 new, higher peak re-prices the earlier days of the month, so the total jumps by the difference. A rolling 12-month
 charge only knows the months it has measured.
@@ -375,7 +376,7 @@ any time no other window claims.
 - **Holidays**: `"holidays": {"treat_as": "sunday"}` treats public holidays (from `python-holidays`, by state)
   as Sundays.
 - **Seasons**, **demand charges** and **controlled load** are supported in the format; see
-  [`schema/tariff-plan.schema.json`](custom_components/energy_tariff_assistant/schema/tariff-plan.schema.json).
+  [`schema/tariff-plan.schema.json`](custom_components/utility_tariff_assistant/schema/tariff-plan.schema.json).
 
 See [`plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json`](plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json)
 for a complete example.
@@ -391,7 +392,7 @@ copy prices the same (it can still be wrong, so it isn't the same as Confirmed),
 doesn't (tick **Differs from EME** to list them). Its **Coverage** page shows which distributors have no library
 plans yet.
 
-**From Home Assistant:** Settings → Devices & services → Energy Tariff Assistant → **Configure** → **Share this
+**From Home Assistant:** Settings → Devices & services → Utility Tariff Assistant → **Configure** → **Share this
 plan with the plan library**. It opens the [plan submission form][plan-form] on GitHub with the plan filled in
 (rates, times, retailer and region only; nothing about your home, meters or usage). Nothing is sent from Home
 Assistant: you check the form and submit it from your own GitHub account. A plan too long for a link is shown
@@ -418,8 +419,8 @@ python -m pytest
 
 | Path | What it is |
 | --- | --- |
-| `custom_components/energy_tariff_assistant/engine/` | Rate engine and metering: plan model, resolver, forecast, validator, ledger. No Home Assistant imports, so the plan scripts and CI use it directly. |
-| `custom_components/energy_tariff_assistant/` | The integration: config flow, runtime (state tracking, timers, storage), sensors. |
+| `custom_components/utility_tariff_assistant/engine/` | Rate engine and metering: plan model, resolver, forecast, validator, ledger. No Home Assistant imports, so the plan scripts and CI use it directly. |
+| `custom_components/utility_tariff_assistant/` | The integration: config flow, runtime (state tracking, timers, storage), sensors. |
 | `plans/` | Shared plan library, plus the generated index (`plans/index/`, one file per state and customer type, and `plans/index/ids/` to look plans up by plan ID). |
 | `scripts/` | `validate_plans.py`, `build_index.py`, `import_energy_manager.py`, `fetch_eme_retailers.py` (see *Retailer coverage*). |
 | `tests/` | Engine tests (run with just `holidays`, `jsonschema`, `pytest`). |
@@ -492,7 +493,7 @@ To try it locally: `python scripts/build_site.py --out /tmp/site && python -m ht
 
 Merge a PR titled with its version (e.g. `v0.2.0: demand charges`) and with a `## v0.2.0 (YYYY-MM-DD)` section in
 `CHANGELOG.md`: the Auto Release workflow publishes the release, writes the version into `manifest.json`, attaches
-`energy_tariff_assistant.zip` and commits the version back to `main`. **`[skip release]`** in the PR title, or on a line of
+`utility_tariff_assistant.zip` and commits the version back to `main`. **`[skip release]`** in the PR title, or on a line of
 its own in the description, merges without releasing (a sentence that only mentions it doesn't count).
 
 ## Licence
@@ -501,7 +502,7 @@ The code is GPL-3.0. See `LICENSE`.
 
 The **plan library** (`plans/`, and the plan browser's data built from it) is
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it anywhere, commercial use included, with credit
-(*"Plan data: Energy Tariff Assistant plan library, CC BY 4.0"* and a link to this repository). It covers the
+(*"Plan data: Utility Tariff Assistant plan library, CC BY 4.0"* and a link to this repository). It covers the
 library's own work (the plan files, conversions, notes and tables); the prices themselves are the retailers'.
 Plan submissions and corrections are accepted under the same licence. See [`plans/LICENSE.md`](plans/LICENSE.md).
 
@@ -509,7 +510,7 @@ Data from others:
 - Plans converted from Energy Made Easy come from the AER's Energy Product Reference Data (Consumer Data Right),
   which the retailers supply.
 - WA plans come from Synergy's and Horizon Power's published prices and the WA Government's DEBS schedule.
-- The postcode table (`custom_components/energy_tariff_assistant/data/postcodes.json`) is based on
+- The postcode table (`custom_components/utility_tariff_assistant/data/postcodes.json`) is based on
   Australian Bureau of Statistics data: ASGS Postal Areas, licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Postal Areas are the ABS's approximation of postcodes.
 - Victoria's gas heating values (`plans/AU/Gas/heating_values.json`) come from AEMO's INT139a Daily Zonal Heating
@@ -523,29 +524,29 @@ Data from others:
 
 <!-- Badges -->
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square
-[release-badge]: https://img.shields.io/github/v/release/Roving-Ronin/energy-tariff-assistant?style=flat-square&color=blue&label=Release
-[downloads-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRoving-Ronin%2Fenergy-tariff-assistant%2Fbadges%2Fdownloads.json&style=flat-square&label=Downloads%20since%20v1.0.0
-[installs-badge]: https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=integration%20usage&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.energy_tariff_assistant.total&style=flat-square
+[release-badge]: https://img.shields.io/github/v/release/Roving-Ronin/Utility-Tariff-Assistant?style=flat-square&color=blue&label=Release
+[downloads-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRoving-Ronin%2FUtility-Tariff-Assistant%2Fbadges%2Fdownloads.json&style=flat-square&label=Downloads
+[installs-badge]: https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=integration%20usage&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.utility_tariff_assistant.total&style=flat-square
 [maintained-badge]: https://img.shields.io/badge/Maintained-yes-brightgreen?style=flat-square
-[activity-badge]: https://img.shields.io/github/commit-activity/y/Roving-Ronin/energy-tariff-assistant?style=flat-square&label=Commit%20Activity
-[license-badge]: https://img.shields.io/github/license/Roving-Ronin/energy-tariff-assistant?style=flat-square&label=License
-[repo-stars-badge]: https://img.shields.io/github/stars/Roving-Ronin/energy-tariff-assistant?style=flat-square&logo=github&label=Repo%20Stars
-[validate-badge]: https://img.shields.io/github/actions/workflow/status/Roving-Ronin/energy-tariff-assistant/validate.yaml?branch=main&label=Validate&style=flat-square
-[tests-badge]: https://img.shields.io/github/actions/workflow/status/Roving-Ronin/energy-tariff-assistant/tests.yaml?branch=main&label=Tests&style=flat-square
+[activity-badge]: https://img.shields.io/github/commit-activity/y/Roving-Ronin/Utility-Tariff-Assistant?style=flat-square&label=Commit%20Activity
+[license-badge]: https://img.shields.io/github/license/Roving-Ronin/Utility-Tariff-Assistant?style=flat-square&label=License
+[repo-stars-badge]: https://img.shields.io/github/stars/Roving-Ronin/Utility-Tariff-Assistant?style=flat-square&logo=github&label=Repo%20Stars
+[validate-badge]: https://img.shields.io/github/actions/workflow/status/Roving-Ronin/Utility-Tariff-Assistant/validate.yaml?branch=main&label=Validate&style=flat-square
+[tests-badge]: https://img.shields.io/github/actions/workflow/status/Roving-Ronin/Utility-Tariff-Assistant/tests.yaml?branch=main&label=Tests&style=flat-square
 
 <!-- Buttons -->
 [marketplace-button]: https://my.home-assistant.io/badges/marketplace_repository.svg
-[marketplace-url]: https://my.home-assistant.io/redirect/marketplace_repository/?owner=Roving-Ronin&repository=energy-tariff-assistant&category=integration
+[marketplace-url]: https://my.home-assistant.io/redirect/marketplace_repository/?owner=Roving-Ronin&repository=Utility-Tariff-Assistant&category=integration
 [hacs-button]: https://my.home-assistant.io/badges/hacs_repository.svg
-[hacs-url]: https://my.home-assistant.io/redirect/hacs_repository/?owner=Roving-Ronin&repository=energy-tariff-assistant&category=integration
+[hacs-url]: https://my.home-assistant.io/redirect/hacs_repository/?owner=Roving-Ronin&repository=Utility-Tariff-Assistant&category=integration
 
 <!-- Links -->
-[repo-url]: https://github.com/Roving-Ronin/energy-tariff-assistant
-[release-url]: https://github.com/Roving-Ronin/energy-tariff-assistant/releases
+[repo-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant
+[release-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/releases
 [installs-url]: https://analytics.home-assistant.io/custom_integrations.json
-[commits-url]: https://github.com/Roving-Ronin/energy-tariff-assistant/commits/main
-[validate-url]: https://github.com/Roving-Ronin/energy-tariff-assistant/actions/workflows/validate.yaml
-[tests-url]: https://github.com/Roving-Ronin/energy-tariff-assistant/actions/workflows/tests.yaml
-[license-url]: https://github.com/Roving-Ronin/energy-tariff-assistant/blob/main/LICENSE
-[plan-form]: https://github.com/Roving-Ronin/energy-tariff-assistant/issues/new?template=plan_submission.yml
-[plan-browser]: https://roving-ronin.github.io/energy-tariff-assistant/
+[commits-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/commits/main
+[validate-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/actions/workflows/validate.yaml
+[tests-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/actions/workflows/tests.yaml
+[license-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/LICENSE
+[plan-form]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=plan_submission.yml
+[plan-browser]: https://roving-ronin.github.io/Utility-Tariff-Assistant/

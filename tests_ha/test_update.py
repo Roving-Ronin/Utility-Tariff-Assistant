@@ -10,8 +10,8 @@ import pytest
 
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.energy_tariff_assistant import updates
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant import updates
+from custom_components.utility_tariff_assistant.const import (
     CONF_LIBRARY_FILE,
     CONF_PLAN,
     CONF_PLAN_SOURCE,

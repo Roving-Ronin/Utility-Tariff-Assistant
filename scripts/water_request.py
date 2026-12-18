@@ -24,7 +24,7 @@ from typing import Any
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
-sys.path.insert(0, str(REPO / "custom_components" / "energy_tariff_assistant"))
+sys.path.insert(0, str(REPO / "custom_components" / "utility_tariff_assistant"))
 
 import build_water_plans  # noqa: E402
 from _common import PLANS_DIR, plan_relpath  # noqa: E402
@@ -36,8 +36,8 @@ STATES = {"NSW": "1", "VIC": "2", "QLD": "3", "SA": "4", "WA": "5", "TAS": "6", 
 UNITS = {"per_day", "per_quarter", "per_year"}
 KINDS = {"sewerage", "drainage", "other"}
 TOLERANCE = 0.005  # half a cent: price lists round
-BROWSER = "https://roving-ronin.github.io/energy-tariff-assistant/"
-ISSUES = "https://github.com/Roving-Ronin/energy-tariff-assistant/issues"
+BROWSER = "https://roving-ronin.github.io/Utility-Tariff-Assistant/"
+ISSUES = "https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues"
 
 
 def load(name: str) -> dict[str, Any]:

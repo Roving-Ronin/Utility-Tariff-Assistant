@@ -12,7 +12,7 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers import issue_registry as ir
 
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant.const import (
     ACTIVE_TITLE,
     ACTIVE_UNIQUE_ID,
     CONF_KIND,
@@ -34,7 +34,7 @@ from custom_components.energy_tariff_assistant.const import (
     LIBRARY_POSTCODES_BY_FUEL,
     SOURCE_PASTE,
 )
-from custom_components.energy_tariff_assistant.engine import water
+from custom_components.utility_tariff_assistant.engine import water
 
 pytest.importorskip("pytest_homeassistant_custom_component")
 from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed  # noqa: E402
@@ -46,7 +46,7 @@ GOULBURN_FILE = "plans/AU/Water/NSW/GoulburnMulwareeCouncil/GoulburnMulwareeCoun
 SYDNEY_FILE = "plans/AU/Water/NSW/SydneyWater/SydneyWater-Residential-NSW-SydneyWater-20260701.json"
 METER = "sensor.water_meter"
 LITRES = {"unit_of_measurement": "L", "device_class": "water", "state_class": "total_increasing"}
-SLUG = "eta_goulburnmulwareecouncil_residential"
+SLUG = "uta_goulburnmulwareecouncil_residential"
 
 
 def _plan(file: str) -> dict:
@@ -108,25 +108,25 @@ async def test_water_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, f
     hass.states.async_set(METER, "103000", LITRES)  # 3 kL
     await hass.async_block_till_done()
 
-    assert _num(hass, "sensor.eta_water_usage") == pytest.approx(3.0)
+    assert _num(hass, "sensor.uta_water_usage") == pytest.approx(3.0)
     # This bill so far, 1-3 December: Goulburn's 0.8 kL a day x 3 days at $3.61, the rest at $4.89
     expected = water.usage_cost(goulburn, 3.0, 3, True, 20).total
     assert expected == pytest.approx(2.4 * 3.61 + 0.6 * 4.89)
-    assert _num(hass, "sensor.eta_water_usage_cost_total") == pytest.approx(expected, abs=1e-4)
+    assert _num(hass, "sensor.uta_water_usage_cost_total") == pytest.approx(expected, abs=1e-4)
     fixed_day = (221 + 864) / 365
-    assert _num(hass, "sensor.eta_water_fixed_charges_rate") == pytest.approx(fixed_day, abs=1e-5)
-    assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx(3 * fixed_day, abs=1e-4)
-    assert _num(hass, "sensor.eta_water_fixed_charges_today") == pytest.approx(fixed_day, abs=1e-4)
-    assert _num(hass, "sensor.eta_water_bill_total") == pytest.approx(expected + 3 * fixed_day, abs=1e-4)
+    assert _num(hass, "sensor.uta_water_fixed_charges_rate") == pytest.approx(fixed_day, abs=1e-5)
+    assert _num(hass, "sensor.uta_water_fixed_charges_total") == pytest.approx(3 * fixed_day, abs=1e-4)
+    assert _num(hass, "sensor.uta_water_fixed_charges_today") == pytest.approx(fixed_day, abs=1e-4)
+    assert _num(hass, "sensor.uta_water_bill_total") == pytest.approx(expected + 3 * fixed_day, abs=1e-4)
     # Past the allowance: the second step's price; m³ is kL, for the Energy dashboard's water cost
-    price = hass.states.get("sensor.eta_water_import_price")
+    price = hass.states.get("sensor.uta_water_import_price")
     assert float(price.state) == pytest.approx(4.89) and price.attributes["unit_of_measurement"] == "AUD/m³"
-    charges = hass.states.get("sensor.eta_water_fixed_charges_total").attributes["charges"]
+    charges = hass.states.get("sensor.uta_water_fixed_charges_total").attributes["charges"]
     assert set(charges) == {"water_access", "sewerage"}
     # The November bill (counting from 20 November) closed into the lifetime totals
-    lifetime = _num(hass, "sensor.eta_water_fixed_charges_lifetime")
+    lifetime = _num(hass, "sensor.uta_water_fixed_charges_lifetime")
     assert lifetime == pytest.approx((11 + 3) * fixed_day, abs=1e-3)
-    assert hass.states.get("select.eta_water_active_tariff_plan").state == "Goulburn Mulwaree Council - Residential"
+    assert hass.states.get("select.uta_water_active_tariff_plan").state == "Goulburn Mulwaree Council - Residential"
     # The plan entry's own figures follow the home's settings
     assert _num(hass, f"sensor.{SLUG}_fixed_charges") == pytest.approx(fixed_day, abs=1e-5)
     assert _num(hass, f"sensor.{SLUG}_import_price") == pytest.approx(4.89)
@@ -137,8 +137,8 @@ async def test_water_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, f
     assert _device(hass, ACTIVE_UNIQUE_ID) is None
     assert ir.async_get(hass).async_get_issue(DOMAIN, "no_active_plan") is None
     registry = er.async_get(hass)
-    assert registry.async_get("sensor.eta_water_bill_total").unique_id == "active_water_tariff_bill_total"
-    assert hass.states.get("sensor.eta_water_bill_total").attributes["friendly_name"] == "Water Tariff Water Bill - Total"
+    assert registry.async_get("sensor.uta_water_bill_total").unique_id == "active_water_tariff_bill_total"
+    assert hass.states.get("sensor.uta_water_bill_total").attributes["friendly_name"] == "Water Tariff Water Bill - Total"
 
 
 async def test_a_larger_meter_and_no_sewer(hass, sydney, freezer, water_entry, goulburn):
@@ -147,32 +147,32 @@ async def test_a_larger_meter_and_no_sewer(hass, sydney, freezer, water_entry, g
     hass.states.async_set(METER, "103000", LITRES)
     await hass.async_block_till_done()
     # 25 mm: the larger access charge, no sewerage; a 1.3 kL a day allowance (3 kL in 3 days stays in step 1)
-    assert _num(hass, "sensor.eta_water_fixed_charges_rate") == pytest.approx(347 / 365, abs=1e-5)
-    assert _num(hass, "sensor.eta_water_import_price") == pytest.approx(3.61)
+    assert _num(hass, "sensor.uta_water_fixed_charges_rate") == pytest.approx(347 / 365, abs=1e-5)
+    assert _num(hass, "sensor.uta_water_import_price") == pytest.approx(3.61)
 
 
 async def test_quarterly_fixed_charges_come_in_advance(hass, sydney, freezer, water_entry):
     """A council that bills a quarter of each yearly charge every calendar quarter: on 1 January, the quarter."""
     _hub(hass, water_entry, **{CONF_WATER_FIXED_BILLING: "quarterly"})
     await _start(hass, freezer, "2026-12-30T09:00:00+11:00", water_entry)
-    assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx(0.0)  # no quarter started yet
+    assert _num(hass, "sensor.uta_water_fixed_charges_total") == pytest.approx(0.0)  # no quarter started yet
     freezer.move_to("2027-01-01T00:00:05+11:00")
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
-    assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx((221 + 864) / 4, abs=1e-3)
-    assert _num(hass, "sensor.eta_water_fixed_charges_today") == pytest.approx((221 + 864) / 4, abs=1e-3)
+    assert _num(hass, "sensor.uta_water_fixed_charges_total") == pytest.approx((221 + 864) / 4, abs=1e-3)
+    assert _num(hass, "sensor.uta_water_fixed_charges_today") == pytest.approx((221 + 864) / 4, abs=1e-3)
 
 
 async def test_optional_charges_skipped(hass, sydney, freezer):
     """Sydney Water: stormwater only for homes in a stormwater area."""
     plan = _plan(SYDNEY_FILE)
     entry = MockConfigEntry(domain=DOMAIN, version=2, title="Sydney Water - Residential",
-                            data={CONF_KIND: KIND_PLAN, CONF_SLUG: "eta_sydneywater_residential"},
+                            data={CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_sydneywater_residential"},
                             options={CONF_PLAN: plan, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
     entry.add_to_hass(hass)
     _hub(hass, entry, **{CONF_WATER_METER_MM: None, CONF_WATER_SKIP: ["stormwater"]})
     await _start(hass, freezer, "2026-12-03T09:00:00+11:00", entry)
-    charges = hass.states.get("sensor.eta_water_fixed_charges_rate").attributes["charges"]
+    charges = hass.states.get("sensor.uta_water_fixed_charges_rate").attributes["charges"]
     assert set(charges) == {"water_access", "sewerage"}  # wastewater, Sydney Water's word
     assert charges["water_access"]["per_day"] == pytest.approx(26.65 / 92, abs=1e-4)
 
@@ -193,8 +193,8 @@ async def test_a_water_plan_first_sets_up_the_water_tariff(hass, sydney, goulbur
     hub = next(e for e in hass.config_entries.async_entries(DOMAIN) if e.data.get(CONF_KIND) == KIND_ACTIVE)
     assert hub.options[CONF_WATER_ACTIVE_ENTRY] == result["result"].entry_id
     assert hub.options[CONF_WATER_METER_MM] == 25 and hub.options[CONF_WATER_FIXED_BILLING] == "quarterly"
-    assert hass.states.get("sensor.eta_water_bill_total") is not None
-    assert hass.states.get("sensor.eta_grid_import_price") is None  # no electricity
+    assert hass.states.get("sensor.uta_water_bill_total") is not None
+    assert hass.states.get("sensor.uta_grid_import_price") is None  # no electricity
     # Its settings open straight on water
     result = await hass.config_entries.options.async_init(hub.entry_id)
     assert result["step_id"] == "water"
@@ -214,7 +214,7 @@ async def test_water_plan_from_the_library(hass, sydney, goulburn, aioclient_moc
              "customer_type": "residential", "effective_from": "2026-07-01", "effective_to": None}
     mock_library(aioclient_mock, [entry], fuel="water")
     aioclient_mock.get(LIBRARY_BASE_URL + LIBRARY_POSTCODES_BY_FUEL["water"].format(country="AU"),
-                       text=json.dumps({"format": "eta_postcodes", "postcodes": {"2580": {"Goulburn": 1}}}))
+                       text=json.dumps({"format": "uta_postcodes", "postcodes": {"2580": {"Goulburn": 1}}}))
     aioclient_mock.get(LIBRARY_BASE_URL + GOULBURN_FILE, text=json.dumps(goulburn))
     result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {CONF_SOURCE: "library"})
@@ -261,7 +261,7 @@ async def test_the_energy_dashboards_water_meter_is_suggested(hass, sydney, goul
 
 
 async def test_no_suggestion_without_a_readable_meter(hass, sydney):
-    from custom_components.energy_tariff_assistant.meters import async_dashboard_meter  # noqa: PLC0415
+    from custom_components.utility_tariff_assistant.meters import async_dashboard_meter  # noqa: PLC0415
 
     hass.states.async_set("sensor.flow_rate", "3", {"unit_of_measurement": "L/min"})  # a flow rate isn't a meter
     await _dashboard(hass, {"type": "water", "stat_energy_from": "sensor.flow_rate"},
@@ -280,8 +280,8 @@ async def test_settings_apply_whichever_entry_sets_up_first(hass, sydney, freeze
     hass.states.async_set(METER, "100000", LITRES)
     await hass.config_entries.async_setup(hub.entry_id)
     await hass.async_block_till_done()
-    assert _num(hass, "sensor.eta_water_fixed_charges_total") == pytest.approx(0.0)  # quarterly: none yet
-    attributes = hass.states.get("sensor.eta_water_fixed_charges_rate").attributes
+    assert _num(hass, "sensor.uta_water_fixed_charges_total") == pytest.approx(0.0)  # quarterly: none yet
+    attributes = hass.states.get("sensor.uta_water_fixed_charges_rate").attributes
     assert attributes["fixed_billing"] == "quarterly"
 
 
@@ -313,12 +313,12 @@ async def test_enter_a_water_bill_without_a_meter(hass, sydney, freezer, water_e
     # The bill is a bill period; the next starts the day after it
     assert hub.options["water_billing_starts"][-2:] == ["2026-10-01", "2026-12-03"]
     await hass.async_block_till_done()
-    assert _num(hass, "sensor.eta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
+    assert _num(hass, "sensor.uta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
     # The same bill again replaces it (no day counted twice)
     await hass.services.async_call(DOMAIN, "enter_water_bill", {
         "start": "2026-10-01", "end": "2026-12-02", "start_read": 1000, "end_read": 1030}, blocking=True)
     await hass.async_block_till_done()
-    assert _num(hass, "sensor.eta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
+    assert _num(hass, "sensor.uta_water_usage_cost_lifetime") == pytest.approx(usage, abs=0.01)
 
 
 async def test_bad_water_bills_are_refused(hass, sydney, freezer, water_entry):

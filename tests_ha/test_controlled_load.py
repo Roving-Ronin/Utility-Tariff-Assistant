@@ -11,8 +11,8 @@ from homeassistant.config_entries import ConfigEntryState
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.exceptions import ServiceValidationError
 
-from custom_components.energy_tariff_assistant import sensor as sensor_module
-from custom_components.energy_tariff_assistant.const import CONF_CL_SENSORS, CONF_CL_SLOTS, CONF_PLAN
+from custom_components.utility_tariff_assistant import sensor as sensor_module
+from custom_components.utility_tariff_assistant.const import CONF_CL_SENSORS, CONF_CL_SLOTS, CONF_PLAN
 
 from .conftest import SLUG
 
@@ -67,17 +67,17 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     # The plan entry prices both loads, by slot; Active tariff only the metered one
     assert num(hass, f"sensor.{SLUG}_controlled_load_1_price") == pytest.approx(0.20)
     assert num(hass, f"sensor.{SLUG}_controlled_load_2_price") == pytest.approx(0.25)
-    assert num(hass, "sensor.eta_grid_controlled_load_1_price") == pytest.approx(0.20)
-    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_rate") == pytest.approx(0.05)
-    assert hass.states.get("sensor.eta_grid_controlled_load_2_price") is None
+    assert num(hass, "sensor.uta_grid_controlled_load_1_price") == pytest.approx(0.20)
+    assert num(hass, "sensor.uta_grid_controlled_load_1_supply_charge_rate") == pytest.approx(0.05)
+    assert hass.states.get("sensor.uta_grid_controlled_load_2_price") is None
 
-    house = num(hass, "sensor.eta_grid_supply_charge_lifetime")
-    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.05)  # today
+    house = num(hass, "sensor.uta_grid_supply_charge_lifetime")
+    assert num(hass, "sensor.uta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.05)  # today
 
     freezer.move_to(syd("2026-11-04 17:00"))
     hass.states.async_set(CL1, "110.0", KWH)
     await hass.async_block_till_done()
-    cost = hass.states.get("sensor.eta_grid_controlled_load_1_cost_lifetime")
+    cost = hass.states.get("sensor.uta_grid_controlled_load_1_cost_lifetime")
     assert float(cost.state) == pytest.approx(10 * 0.20)
     assert cost.attributes["energy_kwh"] == pytest.approx(10)
     assert cost.attributes["source"] == CL1
@@ -85,17 +85,17 @@ async def test_loads_are_matched_metered_and_charged(hass, sydney, entry, hub, w
     freezer.move_to(syd("2026-11-05 00:00:02"))
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
-    assert num(hass, "sensor.eta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.10)
+    assert num(hass, "sensor.uta_grid_controlled_load_1_supply_charge_lifetime") == pytest.approx(0.10)
     # The house's supply charge is its own total: the controlled load's fee isn't in it
-    assert num(hass, "sensor.eta_grid_supply_charge_lifetime") == pytest.approx(2 * house)
+    assert num(hass, "sensor.uta_grid_supply_charge_lifetime") == pytest.approx(2 * house)
     # ...and Supply Charges adds them up (it can't be calibrated itself)
-    both = hass.states.get("sensor.eta_grid_supply_charges_lifetime")
+    both = hass.states.get("sensor.uta_grid_supply_charges_lifetime")
     assert float(both.state) == pytest.approx(2 * house + 0.10)
     assert both.attributes["daily_rate"] == pytest.approx(house + 0.05)
-    assert num(hass, "sensor.eta_grid_supply_charges_today") == pytest.approx(house + 0.05)
+    assert num(hass, "sensor.uta_grid_supply_charges_today") == pytest.approx(house + 0.05)
     with pytest.raises(ServiceValidationError):
-        await hass.services.async_call("energy_tariff_assistant", "calibrate", {
-            "entity_id": "sensor.eta_grid_supply_charges_lifetime", "value": 1}, blocking=True)
+        await hass.services.async_call("utility_tariff_assistant", "calibrate", {
+            "entity_id": "sensor.uta_grid_supply_charges_lifetime", "value": 1}, blocking=True)
     # The plan entry shows each daily rate
     assert num(hass, f"sensor.{SLUG}_controlled_load_1_supply_charge") == pytest.approx(0.05)
     assert num(hass, f"sensor.{SLUG}_controlled_load_2_supply_charge") == pytest.approx(0.07)
@@ -105,10 +105,10 @@ async def test_without_a_controlled_load_sensor_there_are_no_load_entities(hass,
     hass.config_entries.async_update_entry(entry, options={**entry.options, CONF_PLAN: {**entry.options[CONF_PLAN],
                                                                                         "controlled_load": LOADS}})
     await _start(hass, freezer, entry, hub)
-    assert hass.states.get("sensor.eta_grid_controlled_load_1_price") is None
-    assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_rate") is None
-    assert hass.states.get("sensor.eta_grid_controlled_load_1_supply_charge_lifetime") is None
-    assert hass.states.get("sensor.eta_grid_supply_charges_lifetime") is None
+    assert hass.states.get("sensor.uta_grid_controlled_load_1_price") is None
+    assert hass.states.get("sensor.uta_grid_controlled_load_1_supply_charge_rate") is None
+    assert hass.states.get("sensor.uta_grid_controlled_load_1_supply_charge_lifetime") is None
+    assert hass.states.get("sensor.uta_grid_supply_charges_lifetime") is None
 
 
 async def test_the_plan_entry_can_match_its_loads_by_hand(hass, sydney, entry, hub, with_loads, freezer):
@@ -126,7 +126,7 @@ async def test_the_plan_entry_can_match_its_loads_by_hand(hass, sydney, entry, h
     assert result["type"] is FlowResultType.CREATE_ENTRY
     assert entry.options[CONF_CL_SLOTS] == {"single_rate_controlled_load": 0, "controlled_load_2": 1}
     await hass.async_block_till_done()
-    assert num(hass, "sensor.eta_grid_controlled_load_1_price") == pytest.approx(0.25)
+    assert num(hass, "sensor.uta_grid_controlled_load_1_price") == pytest.approx(0.25)
     assert hass.states.get(f"sensor.{SLUG}_controlled_load_2_price") is None  # its load is now slot 1
 
 
@@ -140,13 +140,13 @@ async def test_setting_a_controlled_load_sensor_adds_its_entities(hass, sydney, 
         result["flow_id"], {**data, "active_entry": entry.entry_id, CONF_CL_SENSORS[2]: CL1})
     assert result["type"] is FlowResultType.CREATE_ENTRY
     await hass.async_block_till_done()
-    assert num(hass, "sensor.eta_grid_controlled_load_2_price") == pytest.approx(0.25)
+    assert num(hass, "sensor.uta_grid_controlled_load_2_price") == pytest.approx(0.25)
 
 
 def test_setup_shows_only_the_plans_control_load_pickers():
     """The first plan's sensor step offers control-load sensors only for the loads that plan has (maintainer
     2026-12-09): none for a plan without, Control load 2 alone for a plan whose only load is CL2."""
-    from custom_components.energy_tariff_assistant.config_flow import meters_schema, plan_load_slots
+    from custom_components.utility_tariff_assistant.config_flow import meters_schema, plan_load_slots
 
     def fields(plan):
         return {str(key) for key in meters_schema({}, plan_load_slots(plan)).schema}

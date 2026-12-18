@@ -9,12 +9,23 @@ remove an item once it's released.
 
 ## Project
 
-Energy Tariff Assistant is a Home Assistant custom integration (`custom_components/energy_tariff_assistant`)
-for Australian electricity tariff plans: imported plans become price sensors with forecasts (Energy dashboard,
+Utility Tariff Assistant (UTA) is a Home Assistant custom integration (`custom_components/utility_tariff_assistant`)
+for Australian electricity, gas and water tariff plans. **Renamed from Energy Tariff Assistant** (ETA; maintainer
+2026-12-15, before launch): repo `Roving-Ronin/energy-tariff-assistant` → `Roving-Ronin/Utility-Tariff-Assistant` (GitHub
+redirects git, the API and raw files from the old name; **never create a repo with the old name**, which would end the
+redirects), domain `energy_tariff_assistant` → `utility_tariff_assistant`, entity IDs `eta_` → `uta_`, the card
+`uta-plan-comparison-card`; unique IDs unchanged; no migration (nobody else had installed it). The data files' format
+markers moved too (`uta_postcodes`, `uta_retailers`, `uta_retired_plans`, `uta_known_meters`, `uta_heating_values`,
+`uta_postcode_points`, `uta_councils`, `uta_eme_checks`; maintainer 2026-12-16); the integration's readers
+(`plan_source`, `engine.postcodes.OLD_FORMATS`) still accept the `eta_` names, for a file a scheduled job wrote with the
+old code around the switch: drop them once every library file says `uta_`. `ha_tariff_plan` (the plan format) is
+unchanged. Releases restart at **v2.0.0b1** (pre-releases until launch; ETA's v1.x were set to
+pre-releases, its CHANGELOG sections kept under "Earlier releases"); versions in these notes before v2 are ETA's.
+Imported plans become price sensors with forecasts (Energy dashboard,
 HAEO, EMHASS, Nimbus), "Active tariff" points stable grid sensors at the plan in use, with capped-rate tracking
 and running cost, compensation and supply charge totals. Plans are JSON files (`"format": "ha_tariff_plan"`, v1) from the
 shared library in `plans/` (published as
-`https://raw.githubusercontent.com/Roving-Ronin/energy-tariff-assistant/main/plans/index/manifest.json`), a file in the
+`https://raw.githubusercontent.com/Roving-Ronin/Utility-Tariff-Assistant/main/plans/index/manifest.json`), a file in the
 user's config folder, or pasted text. Licence: **GPL-3.0** (decided 2026-11-20; keep it). The plan library (`plans/`,
 the plan browser's data) is **CC BY 4.0** (`plans/LICENSE.md`, maintainer 2026-12-10): it covers the library's own
 work, not the retailers' prices (EME's CC BY excludes third-party content); submissions come in under it.
@@ -78,11 +89,11 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `runtime.py` | Per plan entry: prices, forecasts, period window, capped periods; counts Active tariff's grid sensors in its ledgers (caps), timers, `.storage` |
 | `active.py` | Active tariff: the plan in use, totals (import cost, export compensation, supply charge), the active plan files for other tools |
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and totals |
-| `select.py` | `select.eta_grid_active_tariff_plan` |
+| `select.py` | `select.uta_grid_active_tariff_plan` |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
 | `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `backfill.py` | Backfill from the recorder's statistics: hourly (then 5-minute) `change` per energy sensor from the bill start, replayed through every plan's ledgers (`TariffRuntime.async_replay`, `Ledger.replay`/`rebase`) and Active tariff's totals rebuilt (`ActiveRuntime.async_rebuild`) |
-| `frontend/eta-plan-comparison-card.js` | The plan comparison card (`custom:eta-plan-comparison-card`): plain JS, no build, reads `sensor.eta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
+| `frontend/uta-plan-comparison-card.js` | The plan comparison card (`custom:uta-plan-comparison-card`): plain JS, no build, reads `sensor.uta_grid_cheapest_plan`; served at `CARD_URL` and loaded on every dashboard (`_async_register_card`: static path + `add_extra_js_url` with `?v=<version>`; after_dependencies http, frontend). Plan names are user text: DOM from text nodes only, as the plan browser |
 | `gas_runtime.py` | **Gas**: `GasRuntime` (the Gas Tariff on Active Tariff: the meter counted per local day in its own unit, gas bill periods, entered bills, the plan in use, totals) and `GasPlanRuntime` (a gas plan entry: prices and bills from the Gas Tariff's counts) |
 | `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
 | `water_runtime.py` / `water_sensor.py` / `water_statistics.py` | **Water**: `WaterRuntime` (the Water Tariff on Active Tariff: kL per day, water bill periods, the home's settings, totals and finished bills' parts) and `WaterPlanRuntime` (a water plan entry); their entities; rewriting the Water Bill's statistics when its make-up changes |
@@ -162,7 +173,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   entry has a demand charge (`demand_at_start`; the first such plan reloads Active tariff). With a control load
   sensor set, `supply_charges` (house + each load's fee, computed, not calibratable) too. The daily supply charge
   rate is on each plan entry (`sensor.<slug>_supply_charge`, `_controlled_load_<slot>_supply_charge`); Active tariff
-  shows the plan in use's as `sensor.eta_grid_supply_charge_rate` and `…_controlled_load_<slot>_supply_charge_rate`
+  shows the plan in use's as `sensor.uta_grid_supply_charge_rate` and `…_controlled_load_<slot>_supply_charge_rate`
   (`SupplyRateSensor`, maintainer 2026-12-10: "to show which of the plans' daily fees is the active one"); Active tariff's sensor setup removes registry entries it no longer makes.
 - **Backfill** (maintainer 2026-12-02, `backfill.py`): the `backfill` action (response: from, days, kWh per sensor,
   sensors with no statistics) and once at Active tariff's creation (`data.backfill`, cleared when it runs; no
@@ -178,7 +189,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   (`DemandMeter.charge_between`: each day at its own period's peak; calendar-month meters keep last month's
   readings for this). `complete` = every ledger counted since (`Ledger.since`, saved; older saves don't know) on or
   before the period's start. Sensors `sensor.<slug>_bill_estimate_total` (state class total, `last_reset` the bill
-  start) / `_last_bill`; Active tariff's `sensor.eta_grid_cheapest_plan` ranks the loaded plans (`plans`,
+  start) / `_last_bill`; Active tariff's `sensor.uta_grid_cheapest_plan` ranks the loaded plans (`plans`,
   `saving_this_bill`), re-read every `COMPARE_INTERVAL` (5 min). Its `actual` attribute (maintainer 2026-12-02) is
   Active tariff's own bill figure, whichever plan was in use each day (`ActiveRuntime.bill_actual`: the totals less
   the bill start's snapshot; last bill between two snapshots; `complete` = a snapshot on the bill's first day) with
@@ -203,10 +214,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   unchanged) and "Gas Tariff" (`active_gas_tariff`; made only once gas is used: `gas_sensor` or
   `gas_active_entry` in Active Tariff's options); water later. Gas entities are named with their device
   (`has_entity_name`, translated): the device page shows "Import Price (MJ)", elsewhere "Gas Tariff Import Price
-  (MJ)" (Home Assistant joins with a space). Entity IDs: `sensor.eta_gas_import_price_mj` / `_m3`,
-  `sensor.eta_gas_usage_mj` (energy, MJ, for the Energy dashboard) / `_usage_m3` (the meter's own m³), `…_import_cost_*`,
+  (MJ)" (Home Assistant joins with a space). Entity IDs: `sensor.uta_gas_import_price_mj` / `_m3`,
+  `sensor.uta_gas_usage_mj` (energy, MJ, for the Energy dashboard) / `_usage_m3` (the meter's own m³), `…_import_cost_*`,
   `…_supply_charge_*` (today, total = this bill, lifetime), `…_supply_charge_rate`, `…_cheapest_plan`,
-  `select.eta_gas_active_tariff_plan`; unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price`
+  `select.uta_gas_active_tariff_plan`; unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price`
   (as electricity's, `sensor.<slug>_import_price_mj`), `_import_price_m3`, `_supply_charge`, `_bill_estimate_total` /
   `_last_bill`, `update.<slug>_plan`. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor in MJ/kWh),
   `gas_active_entry`, `gas_heating_value`, `gas_correction` (until a bill's are entered), `gas_billing_*` (gas's own bill
@@ -249,9 +260,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   store (`{domain}.water`, `KEEP_DAYS` 400 for yearly steps from 1 July), `since` (the first day: fixed charges count
   from it, lifetime too), finished bills **with their parts** (`closed`: kL, water, sewerage, each fixed charge; for
   stage 2's bill make-up recount). Usage priced over the stretch's days (`engine.water.usage_cost`, step limits x days;
-  `usage_rate` the next kL's price). Only `billed_on: water_bill` charges count. Entities `sensor.eta_water_*`
+  `usage_rate` the next kL's price). Only `billed_on: water_bill` charges count. Entities `sensor.uta_water_*`
   (`import_price` in currency/m³, `usage` m³ water class total_increasing, `fixed_charges_rate`, `usage_cost_*`,
-  `fixed_charges_*`, `bill_*` for today / total / lifetime), `select.eta_water_active_tariff_plan`; a water plan entry
+  `fixed_charges_*`, `bill_*` for today / total / lifetime), `select.uta_water_active_tariff_plan`; a water plan entry
   `sensor.<slug>_import_price`, `_fixed_charges`, `update.<slug>_plan` (water has no plan IDs: `updates.candidates`
   matches utility, area and plan name). `plan_entries` (electricity) leaves water out, so a water-only Active Tariff has
   no Electricity Tariff or `no_active_plan` repair. Water plan entries have no Share (water requests instead).
@@ -293,10 +304,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 ### Entities
 - Entity IDs come from the entry, never the plan's content: plan entries `sensor.<slug>_import_price` /
   `_export_price`, `sensor.<slug>_<stream>_<period>_used`, `sensor.<slug>_demand_<charge>_peak`, `update.<slug>_plan`, where `slug` (`data.slug`,
-  `wizard.entity_slug`: `eta_covau_solarmaxtou`) is fixed at creation. Active tariff: `sensor.eta_grid_import_price`
+  `wizard.entity_slug`: `uta_covau_solarmaxtou`) is fixed at creation. Active tariff: `sensor.uta_grid_import_price`
   / `_export_price`, `…_import_cost_*`, `…_export_compensation_*`, `…_supply_charge_*`, `…_demand_charge_*`, `…_supply_charges_*` (* = `today`, `total` = this bill, `lifetime`),
   `…_controlled_load_<slot>_price` / `_cost_*` / `_supply_charge_*`,
-  `select.eta_grid_active_tariff_plan`. Unique IDs `{entry_id}_{stream}_price`, `{entry_id}_{stream}_{period}_used`, `{entry_id}_demand_{charge}_peak`,
+  `select.uta_grid_active_tariff_plan`. Unique IDs `{entry_id}_{stream}_price`, `{entry_id}_{stream}_{period}_used`, `{entry_id}_demand_{charge}_peak`,
   `{entry_id}_plan_update`, `active_tariff_<key>`. **Renaming a key breaks users' dashboards and history**: avoid
   it, or migrate the registry entry (`_remove_retired_entities` drops what a version no longer makes and moves
   old price entity IDs).
@@ -312,20 +323,21 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 Utility Bill Assistant (`Roving-Ronin/Utility-Bill-Assistant`, MIT; maintainer 2026-12-10) reads these at runtime
 (its `sources.py` and `Runtime.cycle`; never our code). **Renaming, removing or changing the meaning of any of them
 breaks UBA**: make the UBA change too (a linked PR there) and note it in both repos' CLAUDE-TODO. Its CLAUDE.md keeps
-the same list; keep them matching.
-- **Entities, by unique ID** (`sensor` unless said; domain `energy_tariff_assistant`; never by entity ID):
+the same list; keep them matching. Since the rename (2026-12-15) UBA reads the domain `utility_tariff_assistant` only
+(UBA v0.1.0b5, with UTA v2.0.0b1).
+- **Entities, by unique ID** (`sensor` unless said; domain `utility_tariff_assistant`; never by entity ID):
   - Active Tariff: `active_tariff_import_price`, `active_tariff_export_price`; the supply charge, first that
     exists: `active_tariff_supply_charges_lifetime` (house + control loads' fees), `active_tariff_supply_charge_lifetime`,
     `active_tariff_supply_charge_rate`; `active_tariff_cheapest_plan`; `select` `active_tariff_active_plan`.
   - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`, `{entry_id}_bill_estimate_total`,
     `{entry_id}_bill_estimate_last_bill`.
-  - **Gas, available, not read yet** (ETA v1.4.0; for UBA's gas view): Gas Tariff `active_gas_tariff_import_price_mj` /
+  - **Gas, available, not read yet** (UTA v1.4.0; for UBA's gas view): Gas Tariff `active_gas_tariff_import_price_mj` /
     `_import_price_m3`, `active_gas_tariff_usage_mj` (energy, MJ, `total_increasing`) / `_usage_m3`,
     `active_gas_tariff_import_cost_today` / `_total` / `_lifetime`, `active_gas_tariff_supply_charge_today` / `_total`
     / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
     `active_gas_tariff_active_plan`. Each gas plan entry: the plan entry patterns above (its `_import_price` per MJ)
     plus `{entry_id}_import_price_m3`.
-  - **Water** (ETA v1.5.0; no plan comparison). **Read** by UBA's Water view: `active_water_tariff_bill_total`,
+  - **Water** (UTA v1.5.0; no plan comparison). **Read** by UBA's Water view: `active_water_tariff_bill_total`,
     `_bill_today`, `_bill_lifetime`, `_usage_cost_total`, `_fixed_charges_total`, `_usage`, `_import_price`,
     `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`. The rest **available, not read yet**. Water Tariff
     `active_water_tariff_import_price` (currency per m³ = kL), `active_water_tariff_usage` (m³, water,
@@ -333,15 +345,15 @@ the same list; keep them matching.
     `_total` / `_lifetime`, `active_water_tariff_fixed_charges_today` / `_total` / `_lifetime`,
     `active_water_tariff_bill_today` / `_total` / `_lifetime` (usage + the kinds `water_bill_includes` names);
     `select` `active_water_tariff_active_plan`. Each water plan entry: `{entry_id}_import_price` (per kL),
-    `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.eta_plans` must leave
+    `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.uta_plans` must leave
     them out too); Active Tariff's `water_billing_*` and `water_bill_includes` options.
 - **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`; water's
   `bill_total` `bill_start` (ISO date) and `fixed_charges_total` `charges` (`{id: {name, per_day, this_bill}}`).
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
-  (`options.plan.fuel`: gas (ETA v1.4.0) and water (v1.5.0) plan entries share electricity's unique ID patterns but
-  price per MJ or kL, so UBA's `sources.eta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
+  (`options.plan.fuel`: gas (UTA v1.4.0) and water (v1.5.0) plan entries share electricity's unique ID patterns but
+  price per MJ or kL, so UBA's `sources.uta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
   `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts`, `billing_next_read` (UBA's
-  bill periods are ETA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2);
+  bill periods are UTA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2);
   **available, not read yet**: gas's own `gas_billing_*` (the same keys with `gas_`).
 - **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³), water per kL (GST-free);
   totals monetary, `state_class: total`; the supply rate per day (water's fixed charges too).
@@ -474,7 +486,7 @@ the same list; keep them matching.
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.
-- Built plans are saved under `energy_tariff_assistant/plans/` in the config folder and **never overwrite** a file
+- Built plans are saved under `utility_tariff_assistant/plans/` in the config folder and **never overwrite** a file
   (`-2`, `-3`... suffix). Tests clean that folder (`clean_built_plans`): the test config folder is shared.
 - `build_network` (distributor, customer type) comes before `build_details`, whose retailer list is the retailers
   selling there (`plan_source.async_fetch_retailers`: `plans/<CC>/retailers.json`; `wizard.retailers_on`), typing
@@ -630,7 +642,7 @@ the same list; keep them matching.
   (Australian Gas Networks, AusNet Services (gas), Multinet), not the regional and "Adjoining" zones some sources
   give; checked 2026-12-11 against all 27 names in the gas data. Canberra, Queanbeyan and Bungendore are Evoenergy,
   Nowra (2540, 2541) Evoenergy Shoalhaven.
-- **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/energy-tariff-assistant/`): plain
+- **Plan browser** (`site/`, GitHub Pages, `https://roving-ronin.github.io/Utility-Tariff-Assistant/`): plain
   HTML/CSS/JS, no framework or build tools. `scripts/build_site.py` copies it with the library plans,
   `data/library/<CC>-<REGION>.json` (index fields + `validate_plans.check_files` errors and warnings, so the page
   never re-validates; one per state, listed with counts and distributors in `data/library.json`, v2: the page loads
@@ -785,8 +797,10 @@ the same list; keep them matching.
   description, stops it releasing. **Don't write the marker in a release PR's description** at all, not even to
   explain it (say "the skip marker" instead): v0.1.0b2's merge was skipped that way (2026-11-20) before the
   own-line rule. To release after a skip: Actions → Auto Release → Run workflow with the version.
-- Release writes the version into `manifest.json`, attaches `energy_tariff_assistant.zip` and commits the version
-  back. Don't edit the manifest version by hand.
+- Release writes the version into `manifest.json`, attaches `utility_tariff_assistant.zip` and commits the version
+  back. Don't edit the manifest version by hand (set by hand once, to 2.0.0b1, at the rename: pre-releases don't
+  write it back). The downloads badge (`download-badge.yaml`) counts stable releases from v2.0.0 on only (maintainer
+  2026-12-15: real installs, not test downloads).
 - `CHANGELOG.md`: every release opens with a `### TL;DR`, rewritten as a whole when entries are added. Head a
   release's section `## vX.Y.Z (YYYY-MM-DD)` with the date it's prepared.
 
