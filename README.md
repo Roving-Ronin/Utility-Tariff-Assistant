@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" alt="Utility Tariff Assistant: Community Tariff Plans &amp; Utility Metering by Roving-Ronin" width="700"></p>
+<p align="center"><img src="images/banner.png" alt="Utility Tariff Assistant: Electricity, Gas &amp; Water Tariffs for Australia by Roving-Ronin" width="100%"></p>
 
 [![Marketplace][marketplace-badge]][marketplace-url]
 [![release][release-badge]][release-url]
