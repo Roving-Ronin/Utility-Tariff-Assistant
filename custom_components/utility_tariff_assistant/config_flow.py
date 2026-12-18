@@ -403,12 +403,12 @@ POSTCODE = selector.TextSelector(selector.TextSelectorConfig(type=selector.TextS
 TIME = selector.TimeSelector()
 
 
-def _select(options: list[str] | list[selector.SelectOptionDict], key: str | None = None, *, custom: bool = False, multiple: bool = False) -> selector.SelectSelector:
+def _select(options: list[str] | list[selector.SelectOptionDict], key: str | None = None, *, custom: bool = False, multiple: bool = False, boxes: bool = False) -> selector.SelectSelector:
     config = selector.SelectSelectorConfig(
         options=options,
         custom_value=custom,
         multiple=multiple,
-        mode=selector.SelectSelectorMode.DROPDOWN,
+        mode=selector.SelectSelectorMode.LIST if boxes else selector.SelectSelectorMode.DROPDOWN,
     )
     if key:
         config["translation_key"] = key
@@ -761,7 +761,7 @@ class PlanSteps:
         return self.async_show_form(
             step_id="library_plan_type",
             data_schema=vol.Schema({vol.Optional("plan_types", default=[]): _select(
-                [key for key, name in wizard.PLAN_TYPE_KEYS.items() if name in present], "plan_type", multiple=True)}),
+                [key for key, name in wizard.PLAN_TYPE_KEYS.items() if name in present], "plan_type", multiple=True, boxes=True)}),
             errors=errors,
             description_placeholders={"retailer": self._lib["retailer"]},
         )

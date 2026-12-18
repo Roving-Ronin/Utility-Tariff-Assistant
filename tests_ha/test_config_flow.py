@@ -208,17 +208,19 @@ async def _to_retailer(hass, aioclient_mock, entries):
 
 async def test_library_plan_type_step(hass, sydney, aioclient_mock):
     """After the retailer, Plan type (the plan browser's filter) lists only the types its plans have; the plan list
-    follows it, a choice with nothing left says so, and nothing ticked lists every plan."""
+    follows it (Demand and Controlled load exactly as ticked), a choice with nothing left says so, and nothing ticked lists every plan."""
     result = await _to_retailer(hass, aioclient_mock, TYPE_INDEX)
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {"retailer": "Other"})
     assert result["step_id"] == "library_plan_type"
     assert _options(result, "plan_types") == ["single_rate", "time_of_use", "controlled_load"]
+    field = next(sel for key, sel in result["data_schema"].schema.items() if str(key) == "plan_types")
+    assert field.config["mode"] == "list" and field.config["multiple"]  # tick boxes, not a drop-down
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"plan_types": ["single_rate", "controlled_load"]})
     assert result["errors"] == {"plan_types": "library_no_plan_type"}
     result = await hass.config_entries.flow.async_configure(result["flow_id"], {"plan_types": ["time_of_use"]})
     assert result["step_id"] == "library_plan"
-    assert sorted(_options(result, CONF_LIBRARY_FILE)) == sorted(e["file"] for e in TYPE_INDEX[1:3])
+    assert _options(result, CONF_LIBRARY_FILE) == [TYPE_INDEX[2]["file"]]  # Time of use without controlled load
 
 
 async def test_library_plan_type_skipped(hass, sydney, aioclient_mock):
