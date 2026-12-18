@@ -5755,7 +5755,7 @@
         "plan_id": "ORI1157643MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -5811,7 +5811,7 @@
         "plan_id": "ORI1157652MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -5849,7 +5849,7 @@
         "plan_id": "ORI1157655MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -5890,7 +5890,7 @@
         "plan_id": "ORI1157658MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7719,6 +7719,24 @@
           "Time of use"
         ],
         "source_checked": "2026-11-21"
+      }
+    ],
+    "ORI1171763MBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessDayShift-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift",
+        "plan_id": "ORI1171763MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "ORI1202120MRE2": [
@@ -10558,6 +10576,62 @@
           "Time of use"
         ],
         "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1227513MBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessEarlyShift-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift",
+        "plan_id": "ORI1227513MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "ORI1227514MBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessEarlyShiftControlledLoad-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (Controlled Load)",
+        "plan_id": "ORI1227514MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
+      }
+    ],
+    "ORI1227532MBE1": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessDayShiftControlledLoad-SA-SAPowerNetworks-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (Controlled Load)",
+        "plan_id": "ORI1227532MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-18"
       }
     ],
     "ORI724727MRE20": [
@@ -14003,7 +14077,7 @@
         "plan_id": "ORI988103MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -14021,7 +14095,7 @@
         "plan_id": "ORI988104MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],
@@ -14057,7 +14131,7 @@
         "plan_id": "ORI988106MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -14093,7 +14167,7 @@
         "plan_id": "ORI988108MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use"
         ],
@@ -14130,7 +14204,7 @@
         "plan_id": "ORI988110MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -14205,7 +14279,7 @@
         "plan_id": "ORI988114MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -14318,7 +14392,7 @@
         "plan_id": "ORI988121MBE7",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-18",
         "plan_types": [
           "Single rate"
         ],

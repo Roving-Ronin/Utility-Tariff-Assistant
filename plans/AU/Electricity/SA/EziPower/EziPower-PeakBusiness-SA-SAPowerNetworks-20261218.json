@@ -1,0 +1,87 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Ezi Power",
+  "plan": "Ezi Peak Business",
+  "plan_id": "SLV1230754MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-18",
+  "effective_to": "2028-06-30",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SLV1230754MBE1",
+    "checked": "2026-12-18"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.40987,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "solar_soak",
+        "name": "Solar soak",
+        "rate": 0.30866,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off peak",
+        "rate": 0.28875,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.56089,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "conditional_vpp_peak_fit",
+        "name": "Conditional VPP Peak FiT",
+        "rate": 0.275,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "all_other_times_solar_feed_in_tariff",
+        "name": "All other times solar feed-in tariff",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SLV1230754MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Fees: DISCONNECTION, CONNECTION, CHEQUE_DISHONOUR, DD_DISHONOUR, PAPER_BILL. New meters (no matching period in the previous plan): export Conditional VPP Peak FiT."
+}

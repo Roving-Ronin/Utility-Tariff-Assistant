@@ -884,7 +884,7 @@
       "plan_id": "BLU1176515MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -900,7 +900,7 @@
       "plan_id": "BLU1176552MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -916,7 +916,7 @@
       "plan_id": "BLU1176513MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -971,6 +971,54 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Express-BLU1227598MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Express",
+      "plan_id": "BLU1227598MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Express-BLU1227609MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Express",
+      "plan_id": "BLU1227609MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Express-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Express",
+      "plan_id": "BLU1227595MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
       "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Lightning2026010-BLU1176603MBE1-SA-SAPowerNetworks-20260928.json",
       "country": "AU",
       "region": "SA",
@@ -1012,7 +1060,7 @@
       "plan_id": "BLU1176836MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1028,7 +1076,7 @@
       "plan_id": "BLU1176837MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1044,7 +1092,7 @@
       "plan_id": "BLU1176835MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1108,7 +1156,7 @@
       "plan_id": "BLU1176752MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1124,7 +1172,7 @@
       "plan_id": "BLU1176753MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1140,7 +1188,7 @@
       "plan_id": "BLU1176751MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-28",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1195,6 +1243,54 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Megawatt2026-BLU1225737MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU1225737MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Megawatt2026-BLU1225748MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU1225748MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Megawatt2026-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Megawatt 2026",
+      "plan_id": "BLU1225734MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
       "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-NEO-BLU1199094MBE1-SA-SAPowerNetworks-20260930.json",
       "country": "AU",
       "region": "SA",
@@ -1243,6 +1339,294 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-NEO2026-BLU1096772MBE1-SA-SAPowerNetworks-20260618.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue NEO 2026",
+      "plan_id": "BLU1096772MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-06-18",
+      "effective_to": "2026-12-21",
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-NEO2026-BLU1096773MBE1-SA-SAPowerNetworks-20260618.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue NEO 2026",
+      "plan_id": "BLU1096773MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-06-18",
+      "effective_to": "2026-12-21",
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-NEO2026-SA-SAPowerNetworks-20260618.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue NEO 2026",
+      "plan_id": "BLU1096771MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-06-18",
+      "effective_to": "2026-12-21",
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse010-BLU1226385MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU1226385MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse010-BLU1226396MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU1226396MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse010-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 0-10",
+      "plan_id": "BLU1226382MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse101160-BLU1226520MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU1226520MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse101160-BLU1226531MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU1226531MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse101160-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 101-160",
+      "plan_id": "BLU1226517MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse1140-BLU1226430MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU1226430MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse1140-BLU1226441MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU1226441MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse1140-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 11-40",
+      "plan_id": "BLU1226427MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse41100-BLU1226475MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU1226475MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse41100-BLU1226486MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU1226486MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse41100-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Pulse 41-100",
+      "plan_id": "BLU1226472MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Sprint2026-BLU1225690MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU1225690MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Sprint2026-BLU1225701MBE1-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU1225701MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Sprint2026-SA-SAPowerNetworks-20261214.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Blue NRG",
+      "plan": "Blue Sprint 2026",
+      "plan_id": "BLU1225687MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-14",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
       "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Thunder2026010-BLU1172029MBE1-SA-SAPowerNetworks-20260921.json",
       "country": "AU",
       "region": "SA",
@@ -1252,7 +1636,7 @@
       "plan_id": "BLU1172029MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1268,7 +1652,7 @@
       "plan_id": "BLU1172030MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1284,7 +1668,7 @@
       "plan_id": "BLU1172028MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1300,7 +1684,7 @@
       "plan_id": "BLU1172071MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1316,7 +1700,7 @@
       "plan_id": "BLU1172072MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1332,7 +1716,7 @@
       "plan_id": "BLU1172070MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1348,7 +1732,7 @@
       "plan_id": "BLU1172116MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1364,7 +1748,7 @@
       "plan_id": "BLU1172117MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1380,7 +1764,7 @@
       "plan_id": "BLU1172115MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1396,7 +1780,7 @@
       "plan_id": "BLU1172161MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1412,7 +1796,7 @@
       "plan_id": "BLU1172162MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1428,7 +1812,7 @@
       "plan_id": "BLU1172160MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1444,7 +1828,7 @@
       "plan_id": "BLU1171984MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1460,7 +1844,7 @@
       "plan_id": "BLU1171985MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1476,7 +1860,7 @@
       "plan_id": "BLU1171983MBE1",
       "customer_type": "business",
       "effective_from": "2026-09-21",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -1684,7 +2068,7 @@
       "plan_id": "BLU1119477SBE1",
       "customer_type": "business",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -1700,7 +2084,7 @@
       "plan_id": "BLU1119464MBE1",
       "customer_type": "business",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -2526,6 +2910,22 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/EziPower/EziPower-BasicBusiness-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Ezi Power",
+      "plan": "Ezi Basic Business",
+      "plan_id": "SLV1228227MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": "2028-06-30",
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
       "file": "plans/AU/Electricity/SA/EziPower/EziPower-PeakBusiness-SA-SAPowerNetworks-20261022.json",
       "country": "AU",
       "region": "SA",
@@ -2535,11 +2935,27 @@
       "plan_id": "SLV1213516MBE1",
       "customer_type": "business",
       "effective_from": "2026-10-22",
-      "effective_to": "2028-06-30",
+      "effective_to": "2026-12-17",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/EziPower/EziPower-PeakBusiness-SA-SAPowerNetworks-20261218.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Ezi Power",
+      "plan": "Ezi Peak Business",
+      "plan_id": "SLV1230754MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-18",
+      "effective_to": "2028-06-30",
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/FlippedEnergy/FlippedEnergy-BusinessAnytimeStandingOffer-SA-SAPowerNetworks-20260915.json",
@@ -2715,7 +3131,7 @@
       "plan_id": "LUM203100MBE22",
       "customer_type": "business",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Single rate"
       ],
@@ -2731,11 +3147,43 @@
       "plan_id": "LUM203091MBE23",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203091MBE24-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic",
+      "plan_id": "LUM203091MBE24",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203100MBE23-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic",
+      "plan_id": "LUM203100MBE23",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-SA-SAPowerNetworks-20260701.json",
@@ -2747,7 +3195,7 @@
       "plan_id": "LUM203090MBE24",
       "customer_type": "business",
       "effective_from": "2026-07-01",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Single rate",
         "Controlled load"
@@ -2764,12 +3212,46 @@
       "plan_id": "LUM203116MBE25",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-LUM203090MBE25-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic (CL1)",
+      "plan_id": "LUM203090MBE25",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-LUM203116MBE26-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic (CL1)",
+      "plan_id": "LUM203116MBE26",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUSeasonal-SA-SAPowerNetworks-20261117.json",
@@ -2781,11 +3263,27 @@
       "plan_id": "LUM203104MBE22",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic (TOU Seasonal)",
+      "plan_id": "LUM203104MBE23",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20260901.json",
@@ -2797,7 +3295,7 @@
       "plan_id": "LUM19143SBE19",
       "customer_type": "business",
       "effective_from": "2026-09-01",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Single rate"
       ],
@@ -2813,11 +3311,43 @@
       "plan_id": "LUM21992SBE20",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM19143SBE20-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer",
+      "plan_id": "LUM19143SBE20",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM21992SBE21-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer",
+      "plan_id": "LUM21992SBE21",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferCL1-SA-SAPowerNetworks-20260901.json",
@@ -2829,7 +3359,7 @@
       "plan_id": "LUM23556SBE20",
       "customer_type": "business",
       "effective_from": "2026-09-01",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Single rate",
         "Controlled load"
@@ -2846,12 +3376,46 @@
       "plan_id": "LUM23557SBE22",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferCL1-LUM23556SBE21-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer (CL1)",
+      "plan_id": "LUM23556SBE21",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferCL1-LUM23557SBE23-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer (CL1)",
+      "plan_id": "LUM23557SBE23",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUSeasonal-SA-SAPowerNetworks-20261117.json",
@@ -2863,11 +3427,27 @@
       "plan_id": "LUM145292SBE16",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer (TOU Seasonal)",
+      "plan_id": "LUM145292SBE17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002051SBE6-SA-SAPowerNetworks-20261117.json",
@@ -2879,11 +3459,27 @@
       "plan_id": "LUM1002051SBE6",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002051SBE7-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer Flat Rate",
+      "plan_id": "LUM1002051SBE7",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateCL1-SA-SAPowerNetworks-20261117.json",
@@ -2895,12 +3491,29 @@
       "plan_id": "LUM1002050SBE6",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateCL1-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer Flat Rate (CL1)",
+      "plan_id": "LUM1002050SBE7",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateTOUSeasonal-SA-SAPowerNetworks-20261117.json",
@@ -2912,11 +3525,27 @@
       "plan_id": "LUM1002054SBE5",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRateTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer Flat Rate (TOU Seasonal)",
+      "plan_id": "LUM1002054SBE6",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/MomentumEnergy/MomentumEnergy-BillBossElectricity-MOM1162920MBE2-SA-SAPowerNetworks-20261102.json",
@@ -3566,7 +4195,7 @@
       "plan_id": "ORI988121MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -3582,7 +4211,7 @@
       "plan_id": "ORI988108MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -3598,7 +4227,7 @@
       "plan_id": "ORI988110MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate",
         "Controlled load"
@@ -3615,7 +4244,7 @@
       "plan_id": "ORI988114MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -3632,7 +4261,7 @@
       "plan_id": "ORI1157643MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -3648,7 +4277,7 @@
       "plan_id": "ORI1157652MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate",
         "Controlled load"
@@ -3665,7 +4294,7 @@
       "plan_id": "ORI1157655MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -3682,7 +4311,7 @@
       "plan_id": "ORI1157658MBE2",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -3699,7 +4328,7 @@
       "plan_id": "ORI988104MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Single rate"
       ],
@@ -3715,7 +4344,7 @@
       "plan_id": "ORI988106MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -3731,7 +4360,7 @@
       "plan_id": "ORI988103MBE7",
       "customer_type": "business",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-18",
       "plan_types": [
         "Time of use"
       ],
@@ -3770,6 +4399,72 @@
         "Controlled load"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessDayShift-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Day Shift",
+      "plan_id": "ORI1171763MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessDayShiftControlledLoad-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Day Shift (Controlled Load)",
+      "plan_id": "ORI1227532MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessEarlyShift-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Early Shift",
+      "plan_id": "ORI1227513MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessEarlyShiftControlledLoad-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Early Shift (Controlled Load)",
+      "plan_id": "ORI1227514MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-SAPowerNetworks-20261023.json",
@@ -3978,7 +4673,7 @@
       "plan_id": "RED552479MBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
@@ -4011,7 +4706,7 @@
       "plan_id": "RED552477MBE16",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -4028,7 +4723,7 @@
       "plan_id": "RED552536MBE14",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
@@ -4060,7 +4755,7 @@
       "plan_id": "RED552597MBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
@@ -4093,7 +4788,7 @@
       "plan_id": "RED552594MBE16",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -4110,11 +4805,93 @@
       "plan_id": "RED552554MBE14",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-Business-RED552210MBE14-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552210MBE14",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-Business-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552217MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessCL1-RED552213MBE15-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business (CL1)",
+      "plan_id": "RED552213MBE15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessCL1-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business (CL1)",
+      "plan_id": "RED552203MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Business (TOU Seasonal)",
+      "plan_id": "RED552148MBE14",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-BusinessSaver-SA-SAPowerNetworks-20260701.json",
@@ -4142,7 +4919,7 @@
       "plan_id": "RED552217MBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
@@ -4175,7 +4952,7 @@
       "plan_id": "RED552203MBE15",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use",
         "Controlled load"
@@ -4192,11 +4969,175 @@
       "plan_id": "RED552148MBE13",
       "customer_type": "business",
       "effective_from": "2026-11-17",
-      "effective_to": null,
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasBusinessPlus-RED552470MBE16-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552470MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasBusinessPlus-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552479MBE17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasBusinessPlusCL1-RED552485MBE17-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (CL1)",
+      "plan_id": "RED552485MBE17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasBusinessPlusCL1-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (CL1)",
+      "plan_id": "RED552477MBE18",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasBusinessPlusTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus (TOU Seasonal)",
+      "plan_id": "RED552536MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasHomeBusiness-RED552600MBE16-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552600MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasHomeBusiness-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552597MBE17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasHomeBusinessCL1-RED552596MBE17-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (CL1)",
+      "plan_id": "RED552596MBE17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Single rate",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasHomeBusinessCL1-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (CL1)",
+      "plan_id": "RED552594MBE18",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-QantasHomeBusinessTOUSeasonal-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business (TOU Seasonal)",
+      "plan_id": "RED552554MBE16",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOffer-RED21275SBE16-SA-SAPowerNetworks-20260901.json",
@@ -4229,6 +5170,22 @@
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOffer-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer",
+      "plan_id": "RED21580SBE19",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferCL1-RED21276SBE17-SA-SAPowerNetworks-20260901.json",
@@ -4265,6 +5222,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferCL1-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer (CL1)",
+      "plan_id": "RED21581SBE20",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
+    },
+    {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferTOUSeasonal-SA-SAPowerNetworks-20261117.json",
       "country": "AU",
       "region": "SA",
@@ -4295,6 +5269,23 @@
         "Time of use"
       ],
       "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferFlatRate-RED1002057SBE6-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Red Energy",
+      "plan": "Standing Offer Flat Rate",
+      "plan_id": "RED1002057SBE6",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "plan_types": [
+        "Time of use",
+        "Controlled load"
+      ],
+      "source_checked": "2026-12-18"
     },
     {
       "file": "plans/AU/Electricity/SA/RedEnergy/RedEnergy-StandingOfferFlatRateCL1-SA-SAPowerNetworks-20261117.json",

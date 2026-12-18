@@ -1,0 +1,129 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Red Energy",
+  "plan": "Red Qantas Business Plus (TOU Seasonal)",
+  "plan_id": "RED552536MBE16",
+  "customer_type": "business",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552536MBE16",
+    "checked": "2026-12-18"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "summer": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "winter": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.43,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.5445,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-Peak",
+        "rate": 0.4543,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "21:00",
+            "end": "07:00",
+            "seasons": [
+              "summer"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "21:00",
+            "end": "17:00",
+            "seasons": [
+              "summer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "off_peak_2",
+        "name": "Off Peak",
+        "rate": 0.4543,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "21:00",
+            "end": "07:00",
+            "seasons": [
+              "winter"
+            ]
+          },
+          {
+            "days": "weekends",
+            "all_day": true,
+            "seasons": [
+              "winter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.3454,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552536MBE16@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+}
