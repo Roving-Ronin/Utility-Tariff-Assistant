@@ -1,5 +1,5 @@
 {
-  "format": "eta_heating_values",
+  "format": "uta_heating_values",
   "version": 1,
   "updated_at": "2026-12-14T10:57:44Z",
   "source": "AEMO, INT139a Daily Zonal Heating Value (NEMWeb, VicGas). Used under AEMO's copyright permissions: any use, with attribution to AEMO as the author.",

@@ -7,13 +7,13 @@ from urllib.parse import parse_qs, urlparse
 
 from homeassistant.data_entry_flow import FlowResultType
 
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant.const import (
     CONF_LIBRARY_FILE,
     CONF_SOURCE,
     SOURCE_LIBRARY,
     SOURCE_PASTE,
 )
-from custom_components.energy_tariff_assistant.share import (
+from custom_components.utility_tariff_assistant.share import (
     ISSUE_FORM_URL,
     KIND_CORRECTION,
     KIND_NEW,
@@ -42,7 +42,7 @@ def test_link_carries_the_plan(plan_data):
     assert q["dnsp"] == "Essential Energy"
     assert q["plan-id"] == "COV1117612MRE3, from 2026-07-01"
     assert json.loads(q["plan-json"]) == plan_data
-    assert "Energy Tariff Assistant 0.1.0b2" in q["source"]
+    assert "Utility Tariff Assistant 0.1.0b2" in q["source"]
 
 
 def test_library_plan_is_a_correction(plan_data):

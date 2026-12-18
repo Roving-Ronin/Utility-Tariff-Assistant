@@ -12,7 +12,7 @@ from engine import Resolver, load_plan, validate_plan
 from engine.importers.energy_manager import EnergyManagerImportError, convert
 
 SOURCE_DIR = FIXTURES / "energy_manager"
-SCHEMA = REPO_ROOT / "custom_components" / "energy_tariff_assistant" / "schema" / "tariff-plan.schema.json"
+SCHEMA = REPO_ROOT / "custom_components" / "utility_tariff_assistant" / "schema" / "tariff-plan.schema.json"
 SYD = ZoneInfo("Australia/Sydney")
 
 # Known bad source data: effective_from is "202x-10-03" in the community file.

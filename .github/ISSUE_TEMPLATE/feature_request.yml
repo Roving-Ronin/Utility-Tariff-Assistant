@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea for the Energy Tariff Assistant integration
+description: Suggest an idea for the Utility Tariff Assistant integration
 labels: ['enhancement']
 body:
   - type: markdown
@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for taking the time to help improve this project!
 
-        **Need a plan added to the library?** That doesn't need a code change: use the [plan submission form](https://github.com/Roving-Ronin/energy-tariff-assistant/issues/new?template=plan_submission.yml).
+        **Need a plan added to the library?** That doesn't need a code change: use the [plan submission form](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=plan_submission.yml).
   - type: checkboxes
     attributes:
       label: Is there an existing issue for this?

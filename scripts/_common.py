@@ -11,7 +11,7 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PLANS_DIR = REPO_ROOT / "plans"
 INDEX_DIR = PLANS_DIR / "index"  # one file per country, state and customer type, and manifest.json
-INTEGRATION_DIR = REPO_ROOT / "custom_components" / "energy_tariff_assistant"
+INTEGRATION_DIR = REPO_ROOT / "custom_components" / "utility_tariff_assistant"
 
 # Import the engine as a top-level package so Home Assistant is not needed.
 sys.path.insert(0, str(INTEGRATION_DIR))

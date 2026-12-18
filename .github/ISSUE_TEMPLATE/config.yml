@@ -2,11 +2,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions, ideas and setup help
-    url: https://github.com/Roving-Ronin/energy-tariff-assistant/discussions
+    url: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/discussions
     about: Ask in Discussions. Use an issue only for a bug, a feature request or a plan submission.
-  - name: Energy Tariff Assistant documentation
-    url: https://github.com/Roving-Ronin/energy-tariff-assistant/blob/main/README.md
+  - name: Utility Tariff Assistant documentation
+    url: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/README.md
     about: Setup, sensors, the plan format, and what the numbers mean.
   - name: Browse the plan library
-    url: https://roving-ronin.github.io/energy-tariff-assistant/
+    url: https://roving-ronin.github.io/Utility-Tariff-Assistant/
     about: The plan browser - every library plan with its times, rates and checks. Confirm or report a plan from its page.

@@ -11,8 +11,8 @@ from homeassistant.components.energy.data import async_get_manager
 from homeassistant.helpers import entity_registry as er
 import pytest
 
-from custom_components.energy_tariff_assistant import meters
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant import meters
+from custom_components.utility_tariff_assistant.const import (
     CONF_EXPORT_SENSOR, CONF_IMPORT_SENSOR, CONF_PLAN_JSON, CONF_SOURCE, DOMAIN, SOURCE_PASTE,
 )
 
@@ -79,6 +79,6 @@ async def test_setup_suggests_what_it_found(hass, sydney, plan_data):
 
 
 def test_gwh_is_read():
-    from custom_components.energy_tariff_assistant.const import ENERGY_UNIT_FACTORS
+    from custom_components.utility_tariff_assistant.const import ENERGY_UNIT_FACTORS
 
     assert ENERGY_UNIT_FACTORS["GWh"] == 1_000_000.0

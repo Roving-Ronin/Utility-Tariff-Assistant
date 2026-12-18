@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a problem with the Energy Tariff Assistant integration
+description: Report a problem with the Utility Tariff Assistant integration
 labels: ['bug']
 body:
   - type: markdown
@@ -7,10 +7,10 @@ body:
       value: |
         **NOTE:** Before you start, please check the following.
 
-        - Read the [README](https://github.com/Roving-Ronin/energy-tariff-assistant/blob/main/README.md), in particular *What the numbers mean (and don't)*.
-        - Make sure no [similar issues (including closed ones)](https://github.com/Roving-Ronin/energy-tariff-assistant/issues?q=is%3Aissue+label%3Abug) exist.
+        - Read the [README](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/README.md), in particular *What the numbers mean (and don't)*.
+        - Make sure no [similar issues (including closed ones)](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues?q=is%3Aissue+label%3Abug) exist.
         - Make sure you are on the latest release, and have restarted Home Assistant after updating.
-        - **Wrong rates, times or charges in a library plan?** Please use the [plan submission form](https://github.com/Roving-Ronin/energy-tariff-assistant/issues/new?template=plan_submission.yml) instead.
+        - **Wrong rates, times or charges in a library plan?** Please use the [plan submission form](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=plan_submission.yml) instead.
 
         Thanks for taking the time to help improve this project!
   - type: checkboxes
@@ -47,7 +47,7 @@ body:
       label: Steps To Reproduce
       description: Steps to reproduce the behaviour.
       placeholder: |
-        1. Add Energy Tariff Assistant, choose the library plan...
+        1. Add Utility Tariff Assistant, choose the library plan...
         2. At 15:00 the import price...
         3. See error...
     validations:
@@ -63,8 +63,8 @@ body:
   - type: input
     id: integration-version
     attributes:
-      label: Energy Tariff Assistant Version
-      description: Shown in the Marketplace (or HACS), or Settings → Devices & services → Energy Tariff Assistant.
+      label: Utility Tariff Assistant Version
+      description: Shown in the Marketplace (or HACS), or Settings → Devices & services → Utility Tariff Assistant.
     validations:
       required: true
   - type: input
@@ -95,14 +95,14 @@ body:
     attributes:
       label: Diagnostics
       description: |
-        Settings → Devices & services → Energy Tariff Assistant → ⋮ → *Download diagnostics*, then attach the file here. It contains your plan and meter totals, no personal details.
+        Settings → Devices & services → Utility Tariff Assistant → ⋮ → *Download diagnostics*, then attach the file here. It contains your plan and meter totals, no personal details.
     validations:
       required: false
   - type: textarea
     id: logs
     attributes:
       label: Log Output
-      description: Relevant lines from Settings → System → Logs mentioning `energy_tariff_assistant`. This will be automatically formatted into code, so no need for backticks.
+      description: Relevant lines from Settings → System → Logs mentioning `utility_tariff_assistant`. This will be automatically formatted into code, so no need for backticks.
       render: shell
     validations:
       required: false

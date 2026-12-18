@@ -83,14 +83,14 @@ def apply_moves(moves: dict[str, str], plans_dir: Path = PLANS_DIR, today: str |
         (root / new).parent.mkdir(parents=True, exist_ok=True)
         (root / new).write_bytes(contents[old])
     retired_path = plans_dir / "retired.json"
-    data = load_json(retired_path) if retired_path.exists() else {"format": "eta_retired_plans", "version": 1}
+    data = load_json(retired_path) if retired_path.exists() else {"format": "uta_retired_plans", "version": 1}
     entries = dict(data.get("plans") or {})
     for entry in entries.values():  # a retired plan replaced by a file that moved: follow it
         if entry.get("replaced_by") in moves:
             entry["replaced_by"] = moves[entry["replaced_by"]]
     entries.update({old: {"renamed": today, "replaced_by": new} for old, new in moves.items()})
     data.update({
-        "format": "eta_retired_plans", "version": 1,
+        "format": "uta_retired_plans", "version": 1,
         "updated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "plans": dict(sorted(entries.items())),
     })

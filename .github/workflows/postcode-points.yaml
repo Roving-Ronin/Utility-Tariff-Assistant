@@ -1,7 +1,7 @@
 name: Postcode Points (ABS)
 
 # By hand, when the ABS publishes new Postal Areas (every 5 years; Edition 4 from 2026): downloads the ABS POA
-# shapefile, writes custom_components/energy_tariff_assistant/data/postcodes.json (a point and box per postcode)
+# shapefile, writes custom_components/utility_tariff_assistant/data/postcodes.json (a point and box per postcode)
 # and opens a pull request. Data: ABS ASGS Postal Areas, CC BY 4.0.
 on:
   workflow_dispatch:
@@ -54,13 +54,13 @@ jobs:
           RUN_ID: ${{ github.run_id }}
           RUN_ATTEMPT: ${{ github.run_attempt }}
         run: |
-          if [ -z "$(git status --porcelain -- custom_components/energy_tariff_assistant/data)" ]; then
+          if [ -z "$(git status --porcelain -- custom_components/utility_tariff_assistant/data)" ]; then
             echo "The postcode table is current."
             exit 0
           fi
           branch="postcodes/abs-$RUN_ID-$RUN_ATTEMPT"  # a re-run gets its own branch
           git switch -q -c "$branch"
-          git add custom_components/energy_tariff_assistant/data/postcodes.json
+          git add custom_components/utility_tariff_assistant/data/postcodes.json
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -q -m "Postcode table from ABS Postal Areas ($EDITION)"

@@ -33,7 +33,7 @@ from urllib.parse import urljoin, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 WATER = ROOT / "plans" / "AU" / "Water"
 STATE = WATER / "price_checks.json"
-USER_AGENT = "energy-tariff-assistant water price list check (+https://github.com/Roving-Ronin/energy-tariff-assistant)"
+USER_AGENT = "utility-tariff-assistant water price list check (+https://github.com/Roving-Ronin/Utility-Tariff-Assistant)"
 DOCUMENT = re.compile(r"\.(pdf|docx?|xlsx?)(?:$|[?#])", re.IGNORECASE)
 MAX_BYTES = 30 * 1024 * 1024
 MAX_LINKS = 10  # next year's links shown per site

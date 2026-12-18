@@ -10,8 +10,8 @@ import pytest
 
 from homeassistant.data_entry_flow import FlowResultType
 
-from custom_components.energy_tariff_assistant import wizard
-from custom_components.energy_tariff_assistant.const import (
+from custom_components.utility_tariff_assistant import wizard
+from custom_components.utility_tariff_assistant.const import (
     CONF_PLAN,
     CONF_PLAN_PATH,
     CONF_PLAN_SOURCE,
@@ -20,8 +20,8 @@ from custom_components.energy_tariff_assistant.const import (
     LIBRARY_BASE_URL,
     SOURCE_BUILD,
 )
-from custom_components.energy_tariff_assistant.engine import Resolver, load_plan, validate_plan
-from custom_components.energy_tariff_assistant.wizard import AFTER_CAP_RATE, Draft, DraftPeriod
+from custom_components.utility_tariff_assistant.engine import Resolver, load_plan, validate_plan
+from custom_components.utility_tariff_assistant.wizard import AFTER_CAP_RATE, Draft, DraftPeriod
 
 from .conftest import through_meters
 
@@ -101,7 +101,7 @@ async def _configure(hass, flow_id, data):
     return await hass.config_entries.flow.async_configure(flow_id, data)
 
 
-RETAILERS = {"format": "eta_retailers", "version": 1, "retailers": [
+RETAILERS = {"format": "uta_retailers", "version": 1, "retailers": [
     {"name": "CovaU", "distributors": {"Essential Energy": {"state": "NSW", "residential": 3, "business": 0}}},
     {"name": "AGL", "distributors": {"Essential Energy": {"state": "NSW", "residential": 9, "business": 4},
                                      "Ausgrid": {"state": "NSW", "residential": 9, "business": 4}}},
@@ -173,7 +173,7 @@ async def test_build_flow(hass, sydney, aioclient_mock):
     ]
     path = options[CONF_PLAN_SOURCE][CONF_PLAN_PATH]
     assert options[CONF_PLAN_SOURCE][CONF_SOURCE] == SOURCE_BUILD
-    assert path == "energy_tariff_assistant/plans/Covau-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
+    assert path == "utility_tariff_assistant/plans/Covau-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
     saved = json.loads((Path(hass.config.config_dir) / path).read_text(encoding="utf-8"))
     assert saved == plan
 
@@ -215,16 +215,16 @@ async def test_build_from_options_replaces_plan(hass, sydney, entry, aioclient_m
     assert entry.options[CONF_PLAN_SOURCE][CONF_SOURCE] == SOURCE_BUILD
     # Same entry, same entity IDs and name: only the plan changed
     assert entry.title == "CovaU - SolarMax TOU"
-    assert hass.states.get("sensor.eta_covau_solarmaxtou_import_price").state == "0.31"
+    assert hass.states.get("sensor.uta_covau_solarmaxtou_import_price").state == "0.31"
 
 
 def test_write_plan_file_never_overwrites(tmp_path):
-    from custom_components.energy_tariff_assistant.plan_source import write_plan_file
+    from custom_components.utility_tariff_assistant.plan_source import write_plan_file
 
     first = write_plan_file(str(tmp_path), "A-B-NSW-X-20260701.json", {"a": 1})
     second = write_plan_file(str(tmp_path), "A-B-NSW-X-20260701.json", {"a": 2})
-    assert first == "energy_tariff_assistant/plans/A-B-NSW-X-20260701.json"
-    assert second == "energy_tariff_assistant/plans/A-B-NSW-X-20260701-2.json"
+    assert first == "utility_tariff_assistant/plans/A-B-NSW-X-20260701.json"
+    assert second == "utility_tariff_assistant/plans/A-B-NSW-X-20260701-2.json"
     assert json.loads((tmp_path / first).read_text())["a"] == 1
 
 
@@ -262,18 +262,18 @@ def test_plan_labels_use_the_short_name():
 
 
 @pytest.mark.parametrize(("retailer", "plan", "name", "slug"), [
-    ("CovaU", "SolarMax Residential TOU", "CovaU - SolarMax TOU", "eta_covau_solarmaxtou"),
-    ("AGL", "Residential Solar Savers", "AGL - Solar Savers", "eta_agl_solarsavers"),
+    ("CovaU", "SolarMax Residential TOU", "CovaU - SolarMax TOU", "uta_covau_solarmaxtou"),
+    ("AGL", "Residential Solar Savers", "AGL - Solar Savers", "uta_agl_solarsavers"),
     ("Future X Power", "Endeavour - RESI Time of Use FY27", "Future X Power - Time of Use FY27",
-     "eta_futurexpower_timeofusefy27"),
+     "uta_futurexpower_timeofusefy27"),
     ("GEE Energy", "GEE Smart Value ESSNR Time of Use + CL1", "GEE Energy - Smart Value ESSNR Time of Use + CL1",
-     "eta_geeenergy_smartvalueessnrtimeofusecl1"),
+     "uta_geeenergy_smartvalueessnrtimeofusecl1"),
     ("Indigo Power", "Indigo Power Retail - Community Energy Hub", "Indigo Power - Retail - Community Energy Hub",
-     "eta_indigopower_retailcommunityenergyhub"),
+     "uta_indigopower_retailcommunityenergyhub"),
     ("ENGIE", "NSW ENGIE -Home Business GreenPower Elec", "ENGIE - Home GreenPower Elec",
-     "eta_engie_homegreenpowerelec"),
-    ("Horizon Power", "A2 Residential (Onslow)", "Horizon Power - A2 (Onslow)", "eta_horizonpower_a2onslow"),
-    ("GloBird", "Residential", "GloBird - Residential", "eta_globird_residential"),  # nothing left: keep it
+     "uta_engie_homegreenpowerelec"),
+    ("Horizon Power", "A2 Residential (Onslow)", "Horizon Power - A2 (Onslow)", "uta_horizonpower_a2onslow"),
+    ("GloBird", "Residential", "GloBird - Residential", "uta_globird_residential"),  # nothing left: keep it
 ])
 def test_plan_names_in_home_assistant(retailer, plan, name, slug):
     entry = {"retailer": retailer, "plan": plan}
@@ -284,8 +284,8 @@ def test_plan_names_in_home_assistant(retailer, plan, name, slug):
 def test_feed_in_options_get_their_own_entity_ids():
     a = {"retailer": "Red Energy", "plan": "Qantas Red Saver (Bundled)(Demand) (FIT Option A)", "feed_in_option": "A"}
     b = {**a, "plan": "Qantas Red Saver (Bundled)(Demand) (FIT Option B)", "feed_in_option": "B"}
-    assert wizard.entity_slug(a) == "eta_redenergy_qantasredsaverbundleddemandfita"
-    assert wizard.entity_slug(b) == "eta_redenergy_qantasredsaverbundleddemandfitb"
+    assert wizard.entity_slug(a) == "uta_redenergy_qantasredsaverbundleddemandfita"
+    assert wizard.entity_slug(b) == "uta_redenergy_qantasredsaverbundleddemandfitb"
     assert wizard.display_name(b) == "Red Energy - Qantas Red Saver (Bundled)(Demand) (FIT Option B)"
 
 

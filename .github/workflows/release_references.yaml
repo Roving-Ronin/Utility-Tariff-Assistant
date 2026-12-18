@@ -57,6 +57,6 @@ jobs:
               await github.rest.issues.createComment({ owner, repo, issue_number: num,
                 body: `${MARKER} tag:${release.tag_name}\n` +
                       `🎉 A fix or feature for this issue shipped in [**${release.name || release.tag_name}**](${release.html_url}).\n\n` +
-                      'Please update Energy Tariff Assistant and check it on your setup. If it works, feel free to close this issue; ' +
+                      'Please update Utility Tariff Assistant and check it on your setup. If it works, feel free to close this issue; ' +
                       `if not, leave a comment here and @${owner} will take another look.` });
             }

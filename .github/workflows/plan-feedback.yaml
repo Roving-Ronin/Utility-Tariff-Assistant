@@ -69,7 +69,7 @@ jobs:
               core.warning(`#${issue.number}: "${file}" isn't a library plan path`);
               if (action === 'confirm') {
                 await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number,
-                  body: "Thanks! The plan file in this issue isn't one of the library's, so nothing was recorded. Please use **Confirm this plan** on the plan's page in the [plan browser](https://roving-ronin.github.io/energy-tariff-assistant/)." });
+                  body: "Thanks! The plan file in this issue isn't one of the library's, so nothing was recorded. Please use **Confirm this plan** on the plan's page in the [plan browser](https://roving-ronin.github.io/Utility-Tariff-Assistant/)." });
               }
               return;
             }

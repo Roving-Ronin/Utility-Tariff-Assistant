@@ -103,7 +103,7 @@ def record_retired(pruned: dict[str, dict[str, Any]], plans_dir: Path = PLANS_DI
     retired_path = plans_dir / "retired.json"
     previous = load_json(retired_path) if retired_path.exists() else {}
     retired_path.write_text(dump_json({
-        "format": "eta_retired_plans",
+        "format": "uta_retired_plans",
         "version": 1,
         "updated_at": datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "plans": retire(pruned, previous),

@@ -9,7 +9,7 @@ permissions: {}
 on:
   push:
     branches: [main]
-    paths: ["plans/**", "site/**", "scripts/**", "custom_components/energy_tariff_assistant/engine/**"]
+    paths: ["plans/**", "site/**", "scripts/**", "custom_components/utility_tariff_assistant/engine/**"]
   workflow_dispatch:
 
 concurrency:

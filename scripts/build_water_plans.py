@@ -20,7 +20,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "custom_components" / "energy_tariff_assistant"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "custom_components" / "utility_tariff_assistant"))
 
 from _common import PLANS_DIR, dump_json, plan_relpath  # noqa: E402
 

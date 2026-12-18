@@ -8,7 +8,7 @@ name: Auto Release
 #   2. CHANGELOG.md must have a section headed "## v0.4.0 (YYYY-MM-DD)": its text becomes the release notes.
 #      No section, or a tag that already exists, stops here with an error and nothing is released.
 #   3. Creates the release on the merge commit (b / rc versions as pre-releases), then calls Release
-#      (manifest version + energy_tariff_assistant.zip) and Notify Issues Referenced In Release, because a release a
+#      (manifest version + utility_tariff_assistant.zip) and Notify Issues Referenced In Release, because a release a
 #      workflow creates doesn't trigger other workflows by itself.
 on:
   pull_request:

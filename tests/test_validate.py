@@ -10,7 +10,7 @@ from conftest import PLANS, REPO_ROOT, minimal_plan, read_json
 
 from engine import validate_plan
 
-SCHEMA = REPO_ROOT / "custom_components" / "energy_tariff_assistant" / "schema" / "tariff-plan.schema.json"
+SCHEMA = REPO_ROOT / "custom_components" / "utility_tariff_assistant" / "schema" / "tariff-plan.schema.json"
 
 
 def errors_of(plan) -> str:

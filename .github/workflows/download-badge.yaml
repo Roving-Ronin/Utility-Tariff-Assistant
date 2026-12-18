@@ -1,7 +1,8 @@
 name: Download badge
 
-# Daily and on each release: counts downloads of energy_tariff_assistant.zip from v1.0.0 on (the 0.x betas left out,
-# maintainer 2026-12-10) and publishes the count as shields.io endpoint JSON on the badges branch, which the README's
+# Daily and on each release: counts downloads of utility_tariff_assistant.zip from stable releases from v2.0.0 on
+# (maintainer 2026-12-15: real installs only, so no pre-releases: the betas and Energy Tariff Assistant's v1.x are
+# development and test downloads) and publishes the count as shields.io endpoint JSON on the badges branch, which the README's
 # downloads badge reads.
 on:
   schedule:
@@ -18,15 +19,15 @@ jobs:
     permissions:
       contents: write  # push the badges branch
     steps:
-      - name: Count downloads of energy_tariff_assistant.zip from v1.0.0 on
+      - name: Count downloads of utility_tariff_assistant.zip from stable releases, v2.0.0 on
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          # Releases whose major version is 1 or more (v1.0.0, v1.2.0, v2.0.0b1...), not the v0.x betas
+          # Releases that aren't pre-releases and whose major version is 2 or more (v2.0.0, v2.1.0...)
           COUNT=$(gh api --paginate "repos/$REPO/releases" \
-            --jq '[.[] | select((.tag_name | ltrimstr("v") | split(".")[0] | tonumber? // 0) >= 1)
-                   | .assets[] | select(.name == "energy_tariff_assistant.zip") | .download_count] | add // 0' \
+            --jq '[.[] | select((.prerelease | not) and (.tag_name | ltrimstr("v") | split(".")[0] | tonumber? // 0) >= 2)
+                   | .assets[] | select(.name == "utility_tariff_assistant.zip") | .download_count] | add // 0' \
             | awk '{ s += $1 } END { print s + 0 }')
           echo "Downloads: $COUNT"
           echo "COUNT=$COUNT" >> "$GITHUB_ENV"
@@ -38,7 +39,7 @@ jobs:
         run: |
           mkdir badge && cd badge
           git init -q -b badges
-          printf '{"schemaVersion":1,"label":"downloads since v1.0.0","message":"%s","color":"blue"}\n' "$COUNT" > downloads.json
+          printf '{"schemaVersion":1,"label":"downloads","message":"%s","color":"blue"}\n' "$COUNT" > downloads.json
           git add downloads.json
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \

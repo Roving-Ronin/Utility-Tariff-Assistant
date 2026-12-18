@@ -1,11 +1,11 @@
 """Build the integration's postcode table from ABS Postal Areas (by hand: Postal Areas change every 5 years).
 
 Reads the ABS ASGS Postal Areas (POA) shapefile zip (GDA2020, degrees) and writes
-custom_components/energy_tariff_assistant/data/postcodes.json: per 4-digit postcode a representative point
+custom_components/utility_tariff_assistant/data/postcodes.json: per 4-digit postcode a representative point
 (guaranteed inside the area, unlike a centroid), the area's bounding box (3 decimals, ~100 m) and its outline,
 simplified to ~200 m and delta-encoded in thousandths of a degree:
 
-    {"format": "eta_postcode_points", "version": 2, "source": ..., "licence": ...,
+    {"format": "uta_postcode_points", "version": 2, "source": ..., "licence": ...,
      "postcodes": {"2580": [lat, lon, south, west, north, east, [[[lon0, lat0, dlon, dlat, ...], hole...], ...]]}}
 
 Non-spatial codes (9494 No usual address, 9797 Migratory, ZZZZ) and empty geometries are skipped.
@@ -25,7 +25,7 @@ import urllib.request
 import zipfile
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-OUTPUT = REPO_ROOT / "custom_components" / "energy_tariff_assistant" / "data" / "postcodes.json"
+OUTPUT = REPO_ROOT / "custom_components" / "utility_tariff_assistant" / "data" / "postcodes.json"
 DEFAULT_URL = (
     "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/"
     "jul2021-jun2026/access-and-downloads/digital-boundary-files/POA_2021_AUST_GDA2020_SHP.zip"
@@ -120,14 +120,14 @@ def main() -> int:
     else:
         if not args.url.startswith("https://"):
             raise SystemExit("refusing non-https URL")
-        request = urllib.request.Request(args.url, headers={"User-Agent": "energy-tariff-assistant"})  # noqa: S310
+        request = urllib.request.Request(args.url, headers={"User-Agent": "utility-tariff-assistant"})  # noqa: S310
         with urllib.request.urlopen(request, timeout=300) as response:  # noqa: S310 - https only
             data = response.read()
     table = points(read_zip(data))
     if len(table) < 2000 or sum(bool(row[6]) for row in table.values()) < 0.95 * len(table):
         print(f"Only {len(table)} postcodes read (or most outlines empty): not writing", file=sys.stderr)
         return 2
-    body = {"format": "eta_postcode_points", "version": 2,
+    body = {"format": "uta_postcode_points", "version": 2,
             "source": f"ABS Postal Areas, {args.edition}", "licence": LICENCE, "postcodes": table}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(body, separators=(",", ":")) + "\n", encoding="utf-8")

@@ -44,7 +44,7 @@ jobs:
             const postcode = section('Postcode');
             const state = section('State / territory');
             if (!/^\d{4}$/.test(postcode) || !['NSW', 'ACT', 'VIC', 'QLD', 'SA', 'WA', 'TAS', 'NT'].includes(state)) {
-              await reply('Thanks! The postcode (4 digits) or state is missing, so this couldn\'t be looked up. Please edit the issue or open a new one from the [plan browser](https://roving-ronin.github.io/energy-tariff-assistant/#/?fuel=water).');
+              await reply('Thanks! The postcode (4 digits) or state is missing, so this couldn\'t be looked up. Please edit the issue or open a new one from the [plan browser](https://roving-ronin.github.io/Utility-Tariff-Assistant/#/?fuel=water).');
               return;
             }
             const provider = section('Water provider').replace(/[^\w .,'()&-]/g, '').slice(0, 80).trim();
