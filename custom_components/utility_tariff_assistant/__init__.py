@@ -67,6 +67,7 @@ from .const import (
     CONF_WATER_ACTIVE_ENTRY,
     CONF_WATER_SENSOR,
     SERVICE_ENTER_GAS_BILL,
+    SERVICE_RECORD_GAS_READING,
     SERVICE_ENTER_WATER_BILL,
     SERVICE_READ_WATER_BILL,
 )
@@ -231,6 +232,22 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
             vol.Optional("start_read"): vol.Coerce(float), vol.Optional("end_read"): vol.Coerce(float),
             vol.Optional("next_read"): cv.date,
         }))
+
+    async def _record_gas_reading(call: ServiceCall) -> ServiceResponse:
+        # A meter reading by hand (no gas meter sensor): the gas since the last one spread over the days between
+        gas_runtime = getattr(_hub(), "gas", None)
+        if gas_runtime is None:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_gas_tariff")
+        try:
+            return gas_runtime.record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date())
+        except ValueError as err:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_gas_reading",
+                                         translation_placeholders={"detail": str(err)}) from err
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_RECORD_GAS_READING, _record_gas_reading, supports_response=SupportsResponse.OPTIONAL,
+        schema=vol.Schema({vol.Required("reading"): vol.All(vol.Coerce(float), vol.Range(min=0)),
+                           vol.Optional("date"): cv.date}))
 
     def _water() -> Any:
         water_runtime = getattr(_hub(), "water", None)

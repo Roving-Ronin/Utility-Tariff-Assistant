@@ -128,6 +128,7 @@ class GasRuntime:
         self.unit: str | None = None
         self.last_reading: float | None = None
         self.lifetime: dict[str, float] = {"m3": 0.0, "mj": 0.0}  # counted since set up, for the usage sensors
+        self.read_date: date | None = None  # the last meter reading entered by hand (no meter sensor)
         self.closed: dict[str, dict[str, float]] = {}  # finished bills by start: their cost and supply
         self.bills: list[dict[str, Any]] = []  # entered: start, end, reads, heat value, correction
         self.zone_values: dict[str, float] = {}  # the heating value zone's MJ/m³ by ISO date (Victoria; AEMO)
@@ -249,7 +250,24 @@ class GasRuntime:
                             "lifetime": closed_cost + bill["usage"]},
             "supply_charge": {"today": bill["supply"] - before["supply"], "total": bill["supply"],
                               "lifetime": closed_supply + bill["supply"]},
+            # The gas bill: usage + supply (maintainer 2026-12-18, as water's Bill)
+            "bill": {"today": bill["usage"] + bill["supply"] - before["usage"] - before["supply"],
+                     "total": bill["usage"] + bill["supply"],
+                     "lifetime": closed_cost + closed_supply + bill["usage"] + bill["supply"]},
         }
+
+    def usage(self, unit: str) -> dict[str, float] | None:
+        """Gas used today and this bill, in MJ (with each day's figures) or m³ (a volume meter only)."""
+        if not self.unit or (unit == "m3" and not gas.is_volume(self.unit)):
+            return None
+        today = dt_util.now().date()
+        start = self.billing().start_for(today)
+        if unit == "mj":
+            days = self.mj_by_day(start, today)
+        else:
+            factor = gas.VOLUME_TO_M3[self.unit]
+            days = {d: v * factor for d, v in self.days.items() if start <= d <= today}
+        return {"today": days.get(today, 0.0), "total": sum(days.values())}
 
     def _bill_to(self, plan: GasPlanRuntime, first: date, last: date) -> dict[str, float]:
         parts = gas.bill_parts(self.mj_by_day(first, last), first, last, blocks_on(plan.resolver))
@@ -282,10 +300,20 @@ class GasRuntime:
             raise ValueError("heat value and correction factor must be above 0")
         bill = {"start": start.isoformat(), "end": end.isoformat(), "heating_value": heating_value,
                 "correction": correction}
+        if start_read is not None and end_read is not None and end_read < start_read:
+            raise ValueError("the end read is below the start read")
+        if start_read is not None and end_read is not None and not self.sensor and not self.unit:
+            self.unit = "m³"  # no meter sensor: the bill's reads are the usage (maintainer 2026-12-18)
         if start_read is not None and end_read is not None and gas.is_volume(self.unit):
             billed = end_read - start_read
             bill |= {"start_read": start_read, "end_read": end_read, "billed": billed}
+            before = self._range_usage(start, end)
+            # With a meter the counted days are scaled to the reads; without one the bill is spread evenly
             self.days = gas.scale_to_reads(self.days, start, end, billed / gas.VOLUME_TO_M3[self.unit or "m³"])
+            if not self.sensor:
+                self._add_lifetime(before, self._range_usage(start, end))
+                if self.read_date is None or end >= self.read_date:
+                    self.last_reading, self.read_date = end_read, end
         self.bills = sorted([b for b in self.bills if not (b["start"] == bill["start"])] + [bill],
                             key=lambda b: b["start"])[-KEEP_BILLS:]
         self.closed.pop(start.isoformat(), None)  # repriced from the bill's own figures when next closed
@@ -303,6 +331,47 @@ class GasRuntime:
         self.async_changed()
         return {"start": bill["start"], "end": bill["end"],
                 "mj": round(sum(self.mj_by_day(start, end).values()), 2)}
+
+    def _range_usage(self, first: date, last: date) -> tuple[float, float]:
+        """(m³, MJ) counted on these days."""
+        factor = gas.VOLUME_TO_M3.get(self.unit or "", 0.0)
+        days = {d: v for d, v in self.days.items() if first <= d <= last}
+        return sum(days.values()) * factor, sum(self.to_mj(v, d) for d, v in days.items())
+
+    def _add_lifetime(self, before: tuple[float, float], after: tuple[float, float]) -> None:
+        """Hand-entered usage onto the running totals (only ever up: they're total_increasing sensors)."""
+        self.lifetime["m3"] += max(0.0, after[0] - before[0])
+        self.lifetime["mj"] += max(0.0, after[1] - before[1])
+
+    def record_reading(self, reading: float, day: date) -> dict[str, Any]:
+        """A meter reading entered by hand (no meter sensor; maintainer 2026-12-18): the gas since the last reading
+        is spread evenly over the days after it, up to this one. The first reading is the starting point."""
+        if self.sensor:
+            raise ValueError("a gas meter sensor is set: readings come from it")
+        if reading < 0:
+            raise ValueError("a reading can't be below 0")
+        if day > dt_util.now().date():
+            raise ValueError("the reading's date is in the future")
+        if self.read_date is not None and day < self.read_date:
+            raise ValueError(f"the last reading was on {self.read_date.isoformat()}: enter readings in order")
+        if self.last_reading is not None and self.read_date is not None and reading < self.last_reading:
+            raise ValueError(f"the reading is below the last one ({self.last_reading})")
+        self.unit = self.unit or "m³"
+        used = 0.0
+        first_reading = self.last_reading is None or self.read_date is None
+        if self.last_reading is not None and self.read_date is not None:
+            used = reading - self.last_reading
+            first = min(self.read_date + timedelta(days=1), day)
+            days = gas.days_between(first, day)
+            before = self._range_usage(first, day)
+            for d in days:
+                self.days[d] = self.days.get(d, 0.0) + used / gas.VOLUME_TO_M3[self.unit] / len(days)
+            self._add_lifetime(before, self._range_usage(first, day))
+        self.last_reading, self.read_date = reading, day
+        self.close_finished_bills()
+        self._save()
+        self.async_changed()
+        return {"date": day.isoformat(), "reading": reading, "used_m3": round(used, 3), "first_reading": first_reading}
 
     # ----- counting ----------------------------------------------------------------------------------------
 
@@ -350,6 +419,7 @@ class GasRuntime:
     def _data(self) -> dict[str, Any]:
         return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
                 "last_reading": self.last_reading, "lifetime": self.lifetime, "closed": self.closed,
+                "read_date": self.read_date.isoformat() if self.read_date else None,
                 "bills": self.bills, "sensor": self.sensor, "zone": self.options.get(CONF_GAS_HEATING_ZONE),
                 "zone_values": self.zone_values}
 
@@ -360,6 +430,7 @@ class GasRuntime:
             self.unit, self.last_reading = stored.get("unit"), stored.get("last_reading")
             self.lifetime = {**self.lifetime, **(stored.get("lifetime") or {})}
             self.closed = stored.get("closed") or {}
+            self.read_date = date.fromisoformat(stored["read_date"]) if stored.get("read_date") else None
         self.bills = stored.get("bills") or []
         if stored.get("zone") and stored.get("zone") == self.options.get(CONF_GAS_HEATING_ZONE):
             self.zone_values = {str(d): float(v) for d, v in (stored.get("zone_values") or {}).items()}

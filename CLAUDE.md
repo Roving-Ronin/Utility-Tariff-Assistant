@@ -247,6 +247,15 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   no entered bill covers (the latest within `ZONE_STALE_DAYS` = 10: the table is weekly and a day in arrears) with
   the last bill's correction factor (else the options'); fetched at start and each midnight (`async_load_zone`), kept
   in the gas store (120 days) for starts offline. Tests serve the table through `tests_ha/conftest.HEATING_ZONES`.
+  **Gas Bill, usage per period, readings by hand** (maintainer 2026-12-18, v2.0.0b4): `…_bill_today` / `_total` /
+  `_lifetime` (usage + supply, `GasRuntime.totals()["bill"]`, as water's Bill); `…_usage_mj_today` / `_total` and
+  `…_usage_m3_today` / `_total` (`GasRuntime.usage`, from the day counts on gas bill periods; m³ only for a volume
+  meter; lifetime is `usage_mj` / `usage_m3`). **No gas meter sensor** (it's optional): **record_gas_meter_reading**
+  (`reading` m³, `date` default today; `GasRuntime.record_reading`): the first reading is the starting point, the next
+  spreads the m³ since evenly over the days after the last reading's date; readings in order and never lower; refused
+  when a meter sensor is set (it would count twice). `read_date` + `last_reading` in the gas store. enter_gas_bill's
+  reads without a sensor set the unit to m³ and spread the bill over its days (`scale_to_reads`), and its end read
+  becomes the last reading. Hand-entered usage only ever adds to `lifetime` (the usage sensors are total_increasing).
 - **Water Tariff** (maintainer 2026-12-11, v1.5.0; `water_runtime.py`, `water_sensor.py`): a third device on Active
   Tariff, "Water Tariff" (`active_water_tariff`; made once a water plan or `water_active_entry` is set), as gas's.
   **No plan comparison** (one utility per home). Options (`water_*`, `const.CONF_WATER_*`): `water_sensor` (optional:
@@ -339,8 +348,9 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
     `_import_price_m3`, `active_gas_tariff_usage_mj` (energy, MJ, `total_increasing`) / `_usage_m3`,
     `active_gas_tariff_import_cost_today` / `_total` / `_lifetime`, `active_gas_tariff_supply_charge_today` / `_total`
     / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
-    `active_gas_tariff_active_plan`. Each gas plan entry: the plan entry patterns above (its `_import_price` per MJ)
-    plus `{entry_id}_import_price_m3`.
+    `active_gas_tariff_active_plan`; `active_gas_tariff_bill_today` / `_total` / `_lifetime` (usage + supply),
+    `active_gas_tariff_usage_mj_today` / `_total`, `_usage_m3_today` / `_total` (UTA v2.0.0b4). Each gas plan entry: the
+    plan entry patterns above (its `_import_price` per MJ) plus `{entry_id}_import_price_m3`.
   - **Water** (UTA v1.5.0; no plan comparison). **Read** by UBA's Water view (and `_bill_total` by setup's Utilities line): `active_water_tariff_bill_total`,
     `_bill_today`, `_bill_lifetime`, `_usage_cost_total`, `_fixed_charges_total`, `_usage`, `_import_price`,
     `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`. The rest **available, not read yet**. Water Tariff

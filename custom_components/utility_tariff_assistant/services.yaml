@@ -105,6 +105,22 @@ enter_gas_bill:
       selector:
         date:
 
+record_gas_meter_reading:
+  fields:
+    reading:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 100000000
+          step: any
+          mode: box
+          unit_of_measurement: "m³"
+    date:
+      required: false
+      selector:
+        date:
+
 enter_water_bill:
   fields:
     start:

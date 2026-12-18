@@ -4,6 +4,28 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b4 (2026-12-18)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Gas Bill:** usage + supply charge in one figure, today, this bill and lifetime, as water's
+- **Gas used today and this bill**, in MJ and m³
+- **No gas meter sensor needed:** record readings by hand with **Record gas meter reading**, and a bill's reads now
+  count when there's no sensor
+
+### Added
+- `sensor.uta_gas_bill_today` / `_total` / `_lifetime`: the gas bill so far (usage + supply charge).
+- `sensor.uta_gas_usage_mj_today` / `_total` and `sensor.uta_gas_usage_m3_today` / `_total`: gas used today and this
+  bill, on your gas bill periods (m³ for a volume meter).
+- **Record gas meter reading** (`utility_tariff_assistant.record_gas_meter_reading`): what the meter shows and the day
+  you read it. The first reading is the starting point; each one after spreads the gas used since evenly over the
+  days in between, priced on the gas plan in use. For meters without a sensor (it's refused when one is set).
+
+### Fixed
+- **Enter gas bill**'s start and end reads were ignored without a gas meter sensor, so usage (and its cost) stayed at
+  zero. They now spread the bill's gas over its days, and its end read becomes the last reading.
+
 ## v2.0.0b3 (2026-12-18)
 
 A pre-release: it installs from HACS with "Show beta versions" on.
