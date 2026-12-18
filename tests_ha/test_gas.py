@@ -117,6 +117,15 @@ async def test_gas_tariff_counts_the_meter_and_prices_the_bill(hass, sydney, fre
     tiers = gas_plan["import"]["periods"][0]["tiers"]
     assert _num(hass, "sensor.uta_gas_import_price_mj") == pytest.approx(tiers[-1]["rate"])
     assert _num(hass, "sensor.uta_gas_import_price_m3") == pytest.approx(tiers[-1]["rate"] * 38.66 * 0.9708, abs=1e-6)
+    # Usage today and this bill, and the Gas Bill (usage + supply), as water's (maintainer 2026-12-18)
+    assert _num(hass, "sensor.uta_gas_usage_m3_today") == pytest.approx(10.0)
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(10.0)
+    assert _num(hass, "sensor.uta_gas_usage_mj_total") == pytest.approx(mj, abs=0.01)
+    assert _num(hass, "sensor.uta_gas_bill_total") == pytest.approx(
+        _num(hass, "sensor.uta_gas_import_cost_total") + _num(hass, "sensor.uta_gas_supply_charge_total"), abs=1e-4)
+    assert _num(hass, "sensor.uta_gas_bill_today") == pytest.approx(
+        _num(hass, "sensor.uta_gas_import_cost_today") + _num(hass, "sensor.uta_gas_supply_charge_today"), abs=1e-4)
+    assert hass.states.get("sensor.uta_gas_bill_lifetime").attributes["device_class"] == "monetary"
     assert hass.states.get("sensor.uta_gas_cheapest_plan").state == "AGL - Residential Seniors"
     assert hass.states.get("select.uta_gas_active_tariff_plan").state == "AGL - Residential Seniors"
     # The plan entry's own figures
@@ -160,6 +169,63 @@ async def test_entering_a_gas_bill(hass, sydney, freezer, gas_entry, gas_hub):
         await hass.services.async_call(
             DOMAIN, "enter_gas_bill",
             {"start": "2026-12-02", "end": "2026-12-01", "heating_value": 38.0, "correction": 1.0}, blocking=True)
+
+
+@pytest.fixture
+def gas_hub_no_meter(hass, gas_entry) -> MockConfigEntry:
+    """Active Tariff with a gas plan in use and no gas meter sensor: usage comes from readings entered by hand."""
+    hub = MockConfigEntry(domain=DOMAIN, version=2, title=ACTIVE_TITLE, unique_id=ACTIVE_UNIQUE_ID,
+                          data={CONF_KIND: KIND_ACTIVE},
+                          options={CONF_GAS_ACTIVE_ENTRY: gas_entry.entry_id,
+                                   CONF_GAS_HEATING_VALUE: 38.0, CONF_GAS_CORRECTION: 1.0,
+                                   "gas_billing_mode": "reads", "gas_billing_starts": ["2026-12-01"]})
+    hub.add_to_hass(hass)
+    return hub
+
+
+async def _reading(hass, reading: float, day: str | None = None) -> dict:
+    data = {"reading": reading} | ({"date": day} if day else {})
+    response = await hass.services.async_call(DOMAIN, "record_gas_meter_reading", data, blocking=True,
+                                              return_response=True)
+    await hass.async_block_till_done()
+    return response
+
+
+async def test_meter_readings_by_hand(hass, sydney, freezer, gas_entry, gas_hub_no_meter):
+    """No gas meter sensor (maintainer 2026-12-18): the first reading is the starting point, the next spreads the gas
+    since over the days after it, and the usage and cost sensors count it."""
+    freezer.move_to("2026-12-03T09:00:00+11:00")
+    await hass.config_entries.async_setup(gas_entry.entry_id)
+    await hass.async_block_till_done()
+    assert hass.states.get("sensor.uta_gas_usage_m3_total").state == "unavailable"  # nothing read yet
+    first = await _reading(hass, 8500.0, "2026-12-01")
+    assert first["first_reading"] and first["used_m3"] == 0
+    second = await _reading(hass, 8510.0)  # today, 3 December: 10 m³ over 2-3 December
+    assert second["used_m3"] == pytest.approx(10.0) and not second["first_reading"]
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(10.0)
+    assert _num(hass, "sensor.uta_gas_usage_m3_today") == pytest.approx(5.0)
+    assert _num(hass, "sensor.uta_gas_usage_m3") == pytest.approx(10.0)
+    assert _num(hass, "sensor.uta_gas_usage_mj") == pytest.approx(380.0)
+    assert _num(hass, "sensor.uta_gas_import_cost_total") > 0
+    with pytest.raises(Exception, match="enter readings in order"):  # noqa: B017
+        await _reading(hass, 8520.0, "2026-12-02")
+    with pytest.raises(Exception, match="below the last one"):  # noqa: B017
+        await _reading(hass, 8505.0)
+    # A bill's reads without a meter: its usage is spread over its days (the readings' shape kept), lifetime up only
+    await hass.services.async_call(
+        DOMAIN, "enter_gas_bill",
+        {"start": "2026-12-01", "end": "2026-12-03", "heating_value": 38.0, "correction": 1.0,
+         "start_read": 8500.0, "end_read": 8512.0}, blocking=True)
+    await hass.async_block_till_done()
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(12.0)
+    assert _num(hass, "sensor.uta_gas_usage_m3") == pytest.approx(12.0)
+    assert (await _reading(hass, 8515.0))["used_m3"] == pytest.approx(3.0)  # from the bill's end read
+
+
+async def test_readings_by_hand_need_no_meter_sensor(hass, sydney, freezer, gas_entry, gas_hub):
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)
+    with pytest.raises(Exception, match="meter sensor is set"):  # noqa: B017
+        await _reading(hass, 8600.0)
 
 
 async def test_a_gas_plan_first_sets_up_the_gas_tariff(hass, sydney, gas_plan):

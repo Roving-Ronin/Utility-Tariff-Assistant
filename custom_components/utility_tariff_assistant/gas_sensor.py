@@ -65,7 +65,9 @@ def gas_tariff_entities(runtime: GasRuntime) -> list[SensorEntity]:
     entities: list[SensorEntity] = [GasPriceSensor(runtime, "MJ"), GasPriceSensor(runtime, "m³"),
                                     GasUsageSensor(runtime, "MJ"), GasUsageSensor(runtime, "m³"),
                                     GasSupplyRateSensor(runtime), GasCheapestPlanSensor(runtime)]
-    entities += [GasTotalSensor(runtime, key, period) for key in ("import_cost", "supply_charge") for period in PERIODS]
+    entities += [GasTotalSensor(runtime, key, period) for key in ("import_cost", "supply_charge", "bill")
+                 for period in PERIODS]
+    entities += [GasPeriodUsageSensor(runtime, unit, period) for unit in ("MJ", "m³") for period in ("today", "total")]
     return entities
 
 
@@ -137,7 +139,7 @@ class GasTotalSensor(GasTariffEntity):
     def __init__(self, runtime: GasRuntime, key: str, period: str) -> None:
         self.key, self.period = key, period
         super().__init__(runtime, f"{key}_{period}")
-        self._attr_icon = "mdi:cash-minus" if key == "import_cost" else "mdi:transmission-tower"
+        self._attr_icon = {"import_cost": "mdi:cash-minus", "bill": "mdi:receipt-text"}.get(key, "mdi:transmission-tower")
 
     @property
     def available(self) -> bool:
@@ -155,6 +157,36 @@ class GasTotalSensor(GasTariffEntity):
         start = {"today": today, "total": self.runtime.billing().start_for(today)}.get(self.period)
         self._attr_last_reset = dt_util.start_of_local_day(start) if start else None
         self._attr_extra_state_attributes = self._plan()
+
+
+class GasPeriodUsageSensor(GasTariffEntity):
+    """Gas used today and this bill (Total), in MJ or m³ (maintainer 2026-12-18); lifetime is Usage (MJ) / (m³)."""
+
+    _attr_state_class = SensorStateClass.TOTAL
+    _attr_suggested_display_precision = 2
+
+    def __init__(self, runtime: GasRuntime, unit: str, period: str) -> None:
+        self.unit, self.period = ("mj" if unit == "MJ" else "m3"), period
+        super().__init__(runtime, f"usage_{self.unit}_{period}")
+        if unit == "MJ":
+            self._attr_device_class = SensorDeviceClass.ENERGY
+            self._attr_native_unit_of_measurement = UnitOfEnergy.MEGA_JOULE
+            self._attr_icon = "mdi:fire"
+        else:
+            self._attr_device_class = SensorDeviceClass.GAS
+            self._attr_native_unit_of_measurement = UnitOfVolume.CUBIC_METERS
+            self._attr_icon = "mdi:meter-gas"
+
+    @property
+    def available(self) -> bool:
+        return self.runtime.usage(self.unit) is not None
+
+    def _update(self) -> None:
+        usage = self.runtime.usage(self.unit)
+        self._attr_native_value = round(usage[self.period], 3) if usage else None
+        today = dt_util.now().date()
+        start = today if self.period == "today" else self.runtime.billing().start_for(today)
+        self._attr_last_reset = dt_util.start_of_local_day(start)
 
 
 class GasSupplyRateSensor(GasTariffEntity):

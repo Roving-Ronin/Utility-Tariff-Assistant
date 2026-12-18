@@ -379,7 +379,7 @@
           "gas_heating_zone": "Heating value zone (Victoria)"
         },
         "data_description": {
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time. No meter sensor? Leave it empty and use the Record gas meter reading action when you read the meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -870,7 +870,7 @@
         },
         "data_description": {
           "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ). Its readings are counted a day at a time. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time. No meter sensor? Leave it empty and use the Record gas meter reading action when you read the meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -1137,7 +1137,7 @@
         },
         "start_read": {
           "name": "Start read",
-          "description": "The bill's start meter reading (m³). With the end read, the bill's days are scaled to what the meter read."
+          "description": "The bill's start meter reading (m³). With the end read, the bill's days are scaled to what the meter read; without a gas meter sensor, the bill's usage is spread evenly over its days."
         },
         "end_read": {
           "name": "End read",
@@ -1146,6 +1146,20 @@
         "next_read": {
           "name": "Next scheduled read",
           "description": "The bill's \"Next Scheduled Meter Read Date\", if it has one: the next bill period starts the day after it."
+        }
+      }
+    },
+    "record_gas_meter_reading": {
+      "name": "Record gas meter reading",
+      "description": "Enter what your gas meter shows, for a meter without a sensor in Home Assistant. The gas used since the last reading is spread evenly over the days in between and priced on the gas plan in use. The first reading is the starting point.",
+      "fields": {
+        "reading": {
+          "name": "Reading",
+          "description": "The meter's figure (m³)."
+        },
+        "date": {
+          "name": "Date",
+          "description": "The day you read it. Leave it empty for today."
         }
       }
     },
@@ -1235,6 +1249,9 @@
     "bad_gas_bill": {
       "message": "That gas bill can't be used: {detail}."
     },
+    "bad_gas_reading": {
+      "message": "That gas meter reading can't be used: {detail}."
+    },
     "no_water_tariff": {
       "message": "There's no Water Tariff yet: add a water plan first."
     },
@@ -1322,6 +1339,27 @@
       },
       "gas_supply_charge_lifetime": {
         "name": "Supply Charge - Lifetime"
+      },
+      "gas_bill_today": {
+        "name": "Bill - Today"
+      },
+      "gas_bill_total": {
+        "name": "Bill - Total"
+      },
+      "gas_bill_lifetime": {
+        "name": "Bill - Lifetime"
+      },
+      "gas_usage_mj_today": {
+        "name": "Usage (MJ) - Today"
+      },
+      "gas_usage_mj_total": {
+        "name": "Usage (MJ) - Total"
+      },
+      "gas_usage_m3_today": {
+        "name": "Usage (m³) - Today"
+      },
+      "gas_usage_m3_total": {
+        "name": "Usage (m³) - Total"
       },
       "gas_plan_import_price_mj": {
         "name": "Import Price (MJ)"

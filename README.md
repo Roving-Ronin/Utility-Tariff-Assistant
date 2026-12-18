@@ -205,7 +205,7 @@ content: >-
 
 ### Gas Tariff
 
-Adding your first gas plan asks for your **gas meter** (a running total in m³, or an energy sensor in MJ or kWh), a
+Adding your first gas plan asks for your **gas meter** (optional: a running total in m³, or an energy sensor in MJ or kWh), a
 heat value and correction factor (from your bill; typical figures are filled in) and when your gas bill periods
 start (meter reads by default: most gas meters are read every two or three months). Active Tariff then has a
 second device, **Gas Tariff**, beside **Electricity Tariff** (an electricity-only setup has just the one, and a
@@ -217,8 +217,10 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 | `sensor.uta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
 | `sensor.uta_gas_usage_mj` | Gas used in MJ, ever-increasing. **Energy dashboard:** Gas consumption, with `sensor.uta_gas_import_cost_lifetime` as its cost |
 | `sensor.uta_gas_usage_m3` | The same in your meter's m³ |
+| `sensor.uta_gas_usage_mj_today` / `_total`, `…_usage_m3_today` / `_total` | Gas used today and this bill so far, in MJ and m³ |
 | `sensor.uta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
 | `sensor.uta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
+| `sensor.uta_gas_bill_today` / `_total` / `_lifetime` | The gas bill: usage + supply charge, today, this bill so far, ever |
 | `sensor.uta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
 
 Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge`, `_bill_estimate_total` /
@@ -231,6 +233,11 @@ correction factor, and both change from bill to bill. When the bill comes, run *
 (`utility_tariff_assistant.enter_gas_bill`) with its dates, heat value, correction factor and, if you like, the meter
 reads and the next scheduled read: its days are priced again with its figures (scaled to the reads), and the next
 gas bill period starts the day after it ends. Until the next bill is entered, its days use the last bill's figures.
+
+**No gas meter sensor?** Most gas meters aren't connected to Home Assistant, and none is needed. Run **Record gas
+meter reading** (`utility_tariff_assistant.record_gas_meter_reading`) with what the meter shows, whenever you read it:
+the first reading is the starting point, and each one after spreads the gas used since evenly over the days in
+between. A bill's start and end reads (Enter gas bill) do the same for its days.
 
 **Victoria:** AEMO publishes each heating value zone's figure every day. Choose your **Heating value zone** in the
 gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used for days no
