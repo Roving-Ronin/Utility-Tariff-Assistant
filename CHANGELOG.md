@@ -4,6 +4,23 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b6 (2026-12-19)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Enter a gas bill** now says what the bill comes to on the plan in use (usage, supply charge and total), as Enter a
+  water bill already did, so Utility Bill Assistant can check your retailer's gas bill against it
+- The plan browser link stands out more (README button and tip, and in the plan steps)
+
+### Added
+- `enter_gas_bill`'s response adds `usage_cost`, `supply` and `bill`: what the bill's days come to on the plan in use,
+  counted again from the bill's own heating value, correction factor and reads. Utility Bill Assistant v0.1.0b7 passes a
+  gas bill entered there on to this action and checks the retailer's amount against `bill`.
+
+### Changed
+- The plan browser link: a button and a tip in the README, and a clearer pointer in the plan steps.
+
 ## v2.0.0b5 (2026-12-19)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

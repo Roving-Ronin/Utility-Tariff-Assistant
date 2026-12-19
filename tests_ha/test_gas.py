@@ -156,6 +156,10 @@ async def test_entering_a_gas_bill(hass, sydney, freezer, gas_entry, gas_hub):
     await hass.async_block_till_done()
     # Everything was counted today (3 December), outside that bill: nothing to scale, its days take 12 m³ evenly
     assert response["mj"] == pytest.approx(12 * 38.0)
+    # What the bill comes to on the plan in use (Utility Bill Assistant checks the retailer's bill against it)
+    assert response["supply"] == pytest.approx(2 * gas_entry.options["plan"]["supply_charge"]["rate"], abs=0.01)
+    assert response["usage_cost"] > 0
+    assert response["bill"] == pytest.approx(response["usage_cost"] + response["supply"], abs=0.01)
     hub = hass.config_entries.async_get_entry(gas_hub.entry_id)
     assert "2026-12-03" in hub.options["gas_billing_starts"]  # the next bill starts the day after its end
     assert hub.options["gas_billing_next_read"] == "2027-02-12"  # and the one after rolls by itself on 13 February
