@@ -109,7 +109,8 @@ class WaterUsageSensor(WaterTariffEntity):
 
     @property
     def available(self) -> bool:
-        return self.runtime.unit is not None
+        # A meter sensor, readings entered by hand or a bill entered (maintainer 2026-12-19)
+        return self.runtime.unit is not None or self.runtime.read_date is not None or bool(self.runtime.bills)
 
     def _update(self) -> None:
         self._attr_native_value = round(self.runtime.lifetime_kl, 4)

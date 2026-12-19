@@ -4,6 +4,38 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b5 (2026-12-19)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Meter Reading** for gas and water: shows what the meter should read now; type in what it does read to record a
+  reading (no meter sensor) or line Home Assistant up with the dial (with one)
+- **Record water meter reading**, as gas's, so homes without a water sensor count usage between bills
+- **Correct the reading only** fixes a wrong reading or starts a new meter without counting usage
+- The README says which sensors to give the Energy dashboard, EMHASS, HAEO and Nimbus
+
+### Added
+- `number.uta_gas_meter_reading` (m³) and `number.uta_water_meter_reading` (kL), on the Gas and Water Tariff devices.
+  Without a meter sensor it shows the last reading, and a figure typed in is a new reading: the usage since is spread
+  over the days in between and priced. With a meter sensor it follows the sensor, and a figure typed in lines it up
+  with the dial from then on (usage and costs stay as the sensor counted them; the last few corrections are in its
+  attributes).
+- **Record water meter reading** (`utility_tariff_assistant.record_water_meter_reading`), for water meters without a
+  sensor.
+- **Correct the reading only** on both Record … meter reading actions: moves the reading (lower too) and counts
+  nothing.
+- README: **Which sensors to use elsewhere**: Active Tariff's price and cost sensors follow the plan in use, so
+  switching plans needs no change in the Energy dashboard or an optimiser; each plan's own sensors are for comparing.
+
+### Fixed
+- Without a water meter sensor, **Enter water bill** didn't add to `sensor.uta_water_usage` (it stayed unavailable);
+  it now does, and its end read becomes the last reading.
+- **A bill's meter reads are definitive**: a reading entered by hand never changes the days an entered bill covers,
+  and a bill entered after your readings keeps its own reads for its days, with the days after it re-spread from its
+  end read to your last reading. A hand reading over days no bill covers reprices a finished bill period it reaches
+  back into.
+
 ## v2.0.0b4 (2026-12-18)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

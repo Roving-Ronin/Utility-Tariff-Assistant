@@ -117,6 +117,21 @@ Needs Home Assistant 2026.11 or newer.
 
 ## What you get
 
+> **Which sensors to use elsewhere.** Point the Energy dashboard, EMHASS, HAEO, Nimbus and anything else that needs
+> prices at Active Tariff's sensors, never at a single plan's:
+>
+> | For | Electricity | Gas | Water |
+> | --- | --- | --- | --- |
+> | Price now (with forecasts) | `sensor.uta_grid_import_price`, `sensor.uta_grid_export_price` | `sensor.uta_gas_import_price_m3` (or `_mj` for an MJ meter) | `sensor.uta_water_import_price` |
+> | Total cost (Energy dashboard's *entity tracking the total costs*) | `sensor.uta_grid_import_cost_lifetime`, `sensor.uta_grid_export_compensation_lifetime` | `sensor.uta_gas_import_cost_lifetime` | `sensor.uta_water_usage_cost_lifetime` |
+>
+> These follow the plan in use. Switch plans with the **Plan** select (`select.uta_grid_active_tariff_plan`, and
+> the gas and water ones), or schedule a switch, and every tool reading them gets the new prices with nothing to
+> change. Each imported plan also has its own price sensors (`sensor.<plan>_import_price`...): they keep pricing
+> that plan whether or not you're on it, which is what lets you keep several plans side by side and compare them
+> (the Cheapest Plan sensors, and Utility Bill Assistant's comparisons). Use those for comparing, not for the
+> Energy dashboard or a battery optimiser, or you'll keep pricing a plan after you've left it.
+
 ### Active Tariff: the plan you're on
 
 | Entity | What it is |
@@ -221,6 +236,7 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 | `sensor.uta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
 | `sensor.uta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
 | `sensor.uta_gas_bill_today` / `_total` / `_lifetime` | The gas bill: usage + supply charge, today, this bill so far, ever |
+| `number.uta_gas_meter_reading` | **Meter Reading**: what the gas meter should show now, in m³. Type in what it does show (below) |
 | `sensor.uta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
 
 Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge`, `_bill_estimate_total` /
@@ -234,10 +250,18 @@ correction factor, and both change from bill to bill. When the bill comes, run *
 reads and the next scheduled read: its days are priced again with its figures (scaled to the reads), and the next
 gas bill period starts the day after it ends. Until the next bill is entered, its days use the last bill's figures.
 
-**No gas meter sensor?** Most gas meters aren't connected to Home Assistant, and none is needed. Run **Record gas
-meter reading** (`utility_tariff_assistant.record_gas_meter_reading`) with what the meter shows, whenever you read it:
-the first reading is the starting point, and each one after spreads the gas used since evenly over the days in
-between. A bill's start and end reads (Enter gas bill) do the same for its days.
+**No gas meter sensor?** Most gas meters aren't connected to Home Assistant, and none is needed. Type what the meter
+shows into **Meter Reading** whenever you read it (or run **Record gas meter reading**,
+`utility_tariff_assistant.record_gas_meter_reading`, from an automation): the first reading is the starting point,
+and each one after spreads the gas used since evenly over the days in between. A bill's start and end reads (Enter
+gas bill) do the same for its days, and they win: a bill's reads are definitive, so a hand reading never changes the
+days a bill covers, and a bill entered later sets its own days and recounts the days after it from its end read.
+Typed a reading wrong, or got a new meter? Run the action with **Correct the
+reading only**: the reading moves (lower too) and no gas is counted.
+
+**With a gas meter sensor**, Meter Reading follows it. If it drifts from the dial (a pulse counter that misses
+pulses, say), type the dial's figure in: the reading lines up from then on, and your usage and costs stay as the
+sensor counted them. Its attributes keep the last few corrections, so you can see how far it drifts.
 
 **Victoria:** AEMO publishes each heating value zone's figure every day. Choose your **Heating value zone** in the
 gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used for days no
@@ -260,6 +284,7 @@ periods start (meter reads by default: most are quarterly). Active Tariff then h
 | `sensor.uta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
 | `sensor.uta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
 | `sensor.uta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost plus the fixed charges **Water bill includes** names |
+| `number.uta_water_meter_reading` | **Meter Reading**: what the water meter should show now, in kL. Type in what it does show (below) |
 
 Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates.
 
@@ -268,7 +293,8 @@ a 20 mm meter, then the higher price), as a quarterly read is billed; quarterly 
 from 1 July). Only charges on the **water notice** count: a council that puts water access or sewerage on its rates
 notice (Queanbeyan-Palerang, Yass Valley) has those left out of the plan. Fixed charges come by the day, or, for a
 council that bills a quarter of each yearly charge every calendar quarter in advance (Goulburn), as that quarter on
-its first day. Without a water meter the fixed charges still add up; usage costs need a meter.
+its first day. Without a water meter the fixed charges still add up; usage comes from your meter readings and
+bills (below).
 
 **Water bill includes** (in the Water Tariff's settings) chooses what the Water Bill totals add to usage: nothing,
 water access, water access and sewerage (the default), or everything on the notice (drainage, Parks and other charges
@@ -278,7 +304,13 @@ dashboard shows no jump. (The last ten days' 5-minute statistics keep the old ma
 
 **Entering water bills:** the **Enter water bill** action takes a bill's start and end with the kL used (or its
 meter reads), spreads them over the bill's days, prices them on your plan and starts the next water bill period the
-day after. Without a water meter, that's how usage costs are counted. **Read water bill** has an AI Task entity read a
+day after.
+
+**Water meter readings:** without a water meter sensor, type what the meter shows into **Meter Reading** whenever
+you read it (or run **Record water meter reading**, `utility_tariff_assistant.record_water_meter_reading`): the
+water used since the last reading is spread over the days in between and priced, so usage costs keep up between
+bills. **Correct the reading only** fixes a wrong reading or starts a new meter without counting water. With a
+meter sensor, typing the dial's figure lines Meter Reading up with it, leaving usage as the sensor counted it. **Read water bill** has an AI Task entity read a
 bill's photo or PDF from the media browser (figures only: dates, reads, kL, prices; never names, addresses or account
 numbers) and can enter it for you. Its response includes a pre-filled link to report your area's water prices to the
 plan library; a water plan's settings have the same link (**Report this area's water prices**). Neither sends your

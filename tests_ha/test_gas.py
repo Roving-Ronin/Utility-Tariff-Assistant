@@ -222,6 +222,59 @@ async def test_meter_readings_by_hand(hass, sydney, freezer, gas_entry, gas_hub_
     assert (await _reading(hass, 8515.0))["used_m3"] == pytest.approx(3.0)  # from the bill's end read
 
 
+async def test_gas_meter_reading_and_corrections(hass, sydney, freezer, gas_entry, gas_hub_no_meter):
+    """No gas meter sensor: the Meter Reading shows the last reading and takes a new one; correct only moves it
+    (lower too) without counting gas (maintainer 2026-12-19)."""
+    freezer.move_to("2026-12-03T09:00:00+11:00")
+    await hass.config_entries.async_setup(gas_entry.entry_id)
+    await hass.async_block_till_done()
+    await _reading(hass, 8500.0, "2026-12-01")
+    await hass.services.async_call("number", "set_value", {"entity_id": "number.uta_gas_meter_reading",
+                                                           "value": 8504.0}, blocking=True)
+    await hass.async_block_till_done()
+    assert _num(hass, "number.uta_gas_meter_reading") == 8504.0
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(4.0)
+    corrected = await hass.services.async_call(DOMAIN, "record_gas_meter_reading",
+                                               {"reading": 8503.0, "correct_only": True}, blocking=True,
+                                               return_response=True)
+    await hass.async_block_till_done()
+    assert corrected["corrected"] and _num(hass, "number.uta_gas_meter_reading") == 8503.0
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(4.0)  # nothing counted
+
+
+async def test_a_gas_bills_reads_are_definitive(hass, sydney, freezer, gas_entry, gas_hub_no_meter):
+    """A gas bill entered after hand readings keeps its own reads for its days; the days after it come from its end
+    read to the last reading (maintainer 2026-12-19)."""
+    from datetime import date  # noqa: PLC0415
+
+    freezer.move_to("2026-12-05T09:00:00+11:00")
+    await hass.config_entries.async_setup(gas_entry.entry_id)
+    await hass.async_block_till_done()
+    await _reading(hass, 8500.0, "2026-12-01")
+    await _reading(hass, 8510.0)  # 2.5 m³ a day over 2-5 December
+    await hass.services.async_call(DOMAIN, "enter_gas_bill", {
+        "start": "2026-12-01", "end": "2026-12-03", "heating_value": 38.0, "correction": 1.0,
+        "start_read": 8500.0, "end_read": 8503.0}, blocking=True)
+    await hass.async_block_till_done()
+    days = hass.config_entries.async_get_entry(gas_hub_no_meter.entry_id).runtime_data.gas.days
+    assert sum(v for d, v in days.items() if d <= date(2026, 12, 3)) == pytest.approx(3.0)
+    assert days[date(2026, 12, 4)] == pytest.approx(3.5) and days[date(2026, 12, 5)] == pytest.approx(3.5)
+    assert _num(hass, "sensor.uta_gas_usage_m3_total") == pytest.approx(7.0)  # the next bill period began 4 December
+
+
+async def test_gas_meter_reading_lines_up_a_sensor(hass, sydney, freezer, gas_entry, gas_hub):
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)  # the sensor at 8539 m³
+    assert _num(hass, "number.uta_gas_meter_reading") == pytest.approx(8539.0)
+    await hass.services.async_call("number", "set_value", {"entity_id": "number.uta_gas_meter_reading",
+                                                           "value": 8541.2}, blocking=True)
+    await hass.async_block_till_done()
+    hass.states.async_set(METER, "8540.0", M3)
+    await hass.async_block_till_done()
+    assert _num(hass, "number.uta_gas_meter_reading") == pytest.approx(8542.2)
+    assert _num(hass, "sensor.uta_gas_usage_m3") == pytest.approx(1.0)  # the sensor's, not the offset
+    assert er.async_get(hass).async_get("number.uta_gas_meter_reading").unique_id == "active_gas_tariff_meter_reading"
+
+
 async def test_readings_by_hand_need_no_meter_sensor(hass, sydney, freezer, gas_entry, gas_hub):
     await _start(hass, freezer, "2026-12-03T09:00:00+11:00", gas_entry, gas_hub)
     with pytest.raises(Exception, match="meter sensor is set"):  # noqa: B017

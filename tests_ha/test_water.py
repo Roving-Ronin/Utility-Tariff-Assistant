@@ -398,3 +398,80 @@ async def test_report_this_areas_prices(hass, sydney, freezer, water_entry):
     data = json.loads(query["data"][0])
     assert data["access"] == {"rate": 221.0, "unit": "per_year", "billed_on": "water_bill"}
     assert data["effective_from"] == "2026-07-01"
+
+
+# ----- meter readings by hand and the Meter Reading (maintainer 2026-12-19) ---------------------------------------
+
+
+async def _water_reading(hass, reading: float, day: str | None = None, **extra) -> dict:
+    data = {"reading": reading} | ({"date": day} if day else {}) | extra
+    response = await hass.services.async_call(DOMAIN, "record_water_meter_reading", data, blocking=True,
+                                              return_response=True)
+    await hass.async_block_till_done()
+    return response
+
+
+async def test_water_meter_readings_by_hand(hass, sydney, freezer, water_entry, goulburn):
+    """No water meter sensor: the first reading is the starting point, the next spreads the kL since over the days
+    after it; the Meter Reading shows the last reading and takes a new one; correct only moves it, counting nothing."""
+    _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)  # 5 December
+    assert hass.states.get("sensor.uta_water_usage").state == "unavailable"
+    assert hass.states.get("number.uta_water_meter_reading").state == "unknown"
+    assert (await _water_reading(hass, 1000.0, "2026-12-01"))["first_reading"]
+    assert _num(hass, "number.uta_water_meter_reading") == 1000.0
+    assert (await _water_reading(hass, 1004.0))["used_kl"] == pytest.approx(4.0)  # 2-5 December, 1 kL a day
+    assert _num(hass, "sensor.uta_water_usage") == pytest.approx(4.0)
+    # Today's cost: the bill (calendar month so far) less yesterday's, steps over the bill's days
+    assert _num(hass, "sensor.uta_water_usage_cost_today") == pytest.approx(
+        water.usage_cost(goulburn, 4.0, 5, True, 20).total - water.usage_cost(goulburn, 3.0, 4, True, 20).total,
+        abs=0.01)
+    # The Meter Reading box is a reading too
+    await hass.services.async_call("number", "set_value", {"entity_id": "number.uta_water_meter_reading",
+                                                           "value": 1006.0}, blocking=True)
+    await hass.async_block_till_done()
+    assert _num(hass, "sensor.uta_water_usage") == pytest.approx(6.0)
+    assert hass.states.get("number.uta_water_meter_reading").attributes["last_reading_date"] == "2026-12-05"
+    with pytest.raises(Exception, match="correct the reading only"):  # noqa: B017
+        await _water_reading(hass, 1005.0)
+    # A new meter reading 0: moved, nothing counted, and the next reading counts from it
+    assert (await _water_reading(hass, 0.0, correct_only=True))["corrected"]
+    assert _num(hass, "sensor.uta_water_usage") == pytest.approx(6.0)
+    assert _num(hass, "number.uta_water_meter_reading") == 0.0
+    assert (await _water_reading(hass, 0.5))["used_kl"] == pytest.approx(0.5)
+
+
+async def test_water_meter_reading_lines_up_a_sensor(hass, sydney, freezer, water_entry):
+    """With a meter sensor, the dial's figure only lines the Meter Reading up (an offset): usage is the sensor's."""
+    _hub(hass, water_entry)
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", water_entry)  # the meter at 100000 L
+    assert _num(hass, "number.uta_water_meter_reading") == pytest.approx(100.0)
+    await hass.services.async_call("number", "set_value", {"entity_id": "number.uta_water_meter_reading",
+                                                           "value": 102.5}, blocking=True)
+    await hass.async_block_till_done()
+    assert _num(hass, "number.uta_water_meter_reading") == pytest.approx(102.5)
+    hass.states.async_set(METER, "101000", LITRES)  # +1 kL
+    await hass.async_block_till_done()
+    assert _num(hass, "number.uta_water_meter_reading") == pytest.approx(103.5)
+    assert _num(hass, "sensor.uta_water_usage") == pytest.approx(1.0)  # the sensor's, not the offset
+    state = hass.states.get("number.uta_water_meter_reading")
+    assert state.attributes["calibrations"][-1]["drift"] == pytest.approx(2.5)
+    assert state.attributes["unit_of_measurement"] == "kL"
+    with pytest.raises(Exception, match="meter sensor is set"):  # noqa: B017
+        await _water_reading(hass, 200.0)
+
+
+async def test_a_bills_reads_are_definitive(hass, sydney, freezer, water_entry):
+    """Hand readings never change an entered bill's days, and a bill entered after them re-spreads only the days
+    after its end, from its end read to the last reading (maintainer 2026-12-19)."""
+    hub = _hub_no_meter(hass, water_entry)
+    await _start_no_meter(hass, freezer, water_entry)  # 5 December
+    await _water_reading(hass, 1000.0, "2026-12-01")
+    await _water_reading(hass, 1010.0)  # 2.5 kL a day over 2-5 December
+    await hass.services.async_call(DOMAIN, "enter_water_bill", {
+        "start": "2026-12-01", "end": "2026-12-03", "start_read": 1000, "end_read": 1003}, blocking=True)
+    await hass.async_block_till_done()
+    days = hass.config_entries.async_get_entry(hub.entry_id).runtime_data.water.days
+    assert sum(v for d, v in days.items() if d <= date(2026, 12, 3)) == pytest.approx(3.0)  # the bill's 3 kL
+    assert days[date(2026, 12, 4)] == pytest.approx(3.5) and days[date(2026, 12, 5)] == pytest.approx(3.5)  # 1010 - 1003
+    assert _num(hass, "number.uta_water_meter_reading") == 1010.0  # the last reading still stands
