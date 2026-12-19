@@ -38,6 +38,16 @@ forecast, and the automations that switch them at every period boundary.
 > **Status: v0.1 (test builds).** Time-of-use import, feed-in (flat, time-of-use or capped), daily supply charge
 > and public holidays are working and tested; demand charges are measured; control loads (up to two, each on its own meter) are priced and costed.
 
+<p align="center">
+  <a href="https://roving-ronin.github.io/Utility-Tariff-Assistant/"><img src="https://img.shields.io/badge/Browse%20the%20plans-Plan%20browser-0b7285?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Browse the plans in the plan browser"></a>
+</p>
+
+> [!TIP]
+> **Find your plan in the [plan browser][plan-browser] first.** Every electricity, gas and water plan in the library,
+> searchable by postcode and retailer, with each plan's times on a 24-hour timeline, its rates, and whether it's been
+> checked against Energy Made Easy or confirmed by people on it. Spot a wrong price? **Report a problem** on the
+> plan's page; on the plan yourself? **Confirm this plan**.
+
 ## Installation
 
 Utility Tariff Assistant isn't in the default list yet, so add it as a custom repository first.
@@ -70,7 +80,7 @@ Needs Home Assistant 2026.11 or newer.
 
 1. **Add a plan:** Settings → Devices & services → Add integration → **Utility Tariff Assistant**, then choose
    where the plan comes from:
-   - **Shared plan library:** browse it first in the [plan browser][plan-browser] if you like. Then narrow it down
+   - **Shared plan library:** find your plan in the **[plan browser][plan-browser]** first (the wizard links to it too). Then narrow it down
      step by step (fuel, customer type and country, your postcode, retailer) and pick the plan, newest first.
      **Gas** plans go to the Gas Tariff (see *Gas Tariff* below); at a postcode in two gas pricing zones (Goulburn
      2580: Jemena Capital Region and Country) each retailer's plans come from one zone, so there's no network to

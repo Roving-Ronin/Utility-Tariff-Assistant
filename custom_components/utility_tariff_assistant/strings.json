@@ -13,7 +13,7 @@
       },
       "library": {
         "title": "Plan library: country",
-        "description": "Choose the fuel, customer type and country. Only countries with plans in the library are listed. To look through the plans first, with their times and rates, see the [plan browser]({browser_url}).",
+        "description": "Choose the fuel, customer type and country. Only countries with plans in the library are listed.\n\n**[Open the plan browser]({browser_url})** to look through the plans first: each plan's times on a timeline, its rates, and whether people on it have confirmed it.",
         "data": {
           "fuel": "Fuel",
           "country": "Country",
