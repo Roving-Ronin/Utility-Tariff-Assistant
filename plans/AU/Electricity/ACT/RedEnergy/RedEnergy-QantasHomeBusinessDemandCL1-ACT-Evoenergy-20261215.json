@@ -1,0 +1,87 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "ACT",
+  "dnsp": "Evoenergy",
+  "retailer": "Red Energy",
+  "plan": "Red Qantas Home Business Demand (CL1)",
+  "plan_id": "RED758394MBE13",
+  "customer_type": "business",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED758394MBE13",
+    "checked": "2026-12-19"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.98,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "anytime",
+        "name": "Anytime",
+        "rate": 0.31823,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0275,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "business_demand",
+      "name": "Business Demand",
+      "rate": 0.4917,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "07:00",
+          "end": "17:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.19668,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED758394MBE13@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Business Demand': times read from its description. Demand charge 'Business Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION."
+}
