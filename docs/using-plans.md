@@ -12,7 +12,7 @@ install, and convert them to their own format. This page is what such a converte
 | --- | --- |
 | Index of the plans | `https://raw.githubusercontent.com/Roving-Ronin/Utility-Tariff-Assistant/main/plans/index/manifest.json` lists one file per state and customer type (`parts[].file`, e.g. `plans/index/AU-NSW-residential.json`), each a `plans` list |
 | A plan | `https://raw.githubusercontent.com/Roving-Ronin/Utility-Tariff-Assistant/main/` + the index entry's `file` |
-| JSON Schema | `custom_components/utility_tariff_assistant/schema/tariff-plan.schema.json` in the repository |
+| JSON Schema | [`tariff-plan.schema.json`](https://github.com/Roving-Ronin/Utility-Tariff-Engine/blob/main/src/utility_tariff_engine/schema/tariff-plan.schema.json) in the Utility Tariff Engine |
 | Plan browser (people) | <https://roving-ronin.github.io/Utility-Tariff-Assistant/> |
 
 Each entry in a part has `file`, `country`, `region` (state), `dnsp` (network), `retailer`, `plan`, `plan_id`,

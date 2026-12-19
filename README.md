@@ -425,7 +425,7 @@ any time no other window claims.
 - **Holidays**: `"holidays": {"treat_as": "sunday"}` treats public holidays (from `python-holidays`, by state)
   as Sundays.
 - **Seasons**, **demand charges** and **controlled load** are supported in the format; see
-  [`schema/tariff-plan.schema.json`](custom_components/utility_tariff_assistant/schema/tariff-plan.schema.json).
+  [`tariff-plan.schema.json`](https://github.com/Roving-Ronin/Utility-Tariff-Engine/blob/main/src/utility_tariff_engine/schema/tariff-plan.schema.json) (in the Utility Tariff Engine).
 
 See [`plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json`](plans/AU/Electricity/NSW/CovaU/CovaU-SolarMaxTOU-NSW-EssentialEnergy-20260701.json)
 for a complete example.

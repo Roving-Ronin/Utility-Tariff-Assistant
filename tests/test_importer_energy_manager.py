@@ -6,13 +6,12 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pytest
-from conftest import FIXTURES, REPO_ROOT, read_json
+from conftest import FIXTURES, read_json
 
-from engine import Resolver, load_plan, validate_plan
+from engine import SCHEMA_PATH as SCHEMA, Resolver, load_plan, validate_plan
 from engine.importers.energy_manager import EnergyManagerImportError, convert
 
 SOURCE_DIR = FIXTURES / "energy_manager"
-SCHEMA = REPO_ROOT / "custom_components" / "utility_tariff_assistant" / "schema" / "tariff-plan.schema.json"
 SYD = ZoneInfo("Australia/Sydney")
 
 # Known bad source data: effective_from is "202x-10-03" in the community file.

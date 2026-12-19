@@ -89,22 +89,22 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 
 | File | Role |
 |---|---|
-| `engine/model.py` | Plan dataclasses and `load_plan`. Pure |
-| `engine/validate.py` | Plan validation (errors block, warnings report). Runs without third-party packages. Pure |
-| `engine/resolver.py` | **Moment → period and rate**, tiers (`used_kwh`), holidays, plan versions, `boundaries`, `next_change`. Pure |
-| `engine/forecast.py` | `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
-| `engine/demand.py` | **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
-| `engine/meter.py` | **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
-| `engine/loads.py` | Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
-| `engine/billing.py` | `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
+| `engine/model.py` | (Utility Tariff Engine) Plan dataclasses and `load_plan`. Pure |
+| `engine/validate.py` | (Utility Tariff Engine) Plan validation (errors block, warnings report). Runs without third-party packages. Pure |
+| `engine/resolver.py` | (Utility Tariff Engine) **Moment → period and rate**, tiers (`used_kwh`), holidays, plan versions, `boundaries`, `next_change`. Pure |
+| `engine/forecast.py` | (Utility Tariff Engine) `build_forecast` (`{time, value}`: now, every :00/:30, changes) and `build_intervals` (Amber's `{start_time, end_time, per_kwh}`, 30-min slots). Pure |
+| `engine/demand.py` | (Utility Tariff Engine) **`DemandMeter`: demand charges**: 30-min intervals on the local clock, peak per month / bill / rolling 12 months, charge = peak x rate x days (re-prices earlier days on a new peak), locked per period. Pure |
+| `engine/meter.py` | (Utility Tariff Engine) **`Ledger`: all per-period kWh and cost maths**, day/month/cycle buckets, boundary split, tier split. Pure, unit-tested directly. Never re-implement this elsewhere |
+| `engine/loads.py` | (Utility Tariff Engine) Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
+| `engine/billing.py` | (Utility Tariff Engine) `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
-| `engine/plan_types.py` | Plan types (Single rate, Time of use, Demand, Controlled load): `plan_types` and `types_match`, for the index, the plan browser's filter and the library's Plan type step. Pure |
+| `engine/plan_types.py` | (Utility Tariff Engine) Plan types (Single rate, Time of use, Demand, Controlled load): `plan_types` and `types_match`, for the index, the plan browser's filter and the library's Plan type step. Pure |
 | `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure. The library pickers' labels use it too
 (`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
 | `engine/library_paths.py` | Where a plan lives: `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`FUEL_FOLDERS`, `fuel_folder`, `PLAN_PATH`); `current_path` maps the layout before the fuel folders. Shared by the scripts, Home Assistant (update check, Confirm and share links) and the plan browser's `currentPath`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
 | `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
-| `schema/tariff-plan.schema.json` | JSON Schema for editors and CI; `validate.py` adds the cross-field rules |
+| `SCHEMA_PATH` (Utility Tariff Engine) | The plan format's JSON Schema, in the package (`engine.SCHEMA_PATH`), for editors and CI; `validate.py` adds the cross-field rules |
 | `plan_source.py` | Library fetch (index manifest and parts, plans, postcode table), file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
 | `wizard.py` | Build-a-plan answers → plan dict (`assemble_plan`), file names, review summary; library filtering (country → state → DNSP → retailer → plan, newest first). Pure |
 | `share.py` | Pre-filled GitHub plan submission link (plan only, never meter data). Pure apart from `const` |
@@ -121,13 +121,22 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `gas_sensor.py` | Gas entities: the Gas Tariff device's and each gas plan's |
 | `water_runtime.py` / `water_sensor.py` / `water_statistics.py` | **Water**: `WaterRuntime` (the Water Tariff on Active Tariff: kL per day, water bill periods, the home's settings, totals and finished bills' parts) and `WaterPlanRuntime` (a water plan entry); their entities; rewriting the Water Bill's statistics when its make-up changes |
 | `water_bills.py` | **Water bills**: `async_read_bill` (Home Assistant's AI Task, figures only: `BILL_STRUCTURE`, `clean_read`), `figures` / `plan_figures` (a reading's or a plan's prices in the water request form's shape) and `request_link` (the plan browser's `water_rates.yml`, no postcode, `data` dropped past `MAX_URL_LENGTH`), `check_bill`, `kl_of`. Pure apart from the AI Task call |
-| `engine/water.py` | Water plans' charges: fixed per day (meter size, sewer, user figures), usage split into water and sewerage. Pure |
-| `engine/gas.py` | Gas maths: m³ → MJ, $/m³, blocks priced over a bill (water's steps too, `year` with `Part.already`) (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
+| `engine/water.py` | (Utility Tariff Engine) Water plans' charges: fixed per day (meter size, sewer, user figures), usage split into water and sewerage. Pure |
+| `engine/gas.py` | (Utility Tariff Engine) Gas maths: m³ → MJ, $/m³, blocks priced over a bill (water's steps too, `year` with `Part.already`) (`bill_parts`, `price_part`, `marginal_rate`, `scale_to_reads`). Pure |
 | `diagnostics.py` | Plan, options and ledger state |
 
 ## Rules
 
 ### Engine
+- **The pricing modules are the Utility Tariff Engine package** (PyPI `utility-tariff-engine`, MIT, repo
+  `Roving-Ronin/Utility-Tariff-Engine`; Option 1 stage 2, maintainer 2026-12-19): `engine/__init__.py` registers the
+  package's modules under their old names (`engine.resolver`, `.engine.meter`...: `SHARED`), so imports didn't change
+  and a module patched here is the package's own. **Change the maths there** (its PR, release), then bump the pin here.
+  The pin is `requirements_engine.txt` (CI, the scripts' workflows, `requirements_test.txt`) and `manifest.json`'s
+  `requirements` (what Home Assistant installs): `test_engine_package` checks they match, so a Dependabot bump of
+  the first fails until the manifest follows in the same PR. Only the library's tooling stays here: `importers/`,
+  `library_paths`, `postcodes`, `plan_ids`, `plan_names`. The engine's tests are in its repo; `tests/test_library_plans.py`
+  checks the library against it (the schema, a gas plan's blocks).
 - **`engine/` never imports Home Assistant** (the Pull Requests workflow checks). The scripts and CI use it directly.
 - All matching is in the plan's local wall-clock time; step through time in UTC (adding minutes to a zone-aware
   local time is wall-clock arithmetic and breaks across DST).
