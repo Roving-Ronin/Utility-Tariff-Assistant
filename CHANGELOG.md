@@ -4,6 +4,19 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b9 (2026-12-19)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- Uses **Utility Tariff Engine 0.3.0b1**, the same as Utility Bill Assistant v0.1.0b9 (Home Assistant loads one copy
+  of the engine for both). Nothing changes here
+
+### Changed
+- Utility Tariff Engine 0.3.0b1: adds the counters' backfill from the recorder and the gas bill figure limits Utility
+  Bill Assistant uses. Utility Tariff Assistant's own gas and water code doesn't use those parts, and its gas bill
+  limits (30-45 MJ/m³, 0.8-1.2) are the same.
+
 ## v2.0.0b8 (2026-12-19)
 
 A pre-release: it installs from HACS with "Show beta versions" on.
