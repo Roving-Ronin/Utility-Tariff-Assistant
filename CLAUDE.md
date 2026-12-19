@@ -91,6 +91,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `active.py` | Active tariff: the plan in use, totals (import cost, export compensation, supply charge), the active plan files for other tools |
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and totals |
 | `select.py` | `select.uta_grid_active_tariff_plan` |
+| `number.py` | The Gas and Water Tariffs' Meter Reading (`number.uta_gas_meter_reading`, `number.uta_water_meter_reading`) |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
 | `config_flow.py` | Add a plan (source → entry titled "Retailer - Plan"); `async_step_import` creates Active tariff; options: plan entries (replace the plan, share), Active tariff (`active`: plan in use, grid sensors, billing day, postcode). Plan sources: library (filtered steps; AU starts with `library_postcode`; or a plan ID: `library_plan_id`), build step by step (`build_*` steps, one set per stream), paste, file |
 | `backfill.py` | Backfill from the recorder's statistics: hourly (then 5-minute) `change` per energy sensor from the bill start, replayed through every plan's ledgers (`TariffRuntime.async_replay`, `Ledger.replay`/`rebase`) and Active tariff's totals rebuilt (`ActiveRuntime.async_rebuild`) |
@@ -256,6 +257,18 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   when a meter sensor is set (it would count twice). `read_date` + `last_reading` in the gas store. enter_gas_bill's
   reads without a sensor set the unit to m³ and spread the bill over its days (`scale_to_reads`), and its end read
   becomes the last reading. Hand-entered usage only ever adds to `lifetime` (the usage sensors are total_increasing).
+  **Meter Reading** (maintainer 2026-12-19, v2.0.0b5; `number.py`, Active Tariff's number platform):
+  `number.uta_gas_meter_reading` (m³) / `number.uta_water_meter_reading` (kL: no device class, HA's water class has
+  no kL), unique IDs `active_gas_tariff_meter_reading` / `active_water_tariff_meter_reading`. `meter_now()`: a meter
+  sensor's figure (volume only) + `meter_offset`, else the last hand reading. `set_meter()`: with a sensor sets
+  `meter_offset` (calibration: usage untouched; `calibrations`, last 5, in the store and attributes), else
+  `record_reading`. **correct_only** on record_gas_meter_reading / **record_water_meter_reading** (same fields, kL):
+  moves the reading, counts nothing, the only way down. **A bill's reads are definitive** (maintainer 2026-12-19):
+  hand readings spread only over days no entered bill covers (gas: bills with reads, `_billed`; water: every entered
+  bill), via `_spread`; a bill entered after hand readings re-spreads the days after its end from its end read to
+  the last reading (`replace=True`). A hand reading drops the finished bill periods it reaches back into (gas
+  `_reopen`, water by `end`), so they're priced again. Water without a sensor: enter_water_bill adds to
+  `lifetime_kl` (only up) and its end read becomes the last reading; `usage` is available with readings or bills.
 - **Water Tariff** (maintainer 2026-12-11, v1.5.0; `water_runtime.py`, `water_sensor.py`): a third device on Active
   Tariff, "Water Tariff" (`active_water_tariff`; made once a water plan or `water_active_entry` is set), as gas's.
   **No plan comparison** (one utility per home). Options (`water_*`, `const.CONF_WATER_*`): `water_sensor` (optional:
@@ -343,7 +356,8 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
     `{entry_id}_bill_estimate_last_bill`.
   - **Gas** (UTA v1.4.0). **Read** by UBA's Gas view and setup's Utilities line: `active_gas_tariff_import_cost_today`
     / `_total` / `_lifetime`, `_supply_charge_today` / `_total` / `_lifetime`, `_usage_mj`, `_import_price_mj`,
-    `_import_price_m3`, `_supply_charge_rate`, `_cheapest_plan`, `select` `active_gas_tariff_active_plan`. The rest
+    `_import_price_m3`, `_supply_charge_rate`, `_cheapest_plan`, `select` `active_gas_tariff_active_plan`, `number`
+    `active_gas_tariff_meter_reading` (m³; UTA v2.0.0b5, UBA v0.1.0b6's Meter Reading tile). The rest
     **available, not read yet**. Gas Tariff `active_gas_tariff_import_price_mj` /
     `_import_price_m3`, `active_gas_tariff_usage_mj` (energy, MJ, `total_increasing`) / `_usage_m3`,
     `active_gas_tariff_import_cost_today` / `_total` / `_lifetime`, `active_gas_tariff_supply_charge_today` / `_total`
@@ -353,7 +367,8 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
     plan entry patterns above (its `_import_price` per MJ) plus `{entry_id}_import_price_m3`.
   - **Water** (UTA v1.5.0; no plan comparison). **Read** by UBA's Water view (and `_bill_total` by setup's Utilities line): `active_water_tariff_bill_total`,
     `_bill_today`, `_bill_lifetime`, `_usage_cost_total`, `_fixed_charges_total`, `_usage`, `_import_price`,
-    `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`. The rest **available, not read yet**. Water Tariff
+    `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`, `number` `active_water_tariff_meter_reading` (kL;
+    UTA v2.0.0b5, UBA v0.1.0b6's Meter Reading tile). The rest **available, not read yet**. Water Tariff
     `active_water_tariff_import_price` (currency per m³ = kL), `active_water_tariff_usage` (m³, water,
     `total_increasing`), `active_water_tariff_fixed_charges_rate` (per day), `active_water_tariff_usage_cost_today` /
     `_total` / `_lifetime`, `active_water_tariff_fixed_charges_today` / `_total` / `_lifetime`,

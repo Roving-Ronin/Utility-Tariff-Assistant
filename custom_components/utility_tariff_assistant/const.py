@@ -49,6 +49,7 @@ GAS_BILLING_KEYS = ("gas_billing_mode", "gas_billing_day", "gas_billing_every", 
                     "gas_billing_starts", "gas_billing_next_read")
 SERVICE_ENTER_GAS_BILL = "enter_gas_bill"
 SERVICE_RECORD_GAS_READING = "record_gas_meter_reading"
+SERVICE_RECORD_WATER_READING = "record_water_meter_reading"
 SERVICE_ENTER_WATER_BILL = "enter_water_bill"
 SERVICE_READ_WATER_BILL = "read_water_bill"
 WATER_DEVICE = "Water Tariff"

@@ -120,6 +120,32 @@ record_gas_meter_reading:
       required: false
       selector:
         date:
+    correct_only:
+      required: false
+      default: false
+      selector:
+        boolean:
+
+record_water_meter_reading:
+  fields:
+    reading:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 100000000
+          step: any
+          mode: box
+          unit_of_measurement: "kL"
+    date:
+      required: false
+      selector:
+        date:
+    correct_only:
+      required: false
+      default: false
+      selector:
+        boolean:
 
 enter_water_bill:
   fields:

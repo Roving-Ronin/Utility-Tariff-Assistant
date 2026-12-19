@@ -68,6 +68,7 @@ from .const import (
     CONF_WATER_SENSOR,
     SERVICE_ENTER_GAS_BILL,
     SERVICE_RECORD_GAS_READING,
+    SERVICE_RECORD_WATER_READING,
     SERVICE_ENTER_WATER_BILL,
     SERVICE_READ_WATER_BILL,
 )
@@ -82,7 +83,7 @@ _LOGGER = logging.getLogger(__name__)
 
 PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
 GAS_PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
-ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT]
+ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT, Platform.NUMBER]
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 type TariffConfigEntry = ConfigEntry[TariffRuntime | ActiveRuntime]
@@ -239,7 +240,8 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         if gas_runtime is None:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_gas_tariff")
         try:
-            return gas_runtime.record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date())
+            return gas_runtime.record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date(),
+                                              call.data.get("correct_only", False))
         except ValueError as err:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_gas_reading",
                                          translation_placeholders={"detail": str(err)}) from err
@@ -247,13 +249,27 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     hass.services.async_register(
         DOMAIN, SERVICE_RECORD_GAS_READING, _record_gas_reading, supports_response=SupportsResponse.OPTIONAL,
         schema=vol.Schema({vol.Required("reading"): vol.All(vol.Coerce(float), vol.Range(min=0)),
-                           vol.Optional("date"): cv.date}))
+                           vol.Optional("date"): cv.date, vol.Optional("correct_only", default=False): cv.boolean}))
 
     def _water() -> Any:
         water_runtime = getattr(_hub(), "water", None)
         if water_runtime is None:
             raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_water_tariff")
         return water_runtime
+
+    async def _record_water_reading(call: ServiceCall) -> ServiceResponse:
+        # A water meter reading by hand (no water meter sensor; maintainer 2026-12-19), as gas's
+        try:
+            return _water().record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date(),
+                                           call.data.get("correct_only", False))
+        except ValueError as err:
+            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_reading",
+                                         translation_placeholders={"detail": str(err)}) from err
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_RECORD_WATER_READING, _record_water_reading, supports_response=SupportsResponse.OPTIONAL,
+        schema=vol.Schema({vol.Required("reading"): vol.All(vol.Coerce(float), vol.Range(min=0)),
+                           vol.Optional("date"): cv.date, vol.Optional("correct_only", default=False): cv.boolean}))
 
     def _enter_water(water_runtime: Any, data: dict[str, Any]) -> dict[str, Any]:
         from .water_bills import kl_of  # noqa: PLC0415

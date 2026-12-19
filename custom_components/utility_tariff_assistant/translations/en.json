@@ -1160,6 +1160,28 @@
         "date": {
           "name": "Date",
           "description": "The day you read it. Leave it empty for today."
+        },
+        "correct_only": {
+          "name": "Correct the reading only",
+          "description": "Move the reading without counting any gas: to fix a reading entered wrongly, or for a new meter. The only way to set a lower reading."
+        }
+      }
+    },
+    "record_water_meter_reading": {
+      "name": "Record water meter reading",
+      "description": "Enter what your water meter shows, for a meter without a sensor in Home Assistant. The water used since the last reading is spread evenly over the days in between and priced on the water plan in use. The first reading is the starting point.",
+      "fields": {
+        "reading": {
+          "name": "Reading",
+          "description": "The meter's figure (kL, the same number as m³)."
+        },
+        "date": {
+          "name": "Date",
+          "description": "The day you read it. Leave it empty for today."
+        },
+        "correct_only": {
+          "name": "Correct the reading only",
+          "description": "Move the reading without counting any water: to fix a reading entered wrongly, or for a new meter. The only way to set a lower reading."
         }
       }
     },
@@ -1251,6 +1273,9 @@
     },
     "bad_gas_reading": {
       "message": "That gas meter reading can't be used: {detail}."
+    },
+    "bad_water_reading": {
+      "message": "That water meter reading can't be used: {detail}."
     },
     "no_water_tariff": {
       "message": "There's no Water Tariff yet: add a water plan first."
@@ -1430,6 +1455,14 @@
       },
       "water_active_plan": {
         "name": "Plan"
+      }
+    },
+    "number": {
+      "gas_meter_reading": {
+        "name": "Meter Reading"
+      },
+      "water_meter_reading": {
+        "name": "Meter Reading"
       }
     }
   }

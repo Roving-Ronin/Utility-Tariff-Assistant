@@ -171,6 +171,9 @@ class WaterRuntime:
         self.includes_before: str | None = None  # the Water bill's make-up when last stopped
         self.bills: list[dict[str, Any]] = []  # bills entered: start, end, kL (and the meter reads)
         self.rewrite: Any = None  # the statistics rewrite after a make-up change (a task), for tests
+        self.read_date: date | None = None  # the last meter reading entered by hand (no meter sensor), in kL
+        self.meter_offset = 0.0  # kL added to a meter sensor's figure so the Meter Reading matches the dial
+        self.calibrations: list[dict[str, Any]] = []  # the last few: date, sensor's figure, the dial, drift
         self._unsubs: list[Any] = []
 
     # ----- settings ----------------------------------------------------------------------------------------
@@ -337,14 +340,26 @@ class WaterRuntime:
 
         today = dt_util.now().date()
         check_bill(start, end, today)
+        before = self.kl_between(start, end)
         self.days = {d: v for d, v in bill_days(self.days, start, end, kl).items()
                      if d >= today - timedelta(days=KEEP_DAYS)}
+        if not self.sensor:
+            # No meter: the bill is the usage (only ever up: the usage sensor is total_increasing), and its end read
+            # becomes the last reading for readings entered by hand (maintainer 2026-12-19)
+            self.lifetime_kl += max(0.0, self.kl_between(start, end) - before)
+            if reads and (self.read_date is None or end >= self.read_date):
+                self.last_reading, self.read_date = reads[1], end
         self.since = min(self.since, start)  # fixed charges count from the first bill's days too
         bill = {"start": start.isoformat(), "end": end.isoformat(), "kl": round(kl, 4)}
         if reads:
             bill |= {"start_read": reads[0], "end_read": reads[1]}
         self.bills = sorted([b for b in self.bills if b["start"] != bill["start"]] + [bill],
                             key=lambda b: b["start"])[-KEEP_CLOSED:]
+        if (not self.sensor and reads and self.read_date is not None and self.last_reading is not None
+                and end < self.read_date):
+            # Hand readings after the bill: the days between its end and the last reading are what the meter read
+            # since the bill's end read (a bill's reads are definitive; maintainer 2026-12-19)
+            self._spread(end + timedelta(days=1), self.read_date, self.last_reading - reads[1], replace=True)
         # Finished bills overlapping it go (they're priced again over the new bill periods when next closed), so no
         # day is counted twice in the lifetime totals
         self.closed = {k: v for k, v in self.closed.items() if v["end"] < bill["start"] or k > bill["end"]}
@@ -374,6 +389,88 @@ class WaterRuntime:
             self._save()
             self.async_changed()
         return result
+
+    # ----- meter readings by hand, and the Meter Reading (maintainer 2026-12-19) ------------------------------
+
+    def record_reading(self, reading: float, day: date, correct_only: bool = False) -> dict[str, Any]:
+        """A meter reading entered by hand (kL; no meter sensor): the water since the last reading is spread evenly
+        over the days after it, up to this one. The first reading is the starting point. `correct_only` (a typo, a
+        new meter) moves the reading and counts no water."""
+        if self.sensor:
+            raise ValueError("a water meter sensor is set: readings come from it")
+        if reading < 0:
+            raise ValueError("a reading can't be below 0")
+        today = dt_util.now().date()
+        if day > today:
+            raise ValueError("the reading's date is in the future")
+        first_reading = self.last_reading is None or self.read_date is None
+        if correct_only:
+            self.last_reading, self.read_date = reading, day
+            self._save()
+            self.async_changed()
+            return {"date": day.isoformat(), "reading": reading, "used_kl": 0.0, "first_reading": first_reading,
+                    "corrected": True}
+        if self.read_date is not None and day < self.read_date:
+            raise ValueError(f"the last reading was on {self.read_date.isoformat()}: enter readings in order")
+        if not first_reading and reading < self.last_reading:
+            raise ValueError(f"the reading is below the last one ({self.last_reading}); to fix a reading, "
+                             "use correct the reading only")
+        used = 0.0
+        if not first_reading:
+            used = reading - self.last_reading
+            self._spread(min(self.read_date + timedelta(days=1), day), day, used)
+        self.last_reading, self.read_date = reading, day
+        self.close_finished_bills()
+        self._save()
+        self.async_changed()
+        return {"date": day.isoformat(), "reading": reading, "used_kl": round(used, 3), "first_reading": first_reading}
+
+    def _billed(self, day: date) -> bool:
+        """A day an entered bill covers: its kL are the bill's, never a hand reading's (maintainer 2026-12-19)."""
+        return any(b["start"] <= day.isoformat() <= b["end"] for b in self.bills)
+
+    def _spread(self, first: date, last: date, kl: float, replace: bool = False) -> None:
+        """kL evenly over these days, added (or in place of what they held, `replace`); days an entered bill covers
+        are left alone."""
+        days = [first + timedelta(days=n) for n in range(water.days_in(first, last))]
+        days = [d for d in days if not self._billed(d)]
+        if not days:
+            return
+        before = self.kl_between(first, last)
+        for d in days:
+            self.days[d] = max(kl, 0.0) / len(days) + (0.0 if replace else self.days.get(d, 0.0))
+        self.lifetime_kl += max(0.0, self.kl_between(first, last) - before)
+        self.since = min(self.since, first)
+        # Finished bill periods over these days are priced again from the new counts
+        self.closed = {k: v for k, v in self.closed.items() if v["end"] < first.isoformat() or k > last.isoformat()}
+
+    def _sensor_kl(self) -> float | None:
+        reading = self._reading(self.hass.states.get(self.sensor)) if self.sensor else None
+        return None if reading is None else reading[0] * VOLUME_TO_KL[reading[1]]
+
+    def meter_now(self) -> float | None:
+        """What the meter should read now (kL): a meter sensor's figure lined up with the dial, else the last
+        reading."""
+        if self.sensor:
+            figure = self._sensor_kl()
+            return None if figure is None else figure + self.meter_offset
+        return self.last_reading if self.read_date is not None else None
+
+    def set_meter(self, reading: float, day: date) -> dict[str, Any]:
+        """The dial's figure: with a meter sensor it lines the Meter Reading up (usage unchanged: the sensor counted
+        it); without one it's a reading (the water since counted)."""
+        if not self.sensor:
+            return self.record_reading(reading, day)
+        figure = self._sensor_kl()
+        if figure is None:
+            raise ValueError("the water meter sensor has no figure to line up")
+        before = self.meter_offset
+        self.meter_offset = reading - figure
+        self.calibrations = [*self.calibrations, {"date": day.isoformat(), "sensor": round(figure, 3),
+                                                  "meter": reading, "drift": round(self.meter_offset - before, 3)}][-5:]
+        self._save()
+        self.async_changed()
+        return {"date": day.isoformat(), "reading": reading, "offset": round(self.meter_offset, 3)}
 
     # ----- counting ----------------------------------------------------------------------------------------
 
@@ -422,6 +519,8 @@ class WaterRuntime:
                 "last_reading": self.last_reading, "lifetime_kl": self.lifetime_kl, "since": self.since.isoformat(),
                 # The make-up these totals were last shown with (the options may already hold a new one at stop)
                 "closed": self.closed, "sensor": self.sensor, "bills": self.bills,
+                "read_date": self.read_date.isoformat() if self.read_date else None,
+                "meter_offset": self.meter_offset, "calibrations": self.calibrations,
                 "bill_includes": self.includes_before or bill_includes(dict(self.options))}
 
     async def async_start(self) -> None:
@@ -436,6 +535,9 @@ class WaterRuntime:
             self.days = {date.fromisoformat(d): float(v) for d, v in (stored.get("days") or {}).items()}
             self.unit, self.last_reading = stored.get("unit"), stored.get("last_reading")
             self.lifetime_kl = float(stored.get("lifetime_kl") or 0.0)
+            self.read_date = date.fromisoformat(stored["read_date"]) if stored.get("read_date") else None
+            self.meter_offset = float(stored.get("meter_offset") or 0.0)
+            self.calibrations = stored.get("calibrations") or []
         if self.sensor:
             self._unsubs.append(async_track_state_change_event(self.hass, [self.sensor], self._async_meter_changed))
             if (reading := self._reading(self.hass.states.get(self.sensor))) is not None and self.last_reading is None:

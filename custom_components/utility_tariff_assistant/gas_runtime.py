@@ -129,6 +129,8 @@ class GasRuntime:
         self.last_reading: float | None = None
         self.lifetime: dict[str, float] = {"m3": 0.0, "mj": 0.0}  # counted since set up, for the usage sensors
         self.read_date: date | None = None  # the last meter reading entered by hand (no meter sensor)
+        self.meter_offset = 0.0  # m³ added to a meter sensor's figure so the Meter Reading matches the dial
+        self.calibrations: list[dict[str, Any]] = []  # the last few: date, sensor's figure, the dial, drift
         self.closed: dict[str, dict[str, float]] = {}  # finished bills by start: their cost and supply
         self.bills: list[dict[str, Any]] = []  # entered: start, end, reads, heat value, correction
         self.zone_values: dict[str, float] = {}  # the heating value zone's MJ/m³ by ISO date (Victoria; AEMO)
@@ -314,6 +316,12 @@ class GasRuntime:
                 self._add_lifetime(before, self._range_usage(start, end))
                 if self.read_date is None or end >= self.read_date:
                     self.last_reading, self.read_date = end_read, end
+                elif self.last_reading is not None:
+                    # Hand readings after the bill: the days between its end and the last reading are what the meter
+                    # read since the bill's end read (the bill's reads are definitive; maintainer 2026-12-19)
+                    self.bills = [*self.bills, bill]  # its days are left alone while re-spreading
+                    self._spread(end + timedelta(days=1), self.read_date, self.last_reading - end_read, replace=True)
+                    self.bills.remove(bill)
         self.bills = sorted([b for b in self.bills if not (b["start"] == bill["start"])] + [bill],
                             key=lambda b: b["start"])[-KEEP_BILLS:]
         self.closed.pop(start.isoformat(), None)  # repriced from the bill's own figures when next closed
@@ -343,35 +351,99 @@ class GasRuntime:
         self.lifetime["m3"] += max(0.0, after[0] - before[0])
         self.lifetime["mj"] += max(0.0, after[1] - before[1])
 
-    def record_reading(self, reading: float, day: date) -> dict[str, Any]:
+    def _reopen(self, first: date, last: date) -> None:
+        """Finished bills over these days go, so they're priced again from the new counts when next closed."""
+        cycle, today = self.billing(), dt_util.now().date()
+        for key in list(self.closed):
+            start = date.fromisoformat(key)
+            end = (cycle.next_start(start) or today) - timedelta(days=1)
+            if start <= last and end >= first:
+                del self.closed[key]
+
+    def _billed(self, first: date, last: date) -> list[dict[str, Any]]:
+        """Entered bills with meter reads over these days: their days are the bill's, never a hand reading's."""
+        return [b for b in self.bills if "end_read" in b and b["start"] <= last.isoformat() and b["end"] >= first.isoformat()]
+
+    def _spread(self, first: date, last: date, m3: float, replace: bool = False) -> None:
+        """m³ evenly over these days, added (or in place of what they held, `replace`); days a bill with reads covers
+        are left alone."""
+        days = [d for d in gas.days_between(first, last) if not self._billed(d, d)]
+        if not days:
+            return
+        before = self._range_usage(first, last)
+        for d in days:
+            share = max(m3, 0.0) / gas.VOLUME_TO_M3[self.unit or "m³"] / len(days)
+            self.days[d] = share if replace else self.days.get(d, 0.0) + share
+        self._add_lifetime(before, self._range_usage(first, last))
+        self._reopen(first, last)
+
+    def record_reading(self, reading: float, day: date, correct_only: bool = False) -> dict[str, Any]:
         """A meter reading entered by hand (no meter sensor; maintainer 2026-12-18): the gas since the last reading
-        is spread evenly over the days after it, up to this one. The first reading is the starting point."""
+        is spread evenly over the days after it, up to this one. The first reading is the starting point.
+        `correct_only` (a typo, a new meter; maintainer 2026-12-19) moves the reading and counts no gas. A bill's
+        meter reads are definitive (maintainer 2026-12-19): a hand reading never changes its days, and counts from its
+        end read when it's later than the last reading."""
         if self.sensor:
             raise ValueError("a gas meter sensor is set: readings come from it")
         if reading < 0:
             raise ValueError("a reading can't be below 0")
         if day > dt_util.now().date():
             raise ValueError("the reading's date is in the future")
+        first_reading = self.last_reading is None or self.read_date is None
+        self.unit = self.unit or "m³"
+        if correct_only:
+            self.last_reading, self.read_date = reading, day
+            self._save()
+            self.async_changed()
+            return {"date": day.isoformat(), "reading": reading, "used_m3": 0.0, "first_reading": first_reading,
+                    "corrected": True}
         if self.read_date is not None and day < self.read_date:
             raise ValueError(f"the last reading was on {self.read_date.isoformat()}: enter readings in order")
         if self.last_reading is not None and self.read_date is not None and reading < self.last_reading:
-            raise ValueError(f"the reading is below the last one ({self.last_reading})")
-        self.unit = self.unit or "m³"
+            raise ValueError(f"the reading is below the last one ({self.last_reading}); to fix a reading, "
+                             "use correct the reading only")
         used = 0.0
-        first_reading = self.last_reading is None or self.read_date is None
-        if self.last_reading is not None and self.read_date is not None:
+        if not first_reading:
             used = reading - self.last_reading
             first = min(self.read_date + timedelta(days=1), day)
-            days = gas.days_between(first, day)
-            before = self._range_usage(first, day)
-            for d in days:
-                self.days[d] = self.days.get(d, 0.0) + used / gas.VOLUME_TO_M3[self.unit] / len(days)
-            self._add_lifetime(before, self._range_usage(first, day))
+            self._spread(first, day, used)
         self.last_reading, self.read_date = reading, day
         self.close_finished_bills()
         self._save()
         self.async_changed()
         return {"date": day.isoformat(), "reading": reading, "used_m3": round(used, 3), "first_reading": first_reading}
+
+    # ----- the Meter Reading (maintainer 2026-12-19) ------------------------------------------------------
+
+    def _sensor_m3(self) -> float | None:
+        """The meter sensor's figure now, in m³ (a volume meter only)."""
+        reading = self._reading(self.hass.states.get(self.sensor)) if self.sensor else None
+        if reading is None or not gas.is_volume(reading[1]):
+            return None
+        return reading[0] * gas.VOLUME_TO_M3[reading[1]]
+
+    def meter_now(self) -> float | None:
+        """What the meter should read now: a meter sensor's figure lined up with the dial, else the last reading."""
+        if self.sensor:
+            figure = self._sensor_m3()
+            return None if figure is None else figure + self.meter_offset
+        return self.last_reading if self.read_date is not None else None
+
+    def set_meter(self, reading: float, day: date) -> dict[str, Any]:
+        """The dial's figure: with a meter sensor it lines the Meter Reading up (usage unchanged: the sensor counted
+        it); without one it's a reading (the gas since counted)."""
+        if not self.sensor:
+            return self.record_reading(reading, day)
+        figure = self._sensor_m3()
+        if figure is None:
+            raise ValueError("the gas meter sensor has no m³ figure to line up")
+        before = self.meter_offset
+        self.meter_offset = reading - figure
+        self.calibrations = [*self.calibrations, {"date": day.isoformat(), "sensor": round(figure, 3),
+                                                  "meter": reading, "drift": round(self.meter_offset - before, 3)}][-5:]
+        self._save()
+        self.async_changed()
+        return {"date": day.isoformat(), "reading": reading, "offset": round(self.meter_offset, 3)}
 
     # ----- counting ----------------------------------------------------------------------------------------
 
@@ -420,6 +492,7 @@ class GasRuntime:
         return {"days": {d.isoformat(): v for d, v in self.days.items()}, "unit": self.unit,
                 "last_reading": self.last_reading, "lifetime": self.lifetime, "closed": self.closed,
                 "read_date": self.read_date.isoformat() if self.read_date else None,
+                "meter_offset": self.meter_offset, "calibrations": self.calibrations,
                 "bills": self.bills, "sensor": self.sensor, "zone": self.options.get(CONF_GAS_HEATING_ZONE),
                 "zone_values": self.zone_values}
 
@@ -431,6 +504,8 @@ class GasRuntime:
             self.lifetime = {**self.lifetime, **(stored.get("lifetime") or {})}
             self.closed = stored.get("closed") or {}
             self.read_date = date.fromisoformat(stored["read_date"]) if stored.get("read_date") else None
+            self.meter_offset = float(stored.get("meter_offset") or 0.0)
+            self.calibrations = stored.get("calibrations") or []
         self.bills = stored.get("bills") or []
         if stored.get("zone") and stored.get("zone") == self.options.get(CONF_GAS_HEATING_ZONE):
             self.zone_values = {str(d): float(v) for d, v in (stored.get("zone_values") or {}).items()}
