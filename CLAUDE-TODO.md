@@ -9,8 +9,9 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 
 ### Option 1: UTA provides tariffs, UBA tracks usage and bills, one shared engine
 **Status (2026-12-19):** decided (maintainer 2026-12-19: "Option 1 was what I originally asked for"); the split is in
-both repos' CLAUDE.md. Stage 1 released (Utility Tariff Engine v0.1.0b1 on PyPI, 2026-12-19); stage 2 in v2.0.0b7
-(2026-12-19: `engine/` re-registers the package's modules, pinned `utility-tariff-engine==0.1.0b1`). Stages, each its own release(s), in this order:
+both repos' CLAUDE.md. Stage 1 released (UTE v0.1.0b1), stage 2 released (UTA v2.0.0b7), stage 3 in UBA v0.1.0b8 with
+UTE v0.2.0b1 (`counters`: UTA's gas and water counting, relicensed MIT; UBA counts gas and water itself, carried over
+once from this repo's `.gas` / `.water` stores: keep their layout until stage 5). Stages, each its own release(s), in this order:
 1. **The engine's repo and package**: Utility Tariff Engine (repo `Roving-Ronin/Utility-Tariff-Engine`, created by the
    maintainer 2026-12-19 with its MIT licence; PyPI `utility-tariff-engine`, published by trusted publishing from its
    release workflow: the maintainer sets up the PyPI side). Moves from UTA's `engine/`: `model`, `validate`, `resolver`, `meter`, `demand`, `gas`,

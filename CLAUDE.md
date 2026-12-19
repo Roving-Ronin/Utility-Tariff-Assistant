@@ -46,10 +46,14 @@ work, not the retailers' prices (EME's CC BY excludes third-party content); subm
 - **The one exception for UTA**: a price that depends on usage so far (a tier or block reached, a demand peak) needs that
   usage, so UTA keeps the least counting its price sensors need to show the right next price, and no costs, totals,
   bills or comparisons.
-- **Where things stand**: UTA still counts usage, keeps cost and bill totals, ranks plans (Cheapest Plan, each plan's
-  bill estimate) and takes gas and water bills and meter readings; UBA reads those (the contract list below). They move
-  to UBA in stages (CLAUDE-TODO, "Option 1"), with migrations so nothing entered is lost; until a feature has moved, it
-  stays where it is and on the contract. **New billing, counting or comparison features go in UBA, not UTA.**
+- **Where things stand**: the engine is shared (stage 1, UTE v0.1.0b1) and UTA uses it (stage 2, UTA v2.0.0b7). **UBA
+  counts gas and water itself** (stage 3, UBA v0.1.0b8 with UTE v0.2.0b1's counters): its own settings, meter, readings,
+  bills entered and bill periods, carried over once from UTA's stores. UTA still counts electricity, gas and water for
+  its own totals, ranks plans (Cheapest Plan, bill estimates) and takes gas and water bills and readings, until stage 5;
+  a gas or water bill entered in UBA no longer reaches UTA (maintainer 2026-12-19), so UTA's gas block and water step
+  positions follow only its own meter. They move to UBA in stages (CLAUDE-TODO, "Option 1"), with migrations so nothing
+  entered is lost; until a feature has moved, it stays where it is and on the contract. **New billing, counting or
+  comparison features go in UBA, not UTA.**
 
 ## Commands
 
@@ -260,8 +264,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   reprice its days (a day's heat value and correction, `GasRuntime.factors`: the bill covering it, else **the latest
   bill before it** (maintainer 2026-12-11), else the options', else typical 38.5 / 1.0): **enter_gas_bill** (start, end, heat value, correction, optional reads: the days scaled to the
   reads, `engine.gas.scale_to_reads`; the day after the end starts the next gas bill period; backfills from the
-  recorder's hourly statistics first; its response gives `mj`, and on the plan in use `usage_cost`, `supply` and `bill`,
-  which Utility Bill Assistant checks a retailer's bill against). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
+  recorder's hourly statistics first; its response gives `mj`, and on the plan in use `usage_cost`, `supply` and `bill`;
+  Utility Bill Assistant counts gas bills itself since its v0.1.0b8). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
   days, every day counted); the price sensors show the next MJ's price (the block this bill has reached). Lifetime
   totals = finished bills (`closed`, priced on the plan in use when they closed) + this one. Usage (MJ) adds each
   reading with that day's figures and isn't recounted (a total_increasing sensor). A gas-only Active Tariff gets no
@@ -385,47 +389,33 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
     `active_tariff_supply_charge_rate`; `active_tariff_cheapest_plan`; `select` `active_tariff_active_plan`.
   - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`, `{entry_id}_bill_estimate_total`,
     `{entry_id}_bill_estimate_last_bill`.
-  - **Gas** (UTA v1.4.0). **Read** by UBA's Gas view and setup's Utilities line: `active_gas_tariff_import_cost_today`
-    / `_total` / `_lifetime`, `_supply_charge_today` / `_total` / `_lifetime`, `_usage_mj`, `_import_price_mj`,
-    `_import_price_m3`, `_supply_charge_rate`, `_cheapest_plan`, `select` `active_gas_tariff_active_plan`, `number`
-    `active_gas_tariff_meter_reading` (m³; UTA v2.0.0b5, UBA v0.1.0b6's Meter Reading tile). The rest
-    **available, not read yet**. Gas Tariff `active_gas_tariff_import_price_mj` /
-    `_import_price_m3`, `active_gas_tariff_usage_mj` (energy, MJ, `total_increasing`) / `_usage_m3`,
-    `active_gas_tariff_import_cost_today` / `_total` / `_lifetime`, `active_gas_tariff_supply_charge_today` / `_total`
-    / `_lifetime`, `active_gas_tariff_supply_charge_rate`, `active_gas_tariff_cheapest_plan`; `select`
-    `active_gas_tariff_active_plan`; `active_gas_tariff_bill_today` / `_total` / `_lifetime` (usage + supply),
-    `active_gas_tariff_usage_mj_today` / `_total`, `_usage_m3_today` / `_total` (UTA v2.0.0b4). Each gas plan entry: the
-    plan entry patterns above (its `_import_price` per MJ) plus `{entry_id}_import_price_m3`.
-  - **Water** (UTA v1.5.0; no plan comparison). **Read** by UBA's Water view (and `_bill_total` by setup's Utilities line): `active_water_tariff_bill_total`,
-    `_bill_today`, `_bill_lifetime`, `_usage_cost_total`, `_fixed_charges_total`, `_usage`, `_import_price`,
-    `_fixed_charges_rate`, `select` `active_water_tariff_active_plan`, `number` `active_water_tariff_meter_reading` (kL;
-    UTA v2.0.0b5, UBA v0.1.0b6's Meter Reading tile). The rest **available, not read yet**. Water Tariff
-    `active_water_tariff_import_price` (currency per m³ = kL), `active_water_tariff_usage` (m³, water,
-    `total_increasing`), `active_water_tariff_fixed_charges_rate` (per day), `active_water_tariff_usage_cost_today` /
-    `_total` / `_lifetime`, `active_water_tariff_fixed_charges_today` / `_total` / `_lifetime`,
-    `active_water_tariff_bill_today` / `_total` / `_lifetime` (usage + the kinds `water_bill_includes` names);
-    `select` `active_water_tariff_active_plan`. Each water plan entry: `{entry_id}_import_price` (per kL),
-    `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.uta_plans` must leave
-    them out too); Active Tariff's `water_billing_*` and `water_bill_includes` options.
+  - **Gas and water** (UTA v1.4.0, v1.5.0): **not read since UBA v0.1.0b8**, which counts them itself (Option 1
+    stage 3): the Gas and Water Tariffs' entities are UTA's own until stage 5 retires them.
 - **Devices**: the Active Tariff entry's devices by identifier (domain `utility_tariff_assistant`): `active_tariff`
   (Electricity Tariff), `active_gas_tariff` (Gas Tariff), `active_water_tariff` (Water Tariff). UBA's Electricity, Gas
   and Water devices link to them ("connected via", `via_device`; UBA's `sources.uta_device`, looked up among UTA's
   entries' own devices) when they're there.
-- **Actions**: UBA calls `enter_gas_bill` (start, end, heating_value, correction, start_read, end_read, next_read)
-  and `enter_water_bill` (start, end, usage_kl or start_read / end_read, next_read) for a gas or water bill entered in
-  UBA with its figures (`add_invoice`, its options form, `import_csv`, `read_bill`; UBA's `invoices._send_to_uta`), and
-  checks the bill against the response's `bill` (gas: `usage_cost` + `supply`, returned since UTA
-  v2.0.0b6; water: `usage_cost` + the included fixed charges). A refusal (ServiceValidationError) is passed on and the
-  bill isn't kept.
-- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`; water's
-  `bill_total` `bill_start` (ISO date) and `fixed_charges_total` `charges` (`{id: {name, per_day, this_bill}}`); gas's
-  `import_cost_total` `last_reset` (the gas bill's start).
+- **Actions**: none since UBA v0.1.0b8 (it called `enter_gas_bill` / `enter_water_bill` before; it counts a gas or
+  water bill itself now).
+- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
   (`options.plan.fuel`: gas (UTA v1.4.0) and water (v1.5.0) plan entries share electricity's unique ID patterns but
   price per MJ or kL, so UBA's `sources.uta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
   `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts`, `billing_next_read` (UBA's
-  bill periods are UTA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2);
-  **available, not read yet**: gas's own `gas_billing_*` (the same keys with `gas_`).
+  bill periods are UTA's; the next read is a start the day after it, never in `billing_starts`: UBA v0.1.0b2).
+  **Gas and water** (UBA v0.1.0b8, Option 1 stage 3): a gas or water plan entry's **pinned plan** (`options.plan`, the
+  whole plan: UBA prices it with the Utility Tariff Engine, `sources.uta_pinned_plan`) for the plan in use the user
+  picks among them (`sources.uta_fuel_plans`); Active Tariff's `gas_*` / `water_*` options **pre-fill** UBA's own gas
+  and water settings, once, while they're empty (`gas_active_entry`, `gas_sensor`, `gas_heating_value`,
+  `gas_correction`, `gas_heating_zone`, `gas_billing_mode` / `_day` / `_every` / `_anchor`; `water_active_entry`,
+  `water_sensor`, `water_meter_mm`, `water_sewered`, `water_skip`, `water_figures`, `water_fixed_billing`,
+  `water_bill_includes`, `water_billing_*`), and `gas_billing_starts` / `_next_read`, `water_billing_starts` /
+  `_next_read` seed its bill periods with the stores below.
+- **Stores** (UBA v0.1.0b8): `.storage/utility_tariff_assistant.gas` and `.water` are read **once**, the first time UBA
+  counts that utility, to carry over the days counted, bills and readings entered (`utilities.Tracker._seed_from_uta`;
+  the layout is the Utility Tariff Engine counters', `GasCounter` / `WaterCounter.to_dict`: `days`, `unit`,
+  `last_reading`, `read_date`, `lifetime` / `lifetime_kl`, `since`, `meter_offset`, `calibrations`, `closed`, `bills`,
+  `zone_values`, and `sensor`, the meter the days were counted from). Keep that layout until stage 5's migration.
 - **Meanings**: prices in the currency per kWh (GST included), gas per MJ (and per m³), water per kL (GST-free);
   totals monetary, `state_class: total`; the supply rate per day (water's fixed charges too).
 - Adding entities, attributes or options is safe. Gas and water (here since v1.4.0 and v1.5.0) are what UBA reads next; it
