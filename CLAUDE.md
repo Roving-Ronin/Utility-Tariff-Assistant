@@ -376,6 +376,10 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
     `select` `active_water_tariff_active_plan`. Each water plan entry: `{entry_id}_import_price` (per kL),
     `{entry_id}_fixed_charges`. Water plan entries' `options.plan.fuel` is `water` (UBA's `sources.uta_plans` must leave
     them out too); Active Tariff's `water_billing_*` and `water_bill_includes` options.
+- **Devices**: the Active Tariff entry's devices by identifier (domain `utility_tariff_assistant`): `active_tariff`
+  (Electricity Tariff), `active_gas_tariff` (Gas Tariff), `active_water_tariff` (Water Tariff). UBA's Electricity, Gas
+  and Water devices link to them ("connected via", `via_device`; UBA's `sources.uta_device`, looked up among UTA's
+  entries' own devices) when they're there.
 - **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`; water's
   `bill_total` `bill_start` (ISO date) and `fixed_charges_total` `charges` (`{id: {name, per_day, this_bill}}`); gas's
   `import_cost_total` `last_reset` (the gas bill's start).
