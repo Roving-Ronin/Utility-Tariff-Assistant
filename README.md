@@ -11,6 +11,7 @@
 [![activity][activity-badge]][commits-url]
 [![Validate][validate-badge]][validate-url]
 [![Tests][tests-badge]][tests-url]
+[![Buy Me a Coffee][bmac-badge]][bmac-url]
 
 ___
 
@@ -572,6 +573,7 @@ Data from others:
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), joined with each utility's supply area.
 
 <!-- Badges -->
+[bmac-badge]: https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black
 [marketplace-badge]: https://img.shields.io/badge/Marketplace%20-%20Custom-orange?style=flat-square
 [release-badge]: https://img.shields.io/github/v/release/Roving-Ronin/Utility-Tariff-Assistant?style=flat-square&color=blue&label=Release
 [downloads-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRoving-Ronin%2FUtility-Tariff-Assistant%2Fbadges%2Fdownloads.json&style=flat-square&label=Downloads
@@ -599,3 +601,4 @@ Data from others:
 [license-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/LICENSE
 [plan-form]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=plan_submission.yml
 [plan-browser]: https://roving-ronin.github.io/Utility-Tariff-Assistant/
+[bmac-url]: https://www.buymeacoffee.com/rovingronin
