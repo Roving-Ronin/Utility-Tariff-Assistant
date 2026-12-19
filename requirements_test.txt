@@ -1,3 +1,4 @@
+-r requirements_engine.txt
 holidays>=0.109,<0.110  # 0.110 needs python-dateutil 4; Home Assistant (botocore) needs <3: pip can't resolve both
 jsonschema>=4.26.0
 pytest>=8.0

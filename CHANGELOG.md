@@ -4,6 +4,20 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b7 (2026-12-19)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- The pricing engine is now the **Utility Tariff Engine** package, shared with Utility Bill Assistant so both price
+  plans the same way. Nothing changes in how plans are priced; Home Assistant installs the package with this release
+
+### Changed
+- The rate, forecast, bill period, ledger, demand, gas and water maths moved to the
+  [Utility Tariff Engine](https://github.com/Roving-Ronin/Utility-Tariff-Engine) (MIT, PyPI `utility-tariff-engine`),
+  pinned at v0.1.0b1 (`manifest.json` `requirements`). The code is the same as v2.0.0b6's; the plan library's tooling
+  (importers, postcodes, plan IDs and names) stays here. The plan format's JSON Schema moved with it.
+
 ## v2.0.0b6 (2026-12-19)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

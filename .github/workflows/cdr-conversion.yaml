@@ -29,6 +29,9 @@ jobs:
         with:
           python-version: "3.14"
 
+      # The scripts import the engine: the Utility Tariff Engine package, pinned in requirements_engine.txt
+      - run: python -m pip install -q -r requirements_engine.txt
+
       - name: Convert sample plans from Energy Made Easy
         env:
           PER_PATH: ${{ inputs.per_path }}

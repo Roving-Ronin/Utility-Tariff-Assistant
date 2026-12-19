@@ -6,9 +6,9 @@ permissions:
 on:
   push:
     branches: [main]
-    paths: ["plans/**", "site/**", "custom_components/utility_tariff_assistant/engine/**", "custom_components/utility_tariff_assistant/schema/**", "scripts/**"]
+    paths: ["plans/**", "site/**", "custom_components/utility_tariff_assistant/engine/**", "requirements_engine.txt", "scripts/**"]
   pull_request:
-    paths: ["plans/**", "site/**", "custom_components/utility_tariff_assistant/engine/**", "custom_components/utility_tariff_assistant/schema/**", "scripts/**"]
+    paths: ["plans/**", "site/**", "custom_components/utility_tariff_assistant/engine/**", "requirements_engine.txt", "scripts/**"]
 
 jobs:
   validate:
