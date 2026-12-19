@@ -4,6 +4,20 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b8 (2026-12-19)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Fixes Utility Bill Assistant v0.1.0b8 failing to start** ("module 'utility_tariff_engine.gas' has no attribute
+  'blocks_on'"): both integrations now use the same Utility Tariff Engine, v0.2.0b1
+
+### Fixed
+- Utility Tariff Assistant asked for Utility Tariff Engine 0.1.0b1 and Utility Bill Assistant for 0.2.0b1. Home
+  Assistant loads one copy of a package for every integration, so whichever loaded first won: Utility Bill Assistant got
+  0.1.0b1's gas module beside 0.2.0b1's counters, and each restart could install the other version again. Utility
+  Tariff Assistant now asks for 0.2.0b1 too (it only adds to 0.1.0b1: nothing changes here).
+
 ## v2.0.0b7 (2026-12-19)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

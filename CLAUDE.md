@@ -138,7 +138,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   and a module patched here is the package's own. **Change the maths there** (its PR, release), then bump the pin here.
   The pin is `requirements_engine.txt` (CI, the scripts' workflows, `requirements_test.txt`) and `manifest.json`'s
   `requirements` (what Home Assistant installs): `test_engine_package` checks they match, so a Dependabot bump of
-  the first fails until the manifest follows in the same PR. Only the library's tooling stays here: `importers/`,
+  the first fails until the manifest follows in the same PR. **Utility Bill Assistant must pin the same version** (maintainer
+  2026-12-19: UTA on 0.1.0b1 and UBA on 0.2.0b1 broke UBA v0.1.0b8's start, Home Assistant loading one copy of the
+  package for both): bump the engine in both repos together, and release them together. Only the library's tooling stays here: `importers/`,
   `library_paths`, `postcodes`, `plan_ids`, `plan_names`. The engine's tests are in its repo; `tests/test_library_plans.py`
   checks the library against it (the schema, a gas plan's blocks).
 - **`engine/` never imports Home Assistant** (the Pull Requests workflow checks). The scripts and CI use it directly.
