@@ -230,7 +230,8 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   reprice its days (a day's heat value and correction, `GasRuntime.factors`: the bill covering it, else **the latest
   bill before it** (maintainer 2026-12-11), else the options', else typical 38.5 / 1.0): **enter_gas_bill** (start, end, heat value, correction, optional reads: the days scaled to the
   reads, `engine.gas.scale_to_reads`; the day after the end starts the next gas bill period; backfills from the
-  recorder's hourly statistics first). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
+  recorder's hourly statistics first; its response gives `mj`, and on the plan in use `usage_cost`, `supply` and `bill`,
+  which Utility Bill Assistant checks a retailer's bill against). Bills are priced over their days (`engine.gas.bill_parts`: limits x the bill's
   days, every day counted); the price sensors show the next MJ's price (the block this bill has reached). Lifetime
   totals = finished bills (`closed`, priced on the plan in use when they closed) + this one. Usage (MJ) adds each
   reading with that day's figures and isn't recounted (a total_increasing sensor). A gas-only Active Tariff gets no
@@ -380,6 +381,12 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   (Electricity Tariff), `active_gas_tariff` (Gas Tariff), `active_water_tariff` (Water Tariff). UBA's Electricity, Gas
   and Water devices link to them ("connected via", `via_device`; UBA's `sources.uta_device`, looked up among UTA's
   entries' own devices) when they're there.
+- **Actions**: UBA calls `enter_gas_bill` (start, end, heating_value, correction, start_read, end_read, next_read)
+  and `enter_water_bill` (start, end, usage_kl or start_read / end_read, next_read) for a gas or water bill entered in
+  UBA with its figures (`add_invoice`, its options form, `import_csv`, `read_bill`; UBA's `invoices._send_to_uta`), and
+  checks the bill against the response's `bill` (gas: `usage_cost` + `supply`, returned since UTA
+  v2.0.0b6; water: `usage_cost` + the included fixed charges). A refusal (ServiceValidationError) is passed on and the
+  bill isn't kept.
 - **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`; water's
   `bill_total` `bill_start` (ISO date) and `fixed_charges_total` `charges` (`{id: {name, per_day, this_bill}}`); gas's
   `import_cost_total` `last_reset` (the gas bill's start).

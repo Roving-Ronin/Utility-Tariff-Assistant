@@ -337,8 +337,15 @@ class GasRuntime:
         if options != dict(self.options):
             self.hass.config_entries.async_update_entry(self.entry, options=options)
         self.async_changed()
-        return {"start": bill["start"], "end": bill["end"],
-                "mj": round(sum(self.mj_by_day(start, end).values()), 2)}
+        result: dict[str, Any] = {"start": bill["start"], "end": bill["end"],
+                                  "mj": round(sum(self.mj_by_day(start, end).values()), 2)}
+        if (plan := self.plan_runtime) is not None:
+            # What the bill comes to on the plan in use, as enter_water_bill's response (Utility Bill Assistant
+            # checks the retailer's bill against it)
+            priced = self._bill_to(plan, start, end)
+            result |= {"usage_cost": round(priced["usage"], 2), "supply": round(priced["supply"], 2),
+                       "bill": round(priced["usage"] + priced["supply"], 2)}
+        return result
 
     def _range_usage(self, first: date, last: date) -> tuple[float, float]:
         """(m³, MJ) counted on these days."""
