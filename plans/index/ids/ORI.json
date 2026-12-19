@@ -10634,6 +10634,156 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "ORI1228242MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessDayShift-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift",
+        "plan_id": "ORI1228242MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228243MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessDayShiftCL1-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL1)",
+        "plan_id": "ORI1228243MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228244MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessDayShiftCL2-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL2)",
+        "plan_id": "ORI1228244MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228245MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessDayShiftCL1CL2-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL1 + CL2)",
+        "plan_id": "ORI1228245MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228246MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessEarlyShift-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift",
+        "plan_id": "ORI1228246MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228247MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL1-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL1)",
+        "plan_id": "ORI1228247MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228248MBE1": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL2-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL2)",
+        "plan_id": "ORI1228248MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
+    "ORI1228249MBE2": [
+      {
+        "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL1CL2-ACT-Evoenergy-20261217.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL1 + CL2)",
+        "plan_id": "ORI1228249MBE2",
+        "customer_type": "business",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-19"
+      }
+    ],
     "ORI724727MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnectCL1CL2-ORI724727MRE20-NSW-Ausgrid-20261015.json",
