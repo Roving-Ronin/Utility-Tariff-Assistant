@@ -4,6 +4,24 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b10 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- Uses **Utility Tariff Engine 0.4.1**, the same as Utility Bill Assistant v0.1.0b11 (Home Assistant loads one copy
+  of the engine for both)
+- `holidays` is no longer capped below 0.110, so it installs on Home Assistant 2026.12.3 (which ships 0.111)
+
+### Fixed
+- The manifest's `holidays` requirement has no upper limit: Home Assistant 2026.12.3 ships 0.111, which the old
+  `<0.110` excluded (hassfest refused it, and pip could have installed an older copy beside Home Assistant's).
+
+### Changed
+- Utility Tariff Engine 0.4.1 (0.4.0b1, and the same `holidays` fix): adds `compare.PlanMeter` (Utility Tariff Assistant's bill-estimate arithmetic,
+  relicensed MIT) for Utility Bill Assistant's plan comparison, and gas bills by the MJ they print. Utility Tariff
+  Assistant's own comparison is unchanged until stage 5 retires it.
+
 ## v2.0.0b9 (2026-12-19)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

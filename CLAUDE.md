@@ -76,8 +76,10 @@ python scripts/fetch_heating_values.py --check    # Victoria's gas heating value
 **Minimum Home Assistant** (`hacs.json`, README): 2026.11.0 (maintainer 2026-12-02). Workflows run Python 3.14
 (HA 2026.3+ needs it), so the tests use the HA version `pytest-homeassistant-custom-component` pins (2026.10.4 as
 of 2026-12-02, a release behind the minimum until it catches up). Raise the minimum, never lower it below that pin.
-`holidays` is capped below 0.110 (test requirements, manifest, Dependabot): it needs python-dateutil 4, and every
-HA release pins botocore, which needs <3. Lift the caps when HA allows python-dateutil 4.
+`holidays` has **no upper limit** in the manifest (2026-12-20: Home Assistant 2026.12.3 ships 0.111, 2026.11 had 0.107;
+hassfest refuses a requirement that excludes Home Assistant's own, and the one Home Assistant has meets ours). The test
+requirements keep `<0.110` while CI's pinned Home Assistant has a botocore wanting python-dateutil below 3 (0.110+
+needs 4); Dependabot ignores it there.
 
 CI on every push and PR: Tests (Ruff, pytest), Pull Requests (compile, strings = en.json, engine has no HA
 imports, manifest), Security (zizmor, actionlint, CodeQL; also weekly), Plans (when plans/site/engine/scripts
@@ -388,9 +390,10 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
 - **Entities, by unique ID** (`sensor` unless said; domain `utility_tariff_assistant`; never by entity ID):
   - Active Tariff: `active_tariff_import_price`, `active_tariff_export_price`; the supply charge, first that
     exists: `active_tariff_supply_charges_lifetime` (house + control loads' fees), `active_tariff_supply_charge_lifetime`,
-    `active_tariff_supply_charge_rate`; `active_tariff_cheapest_plan`; `select` `active_tariff_active_plan`.
-  - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`, `{entry_id}_bill_estimate_total`,
-    `{entry_id}_bill_estimate_last_bill`.
+    `active_tariff_supply_charge_rate`; `select` `active_tariff_active_plan` (its state: the plan in use's title, for
+    the comparison's "in use"). **Not read since UBA v0.1.0b11** (stage 4: UBA compares plans itself):
+    `active_tariff_cheapest_plan` and each plan entry's `{entry_id}_bill_estimate_total` / `_last_bill`.
+  - Each plan entry: `{entry_id}_import_price`, `{entry_id}_supply_charge`.
   - **Gas and water** (UTA v1.4.0, v1.5.0): **not read since UBA v0.1.0b8**, which counts them itself (Option 1
     stage 3): the Gas and Water Tariffs' entities are UTA's own until stage 5 retires them.
 - **Devices**: the Active Tariff entry's devices by identifier (domain `utility_tariff_assistant`): `active_tariff`
@@ -399,8 +402,10 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   entries' own devices) when they're there.
 - **Actions**: none since UBA v0.1.0b8 (it called `enter_gas_bill` / `enter_water_bill` before; it counts a gas or
   water bill itself now).
-- **Attributes**: the price sensors' `forecast` (`{time, value}`); the cheapest plan's `saving_this_bill`.
-- **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles and their pinned plan's `fuel`
+- **Attributes**: the price sensors' `forecast` (`{time, value}`).
+- **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles, `data.slug` (UBA's per-plan entity IDs,
+  stage 4) and their **pinned plan** (`options.plan`: every electricity and gas plan priced there for the comparison,
+  UBA v0.1.0b11) with its `fuel`
   (`options.plan.fuel`: gas (UTA v1.4.0) and water (v1.5.0) plan entries share electricity's unique ID patterns but
   price per MJ or kL, so UBA's `sources.uta_plans` keeps electricity only, UBA #4; absent = electricity); Active Tariff's options
   `billing_mode`, `billing_day`, `billing_every`, `billing_anchor`, `billing_starts`, `billing_next_read` (UBA's
