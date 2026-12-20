@@ -66,3 +66,13 @@ def test_july_list_names_utilities_on_last_years_prices():
     text = check.yearly("2026-07-01", dt.date(2027, 7, 3))
     assert "2027-28" in text and "- [ ] Sydney Water (NSW): prices from 2026-07-01" in text
     assert "Water Postcodes (ABS)" in text
+
+
+def test_an_address_with_non_ascii_characters_is_encoded():
+    """Fairfield's fees page has an en dash and a curly quote: urllib sends only ASCII (2026-12-20's first run)."""
+    url = "https://www.fairfieldcity.nsw.gov.au/Services/Halls/Community-Halls-–-how-Council’s-fees-work?a=1&b=%20"
+    assert check.ascii_url(url) == (
+        "https://www.fairfieldcity.nsw.gov.au/Services/Halls/Community-Halls-%E2%80%93-how-Council%E2%80%99s-fees-work"
+        "?a=1&b=%20"
+    )
+    assert check.ascii_url("https://example.com/a-b_c.pdf") == "https://example.com/a-b_c.pdf"
