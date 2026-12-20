@@ -47,11 +47,6 @@ CONF_GAS_CORRECTION = "gas_correction"
 CONF_GAS_HEATING_ZONE = "gas_heating_zone"
 GAS_BILLING_KEYS = ("gas_billing_mode", "gas_billing_day", "gas_billing_every", "gas_billing_anchor",
                     "gas_billing_starts", "gas_billing_next_read")
-SERVICE_ENTER_GAS_BILL = "enter_gas_bill"
-SERVICE_RECORD_GAS_READING = "record_gas_meter_reading"
-SERVICE_RECORD_WATER_READING = "record_water_meter_reading"
-SERVICE_ENTER_WATER_BILL = "enter_water_bill"
-SERVICE_READ_WATER_BILL = "read_water_bill"
 WATER_DEVICE = "Water Tariff"
 WATER_UNIQUE_ID = "active_water_tariff"  # the Water Tariff device, and the start of its entities' unique IDs
 WATER_SLUG = "uta_water"
@@ -64,17 +59,6 @@ CONF_WATER_METER_MM = "water_meter_mm"
 CONF_WATER_SEWERED = "water_sewered"
 CONF_WATER_SKIP = "water_skip"
 CONF_WATER_FIGURES = "water_figures"
-CONF_WATER_FIXED_BILLING = "water_fixed_billing"
-# What the Water bill totals include (maintainer 2026-12-11): usage always, then the fixed charges by kind. Changing it
-# recounts every stored bill and rewrites the totals' recorded statistics (water_statistics.py)
-CONF_WATER_BILL_INCLUDES = "water_bill_includes"
-WATER_BILL_INCLUDES = {
-    "usage": (),
-    "access": ("water",),
-    "sewerage": ("water", "sewerage"),  # the default
-    "all": ("water", "sewerage", "drainage", "other"),
-}
-DEFAULT_WATER_BILL_INCLUDES = "sewerage"
 WATER_BILLING_KEYS = ("water_billing_mode", "water_billing_day", "water_billing_every", "water_billing_anchor",
                       "water_billing_starts", "water_billing_next_read")
 ACTIVE_SLUG = "uta_grid"
@@ -129,18 +113,14 @@ STORAGE_VERSION = 1
 SAVE_DELAY = 30
 
 SERVICE_SET_ACTIVE_PLAN = "set_active_plan"
-SERVICE_CALIBRATE = "calibrate"
 SERVICE_START_BILL_PERIOD = "start_bill_period"
 SERVICE_SCHEDULE_PLAN_SWITCH = "schedule_plan_switch"
 SERVICE_BACKFILL = "backfill"
-CARD_URL = "/utility_tariff_assistant/uta-plan-comparison-card.js"  # the plan comparison card, served and loaded
-CARD_FILE = "frontend/uta-plan-comparison-card.js"
 DATA_BACKFILL = "backfill"  # Active tariff's data: backfill from statistics once it's set up (cleared when done)
 SERVICE_CANCEL_PLAN_SWITCH = "cancel_plan_switch"
 # Active tariff: a switch to another plan entry at a set time (ISO, UTC); both absent = none
 CONF_SWITCH_TO = "switch_to"
 CONF_SWITCH_AT = "switch_at"
-ATTR_VALUE = "value"
 ATTR_CONFIG_ENTRY = "config_entry"
 
 ENERGY_UNIT_FACTORS = {"Wh": 0.001, "kWh": 1.0, "MWh": 1000.0, "GWh": 1_000_000.0}

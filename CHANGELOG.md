@@ -4,6 +4,39 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b11 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Utility Tariff Assistant provides the tariffs, nothing more** (Option 1, stage 5): prices with forecasts, supply
+  and fixed charge rates, the plan in use and scheduled switches, the plan library
+- **Costs, totals, bill estimates, Cheapest Plan, the comparison card, bill and reading actions and Meter Reading are
+  gone**: they're [Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s
+- Gas and water count their meters only for the block or step a price has reached
+- After updating: point the Energy dashboard's costs at the price sensors (or Utility Bill Assistant's totals), and its
+  gas and water at Utility Bill Assistant's usage sensors
+
+### Removed
+- **Electricity**: Active Tariff's totals (Import Cost, Export Compensation, Supply Charge(s), Demand Charge, Control
+  Load cost and supply; Today / Total / Lifetime), the **Set total** action (`calibrate`), Cheapest Plan
+  (`sensor.uta_grid_cheapest_plan`) with its `actual`, each plan's Bill Estimate - Total / Last Bill, the demand peak
+  sensors (a demand charge isn't a price per kWh), and the plan comparison card (`custom:uta-plan-comparison-card`).
+- **Gas**: the usage sensors (MJ, m³, today and this bill), Import Cost, Supply Charge and Gas Bill totals, Gas
+  Cheapest Plan, each gas plan's bill estimates, **Enter gas bill**, **Record gas meter reading** and Meter Reading
+  (`number.uta_gas_meter_reading`).
+- **Water**: the usage sensor, Usage Cost, Fixed Charges and Water Bill totals, *Water bill includes* (and the
+  statistics rewrite that went with it), *Fixed charges are billed*, **Enter water bill**, **Read water bill**,
+  **Record water meter reading** and Meter Reading (`number.uta_water_meter_reading`). **Report this area's water
+  prices** stays in a water plan's settings.
+- Their entities are removed from Home Assistant at the first start; the stores keep their old keys, unused. Utility
+  Bill Assistant has all of it, and counted gas and water from these stores when it was set up.
+
+### Changed
+- The gas price uses the heating value from the gas settings (or the Victorian zone's), not the last bill entered.
+- **Backfill from statistics** only replays the plans' meters (the caps), as there are no totals to rebuild.
+- The README describes Utility Tariff Assistant as prices only, pointing to Utility Bill Assistant for the rest.
+
 ## v2.0.0b10 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

@@ -379,7 +379,7 @@
           "gas_heating_zone": "Heating value zone (Victoria)"
         },
         "data_description": {
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time. No meter sensor? Leave it empty and use the Record gas meter reading action when you read the meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time, for the block this bill has reached (the price). Without one, the first block's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ).",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -400,28 +400,24 @@
           "water_figure_1": "Your figure for charge 1",
           "water_figure_2": "Your figure for charge 2",
           "water_figure_3": "Your figure for charge 3",
-          "water_fixed_billing": "Fixed charges on the notice",
           "water_billing_mode": "Bill periods",
           "water_billing_day": "Billing day",
           "water_billing_every": "Bill length",
           "water_billing_anchor": "A bill period's start date",
-          "water_billing_next_read": "Next scheduled meter read",
-          "water_bill_includes": "Water bill includes"
+          "water_billing_next_read": "Next scheduled meter read"
         },
         "data_description": {
-          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_water_import_price. Don't add sensor.uta_water_usage as well, or it's counted twice.",
+          "water_sensor": "Optional: your water meter (L, kL or m³), for the step this bill has reached (the price). Without one, the first step's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_water_import_price.",
           "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
           "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
           "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
           "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
           "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
           "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
-          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
           "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
           "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
-          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       }
     },
@@ -870,7 +866,7 @@
         },
         "data_description": {
           "gas_active_entry": "The gas plan the Gas Tariff's prices and totals follow.",
-          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time. No meter sensor? Leave it empty and use the Record gas meter reading action when you read the meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ). Don't add sensor.uta_gas_usage_mj as well, or it's counted twice.",
+          "gas_sensor": "Your gas meter in m³ (or an energy sensor already in MJ), if Home Assistant has one: its readings are counted a day at a time, for the block this bill has reached (the price). Without one, the first block's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_gas_import_price_m3 for an m³ meter (sensor.uta_gas_import_price_mj for MJ).",
           "gas_heating_value": "On your bill, \"Heat Value\" (MJ/m³). Used until you enter a bill's own with the Enter gas bill action.",
           "gas_correction": "On your bill, \"Correction\" (pressure and temperature at your meter). Used until you enter a bill's own.",
           "gas_billing_mode": "Most gas meters are read every two or three months: \"Meter reads\" starts each bill on the day after the last one ends (set by Enter gas bill).",
@@ -892,29 +888,25 @@
           "water_figure_1": "Your figure for charge 1",
           "water_figure_2": "Your figure for charge 2",
           "water_figure_3": "Your figure for charge 3",
-          "water_fixed_billing": "Fixed charges on the notice",
           "water_billing_mode": "Bill periods",
           "water_billing_day": "Billing day",
           "water_billing_every": "Bill length",
           "water_billing_anchor": "A bill period's start date",
-          "water_billing_next_read": "Next scheduled meter read",
-          "water_bill_includes": "Water bill includes"
+          "water_billing_next_read": "Next scheduled meter read"
         },
         "data_description": {
           "water_active_entry": "The water plan the Water Tariff's prices and totals follow. Save, then reopen to set a new plan's meter size and charges.",
-          "water_sensor": "Optional: your water meter (L, kL or m³). Without one, the fixed charges still add up; usage costs need a meter. Already in the Energy dashboard? Keep it there and set its cost to \"Use an entity with current price\": sensor.uta_water_import_price. Don't add sensor.uta_water_usage as well, or it's counted twice.",
+          "water_sensor": "Optional: your water meter (L, kL or m³), for the step this bill has reached (the price). Without one, the first step's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_water_import_price.",
           "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
           "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
           "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
           "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
           "water_figure_2": "This charge is set by your property's value: the amount on your notice (see above).",
           "water_figure_3": "This charge is set by your property's value: the amount on your notice (see above).",
-          "water_fixed_billing": "\"By the day\" for utilities that charge the days in each bill. Some councils bill a quarter of each yearly charge every calendar quarter, in advance (Goulburn): choose that if your notice does.",
           "water_billing_mode": "Most water meters are read every three months: \"On each meter read\" starts each bill the day after the last one ends.",
           "water_billing_every": "For bills of a set length (91 days for most quarterly reads).",
           "water_billing_anchor": "Any day a bill period started, for bills of a set length.",
-          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it.",
-          "water_bill_includes": "What the Water Bill totals add to your usage: pick to match the entity you use for water costs (the Energy dashboard's \"entity tracking the total costs\"). Changing it recounts every bill so far, and its recorded history is rewritten to match."
+          "water_billing_next_read": "If your notice gives a next scheduled meter read date, the next bill period starts the day after it, without you starting it."
         }
       },
       "report": {
@@ -1031,20 +1023,6 @@
         "water": "Water"
       }
     },
-    "water_fixed_billing": {
-      "options": {
-        "daily": "By the day",
-        "quarterly": "A quarter of each yearly charge every calendar quarter, in advance"
-      }
-    },
-    "water_bill_includes": {
-      "options": {
-        "usage": "Usage only",
-        "access": "Usage and water access",
-        "sewerage": "Usage, water access and sewerage",
-        "all": "Everything on the water notice (drainage and other charges too)"
-      }
-    },
     "plan_type": {
       "options": {
         "single_rate": "Single rate",
@@ -1055,16 +1033,6 @@
     }
   },
   "services": {
-    "calibrate": {
-      "name": "Set total",
-      "description": "Set one of Active Tariff's totals, e.g. to match a bill. It carries on counting from this value; the Energy dashboard doesn't count the jump.",
-      "fields": {
-        "value": {
-          "name": "Value",
-          "description": "The total's new value, in dollars."
-        }
-      }
-    },
     "set_active_plan": {
       "name": "Set active plan",
       "description": "Make an imported plan the one you're on: `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price` follow it from now.",
@@ -1114,130 +1082,9 @@
     "backfill": {
       "name": "Backfill from statistics",
       "description": "Count the bill period so far again from Home Assistant's long-term statistics of your energy sensors: costs, supply charges and capped-rate counters start filled in. Replaces what was counted for the bill period (demand charges aren't rebuilt). Runs once by itself when Active Tariff is set up."
-    },
-    "enter_gas_bill": {
-      "name": "Enter gas bill",
-      "description": "Enter a gas bill's figures: its days are counted again with its heat value and correction factor (and scaled to its meter reads), each plan's bill is priced again, and the day after it ends starts the next gas bill period.",
-      "fields": {
-        "start": {
-          "name": "From",
-          "description": "The bill's first day (the day after the last bill's read)."
-        },
-        "end": {
-          "name": "To",
-          "description": "The bill's last day (its meter read date)."
-        },
-        "heating_value": {
-          "name": "Heat value",
-          "description": "\"Heat Value\" on the bill (MJ/m³)."
-        },
-        "correction": {
-          "name": "Correction factor",
-          "description": "\"Correction\" on the bill."
-        },
-        "start_read": {
-          "name": "Start read",
-          "description": "The bill's start meter reading (m³). With the end read, the bill's days are scaled to what the meter read; without a gas meter sensor, the bill's usage is spread evenly over its days."
-        },
-        "end_read": {
-          "name": "End read",
-          "description": "The bill's end meter reading (m³)."
-        },
-        "next_read": {
-          "name": "Next scheduled read",
-          "description": "The bill's \"Next Scheduled Meter Read Date\", if it has one: the next bill period starts the day after it."
-        }
-      }
-    },
-    "record_gas_meter_reading": {
-      "name": "Record gas meter reading",
-      "description": "Enter what your gas meter shows, for a meter without a sensor in Home Assistant. The gas used since the last reading is spread evenly over the days in between and priced on the gas plan in use. The first reading is the starting point.",
-      "fields": {
-        "reading": {
-          "name": "Reading",
-          "description": "The meter's figure (m³)."
-        },
-        "date": {
-          "name": "Date",
-          "description": "The day you read it. Leave it empty for today."
-        },
-        "correct_only": {
-          "name": "Correct the reading only",
-          "description": "Move the reading without counting any gas: to fix a reading entered wrongly, or for a new meter. The only way to set a lower reading."
-        }
-      }
-    },
-    "record_water_meter_reading": {
-      "name": "Record water meter reading",
-      "description": "Enter what your water meter shows, for a meter without a sensor in Home Assistant. The water used since the last reading is spread evenly over the days in between and priced on the water plan in use. The first reading is the starting point.",
-      "fields": {
-        "reading": {
-          "name": "Reading",
-          "description": "The meter's figure (kL, the same number as m³)."
-        },
-        "date": {
-          "name": "Date",
-          "description": "The day you read it. Leave it empty for today."
-        },
-        "correct_only": {
-          "name": "Correct the reading only",
-          "description": "Move the reading without counting any water: to fix a reading entered wrongly, or for a new meter. The only way to set a lower reading."
-        }
-      }
-    },
-    "enter_water_bill": {
-      "name": "Enter water bill",
-      "description": "Enter a water bill: its kL go on its days (the meter's days scaled to the bill, or spread evenly without a meter), it's priced on the water plan in use, and the day after it ends starts the next water bill period.",
-      "fields": {
-        "start": {
-          "name": "From",
-          "description": "The bill's first day (the day after the last meter read)."
-        },
-        "end": {
-          "name": "To",
-          "description": "The bill's last day (its meter read date)."
-        },
-        "usage_kl": {
-          "name": "Water used",
-          "description": "The kL the bill charges for. Or give both meter reads."
-        },
-        "start_read": {
-          "name": "Start read",
-          "description": "The previous meter reading (kL)."
-        },
-        "end_read": {
-          "name": "End read",
-          "description": "This meter reading (kL)."
-        },
-        "next_read": {
-          "name": "Next scheduled read",
-          "description": "The next meter read date, if the bill prints one: the next bill period starts the day after it."
-        }
-      }
-    },
-    "read_water_bill": {
-      "name": "Read water bill",
-      "description": "Read a water bill (a photo or PDF) with your AI Task entity: its period, reads, kL and prices, never a name, address or account number. The response has the figures and a link that pre-fills the plan browser's water request form; turn on Enter to enter the bill too. Check the figures: they're the AI's reading.",
-      "fields": {
-        "bill": {
-          "name": "Bill",
-          "description": "A photo or PDF of the water bill."
-        },
-        "entity_id": {
-          "name": "AI Task entity",
-          "description": "The AI Task entity to read it (your default one if left empty)."
-        },
-        "enter": {
-          "name": "Enter",
-          "description": "Enter the bill as Enter water bill would, once read."
-        }
-      }
     }
   },
   "exceptions": {
-    "not_a_total": {
-      "message": "Only Active Tariff's totals can be set (Grid - Import Cost - Total, Export Compensation, Supply Charge, Demand Charge)."
-    },
     "invalid_plan": {
       "message": "The stored tariff plan is invalid: {detail}"
     },
@@ -1253,9 +1100,6 @@
     "bill_start_out_of_range": {
       "message": "A bill period can start today or up to {days} days ago, not in the future."
     },
-    "calibrate_sum": {
-      "message": "Supply Charges adds up the other supply charge totals: calibrate those instead."
-    },
     "switch_in_past": {
       "message": "Choose a time in the future for the switch."
     },
@@ -1264,27 +1108,6 @@
     },
     "no_energy_sensors": {
       "message": "Set Active Tariff's energy sensors first: there's nothing to backfill without them."
-    },
-    "no_gas_tariff": {
-      "message": "The Gas Tariff isn't set up: add a gas plan, or set your gas meter in Active Tariff's settings."
-    },
-    "bad_gas_bill": {
-      "message": "That gas bill can't be used: {detail}."
-    },
-    "bad_gas_reading": {
-      "message": "That gas meter reading can't be used: {detail}."
-    },
-    "bad_water_reading": {
-      "message": "That water meter reading can't be used: {detail}."
-    },
-    "no_water_tariff": {
-      "message": "There's no Water Tariff yet: add a water plan first."
-    },
-    "bad_water_bill": {
-      "message": "That water bill can't be used: {detail}."
-    },
-    "no_ai_task": {
-      "message": "Reading a bill needs an AI Task entity (Settings > Devices & services)."
     }
   },
   "issues": {
@@ -1311,9 +1134,6 @@
       "export_used": {
         "name": "Export {period} Used"
       },
-      "demand_peak": {
-        "name": "{charge} Peak"
-      },
       "controlled_load_price": {
         "name": "Control Load {slot} Price"
       },
@@ -1323,68 +1143,14 @@
       "supply_charge": {
         "name": "Supply Charge"
       },
-      "bill_estimate_total": {
-        "name": "Bill Estimate - Total"
-      },
-      "bill_estimate_last_bill": {
-        "name": "Bill Estimate - Last Bill"
-      },
       "gas_import_price_mj": {
         "name": "Import Price (MJ)"
       },
       "gas_import_price_m3": {
         "name": "Import Price (m³)"
       },
-      "gas_usage_mj": {
-        "name": "Usage (MJ)"
-      },
-      "gas_usage_m3": {
-        "name": "Usage (m³)"
-      },
       "gas_supply_charge_rate": {
         "name": "Supply Charge Rate"
-      },
-      "gas_cheapest_plan": {
-        "name": "Cheapest Plan"
-      },
-      "gas_import_cost_today": {
-        "name": "Import Cost - Today"
-      },
-      "gas_import_cost_total": {
-        "name": "Import Cost - Total"
-      },
-      "gas_import_cost_lifetime": {
-        "name": "Import Cost - Lifetime"
-      },
-      "gas_supply_charge_today": {
-        "name": "Supply Charge - Today"
-      },
-      "gas_supply_charge_total": {
-        "name": "Supply Charge - Total"
-      },
-      "gas_supply_charge_lifetime": {
-        "name": "Supply Charge - Lifetime"
-      },
-      "gas_bill_today": {
-        "name": "Bill - Today"
-      },
-      "gas_bill_total": {
-        "name": "Bill - Total"
-      },
-      "gas_bill_lifetime": {
-        "name": "Bill - Lifetime"
-      },
-      "gas_usage_mj_today": {
-        "name": "Usage (MJ) - Today"
-      },
-      "gas_usage_mj_total": {
-        "name": "Usage (MJ) - Total"
-      },
-      "gas_usage_m3_today": {
-        "name": "Usage (m³) - Today"
-      },
-      "gas_usage_m3_total": {
-        "name": "Usage (m³) - Total"
       },
       "gas_plan_import_price_mj": {
         "name": "Import Price (MJ)"
@@ -1395,47 +1161,11 @@
       "gas_plan_supply_charge": {
         "name": "Supply Charge"
       },
-      "gas_plan_bill_total": {
-        "name": "Bill Estimate - Total"
-      },
-      "gas_plan_bill_last_bill": {
-        "name": "Bill Estimate - Last Bill"
-      },
       "water_import_price": {
         "name": "Usage Price"
       },
-      "water_usage": {
-        "name": "Usage"
-      },
       "water_fixed_charges_rate": {
         "name": "Fixed Charges Rate"
-      },
-      "water_usage_cost_today": {
-        "name": "Usage Cost - Today"
-      },
-      "water_usage_cost_total": {
-        "name": "Usage Cost - Total"
-      },
-      "water_usage_cost_lifetime": {
-        "name": "Usage Cost - Lifetime"
-      },
-      "water_fixed_charges_today": {
-        "name": "Fixed Charges - Today"
-      },
-      "water_fixed_charges_total": {
-        "name": "Fixed Charges - Total"
-      },
-      "water_fixed_charges_lifetime": {
-        "name": "Fixed Charges - Lifetime"
-      },
-      "water_bill_today": {
-        "name": "Water Bill - Today"
-      },
-      "water_bill_total": {
-        "name": "Water Bill - Total"
-      },
-      "water_bill_lifetime": {
-        "name": "Water Bill - Lifetime"
       },
       "water_plan_import_price": {
         "name": "Usage Price"
@@ -1455,14 +1185,6 @@
       },
       "water_active_plan": {
         "name": "Plan"
-      }
-    },
-    "number": {
-      "gas_meter_reading": {
-        "name": "Meter Reading"
-      },
-      "water_meter_reading": {
-        "name": "Meter Reading"
       }
     }
   }

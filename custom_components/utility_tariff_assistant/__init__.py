@@ -9,25 +9,22 @@ from __future__ import annotations
 
 from datetime import date, timedelta
 import logging
-from pathlib import Path
 from typing import Any
 
 import voluptuous as vol
 from homeassistant.config_entries import SOURCE_IMPORT, ConfigEntry, ConfigEntryState
-from homeassistant.components.sensor import DOMAIN as SENSOR_DOMAIN
 from homeassistant.const import EVENT_HOMEASSISTANT_STOP, Platform
 from homeassistant.core import Event, HomeAssistant, ServiceCall, ServiceResponse, SupportsResponse, callback
 from homeassistant.exceptions import ConfigEntryError, ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
-from homeassistant.helpers import service
 from homeassistant.helpers.typing import ConfigType
 from homeassistant.util import dt as dt_util
 
 from . import wizard
 from .active import ActiveRuntime, plan_entries, write_plan_files
-from .backfill import async_backfill, async_backfill_quietly, async_gas_statistics
+from .backfill import async_backfill, async_backfill_quietly
 from .const import (
     ACTIVE_UNIQUE_ID,
     ATTR_CONFIG_ENTRY,
@@ -47,15 +44,11 @@ from .const import (
     DOMAIN,
     KIND_ACTIVE,
     KIND_PLAN,
-    ATTR_VALUE,
-    SERVICE_CALIBRATE,
     SERVICE_START_BILL_PERIOD,
     CONF_BILLING_STARTS,
     SERVICE_SET_ACTIVE_PLAN,
     SERVICE_SCHEDULE_PLAN_SWITCH,
     SERVICE_BACKFILL,
-    CARD_FILE,
-    CARD_URL,
     DATA_BACKFILL,
     SERVICE_CANCEL_PLAN_SWITCH,
     CONF_SWITCH_AT,
@@ -66,11 +59,6 @@ from .const import (
     CONF_GAS_SENSOR,
     CONF_WATER_ACTIVE_ENTRY,
     CONF_WATER_SENSOR,
-    SERVICE_ENTER_GAS_BILL,
-    SERVICE_RECORD_GAS_READING,
-    SERVICE_RECORD_WATER_READING,
-    SERVICE_ENTER_WATER_BILL,
-    SERVICE_READ_WATER_BILL,
 )
 from .engine import BillingCycle
 from .engine.meter import HISTORY_DAYS
@@ -83,7 +71,7 @@ _LOGGER = logging.getLogger(__name__)
 
 PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
 GAS_PLAN_PLATFORMS = [Platform.SENSOR, Platform.UPDATE]
-ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT, Platform.NUMBER]
+ACTIVE_PLATFORMS = [Platform.SENSOR, Platform.SELECT]
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 type TariffConfigEntry = ConfigEntry[TariffRuntime | ActiveRuntime]
@@ -103,22 +91,6 @@ def active_entry(hass: HomeAssistant) -> ConfigEntry | None:
     )
 
 
-async def _async_register_card(hass: HomeAssistant) -> None:
-    """Serve the plan comparison card and load it on every dashboard (no resource to add by hand). The URL carries
-    the version, so browsers fetch a new card after an update."""
-    if getattr(hass, "http", None) is None:  # no web server (tests without it)
-        return
-    from homeassistant.components.frontend import add_extra_js_url  # noqa: PLC0415  (only with the frontend)
-    from homeassistant.components.http import StaticPathConfig  # noqa: PLC0415
-    from homeassistant.loader import async_get_integration  # noqa: PLC0415
-
-    integration = await async_get_integration(hass, DOMAIN)
-    path = str(Path(__file__).parent / CARD_FILE)
-    await hass.http.async_register_static_paths([StaticPathConfig(CARD_URL, path, True)])
-    if "frontend" in hass.config.components:  # loaded first in Home Assistant (after_dependencies)
-        add_extra_js_url(hass, f"{CARD_URL}?v={integration.version}")
-
-
 def _device_entry(device: dr.DeviceEntry) -> str | None:
     """The config entry a device belongs to. Newer Home Assistant gives a device one (`config_entry_id`) and refuses
     `config_entries`; older releases have only `config_entries`."""
@@ -128,8 +100,7 @@ def _device_entry(device: dr.DeviceEntry) -> str | None:
 
 
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
-    """Register the integration's actions and the plan comparison card."""
-    await _async_register_card(hass)
+    """Register the integration's actions."""
 
     def _plan_entry(call: ServiceCall) -> ConfigEntry:
         """The plan entry an action names, by config entry or by its device."""
@@ -177,12 +148,6 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 
     hass.services.async_register(DOMAIN, SERVICE_BACKFILL, _backfill, schema=vol.Schema({}),
                                  supports_response=SupportsResponse.OPTIONAL)
-    async def _calibrate(entity: Any, call: ServiceCall) -> None:
-        # Only Active Tariff's totals can be set; the other sensors are worked out from the plan
-        if not hasattr(entity, "async_calibrate"):
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="not_a_total")
-        entity.async_calibrate(call.data[ATTR_VALUE])
-
     async def _start_bill_period(call: ServiceCall) -> None:
         # A new bill period from today, or from the meter read's date on the bill (counted again from that day)
         hub = active_entry(hass)
@@ -208,131 +173,6 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     hass.services.async_register(DOMAIN, SERVICE_START_BILL_PERIOD, _start_bill_period,
                                  schema=vol.Schema({vol.Optional("date"): cv.date}))
 
-    async def _enter_gas_bill(call: ServiceCall) -> ServiceResponse:
-        # A gas bill's figures: its days are counted again with its heat value and correction factor (and its meter
-        # reads), and the day after it ends starts the next gas bill period
-        gas_runtime = getattr(_hub(), "gas", None)
-        if gas_runtime is None:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_gas_tariff")
-        if "recorder" in hass.config.components:
-            await gas_runtime.async_backfill(async_gas_statistics)
-        try:
-            return await gas_runtime.async_enter_bill(
-                call.data["start"], call.data["end"], call.data["heating_value"], call.data["correction"],
-                call.data.get("start_read"), call.data.get("end_read"), call.data.get("next_read"))
-        except ValueError as err:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_gas_bill",
-                                         translation_placeholders={"detail": str(err)}) from err
-
-    hass.services.async_register(
-        DOMAIN, SERVICE_ENTER_GAS_BILL, _enter_gas_bill, supports_response=SupportsResponse.OPTIONAL,
-        schema=vol.Schema({
-            vol.Required("start"): cv.date, vol.Required("end"): cv.date,
-            vol.Required("heating_value"): vol.All(vol.Coerce(float), vol.Range(min=30, max=45)),
-            vol.Required("correction"): vol.All(vol.Coerce(float), vol.Range(min=0.8, max=1.2)),
-            vol.Optional("start_read"): vol.Coerce(float), vol.Optional("end_read"): vol.Coerce(float),
-            vol.Optional("next_read"): cv.date,
-        }))
-
-    async def _record_gas_reading(call: ServiceCall) -> ServiceResponse:
-        # A meter reading by hand (no gas meter sensor): the gas since the last one spread over the days between
-        gas_runtime = getattr(_hub(), "gas", None)
-        if gas_runtime is None:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_gas_tariff")
-        try:
-            return gas_runtime.record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date(),
-                                              call.data.get("correct_only", False))
-        except ValueError as err:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_gas_reading",
-                                         translation_placeholders={"detail": str(err)}) from err
-
-    hass.services.async_register(
-        DOMAIN, SERVICE_RECORD_GAS_READING, _record_gas_reading, supports_response=SupportsResponse.OPTIONAL,
-        schema=vol.Schema({vol.Required("reading"): vol.All(vol.Coerce(float), vol.Range(min=0)),
-                           vol.Optional("date"): cv.date, vol.Optional("correct_only", default=False): cv.boolean}))
-
-    def _water() -> Any:
-        water_runtime = getattr(_hub(), "water", None)
-        if water_runtime is None:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_water_tariff")
-        return water_runtime
-
-    async def _record_water_reading(call: ServiceCall) -> ServiceResponse:
-        # A water meter reading by hand (no water meter sensor; maintainer 2026-12-19), as gas's
-        try:
-            return _water().record_reading(call.data["reading"], call.data.get("date") or dt_util.now().date(),
-                                           call.data.get("correct_only", False))
-        except ValueError as err:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_reading",
-                                         translation_placeholders={"detail": str(err)}) from err
-
-    hass.services.async_register(
-        DOMAIN, SERVICE_RECORD_WATER_READING, _record_water_reading, supports_response=SupportsResponse.OPTIONAL,
-        schema=vol.Schema({vol.Required("reading"): vol.All(vol.Coerce(float), vol.Range(min=0)),
-                           vol.Optional("date"): cv.date, vol.Optional("correct_only", default=False): cv.boolean}))
-
-    def _enter_water(water_runtime: Any, data: dict[str, Any]) -> dict[str, Any]:
-        from .water_bills import kl_of  # noqa: PLC0415
-
-        reads = data.get("start_read"), data.get("end_read")
-        try:
-            kl = kl_of(data.get("usage_kl"), *reads)
-            return water_runtime.enter_bill(data["start"], data["end"], kl, data.get("next_read"),
-                                            reads if None not in reads else None)
-        except ValueError as err:
-            raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_bill",
-                                         translation_placeholders={"detail": str(err)}) from err
-
-    async def _enter_water_bill(call: ServiceCall) -> ServiceResponse:
-        # A water bill's period and kL (or its meter reads): its days carry the bill's kL, priced on the plan in use,
-        # and the day after it ends starts the next water bill period
-        return _enter_water(_water(), dict(call.data))
-
-    hass.services.async_register(
-        DOMAIN, SERVICE_ENTER_WATER_BILL, _enter_water_bill, supports_response=SupportsResponse.OPTIONAL,
-        schema=vol.Schema({
-            vol.Required("start"): cv.date, vol.Required("end"): cv.date,
-            vol.Optional("usage_kl"): vol.All(vol.Coerce(float), vol.Range(min=0, max=100000)),
-            vol.Optional("start_read"): vol.All(vol.Coerce(float), vol.Range(min=0)),
-            vol.Optional("end_read"): vol.All(vol.Coerce(float), vol.Range(min=0)),
-            vol.Optional("next_read"): cv.date,
-        }))
-
-    async def _read_water_bill(call: ServiceCall) -> ServiceResponse:
-        # A water bill (photo or PDF) read by the user's AI Task entity: its figures (nothing personal), the link that
-        # pre-fills the water request form, and with `enter` the bill entered as Enter water bill would
-        from .water_bills import async_read_bill, figures, request_link  # noqa: PLC0415
-
-        water_runtime = _water()
-        read = await async_read_bill(hass, call.data["bill"], call.data.get("entity_id"))
-        plan_runtime = water_runtime.plan_runtime
-        settings = plan_runtime.settings() if plan_runtime else {}
-        data = figures(read, settings.get("sewered"))
-        out: dict[str, Any] = {
-            "read": {k: v.isoformat() if isinstance(v, date) else v for k, v in read.items()},
-            "request_link": request_link(plan_runtime.plan if plan_runtime else None, data,
-                                         read.get("meter_mm") or settings.get("meter_mm"), settings.get("sewered"),
-                                         read.get("provider")),
-        }
-        if call.data.get("enter"):
-            if "start" not in read or "end" not in read:
-                raise ServiceValidationError(translation_domain=DOMAIN, translation_key="bad_water_bill",
-                                             translation_placeholders={"detail": "the bill's period couldn't be read"})
-            out["entered"] = _enter_water(water_runtime, read)
-        return out
-
-    hass.services.async_register(
-        DOMAIN, SERVICE_READ_WATER_BILL, _read_water_bill, supports_response=SupportsResponse.ONLY,
-        schema=vol.Schema({
-            vol.Required("bill"): dict, vol.Optional("entity_id"): cv.entity_id,
-            vol.Optional("enter", default=False): cv.boolean,
-        }))
-
-    # Set one of Active Tariff's totals (to match a bill)
-    service.async_register_platform_entity_service(
-        hass, DOMAIN, SERVICE_CALIBRATE, entity_domain=SENSOR_DOMAIN,
-        schema={vol.Required(ATTR_VALUE): vol.Coerce(float)}, func=_calibrate,
-    )
     return True
 
 
@@ -356,7 +196,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
 
 
 async def _async_setup_gas_plan(hass: HomeAssistant, entry: TariffConfigEntry, resolver: Any) -> bool:
-    """A gas plan: its prices and bills come from the Gas Tariff's counts (on Active Tariff)."""
+    """A gas plan: its prices come from the Gas Tariff's count (the block this bill has reached; on Active Tariff)."""
     entry.runtime_data = GasPlanRuntime(hass, entry, resolver)
     await hass.config_entries.async_forward_entry_setups(entry, GAS_PLAN_PLATFORMS)
     hub = active_entry(hass)
@@ -376,7 +216,7 @@ async def _async_setup_gas_plan(hass: HomeAssistant, entry: TariffConfigEntry, r
 
 
 async def _async_setup_water_plan(hass: HomeAssistant, entry: TariffConfigEntry, resolver: Any) -> bool:
-    """A water plan: its prices and bills come from the Water Tariff's counts and settings (on Active Tariff)."""
+    """A water plan: its prices come from the Water Tariff's count and settings (the step reached; on Active Tariff)."""
     entry.runtime_data = WaterPlanRuntime(hass, entry, resolver)
     await hass.config_entries.async_forward_entry_setups(entry, GAS_PLAN_PLATFORMS)  # sensors and the update check
     hub = active_entry(hass)
@@ -457,9 +297,6 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
             hass.config_entries.async_update_entry(
                 hub, options={**hub.options, CONF_ACTIVE_ENTRY: hub.options.get(CONF_ACTIVE_ENTRY) or entry.entry_id})
             hass.async_create_task(hass.config_entries.async_reload(hub.entry_id))
-        elif entry.options[CONF_PLAN].get("demand") and not active.demand_at_start:
-            # The first plan with a demand charge: Active tariff's demand totals come with it
-            hass.async_create_task(hass.config_entries.async_reload(hub.entry_id))
         elif active.active_entry_id == entry.entry_id:
             # The plan in use (re)loaded, perhaps after Active tariff started: follow it now
             active.async_follow()
@@ -479,7 +316,6 @@ def _remove_retired_entities(hass: HomeAssistant, entry: ConfigEntry, runtime: T
     keep |= {
         f"{entry.entry_id}_{s}_{p.id}_used" for s in (STREAM_IMPORT, STREAM_EXPORT) for p in runtime.capped_periods(s)
     }
-    keep |= {f"{entry.entry_id}_demand_{c.id}_peak" for c in runtime.demand_charges()}
     for item in er.async_entries_for_config_entry(registry, entry.entry_id):
         if item.unique_id not in keep:
             registry.async_remove(item.entity_id)
@@ -567,8 +403,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: TariffConfigEntry) -> b
 
 
 async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
-    """A plan removed: delete its plan file; if it was in use, Active tariff shows no plan (never picks another).
-    Active tariff removed: its totals go with it."""
+    """A plan removed: delete its plan file; if it was in use, Active tariff shows no plan (never picks another)."""
     if entry.data.get(CONF_KIND) == KIND_ACTIVE:
         return
     if slug := entry.data.get(CONF_SLUG):

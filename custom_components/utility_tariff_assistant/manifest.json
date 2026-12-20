@@ -3,8 +3,6 @@
   "name": "Utility Tariff Assistant",
   "after_dependencies": [
     "energy",
-    "frontend",
-    "http",
     "recorder"
   ],
   "codeowners": [
