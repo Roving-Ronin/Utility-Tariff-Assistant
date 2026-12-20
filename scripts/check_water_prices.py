@@ -28,7 +28,7 @@ from collections.abc import Callable
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 WATER = ROOT / "plans" / "AU" / "Water"
@@ -43,14 +43,19 @@ Fetch = Callable[[str], tuple[int, bytes, str]]
 
 def fetch(url: str) -> tuple[int, bytes, str]:
     """(HTTP status, body, content type); status 0 when the site couldn't be reached."""
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})  # noqa: S310 (http(s) only, checked)
     try:
+        request = urllib.request.Request(ascii_url(url), headers={"User-Agent": USER_AGENT})  # noqa: S310 (http(s) only)
         with urllib.request.urlopen(request, timeout=60) as response:  # noqa: S310
             return response.status, response.read(MAX_BYTES), response.headers.get("Content-Type", "")
     except urllib.error.HTTPError as err:
         return err.code, b"", ""
-    except (urllib.error.URLError, TimeoutError, OSError):
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
         return 0, b"", ""
+
+
+def ascii_url(url: str) -> str:
+    """The address with any non-ASCII character percent-encoded (a page's own link with an en dash or curly quote)."""
+    return quote(url, safe=":/?#[]@!$&'()*+,;=%~")
 
 
 class _Links(HTMLParser):
