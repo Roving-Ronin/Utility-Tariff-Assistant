@@ -76,8 +76,10 @@ python scripts/fetch_heating_values.py --check    # Victoria's gas heating value
 **Minimum Home Assistant** (`hacs.json`, README): 2026.11.0 (maintainer 2026-12-02). Workflows run Python 3.14
 (HA 2026.3+ needs it), so the tests use the HA version `pytest-homeassistant-custom-component` pins (2026.10.4 as
 of 2026-12-02, a release behind the minimum until it catches up). Raise the minimum, never lower it below that pin.
-`holidays` is capped below 0.110 (test requirements, manifest, Dependabot): it needs python-dateutil 4, and every
-HA release pins botocore, which needs <3. Lift the caps when HA allows python-dateutil 4.
+`holidays` has **no upper limit** in the manifest (2026-12-20: Home Assistant 2026.12.3 ships 0.111, 2026.11 had 0.107;
+hassfest refuses a requirement that excludes Home Assistant's own, and the one Home Assistant has meets ours). The test
+requirements keep `<0.110` while CI's pinned Home Assistant has a botocore wanting python-dateutil below 3 (0.110+
+needs 4); Dependabot ignores it there.
 
 CI on every push and PR: Tests (Ruff, pytest), Pull Requests (compile, strings = en.json, engine has no HA
 imports, manifest), Security (zizmor, actionlint, CodeQL; also weekly), Plans (when plans/site/engine/scripts
