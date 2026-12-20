@@ -113,7 +113,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `wizard.py` | Build-a-plan answers → plan dict (`assemble_plan`), file names, review summary; library filtering (country → state → DNSP → retailer → plan, newest first). Pure |
 | `share.py` | Pre-filled GitHub plan submission link (plan only, never meter data). Pure apart from `const` |
 | `runtime.py` | Per plan entry: prices, forecasts, period window, capped periods; counts Active tariff's grid sensors in its ledgers (caps), timers, `.storage` |
-| `active.py` | Active tariff: the plan in use, scheduled switches, bill periods (`billing`), the active plan files for other tools. No totals (stage 5) |
+| `active.py` | Active tariff: the plan in use, scheduled switches, bill periods (`billing`). No totals (stage 5), no files |
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and supply charge rates (`_remove_unmade` drops what an entry no longer makes) |
 | `select.py` | `select.uta_grid_active_tariff_plan` |
 | `update.py` / `updates.py` | Library updates for a plan entry (update entity; matching and change notes, pure) |
@@ -467,8 +467,10 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.
-- Built plans are saved under `utility_tariff_assistant/plans/` in the config folder and **never overwrite** a file
-  (`-2`, `-3`... suffix). Tests clean that folder (`clean_built_plans`): the test config folder is shared.
+- **Nothing is written to the config folder** (maintainer 2026-12-20, v2.0.0b13): a built plan is pinned in its entry
+  like any other (source `build`, no path), and the plan files for other tools (`active/`) are gone. Settings live in
+  config entries, runtime data in `Store`. The only file read there is a plan the user names (source `file`).
+  `test_no_files_in_the_config_folder` checks it.
 - `build_network` (distributor, customer type) comes before `build_details`, whose retailer list is the retailers
   selling there (`plan_source.async_fetch_retailers`: `plans/<CC>/retailers.json`; `wizard.retailers_on`), typing
   allowed; none listed (WA, NT, no table) is a text box.

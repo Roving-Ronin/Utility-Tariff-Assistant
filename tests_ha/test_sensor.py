@@ -201,14 +201,10 @@ async def test_removing_the_active_plan_leaves_no_plan(hass, sydney, entry, hub,
     assert not ir.async_get(hass).async_get_issue(DOMAIN, "no_active_plan")
 
 
-async def test_plan_files_for_other_tools(hass, sydney, entry, hub, freezer):
+async def test_no_files_in_the_config_folder(hass, sydney, entry, hub, freezer):
+    """Plans live in their config entries: nothing is written under the config folder (v2.0.0b13)."""
     await _setup(hass, freezer, "2026-11-04 16:00", entry, hub)
-    folder = Path(hass.config.config_dir) / "utility_tariff_assistant" / "active"
-    assert json.loads((folder / f"{SLUG}.json").read_text())["plan_id"] == "COV1117612MRE3"
-    assert json.loads((folder / "active.json").read_text())["plan_id"] == "COV1117612MRE3"
-    assert await hass.config_entries.async_remove(entry.entry_id)
-    await hass.async_block_till_done()
-    assert not (folder / f"{SLUG}.json").exists()
+    assert not (Path(hass.config.config_dir) / "utility_tariff_assistant").exists()
 
 
 async def test_version_1_entry_moves_to_active_tariff(hass, sydney, legacy_entry, freezer):

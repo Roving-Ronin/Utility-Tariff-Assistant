@@ -9,9 +9,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 from datetime import date, datetime
-import json
 import logging
-from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
 from homeassistant.config_entries import ConfigEntry, ConfigEntryState
@@ -23,7 +21,6 @@ from homeassistant.util import dt as dt_util
 
 from .engine import BillingCycle
 from .const import (
-    ACTIVE_PLANS_DIR,
     CONF_ACTIVE_ENTRY,
     CONF_BILLING_ANCHOR,
     CONF_BILLING_DAY,
@@ -34,7 +31,6 @@ from .const import (
     CONF_EXPORT_SENSOR,
     CONF_IMPORT_SENSOR,
     CONF_KIND,
-    CONF_PLAN,
     CONF_SLUG,
     CONF_SWITCH_AT,
     CONF_SWITCH_TO,
@@ -60,18 +56,6 @@ def plan_entries(hass: HomeAssistant) -> list[ConfigEntry]:
         and (e.options.get("plan") or {}).get("fuel", "electricity") == "electricity"
     ]
     return sorted(entries, key=lambda e: e.title.lower())
-
-
-def write_plan_files(config_dir: str, files: dict[str, dict[str, Any] | None]) -> None:
-    """Write (or, for None, delete) plan JSON files under the active plans folder. Runs in the executor."""
-    folder = Path(config_dir) / ACTIVE_PLANS_DIR
-    folder.mkdir(parents=True, exist_ok=True)
-    for name, plan in files.items():
-        path = folder / name
-        if plan is None:
-            path.unlink(missing_ok=True)
-        else:
-            path.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 class ActiveRuntime:
@@ -168,7 +152,6 @@ class ActiveRuntime:
             )
         self._update_issue()
         self._async_plan_changed()
-        self.hass.async_create_task(self._async_write_active_file())
 
     @callback
     def _update_issue(self) -> None:
@@ -180,11 +163,6 @@ class ActiveRuntime:
             )
         else:
             ir.async_delete_issue(self.hass, DOMAIN, ISSUE_NO_ACTIVE)
-
-    async def _async_write_active_file(self) -> None:
-        entry = self.active_entry
-        plan = dict(entry.options[CONF_PLAN]) if entry else None
-        await self.hass.async_add_executor_job(write_plan_files, self.hass.config.config_dir, {"active.json": plan})
 
     @callback
     def _async_plan_changed(self) -> None:

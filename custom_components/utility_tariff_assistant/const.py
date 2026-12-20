@@ -63,7 +63,6 @@ WATER_BILLING_KEYS = ("water_billing_mode", "water_billing_day", "water_billing_
                       "water_billing_starts", "water_billing_next_read")
 ACTIVE_SLUG = "uta_grid"
 # The plan files other tools read (Energy Manager): one per plan entry, plus active.json for the plan in use
-ACTIVE_PLANS_DIR = "utility_tariff_assistant/active"
 
 SOURCE_LIBRARY = "library"
 SOURCE_PASTE = "paste"
@@ -72,7 +71,6 @@ SOURCE_BUILD = "build"
 SOURCES = [SOURCE_LIBRARY, SOURCE_BUILD, SOURCE_PASTE, SOURCE_FILE]
 
 # Where the wizard saves the plans it builds, relative to the config folder
-BUILT_PLANS_DIR = "utility_tariff_assistant/plans"
 
 # Plan browser (GitHub Pages): the library with filters, a timeline per plan and validation results.
 PLAN_BROWSER_URL = "https://roving-ronin.github.io/Utility-Tariff-Assistant/"

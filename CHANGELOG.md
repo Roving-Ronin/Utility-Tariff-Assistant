@@ -4,6 +4,23 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b13 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Nothing written to your config folder any more**: plans are kept in their entries, everything else in Home
+  Assistant's own storage
+- After updating you can delete `/config/utility_tariff_assistant/` (it isn't read)
+
+### Removed
+- **The plan files for other tools** (`utility_tariff_assistant/active/<plan>.json` and `active.json`): every plan is
+  already kept in its config entry, and other tools read prices from the price sensors and their forecasts, or plans
+  from the library ([docs/using-plans.md](docs/using-plans.md)).
+- **Built plans saved as files** (`utility_tariff_assistant/plans/`): a plan built step by step is kept in its entry,
+  like any other, and **Share this plan** still makes the library submission link. The **plan file in my config
+  folder** source is unchanged, for a file you put there yourself.
+
 ## v2.0.0b12 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

@@ -1,8 +1,8 @@
 # Using these plans in other tools
 
 Utility Tariff Assistant's plans are plain JSON files (`"format": "ha_tariff_plan"`, version 1). Other tools
-(Energy Manager, scripts, other integrations) can read them, from the shared library or from a Home Assistant
-install, and convert them to their own format. This page is what such a converter needs.
+(Energy Manager, scripts, other integrations) can read them from the shared library and convert them to their own
+format. This page is what such a converter needs.
 
 ## Where the plans are
 
@@ -19,15 +19,10 @@ Each entry in a part has `file`, `country`, `region` (state), `dnsp` (network), 
 `customer_type`, `effective_from`, `effective_to` and `needs_review`. Skip entries whose `effective_to` has
 passed: they're kept for history.
 
-**In a Home Assistant install** (the plans that user imported), under the config folder:
-
-| File | What it is |
-| --- | --- |
-| `utility_tariff_assistant/active/active.json` | The plan the user is on now (Active Tariff). Rewritten when they switch plans or install an update |
-| `utility_tariff_assistant/active/uta_<retailer>_<plan>.json` | Each imported plan, e.g. `uta_covau_solarmaxtou.json` |
-
-These hold exactly what Home Assistant prices with: the library's own fields (`confirmations`, `problems`,
-`replaced_by`) are left out.
+**In a Home Assistant install**: no plan files are written (since v2.0.0b13; each plan is kept in its config
+entry). Read the prices there from the price sensors: `sensor.uta_grid_import_price` / `_export_price` (the plan in
+use) with their `forecast` (`{time, value}`) and `forecasts` (`{start_time, end_time, per_kwh}`) attributes, or a
+plan entry's own `sensor.uta_<retailer>_<plan>_import_price`.
 
 ## Reading a plan
 

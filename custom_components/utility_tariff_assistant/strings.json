@@ -305,7 +305,7 @@
       },
       "build_review": {
         "title": "Build a plan: check",
-        "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
+        "description": "{summary}\n\nSaving uses the plan for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
         "data": {
           "action": "Next"
         },
@@ -430,7 +430,6 @@
       "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
-      "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
       "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",
@@ -778,7 +777,7 @@
       },
       "build_review": {
         "title": "Build a plan: check",
-        "description": "{summary}\n\nSaving writes the plan to `{file}` in your config folder and uses it for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
+        "description": "{summary}\n\nSaving uses the plan for this entry. You can share it with the library afterwards (Configure → Share this plan).\n\n{detail}",
         "data": {
           "action": "Next"
         },
@@ -923,7 +922,6 @@
       "rate_after_cap_required": "Enter the rate after the cap, or choose a period.",
       "days_required": "Choose at least one day.",
       "times_equal": "Start and end can't be the same time.",
-      "file_write_failed": "Couldn't save the plan file. {detail}",
       "invalid_postcode": "Enter a 4-digit postcode for your supply address (not a PO box), or leave it blank.",
       "plan_id_not_found": "No current plan in the library has that plan ID. Check it on your bill, leave it blank to look through the library, or build or paste the plan instead.",
       "billing_anchor_required": "Every so many days needs the date one of your bill periods started.",

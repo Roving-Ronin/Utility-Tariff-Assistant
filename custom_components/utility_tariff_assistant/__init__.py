@@ -23,7 +23,7 @@ from homeassistant.helpers.typing import ConfigType
 from homeassistant.util import dt as dt_util
 
 from . import wizard
-from .active import ActiveRuntime, plan_entries, write_plan_files
+from .active import ActiveRuntime, plan_entries
 from .backfill import async_backfill, async_backfill_quietly
 from .const import (
     ACTIVE_UNIQUE_ID,
@@ -270,9 +270,6 @@ async def _async_setup_plan(hass: HomeAssistant, entry: TariffConfigEntry) -> bo
     entry.async_on_unload(hass.bus.async_listen_once(EVENT_HOMEASSISTANT_STOP, _on_stop))
     _remove_retired_entities(hass, entry, runtime)
     await hass.config_entries.async_forward_entry_setups(entry, PLAN_PLATFORMS)
-    await hass.async_add_executor_job(
-        write_plan_files, hass.config.config_dir, {f"{entry.data[CONF_SLUG]}.json": dict(entry.options[CONF_PLAN])}
-    )
 
     if hub is None:
         # The first plan: create Active tariff, with this plan in use (and any v1 energy sensors it had)
@@ -403,11 +400,9 @@ async def async_unload_entry(hass: HomeAssistant, entry: TariffConfigEntry) -> b
 
 
 async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
-    """A plan removed: delete its plan file; if it was in use, Active tariff shows no plan (never picks another)."""
+    """A plan removed: if it was in use, Active tariff shows no plan (never picks another)."""
     if entry.data.get(CONF_KIND) == KIND_ACTIVE:
         return
-    if slug := entry.data.get(CONF_SLUG):
-        await hass.async_add_executor_job(write_plan_files, hass.config.config_dir, {f"{slug}.json": None})
     hub = active_entry(hass)
     if hub and hub.options.get(CONF_SWITCH_TO) == entry.entry_id:
         # A switch was scheduled to this plan: it can't happen now
