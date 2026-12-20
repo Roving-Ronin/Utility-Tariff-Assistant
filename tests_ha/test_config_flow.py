@@ -416,6 +416,7 @@ async def test_active_tariff_postcode(hass, sydney, entry, hub):
     assert _suggested(result, CONF_POSTCODE) == "2620"
     result = await hass.config_entries.options.async_configure(result["flow_id"], base)
     assert hub.options[CONF_POSTCODE] is None
+    await hass.async_block_till_done()  # the reload the options change starts
 
 
 def test_postcode_table_path_is_the_countrys():

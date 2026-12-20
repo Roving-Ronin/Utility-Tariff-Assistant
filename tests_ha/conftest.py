@@ -73,6 +73,13 @@ def no_heating_zones(monkeypatch):
 
 
 @pytest.fixture(autouse=True)
+async def settle(hass):
+    """Let what a test started finish (an options change's reload) before the lingering-timer check."""
+    yield
+    await hass.async_block_till_done()
+
+
+@pytest.fixture(autouse=True)
 def clean_config_folder(hass):
     """The test config folder is shared: no folder of ours left from another test (UTA writes none since v2.0.0b12)."""
     folder = Path(hass.config.config_dir) / "utility_tariff_assistant"
