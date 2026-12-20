@@ -202,7 +202,7 @@ async def test_removing_the_active_plan_leaves_no_plan(hass, sydney, entry, hub,
 
 
 async def test_no_files_in_the_config_folder(hass, sydney, entry, hub, freezer):
-    """Plans live in their config entries: nothing is written under the config folder (v2.0.0b12)."""
+    """Plans live in their config entries: nothing is written under the config folder (v2.0.0b13)."""
     await _setup(hass, freezer, "2026-11-04 16:00", entry, hub)
     assert not (Path(hass.config.config_dir) / "utility_tariff_assistant").exists()
 

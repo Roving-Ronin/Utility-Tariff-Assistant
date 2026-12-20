@@ -19,7 +19,7 @@ Each entry in a part has `file`, `country`, `region` (state), `dnsp` (network), 
 `customer_type`, `effective_from`, `effective_to` and `needs_review`. Skip entries whose `effective_to` has
 passed: they're kept for history.
 
-**In a Home Assistant install**: no plan files are written (since v2.0.0b12; each plan is kept in its config
+**In a Home Assistant install**: no plan files are written (since v2.0.0b13; each plan is kept in its config
 entry). Read the prices there from the price sensors: `sensor.uta_grid_import_price` / `_export_price` (the plan in
 use) with their `forecast` (`{time, value}`) and `forecasts` (`{start_time, end_time, per_kwh}`) attributes, or a
 plan entry's own `sensor.uta_<retailer>_<plan>_import_price`.

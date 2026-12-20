@@ -81,7 +81,7 @@ async def settle(hass):
 
 @pytest.fixture(autouse=True)
 def clean_config_folder(hass):
-    """The test config folder is shared: no folder of ours left from another test (UTA writes none since v2.0.0b12)."""
+    """The test config folder is shared: no folder of ours left from another test (UTA writes none since v2.0.0b13)."""
     folder = Path(hass.config.config_dir) / "utility_tariff_assistant"
     shutil.rmtree(folder, ignore_errors=True)
     yield

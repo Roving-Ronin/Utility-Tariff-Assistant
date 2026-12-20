@@ -467,7 +467,7 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
 
 ### Building plans
 - Wizard output goes through `check_plan` like any other plan; the wizard never writes a plan the validator rejects.
-- **Nothing is written to the config folder** (maintainer 2026-12-20, v2.0.0b12): a built plan is pinned in its entry
+- **Nothing is written to the config folder** (maintainer 2026-12-20, v2.0.0b13): a built plan is pinned in its entry
   like any other (source `build`, no path), and the plan files for other tools (`active/`) are gone. Settings live in
   config entries, runtime data in `Store`. The only file read there is a plan the user names (source `file`).
   `test_no_files_in_the_config_folder` checks it.
