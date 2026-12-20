@@ -1,0 +1,592 @@
+{
+  "format": "water_price_checks",
+  "version": 1,
+  "checked": "2026-12-20",
+  "about": "Written by scripts/check_water_prices.py (workflow Water Price Lists): fingerprints only, never prices or page text.",
+  "sites": {
+    "https://bogan.nsw.gov.au/your-council/rates-fees-and-charges/council-fees-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://bourke.nsw.gov.au/council/fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "d1fe4d2170ec6562693bdba2f79f56b34018a7993e0732af6c0de24b5db22b52",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://carrathool.nsw.gov.au/about-council/publications/fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "cde77f8430147c5eff12de4004db91df85293ff07ae75812f90ec0a4a8092e1a",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://pw-cdn.watercorporation.com.au/help-and-advice/bill-and-account/rates-and-charges/understanding-your-service-charges": {
+      "status": 0,
+      "checked": "2026-12-20"
+    },
+    "https://richmondvalley.nsw.gov.au/council/your-rates/": {
+      "kind": "page",
+      "fingerprint": "78f4d198d1f6b35c0577753f74728f38e41ba695e6de9821fd195ec2c207656a",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://rwcc.nsw.gov.au/about-us/latest-news/2627budget/": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://upperlachlan.nsw.gov.au/wp-content/uploads/2026/06/Operational-Plan-2026-2027-Adopted-18-June-2026-2.pdf": {
+      "kind": "document",
+      "fingerprint": "3e030bd68256b5b4732276dd7f43feac64e4c7056a72fcf2c9aa39ddd0c02eb1",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://walcha.nsw.gov.au/council/council-documents-walcha/fees-charges/": {
+      "kind": "page",
+      "fingerprint": "14ffa02fe813269592aae08e95564e7253007d14ad80fabcdadbc90b5bdcc61f",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.alburycity.nsw.gov.au/property/rates-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.armidale.nsw.gov.au/Council/Administration/Revenue-Policy-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "ad48aeaf38c497c26b9d5ea11485d6e1c1fa2ded05a655c865648e9b1dd6b15f",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.ballina.nsw.gov.au/Council/Forms-and-Documents/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "193915f439ffb93ca6177540b474e860123a0890f916e9a815ffd105e53f868c",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.barwonwater.vic.gov.au/__data/assets/pdf_file/0032/447755/Barwon-Water-2026-2027-Fees-and-Charges.pdf": {
+      "status": 403,
+      "checked": "2026-12-20"
+    },
+    "https://www.begavalley.nsw.gov.au/About-Council/Plans-and-Reporting/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "a50960ca6ed8886ea27d267377772c0e216eed3e6b9443b19b02e76aab5d91c8",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.bellingen.nsw.gov.au/Services/Payments-fees-charges": {
+      "kind": "page",
+      "fingerprint": "b8baac4ccc2f540f15d706f0dd325654125daa46ed79b8f632ede76ae86919ee",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.blayney.nsw.gov.au/articledocuments/871/2026_2027%20schedule%20of%20fees%20and%20charges%20-%20final.pdf.aspx": {
+      "status": 403,
+      "checked": "2026-12-20"
+    },
+    "https://www.brokenhill.nsw.gov.au/Council/Strategic-Plans-including-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "17214f3f4da68e3baab0ca3fdfdae3c92bf162e99cb05b99e66842a93f4270dc",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.burwood.nsw.gov.au/For-Business/Doing-Business-with-Council/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "1f125dd3c69f16588c89477cd89c34ece47d6425ef4e3687e9aebf564e0fd570",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.byron.nsw.gov.au/Council/Fees-Forms-Certificates/Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "1c4ec400cb4fcd548d2f9ad8bd40dfe508f4fcea1ce125f7d40ab212519c0858",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cabonne.nsw.gov.au/Services/Waste-and-Recycling/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.camden.nsw.gov.au/payments-and-forms/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "ed6e93f0cc816260608232e1c22f0493f8d531a544b5bca64c986af1559654ff",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.canadabay.nsw.gov.au/residents/your-home/rates-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.centraldarling.nsw.gov.au/Council/Rates-and-charges": {
+      "kind": "page",
+      "fingerprint": "65565186fe696cc1b08d3b61de1812066ed1dd4b2359f7ba57f9ec1d9f900db3",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cgrc.nsw.gov.au/council-plans-and-reports/fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "2475008bd00ada585acc6154cb0e2b18b2aef2a9241277ccec66b21bff8c4ff1",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cgrc.nsw.gov.au/wp-content/uploads/2026/04/OPERATIONAL-PLAN-2026-2027-FINAL.pdf": {
+      "kind": "document",
+      "fingerprint": "f9f8b363b12e11c4deb0abea7660a9c82ef9aa614f5c219023667676475a1080",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cobar.nsw.gov.au/council/forms-and-reporting/fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "b68c6a18643d48e87ba7d161af010a1dbfd5576e1fad779abd5c4bd4e4038b43",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.coolamon.nsw.gov.au/online-payments": {
+      "kind": "page",
+      "fingerprint": "4710a5d733be7b452fd3988af489cd4c1183a44b100945f9d45d67dcfba2a52a",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.coonambleshire.nsw.gov.au/council/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "743298289b85281aa26c0b0bcc27bdd19a0707cf0577c86f7315896e84cdcbb2",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cowracouncil.com.au/Council/Governance-and-transparency/Council-Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "81ecf3de5b7bfe4914d491dad0157602c9782271bc33a7096159b7ef8f1f8397",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.cumberland.nsw.gov.au/policies-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "790380aa48c733ddcffccc8e22c62900a537407d7e92ea1810cc514e25bf8bcc",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.dungog.nsw.gov.au/Council/Council-Documents/Finance-Budget/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "5cc7e808d8c99294ffc799e8b9184ea2822f813cccb36b6750942555e7fa7a08",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.economicregulator.tas.gov.au/for-customers/current-regulated-prices": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.edwardriver.nsw.gov.au/Services/Rates-Fees-and-Payments/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "48c62a151a2944b5e4d83e65f13a84782c296cad6b60313fa334114a47f401a9",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.fairfieldcity.nsw.gov.au/Services/Halls-and-Community-Centres/Community-Halls-–-how-Council’s-hire-fees-and-charges-work": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.forbes.nsw.gov.au/council/rates-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.georgesriver.nsw.gov.au/Council/Publications/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "9a53564c389a1816773862d5de4e9081bac243d81f28963946fba820896a8841",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.gisc.nsw.gov.au/Building-and-Development/Planning-Building-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "2f4c197d98be34d65f4de5e700a8d0a052f751ba643148839ed356fc7a12c850",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/9/pdfs/brochures-amp-factsheets/water-and-sewerage-pricing.pdf": {
+      "kind": "document",
+      "fingerprint": "e45d6b62542322cc7472f270f3c3a3c88a5bead714127b263a3ec3e9804eb7f1",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.goulburn.nsw.gov.au/files/sharedassets/public/v/1/finance-ipampr-docs/2026-2027/operational-plan-appendices-revised-25.06.26.pdf": {
+      "kind": "document",
+      "fingerprint": "ed3908138448bdfc32096f88f1c1d6e984c416fc91250deb387ff6f1e6dfeb80",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.griffith.nsw.gov.au/Residents/Rates-and-water-billing/Water-and-sewer-charges-explained": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.gunnedah.nsw.gov.au/Everyday-Living/Rates/Water-Charges": {
+      "kind": "page",
+      "fingerprint": "1fe74707b56f36eff258707396d0593206ad2018f9736abab8dc37d16119552d",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.gww.com.au/sites/default/files/2026-06/GWW%20Pricing%20Handbook%202026-27.pdf": {
+      "status": 0,
+      "checked": "2026-12-20"
+    },
+    "https://www.gwydir.nsw.gov.au/Council/Governance/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.hilltops.nsw.gov.au/wp-content/uploads/2026/07/Revenue-Policy-2026-2027.pdf": {
+      "kind": "document",
+      "fingerprint": "5b861ca03a69a42fc7597884240e36ff57bffb40dbbfc63207d260495486fcb9",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.hornsby.nsw.gov.au/Library/Branches-and-membership/Library-policies-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.hunterwater.com.au/accounts-and-billing/pay-your-bill/residential-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.iconwater.com.au/sites/default/files/2026-06/IW_StandardServicesCharges_2026-27_WEB.pdf": {
+      "status": 0,
+      "checked": "2026-12-20"
+    },
+    "https://www.innerwest.nsw.gov.au/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "7a05e5f5a79b10ab3c2e1447f331f8ccfe20b99a69e3270c29ff9af0d494d904",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.ipart.nsw.gov.au/sites/default/files/cm9_documents/Final-Determination-Maximum-prices-for-water-wastewater-and-other-services-supplied-by-Central-Coast-Council-from-1-July-2026-%281%29.PDF": {
+      "status": 0,
+      "checked": "2026-12-20"
+    },
+    "https://www.junee.nsw.gov.au/council/documents/council-fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "ee1997f95ffa01316638d31f61c58da736cc7d4cc1960dbb24fbf932efcc9dd9",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.kempsey.nsw.gov.au/Residents/Waste-recycling/Waste-Disposal-Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.kyogle.nsw.gov.au/about-council/governance/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.lachlan.nsw.gov.au/Council/Council-Information/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "d1a134ff17030a06e618eb128a636af976e772eeee3621739f3f660ef77c397b",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.lakemac.com.au/Our-Council/City-strategies-plans-and-reporting/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.leeton.nsw.gov.au/Your-Council/Rates-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.lismore.nsw.gov.au/Households/Rates-and-water-information/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "b91461b8215b3d26177745755656756e4ad2ace162d891cf45bf42f5c9bc8665",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.lithgow.nsw.gov.au/Governance/Integrated-Planning-and-Reporting/Annual-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "f988ed727842577c5c407c53566d69d97d0cf4722a4f00ecc47cbc80c0dfb3be",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.liverpoolplains.nsw.gov.au/Council/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.midcoast.nsw.gov.au/Services/Make-a-payment/Your-water-and-sewer-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.midwestern.nsw.gov.au/Council/Rates-and-payments/Council-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "05b3ef1ee736544cc39ceceeb324992a757cb081519fd650d0c96a03becb0f6a",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.mosman.nsw.gov.au/library/Your-Library/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "2f197d05a6e93e8d875e9a0acd1514cf557e200596c5a4a287e04e3488f0cf4c",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.mpsc.nsw.gov.au/about-us/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.murrumbidgee.nsw.gov.au/My-council/Fees-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.muswellbrook.nsw.gov.au/fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "66a17ab18c1818f0fa62974220e93bebd0de879b9f2f141d9c44889ebb3484af",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.nambucca.nsw.gov.au/Residents/Rates-Water-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.narrabri.nsw.gov.au/Your-Council/Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "cde50f73441b228b078894c96b6669b47f5a25a43485b7d2c9fff8709591b4b9",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.narrandera.nsw.gov.au/Council/Rates-fees-and-forms/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.narromine.nsw.gov.au/council/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "66f54d83ac5a219c7f02aa72cf0d7be848e14cb62dc3151fa84038b92a6f66cd",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.pmhc.nsw.gov.au/Residents/Rates-charges/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "c6d158b0099f9153ded225b2ebd3fc090edcf45166eb13080130eb6855a41d7d",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.powerwater.com.au/tariffs": {
+      "status": 403,
+      "checked": "2026-12-20"
+    },
+    "https://www.qprc.nsw.gov.au/files/assets/public/v/2/council/budgets-and-planning/statement-of-revenue-policy-2026-27.pdf": {
+      "kind": "document",
+      "fingerprint": "ed25cadf45ad017505401fd025be2ba1cff6313de30891828821d35ce89dbde0",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.ryde.nsw.gov.au/Library/Using-the-Library/Policies-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "80040cbab99b9a1bc177379ac91e6aa7bce96e49a74ffa57a7a1e0f3ea5a7296",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.sawater.com.au/__data/assets/pdf_file/0009/2178270/2026-27-SA-Water-Water-Sewerage-prices.pdf": {
+      "status": 403,
+      "checked": "2026-12-20"
+    },
+    "https://www.shellharbour.nsw.gov.au/council/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.shoalhaven.nsw.gov.au/Council/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.snowymonaro.nsw.gov.au/Council/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "730c94351bbd718077e529922450e86edf262e08bee2e5da29e9bcc2e3de9063",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.snowyvalleys.nsw.gov.au/Council/Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "b5f1d1702aed991c83de647f171955335b52f473d0b5a6677149d14b50f695cb",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.snowyvalleys.nsw.gov.au/files/assets/public/v/2/fees-amp-charges/2026-2027-fees-charges-adopted.pdf": {
+      "kind": "document",
+      "fingerprint": "8be7db4caf3cb342e6c4e74b625042f38c96de046563163db9177d6535934bfe",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.southeastwater.com.au/content/dam/web/accounts-and-billing/prices-and-charges/South%20East%20Water%202026-27%20Pricing%20Handbook.pdf": {
+      "kind": "document",
+      "fingerprint": "55acfe9c52348a9fc507c43f319b1339fc8adf1a900bc1b9920ec0d1efb30f28",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.strathfield.nsw.gov.au/Council/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "18d79571758dffe71e5e52bf63ef3f340436f7cf2db34dd85b2426d4af970190",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.sydneywater.com.au/accounts-billing/paying-your-bill/our-prices/prices-your-home.html": {
+      "kind": "page",
+      "fingerprint": "f903bc54f68239f59fcc316dd0ae458903becb52c528db05181be2c35743288c",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.tamworth.nsw.gov.au/about/policies-plans-and-regulations/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.temora.nsw.gov.au/Your-Council/Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "5d73943ef790293208b114f925a2fd82ed3db25770576278b22988f80a8c3e6e",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.tenterfield.nsw.gov.au/your-council/council-documents/councils-fees-charges": {
+      "kind": "page",
+      "fingerprint": "32c1e4c796cc6a1c1201c2b8e8666db3003990c2e8f57387ccd5481fcf0052a6",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.thehills.nsw.gov.au/Council/Key-Documents-Reports-Policies/The-Hills-Shire-Plan-includes-fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "f9a9ed1592841d6fdb1fc69ac98cc4037aff4ffc81841716dc1b5a344050aefe",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.tweed.nsw.gov.au/community/cemeteries/fees-charges": {
+      "kind": "page",
+      "fingerprint": "fe67743d7e86dde4b7f3195d1bd30551b56a76770f489609a6d4b672c8957a5f",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.unitywater.com/residential/accounts-and-billing/pricing-fees-and-charges/moreton-bay": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.upperhunter.nsw.gov.au/Council/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "305096c940f7fc32ae2cca5058a2064e6dc54165c547b444ec394295732d33e6",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.uralla.nsw.gov.au/Your-Council/Rates-and-water-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.urbanutilities.com.au/sfsites/c/cms/delivery/media/MCOCP4V7QPYVEL7FYPSYLIMY3NRY": {
+      "kind": "document",
+      "fingerprint": "1f529f43a1fc42b4bdf4bcc7ccfd632457221cae8c32a24eeb3c1f8ba9fb597b",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.warren.nsw.gov.au/residents/water-and-sewer-charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.warrumbungle.nsw.gov.au/Residents-Services/Waste-Recycling/Warrumbungle-Waste-Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.weddin.nsw.gov.au/Council/Rates-Fees/Fees-Charges": {
+      "kind": "page",
+      "fingerprint": "f01c0adb64524ef5d4647ab1c11261910b35a61cb6a2751840a4746abce90b5f",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.wentworth.nsw.gov.au/council/publications-policies-forms/annual-fees-and-charges/": {
+      "kind": "page",
+      "fingerprint": "692239bbf84fda3087d9218a47a801eabe48b2889c05d2b159230aa9e3da2df4",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.wollondilly.nsw.gov.au/council/corporate-planning-and-reporting/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "7dda39323fd64e6af25df7dd65f6801372d2c4749fa8cfad2668dede69073871",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.woollahra.nsw.gov.au/Council/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "ce1f4f7dbd26c36914ff9dff4ea2bb78cdc752faf1367518e9f0ed139001a5f5",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.wsc.nsw.gov.au/Residents/Fees-and-Charges": {
+      "kind": "page",
+      "fingerprint": "13a0027ae49deade4f83e0ceed8ff285aed785e9bad1ecb62e0cac3223ba0451",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.wsc.nsw.gov.au/files/assets/public/v/2/residents/water-and-sewer/water-amp-sewer-charges-flyer/wsc-water-and-sewer-charges-2026-to-2027.pdf": {
+      "kind": "document",
+      "fingerprint": "3652420483625b63fdabf218d38de65b3aca019fc5d5d92e852e4e2e3a537d46",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.yassvalley.nsw.gov.au/Our-Services/Customer-Service/Fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "9e2bdf3b4a946259b2d5a06ed0e7c1ed3ac6189542a661d96f49de348a8db801",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.yassvalley.nsw.gov.au/files/assets/public/v/1/our-services/customer-services/files/2026_27-fees_and_charges.pdf": {
+      "kind": "document",
+      "fingerprint": "26b5fe63627ec491b7a48de3687a7cc0ff715ec332af609766fcbb2ce60199cb",
+      "status": 200,
+      "checked": "2026-12-20"
+    },
+    "https://www.yvw.com.au/help-advice/financial-help/understand-my-bill/fees-and-charges": {
+      "kind": "page",
+      "fingerprint": "1a13be33e4db88ea8aff2365b49508022f55fd343305d12ba7866d8f42a1c5da",
+      "status": 200,
+      "checked": "2026-12-20"
+    }
+  }
+}
