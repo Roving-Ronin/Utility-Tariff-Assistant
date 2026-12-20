@@ -7,8 +7,10 @@ import json
 from pathlib import Path
 
 import pytest
+from homeassistant.const import EntityCategory
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import device_registry as dr
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers import issue_registry as ir
 
 from custom_components.utility_tariff_assistant.const import (
@@ -117,6 +119,18 @@ async def test_water_tariff_counts_the_meter_for_the_price(hass, sydney, freezer
     assert float(price.state) == pytest.approx(4.89) and price.attributes["unit_of_measurement"] == "AUD/m³"
     assert price.attributes["kl_this_bill"] == pytest.approx(3.0)
     assert hass.states.get("select.uta_water_active_tariff_plan").state == "Goulburn Mulwaree Council - Residential"
+    # Diagnostics: the meter size priced on and step 1's allowance for it (Goulburn: 0.8 kL a day on 20 mm), applied
+    # over the bill: 3 days so far, 2,400 L, of which 3,000 L used
+    size = hass.states.get("sensor.uta_water_meter_size")
+    assert size.state == "20" and size.attributes["unit_of_measurement"] == "mm"
+    allowance = hass.states.get("sensor.uta_water_step_1_allowance")
+    assert allowance.state == "800" and allowance.attributes["unit_of_measurement"] == "L"
+    assert allowance.attributes["resets"] == "day" and allowance.attributes["rate_above"] == pytest.approx(4.89)
+    assert allowance.attributes["allowance_this_bill"] == 2400 and allowance.attributes["used_this_bill"] == 3000
+    registry = er.async_get(hass)
+    for diagnostic in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance"):
+        assert registry.async_get(diagnostic).entity_category == EntityCategory.DIAGNOSTIC
+        assert "state_class" not in hass.states.get(diagnostic).attributes  # no long-term statistics
     for gone in ("sensor.uta_water_usage", "sensor.uta_water_usage_cost_total", "sensor.uta_water_fixed_charges_total",
                  "sensor.uta_water_bill_total", "number.uta_water_meter_reading"):
         assert hass.states.get(gone) is None, gone
@@ -140,6 +154,8 @@ async def test_a_larger_meter_and_no_sewer(hass, sydney, freezer, water_entry, g
     # 25 mm: the larger access charge, no sewerage; a 1.3 kL a day allowance (3 kL in 3 days stays in step 1)
     assert _num(hass, "sensor.uta_water_fixed_charges_rate") == pytest.approx(347 / 365, abs=1e-5)
     assert _num(hass, "sensor.uta_water_import_price") == pytest.approx(3.61)
+    assert hass.states.get("sensor.uta_water_meter_size").state == "25"
+    assert hass.states.get("sensor.uta_water_step_1_allowance").state == "1300"
 
 
 async def test_optional_charges_skipped(hass, sydney, freezer):
@@ -154,6 +170,9 @@ async def test_optional_charges_skipped(hass, sydney, freezer):
     charges = hass.states.get("sensor.uta_water_fixed_charges_rate").attributes["charges"]
     assert set(charges) == {"water_access", "sewerage"}  # wastewater, Sydney Water's word
     assert charges["water_access"]["per_day"] == pytest.approx(26.65 / 92, abs=1e-4)
+    # One price for every meter and no steps: neither diagnostic applies
+    assert hass.states.get("sensor.uta_water_meter_size").state == "unavailable"
+    assert hass.states.get("sensor.uta_water_step_1_allowance").state == "unavailable"
 
 
 async def test_a_water_plan_first_sets_up_the_water_tariff(hass, sydney, goulburn):
