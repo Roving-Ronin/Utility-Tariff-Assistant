@@ -158,6 +158,16 @@ Later: the badges in HA's library steps.
 Later: a plan comparison (two plans' cost for a typical day).
 
 ## Next
+- **Every NSW water utility in the library** (maintainer 2026-12-20). **Status (2026-12-20):** not started; the order
+  (by region from the Southern Tablelands, or by population) is the maintainer's to pick. No feed: each goes into
+  `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
+  `fees_page` in `plans/AU/Water/providers.json`), with the pages as `source.document`, then `build_water_plans.py`
+  (and `--check`), water tests; `needs_review` until confirmed. Rates-notice charges stay out; quirks (combined access
+  charges, villages with their own prices) are flagged in the PR, never guessed. Batches of 8-10, one PR each.
+  Covered now: Sydney Water (36 councils), Hunter Water (6), Riverina Water and 8 self-supplying councils. **Left:
+  73 councils that supply their own water** (`water: "the council"` in providers.json, not in utilities.json),
+  plus **Central Tablelands Water** (county council, 2 councils) and **Essential Water** (Broken Hill). The water
+  request form keeps drafting entries as people ask, in parallel.
 - Library steps: show "retailers with no library plans here yet" (from `plans/AU/retailers.json`) as a prompt to
   share one.
 - Control loads in Build a plan.
