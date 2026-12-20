@@ -17,7 +17,9 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.util import dt as dt_util
 
 from .const import CONF_SLUG, DOMAIN, WATER_DEVICE, WATER_SLUG, WATER_UNIQUE_ID, signal_water
-from .water_runtime import WaterPlanRuntime, WaterRuntime, usage_steps
+from .water_runtime import WaterPlanRuntime, WaterRuntime, home_settings, usage_steps
+
+ALLOWANCE_RESETS = ("day", "quarter", "year")
 
 def water_device() -> DeviceInfo:
     return DeviceInfo(identifiers={(DOMAIN, WATER_UNIQUE_ID)}, name=WATER_DEVICE,
@@ -121,6 +123,7 @@ class WaterMeterSizeSensor(WaterTariffEntity):
 
     _attr_entity_category = EntityCategory.DIAGNOSTIC
     _attr_native_unit_of_measurement = UnitOfLength.MILLIMETERS
+    _attr_suggested_display_precision = 0
     _attr_icon = "mdi:pipe"
 
     def __init__(self, runtime: WaterRuntime) -> None:
@@ -146,10 +149,20 @@ class WaterAllowanceSensor(WaterTariffEntity):
     _attr_entity_category = EntityCategory.DIAGNOSTIC
     _attr_device_class = SensorDeviceClass.WATER
     _attr_native_unit_of_measurement = UnitOfVolume.LITERS
+    _attr_suggested_display_precision = 0  # whole litres (the water class would show 800.00)
     _attr_icon = "mdi:water-check-outline"
 
     def __init__(self, runtime: WaterRuntime) -> None:
         super().__init__(runtime, "step_1_allowance")
+        # The name says how often the allowance resets ("Step 1 Allowance (Daily)"): from the plan in use's pinned copy,
+        # read now since the entity ID can't follow a plan (maintainer 2026-12-20). Choosing another water plan
+        # reloads Active Tariff, so the name follows it.
+        entry = runtime.active_entry
+        plan = (entry.options.get("plan") if entry else None) or {}
+        if plan.get("import"):
+            steps, reset = usage_steps(plan, home_settings(dict(runtime.options), plan)["meter_mm"])
+            if steps and steps[0].get("up_to_kl") is not None and reset in ALLOWANCE_RESETS:
+                self._attr_translation_key = f"water_step_1_allowance_{reset}"
 
     def _steps(self) -> tuple[list[dict[str, Any]], str]:
         plan = self.runtime.plan_runtime
