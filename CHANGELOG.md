@@ -4,6 +4,28 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b14 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Water meter size and step 1 allowance** on the Water Tariff device (diagnostics), the allowance with how much of it
+  this bill has used
+- The meter size setting says it's sometimes called the connection size
+
+### Added
+- `sensor.uta_water_meter_size` (mm): the meter size your water plan is priced on (your setting, else the plan's
+  default). Only for plans priced by meter size.
+- `sensor.uta_water_step_1_allowance` (L): the water the cheaper first step covers for your meter size (Goulburn: 800 L
+  a day on 20 mm, 1,300 L on 25 mm), with how often it resets, the rate inside and above it and every step. A daily
+  allowance on a meter read every few months is applied over the bill, as the allowance times the bill's days, so it
+  also shows **Allowance this bill** and **Used this bill**: those decide the price, not any one day's use. Only for
+  plans with steps.
+- Neither keeps long-term statistics: they're settings and prices, not measurements.
+
+### Changed
+- The water settings' **Meter size** help: "sometimes called the connection size", as some councils' notices say.
+
 ## v2.0.0b13 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

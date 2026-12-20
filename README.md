@@ -235,6 +235,8 @@ periods start (meter reads by default: most are quarterly). Active Tariff then h
 | `select.uta_water_active_tariff_plan` | The water plan you're on |
 | `sensor.uta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
 | `sensor.uta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
+| `sensor.uta_water_meter_size` | Diagnostic: the meter size (mm) your plan is priced on. Plans with one price for every meter don't have one |
+| `sensor.uta_water_step_1_allowance` | Diagnostic: the water the cheaper first step covers for your meter size (Goulburn: 800 L a day on 20 mm), how often it resets and the steps' prices. A daily allowance is applied over the bill (800 L x the bill's days), so it also shows the allowance so far this bill and the water used against it. Plans without steps don't have one |
 
 Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates. Water usage,
 bills and costs are Utility Bill Assistant's.

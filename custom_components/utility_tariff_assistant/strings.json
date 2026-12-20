@@ -408,7 +408,7 @@
         },
         "data_description": {
           "water_sensor": "Optional: your water meter (L, kL or m³), for the step this bill has reached (the price). Without one, the first step's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_water_import_price.",
-          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_meter_mm": "Your meter size (sometimes called the connection size), on your water notice or rates notice. Most houses have 20 mm.",
           "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
           "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
           "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
@@ -896,7 +896,7 @@
         "data_description": {
           "water_active_entry": "The water plan the Water Tariff's prices and totals follow. Save, then reopen to set a new plan's meter size and charges.",
           "water_sensor": "Optional: your water meter (L, kL or m³), for the step this bill has reached (the price). Without one, the first step's price. Usage, bills and costs are Utility Bill Assistant's. In the Energy dashboard, set the meter's cost to \"Use an entity with current price\": sensor.uta_water_import_price.",
-          "water_meter_mm": "On your water notice or rates notice. Most houses have 20 mm.",
+          "water_meter_mm": "Your meter size (sometimes called the connection size), on your water notice or rates notice. Most houses have 20 mm.",
           "water_sewered": "Turn off if your home isn't connected to the sewer (a septic tank): no sewerage charges.",
           "water_optional": "Charges only some homes pay (a stormwater area): keep the ones on your water notice.",
           "water_figure_1": "This charge is set by your property's value: the amount on your notice (see above).",
@@ -1192,6 +1192,34 @@
       },
       "water_fixed_charges_rate": {
         "name": "Fixed Charges Rate"
+      },
+      "water_meter_size": {
+        "name": "Meter Size"
+      },
+      "water_step_1_allowance": {
+        "name": "Step 1 Allowance",
+        "state_attributes": {
+          "resets": {
+            "name": "Resets",
+            "state": {
+              "day": "Daily (applied over the bill)",
+              "quarter": "Quarterly",
+              "year": "Yearly (from 1 July)"
+            }
+          },
+          "step_1_rate": {
+            "name": "Step 1 rate"
+          },
+          "rate_above": {
+            "name": "Rate above the allowance"
+          },
+          "allowance_this_bill": {
+            "name": "Allowance this bill"
+          },
+          "used_this_bill": {
+            "name": "Used this bill"
+          }
+        }
       },
       "water_plan_import_price": {
         "name": "Usage Price"

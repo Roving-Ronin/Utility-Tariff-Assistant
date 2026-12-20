@@ -250,7 +250,10 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   (`{domain}.water`, `KEEP_DAYS` 400 for yearly steps from 1 July), for the price of the next kL
   (`engine.water.usage_rate`, step limits x days); without a meter, the first step's. Only `billed_on: water_bill`
   charges count toward the fixed charges rate. Entities `sensor.uta_water_import_price` (currency/m³),
-  `…_fixed_charges_rate`, `select.uta_water_active_tariff_plan`; a water plan entry `sensor.<slug>_import_price`,
+  `…_fixed_charges_rate`, `select.uta_water_active_tariff_plan`, and **diagnostic** (no state class, so no long-term
+  statistics; maintainer 2026-12-20) `…_meter_size` (mm, the `home_settings` size; unavailable without sizes) and
+  `…_step_1_allowance` (L, the first step for the size from `usage_steps`, `resets`, rates; a daily step adds
+  `allowance_this_bill` / `used_this_bill`: per day x the bill's days, as bills apply it); a water plan entry `sensor.<slug>_import_price`,
   `_fixed_charges`, `update.<slug>_plan` (water has no plan IDs: `updates.candidates` matches utility, area and plan
   name). `plan_entries` (electricity) leaves water out. Water plan entries have no Share (water requests instead):
   **Report** (options step `report`): `request_link` from the plan's own prices. **The postcode never goes in a link**
