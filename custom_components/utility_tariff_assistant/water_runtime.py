@@ -95,17 +95,6 @@ def home_settings(options: dict[str, Any], plan: dict[str, Any]) -> dict[str, An
     }
 
 
-def usage_steps(plan: dict[str, Any], meter_mm: int | None) -> tuple[list[dict[str, Any]], str]:
-    """The plan's water usage steps for a meter size (its own steps when the price list gives them per size) and how
-    often they reset (day, quarter or year). The price comes from the engine; this is what the steps are."""
-    period = next(iter((plan.get("import") or {}).get("periods") or ()), {})
-    steps = period.get("tiers") or []
-    for size in (plan.get("meter_sizes") or {}).get("sizes", ()):
-        if size.get("mm") == meter_mm and size.get("tiers"):
-            steps = size["tiers"]
-    return [dict(step) for step in steps], period.get("tier_reset", "day")
-
-
 def fixed_for(plan: dict[str, Any], settings: dict[str, Any]) -> list[water.Fixed]:
     """The home's fixed charges on the water notice (charges on a rates notice aren't the water bill's)."""
     return [f for f in water.fixed_charges(plan, settings["meter_mm"], settings["sewered"], settings["figures"],
@@ -206,6 +195,14 @@ class WaterRuntime:
                                 self._already(first))
         return rate.total, {"water": round(rate.water, 4), "sewerage": round(rate.sewerage, 4),
                             "bill_start": first.isoformat(), "kl_this_bill": round(kl, 3)}
+
+    def step_now(self, plan: WaterPlanRuntime) -> water.Step:
+        """The water step this bill has reached (the engine's, as the price): what's counted, where it ends so far."""
+        today = dt_util.now().date()
+        first = self.billing().start_for(today)
+        settings = plan.settings()
+        return water.usage_step(plan.plan, self.kl_between(first, today), water.days_in(first, today),
+                                settings["meter_mm"], self._already(first))
 
     def allowance_this_bill(self, plan: WaterPlanRuntime, per_day_kl: float) -> dict[str, Any]:
         """A daily step 1 allowance as a bill applies it on a meter read every few months: per day x the bill's days

@@ -115,6 +115,10 @@ async def test_gas_tariff_counts_the_meter_for_the_price(hass, sydney, freezer, 
     assert heating.attributes["source"] == "setting" and correction.attributes["source"] == "setting"
     assert float(correction.state) == 0.9708
     assert er.async_get(hass).async_get("sensor.uta_gas_heating_value").entity_category == EntityCategory.DIAGNOSTIC
+    # The block reached, as the price: the plan's last of four (375 MJ past 271 MJ so far)
+    step = hass.states.get("sensor.uta_gas_current_step")
+    assert step.state == str(len(tiers)) and step.attributes["steps_in_plan"] == len(tiers)
+    assert step.attributes["rate"] == pytest.approx(tiers[-1]["rate"]) and step.attributes["mj_left_before_next_step"] is None
     for gone in ("sensor.uta_gas_usage_mj", "sensor.uta_gas_import_cost_total", "sensor.uta_gas_bill_total",
                  "sensor.uta_gas_cheapest_plan", f"sensor.{SLUG}_bill_estimate_total", "number.uta_gas_meter_reading"):
         assert hass.states.get(gone) is None, gone
@@ -323,3 +327,22 @@ def test_device_entry_on_old_and_new_home_assistant():
     assert _device_entry(SimpleNamespace(config_entry_id="new")) == "new"
     assert _device_entry(SimpleNamespace(config_entries={"old"})) == "old"
     assert _device_entry(SimpleNamespace(config_entries=set())) is None
+
+
+async def test_a_single_rate_gas_plan_has_no_current_step(hass, sydney, freezer, gas_plan):
+    """Many gas plans are a single rate: Current Step isn't made for them (not left unavailable)."""
+    single = {**gas_plan, "import": {"periods": [{**gas_plan["import"]["periods"][0], "tiers": None,
+                                                  "rate": gas_plan["import"]["periods"][0]["tiers"][0]["rate"]}]}}
+    single["import"]["periods"][0].pop("tiers")
+    single["import"]["periods"][0].pop("tier_reset", None)
+    entry = MockConfigEntry(domain=DOMAIN, version=2, title="AGL - Single Rate",
+                            data={CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_agl_single"},
+                            options={CONF_PLAN: single, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
+    entry.add_to_hass(hass)
+    hub = MockConfigEntry(domain=DOMAIN, version=2, title=ACTIVE_TITLE, unique_id=ACTIVE_UNIQUE_ID,
+                          data={CONF_KIND: KIND_ACTIVE},
+                          options={CONF_GAS_ACTIVE_ENTRY: entry.entry_id, CONF_GAS_SENSOR: METER})
+    hub.add_to_hass(hass)
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", entry, hub)
+    assert hass.states.get("sensor.uta_gas_import_price_mj") is not None
+    assert hass.states.get("sensor.uta_gas_current_step") is None

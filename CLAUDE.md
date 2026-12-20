@@ -220,7 +220,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   (`has_entity_name`, translated): "Import Price (MJ)" on the device page, "Gas Tariff Import Price (MJ)" elsewhere.
   Entity IDs: `sensor.uta_gas_import_price_mj` / `_m3`, `…_supply_charge_rate`, `select.uta_gas_active_tariff_plan`,
   and **diagnostic** `…_heating_value` (MJ/m³) / `…_correction_factor` (maintainer 2026-12-20: the network's and the
-  home's figures, not a plan's; `GasFactorSensor`, today's `factors` with `factors_source`: zone / setting / typical);
+  home's figures, not a plan's; `GasFactorSensor`, today's `factors` with `factors_source`: zone / setting / typical)
+  and `…_current_step` (`GasStepSensor`, the engine's `gas.step_reached` via `GasPlanRuntime.step_now`, the same as
+  the price; **made only when the plan in use has blocks**, `has_blocks`, read from its pinned copy at setup);
   unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price` (`sensor.<slug>_import_price_mj`),
   `_import_price_m3`, `_supply_charge`, `update.<slug>_plan`. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor
   in MJ/kWh), `gas_active_entry`, `gas_heating_value`, `gas_correction`, `gas_heating_zone`, `gas_billing_*` (gas's own
@@ -251,9 +253,14 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   (`engine.water.usage_rate`, step limits x days); without a meter, the first step's. Only `billed_on: water_bill`
   charges count toward the fixed charges rate. Entities `sensor.uta_water_import_price` (currency/m³),
   `…_fixed_charges_rate`, `select.uta_water_active_tariff_plan`, and **diagnostic** (no state class, so no long-term
-  statistics; maintainer 2026-12-20) `…_meter_size` (mm, the `home_settings` size; unavailable without sizes) and
-  `…_step_1_allowance` (L, the first step for the size from `usage_steps`, `resets`, rates; a daily step adds
-  `allowance_this_bill` / `used_this_bill`: per day x the bill's days, as bills apply it); a water plan entry `sensor.<slug>_import_price`,
+  statistics; maintainer 2026-12-20) `…_meter_size` (mm, the `home_settings` size), `…_step_1_allowance` (L, the
+  first step for the size from the engine's `water.usage_blocks`, `resets`, rates; a daily step adds
+  `allowance_this_bill` / `used_this_bill`: per day x the bill's days, as bills apply it; named "Step 1 Allowance
+  (Daily / Quarterly / Yearly)" by translation key `water_step_1_allowance_<reset>`, the entity ID fixed) and
+  `…_current_step` (`water.usage_step` via `WaterRuntime.step_now`, the same as the price). **Made only when they apply
+  to the plan in use** (`water_sensor.plan_in_use`, its pinned copy at setup; maintainer 2026-12-20: not made rather
+  than unavailable): Meter Size for a plan priced by size, the other two for a plan with steps; choosing another plan
+  reloads Active Tariff and its sensor setup removes what it no longer makes; a water plan entry `sensor.<slug>_import_price`,
   `_fixed_charges`, `update.<slug>_plan` (water has no plan IDs: `updates.candidates` matches utility, area and plan
   name). `plan_entries` (electricity) leaves water out. Water plan entries have no Share (water requests instead):
   **Report** (options step `report`): `request_link` from the plan's own prices. **The postcode never goes in a link**

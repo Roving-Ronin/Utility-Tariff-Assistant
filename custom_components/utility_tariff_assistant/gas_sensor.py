@@ -19,7 +19,7 @@ from homeassistant.util import dt as dt_util
 
 from .const import CONF_GAS_HEATING_ZONE, CONF_SLUG, DOMAIN, GAS_DEVICE, GAS_SLUG, GAS_UNIQUE_ID, signal_gas
 from .engine import gas
-from .gas_runtime import GasPlanRuntime, GasRuntime
+from .gas_runtime import GasPlanRuntime, GasRuntime, has_blocks
 
 def gas_device() -> DeviceInfo:
     return DeviceInfo(identifiers={(DOMAIN, GAS_UNIQUE_ID)}, name=GAS_DEVICE, manufacturer="Utility Tariff Assistant",
@@ -59,8 +59,15 @@ class GasTariffEntity(GasEntity):
 
 
 def gas_tariff_entities(runtime: GasRuntime) -> list[SensorEntity]:
-    return [GasPriceSensor(runtime, "MJ"), GasPriceSensor(runtime, "m³"), GasSupplyRateSensor(runtime),
-            GasFactorSensor(runtime, "heating_value"), GasFactorSensor(runtime, "correction_factor")]
+    entities: list[SensorEntity] = [
+        GasPriceSensor(runtime, "MJ"), GasPriceSensor(runtime, "m³"), GasSupplyRateSensor(runtime),
+        GasFactorSensor(runtime, "heating_value"), GasFactorSensor(runtime, "correction_factor")]
+    # Current Step only for a plan in use with blocks (maintainer 2026-12-20: not made, rather than unavailable);
+    # choosing another gas plan reloads Active Tariff, so it follows
+    entry = runtime.active_entry
+    if entry is not None and has_blocks(entry.options.get("plan") or {}):
+        entities.append(GasStepSensor(runtime))
+    return entities
 
 
 class GasPriceSensor(GasTariffEntity):
@@ -143,6 +150,37 @@ class GasFactorSensor(GasTariffEntity):
         if sources[index] == "zone":
             attributes["heating_zone"] = self.runtime.options.get(CONF_GAS_HEATING_ZONE)
         self._attr_extra_state_attributes = attributes
+
+
+class GasStepSensor(GasTariffEntity):
+    """The block (step) this bill has reached (maintainer 2026-12-20): the one the next MJ is priced in, from the
+    engine's `step_reached` (the same as the price), with where it ends so far and the MJ left before the next. Made
+    only for a plan in use with blocks. Diagnostic, no long-term statistics."""
+
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+    _attr_suggested_display_precision = 0
+    _attr_icon = "mdi:stairs-up"
+
+    def __init__(self, runtime: GasRuntime) -> None:
+        super().__init__(runtime, "current_step")
+
+    @property
+    def available(self) -> bool:
+        return self.runtime.plan_runtime is not None
+
+    def _update(self) -> None:
+        plan = self.runtime.plan_runtime
+        if plan is None:
+            self._attr_native_value = None
+            self._attr_extra_state_attributes = self._plan()
+            return
+        step = plan.step_now()
+        self._attr_native_value = step.number
+        self._attr_extra_state_attributes = {
+            **self._plan(), "steps_in_plan": step.of, "rate": step.rate, "mj_this_bill": round(step.used, 1),
+            "step_ends_at_mj": None if step.ends_at is None else round(step.ends_at, 1),
+            "mj_left_before_next_step": None if step.left is None else round(step.left, 1),
+        }
 
 
 # ----- a gas plan entry ---------------------------------------------------------------------------------------

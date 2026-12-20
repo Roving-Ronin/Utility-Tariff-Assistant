@@ -1178,6 +1178,26 @@
           }
         }
       },
+      "gas_current_step": {
+        "name": "Current Step",
+        "state_attributes": {
+          "steps_in_plan": {
+            "name": "Steps in the plan"
+          },
+          "rate": {
+            "name": "Rate"
+          },
+          "mj_this_bill": {
+            "name": "MJ this bill"
+          },
+          "step_ends_at_mj": {
+            "name": "Step ends at (MJ this bill)"
+          },
+          "mj_left_before_next_step": {
+            "name": "MJ left before the next step"
+          }
+        }
+      },
       "gas_plan_import_price_mj": {
         "name": "Import Price (MJ)"
       },
@@ -1293,6 +1313,34 @@
           },
           "used_this_bill": {
             "name": "Used this bill"
+          }
+        }
+      },
+      "water_current_step": {
+        "name": "Current Step",
+        "state_attributes": {
+          "steps_in_plan": {
+            "name": "Steps in the plan"
+          },
+          "rate": {
+            "name": "Rate"
+          },
+          "resets": {
+            "name": "Resets",
+            "state": {
+              "day": "Daily (applied over the bill)",
+              "quarter": "Quarterly",
+              "year": "Yearly (from 1 July)"
+            }
+          },
+          "used_this_bill": {
+            "name": "Used this bill (L)"
+          },
+          "step_ends_at": {
+            "name": "Step ends at (L this bill)"
+          },
+          "left_before_next_step": {
+            "name": "Left before the next step (L)"
           }
         }
       },
