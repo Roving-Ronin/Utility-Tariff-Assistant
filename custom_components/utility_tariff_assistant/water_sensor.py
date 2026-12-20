@@ -17,7 +17,8 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.util import dt as dt_util
 
 from .const import CONF_SLUG, DOMAIN, WATER_DEVICE, WATER_SLUG, WATER_UNIQUE_ID, signal_water
-from .water_runtime import WaterPlanRuntime, WaterRuntime, home_settings, usage_steps
+from .engine import water
+from .water_runtime import WaterPlanRuntime, WaterRuntime, home_settings
 
 ALLOWANCE_RESETS = ("day", "quarter", "year")
 
@@ -62,9 +63,29 @@ class WaterTariffEntity(WaterEntity):
         return self.runtime.plan_runtime is not None
 
 
+def plan_in_use(runtime: WaterRuntime) -> tuple[dict[str, Any], int | None] | None:
+    """The plan in use's pinned copy and the meter size it's priced on, read at setup: choosing another water plan or
+    changing the settings reloads Active Tariff, so the diagnostics made from it follow."""
+    entry = runtime.active_entry
+    plan = (entry.options.get("plan") if entry else None) or {}
+    if not plan.get("import"):
+        return None
+    return plan, home_settings(dict(runtime.options), plan)["meter_mm"]
+
+
 def water_tariff_entities(runtime: WaterRuntime) -> list[SensorEntity]:
-    return [WaterPriceSensor(runtime), WaterFixedRateSensor(runtime), WaterMeterSizeSensor(runtime),
-            WaterAllowanceSensor(runtime)]
+    """The price and fixed charges rate, and the diagnostics that apply to the plan in use only (maintainer
+    2026-12-20: not made, rather than unavailable): Meter Size for a plan priced by size, Step 1 Allowance and Current
+    Step for a plan with steps."""
+    entities: list[SensorEntity] = [WaterPriceSensor(runtime), WaterFixedRateSensor(runtime)]
+    if (found := plan_in_use(runtime)) is not None:
+        plan, meter_mm = found
+        blocks, reset = water.usage_blocks(plan, meter_mm)
+        if meter_mm is not None:
+            entities.append(WaterMeterSizeSensor(runtime))
+        if len(blocks) > 1:
+            entities += [WaterAllowanceSensor(runtime, reset), WaterStepSensor(runtime)]
+    return entities
 
 
 class WaterPriceSensor(WaterTariffEntity):
@@ -129,11 +150,6 @@ class WaterMeterSizeSensor(WaterTariffEntity):
     def __init__(self, runtime: WaterRuntime) -> None:
         super().__init__(runtime, "meter_size")
 
-    @property
-    def available(self) -> bool:
-        plan = self.runtime.plan_runtime
-        return plan is not None and plan.settings()["meter_mm"] is not None
-
     def _update(self) -> None:
         plan = self.runtime.plan_runtime
         self._attr_native_value = plan.settings()["meter_mm"] if plan else None
@@ -142,7 +158,7 @@ class WaterMeterSizeSensor(WaterTariffEntity):
 
 class WaterAllowanceSensor(WaterTariffEntity):
     """The water the plan in use's cheaper first step covers, for the meter size (maintainer 2026-12-20), in litres; how
-    often it resets and the steps' prices in the attributes. Plans without steps have none. A daily allowance is
+    often it resets and the steps' prices in the attributes. Made only for a plan with steps. A daily allowance is
     applied over the bill on a meter read every few months, so it also shows the allowance so far this bill and the
     water used against it. Diagnostic, no long-term statistics."""
 
@@ -152,47 +168,63 @@ class WaterAllowanceSensor(WaterTariffEntity):
     _attr_suggested_display_precision = 0  # whole litres (the water class would show 800.00)
     _attr_icon = "mdi:water-check-outline"
 
-    def __init__(self, runtime: WaterRuntime) -> None:
+    def __init__(self, runtime: WaterRuntime, reset: str) -> None:
         super().__init__(runtime, "step_1_allowance")
-        # The name says how often the allowance resets ("Step 1 Allowance (Daily)"): from the plan in use's pinned copy,
-        # read now since the entity ID can't follow a plan (maintainer 2026-12-20). Choosing another water plan
-        # reloads Active Tariff, so the name follows it.
-        entry = runtime.active_entry
-        plan = (entry.options.get("plan") if entry else None) or {}
-        if plan.get("import"):
-            steps, reset = usage_steps(plan, home_settings(dict(runtime.options), plan)["meter_mm"])
-            if steps and steps[0].get("up_to_kl") is not None and reset in ALLOWANCE_RESETS:
-                self._attr_translation_key = f"water_step_1_allowance_{reset}"
-
-    def _steps(self) -> tuple[list[dict[str, Any]], str]:
-        plan = self.runtime.plan_runtime
-        if plan is None:
-            return [], "day"
-        return usage_steps(plan.plan, plan.settings()["meter_mm"])
-
-    @property
-    def available(self) -> bool:
-        steps, _reset = self._steps()
-        return bool(steps) and steps[0].get("up_to_kl") is not None
+        # The name says how often it resets ("Step 1 Allowance (Daily)"): the entity ID can't follow a plan
+        if reset in ALLOWANCE_RESETS:
+            self._attr_translation_key = f"water_step_1_allowance_{reset}"
 
     def _update(self) -> None:
-        steps, reset = self._steps()
         plan = self.runtime.plan_runtime
-        if plan is None or not steps or steps[0].get("up_to_kl") is None:
+        blocks, reset = water.usage_blocks(plan.plan, plan.settings()["meter_mm"]) if plan else ([], "day")
+        if plan is None or len(blocks) < 2:
             self._attr_native_value = None
             self._attr_extra_state_attributes = self._plan()
             return
-        first = steps[0]["up_to_kl"]
+        first = blocks[0].up_to
         self._attr_native_value = round(first * 1000)
         attributes: dict[str, Any] = {
             **self._plan(), "resets": reset, "meter_mm": plan.settings()["meter_mm"],
-            "step_1_rate": steps[0]["rate"], "rate_above": steps[1]["rate"] if len(steps) > 1 else None,
-            "steps": [{"up_to_l": round(s["up_to_kl"] * 1000) if s.get("up_to_kl") is not None else None,
-                       "rate": s["rate"]} for s in steps],
+            "step_1_rate": blocks[0].rate, "rate_above": blocks[1].rate, "steps": _steps(blocks),
         }
         if reset == "day":
             attributes.update(self.runtime.allowance_this_bill(plan, first))
         self._attr_extra_state_attributes = attributes
+
+
+class WaterStepSensor(WaterTariffEntity):
+    """The water step this bill has reached (maintainer 2026-12-20): the one the next kL's water price is in, from the
+    engine's `usage_step` (the same as the price). Where it ends so far and what's left before the next, in litres.
+    Made only for a plan with steps. Diagnostic, no long-term statistics."""
+
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+    _attr_suggested_display_precision = 0
+    _attr_icon = "mdi:stairs-up"
+
+    def __init__(self, runtime: WaterRuntime) -> None:
+        super().__init__(runtime, "current_step")
+
+    def _update(self) -> None:
+        plan = self.runtime.plan_runtime
+        if plan is None:
+            self._attr_native_value = None
+            self._attr_extra_state_attributes = self._plan()
+            return
+        step = self.runtime.step_now(plan)
+        blocks, reset = water.usage_blocks(plan.plan, plan.settings()["meter_mm"])
+        self._attr_native_value = step.number
+        self._attr_extra_state_attributes = {
+            **self._plan(), "steps_in_plan": step.of, "rate": step.rate, "resets": reset,
+            "used_this_bill": round(step.used * 1000),
+            "step_ends_at": None if step.ends_at is None else round(step.ends_at * 1000),
+            "left_before_next_step": None if step.left is None else round(step.left * 1000),
+            "steps": _steps(blocks),
+        }
+
+
+def _steps(blocks: list[water.Block]) -> list[dict[str, Any]]:
+    """A plan's steps for the attributes: where each ends (L a reset period; None for the last) and its rate."""
+    return [{"up_to_l": None if b.up_to is None else round(b.up_to * 1000), "rate": b.rate} for b in blocks]
 
 
 class WaterPlanEntity(WaterEntity):

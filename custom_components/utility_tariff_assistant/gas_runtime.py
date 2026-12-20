@@ -113,6 +113,23 @@ class GasPlanRuntime:
         rate = gas.marginal_rate(parts[-1]) if parts else 0.0
         return rate, {"bill_start": first.isoformat(), "mj_this_bill": round(sum(p.mj for p in parts), 1)}
 
+    def step_now(self) -> gas.Step:
+        """The block this bill has reached (the engine's, as the price): this season's part of the bill; with no meter
+        counted, step 1."""
+        hub = self.hub()
+        today = dt_util.now().date()
+        if hub is None:
+            _key, blocks, reset = blocks_on(self.resolver)(today)
+            return gas.step_reached(gas.Part(0.0, 1, blocks, reset))
+        first = hub.billing().start_for(today)
+        parts = gas.bill_parts(hub.mj_by_day(first, today), first, today, blocks_on(self.resolver))
+        return gas.step_reached(parts[-1])
+
+
+def has_blocks(plan: dict[str, Any]) -> bool:
+    """Whether a gas plan prices usage in more than one block (in any season): many are a single rate."""
+    return any(len(period.get("tiers") or ()) > 1 for period in (plan.get("import") or {}).get("periods") or ())
+
 
 class GasRuntime:
     """The Gas Tariff on Active Tariff: the meter counted per day, for the block this bill has reached (the gas price);

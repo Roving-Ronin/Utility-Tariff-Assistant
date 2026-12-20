@@ -4,6 +4,30 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b15 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on. Needs Utility Tariff Engine 0.5.0 (installed with
+it); update Utility Bill Assistant to its release on the same engine at the same time.
+
+### TL;DR
+- **Current Step** for gas and water: the block or step this bill has reached, where it ends so far and how much is
+  left before the next
+- Diagnostics that don't apply to your plan aren't made at all, rather than showing as unavailable
+- **Step 1 Allowance** says how often it resets in its name and shows whole litres
+
+### Added
+- `sensor.uta_gas_current_step` and `sensor.uta_water_current_step` (diagnostics): the step number, its rate, what this
+  bill has counted towards the steps, where this step ends so far and what's left before the next (MJ for gas, litres
+  for water), from the engine's new step function, the same that sets the price.
+
+### Changed
+- Gas Current Step is made only for plans with more than one block; water Meter Size only for plans priced by meter
+  size, and Step 1 Allowance and Current Step only for plans with steps. Choosing another plan brings them back or
+  removes them, with the same entity IDs.
+- Step 1 Allowance is named **Step 1 Allowance (Daily)**, **(Quarterly)** or **(Yearly)** for the plan in use (the
+  entity ID stays the same), and shows whole litres, as does Meter Size.
+- Utility Tariff Engine 0.5.0.
+
 ## v2.0.0b14 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on.

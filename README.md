@@ -208,6 +208,7 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 | `select.uta_gas_active_tariff_plan` | The gas plan you're on |
 | `sensor.uta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
 | `sensor.uta_gas_supply_charge_rate` | The plan in use's daily supply charge |
+| `sensor.uta_gas_current_step` | Diagnostic: the block this bill has reached (the one the next MJ is priced in), with where it ends so far and the MJ left before the next. Only for plans with more than one block |
 | `sensor.uta_gas_heating_value` / `_correction_factor` | Diagnostic: the heat value (MJ/m³) and correction factor turning m³ into MJ today, and where each came from (Victorian zone, your setting or typical). They belong to your gas network and your meter, not a plan, so every gas plan uses them |
 
 Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge` and library updates. Gas usage,
@@ -235,8 +236,9 @@ periods start (meter reads by default: most are quarterly). Active Tariff then h
 | `select.uta_water_active_tariff_plan` | The water plan you're on |
 | `sensor.uta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
 | `sensor.uta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
-| `sensor.uta_water_meter_size` | Diagnostic: the meter size (mm) your plan is priced on. Plans with one price for every meter don't have one |
-| `sensor.uta_water_step_1_allowance` | Diagnostic: the water the cheaper first step covers for your meter size (Goulburn: 800 L a day on 20 mm), how often it resets and the steps' prices. A daily allowance is applied over the bill (800 L x the bill's days), so it also shows the allowance so far this bill and the water used against it. Plans without steps don't have one |
+| `sensor.uta_water_meter_size` | Diagnostic: the meter size (mm) your plan is priced on. Only for plans priced by meter size |
+| `sensor.uta_water_step_1_allowance` | Diagnostic: the water the cheaper first step covers for your meter size (Goulburn: 800 L a day on 20 mm), how often it resets and the steps' prices. A daily allowance is applied over the bill (800 L x the bill's days), so it also shows the allowance so far this bill and the water used against it. Its name says how often it resets: Step 1 Allowance (Daily), (Quarterly) or (Yearly). Only for plans with steps |
+| `sensor.uta_water_current_step` | Diagnostic: the step this bill has reached (the one the next kL is priced in), with where it ends so far and the litres left before the next. Only for plans with steps |
 
 Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates. Water usage,
 bills and costs are Utility Bill Assistant's.

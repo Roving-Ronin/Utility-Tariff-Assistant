@@ -127,10 +127,15 @@ async def test_water_tariff_counts_the_meter_for_the_price(hass, sydney, freezer
     assert allowance.state == "800" and allowance.attributes["unit_of_measurement"] == "L"
     assert allowance.attributes["resets"] == "day" and allowance.attributes["rate_above"] == pytest.approx(4.89)
     assert allowance.attributes["allowance_this_bill"] == 2400 and allowance.attributes["used_this_bill"] == 3000
+    # The step reached: step 2, as the price (3,000 L past 2,400 L allowed so far)
+    step = hass.states.get("sensor.uta_water_current_step")
+    assert step.state == "2" and step.attributes["rate"] == pytest.approx(4.89)
+    assert step.attributes["used_this_bill"] == 3000 and step.attributes["step_ends_at"] is None
     # The name says how often it resets; the entity ID doesn't (it can't follow a plan)
     assert allowance.attributes["friendly_name"] == "Water Tariff Step 1 Allowance (Daily)"
     registry = er.async_get(hass)
-    for diagnostic in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance"):
+    for diagnostic in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance",
+                       "sensor.uta_water_current_step"):
         assert registry.async_get(diagnostic).entity_category == EntityCategory.DIAGNOSTIC
         assert "state_class" not in hass.states.get(diagnostic).attributes  # no long-term statistics
         assert registry.async_get(diagnostic).options["sensor"]["suggested_display_precision"] == 0  # 800 L, not 800.00
@@ -159,6 +164,8 @@ async def test_a_larger_meter_and_no_sewer(hass, sydney, freezer, water_entry, g
     assert _num(hass, "sensor.uta_water_import_price") == pytest.approx(3.61)
     assert hass.states.get("sensor.uta_water_meter_size").state == "25"
     assert hass.states.get("sensor.uta_water_step_1_allowance").state == "1300"
+    step = hass.states.get("sensor.uta_water_current_step")  # 3 kL of 3.9 kL so far: still step 1
+    assert step.state == "1" and step.attributes["step_ends_at"] == 3900 and step.attributes["left_before_next_step"] == 900
 
 
 async def test_optional_charges_skipped(hass, sydney, freezer):
@@ -173,9 +180,10 @@ async def test_optional_charges_skipped(hass, sydney, freezer):
     charges = hass.states.get("sensor.uta_water_fixed_charges_rate").attributes["charges"]
     assert set(charges) == {"water_access", "sewerage"}  # wastewater, Sydney Water's word
     assert charges["water_access"]["per_day"] == pytest.approx(26.65 / 92, abs=1e-4)
-    # One price for every meter and no steps: neither diagnostic applies
-    assert hass.states.get("sensor.uta_water_meter_size").state == "unavailable"
-    assert hass.states.get("sensor.uta_water_step_1_allowance").state == "unavailable"
+    # One price for every meter and no steps: those diagnostics aren't made at all (not left unavailable)
+    for absent in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance", "sensor.uta_water_current_step"):
+        assert hass.states.get(absent) is None, absent
+        assert er.async_get(hass).async_get(absent) is None, absent
 
 
 async def test_a_water_plan_first_sets_up_the_water_tariff(hass, sydney, goulburn):
@@ -320,3 +328,30 @@ async def test_a_quarterly_allowance_is_named_so(hass, sydney, freezer):
     allowance = hass.states.get("sensor.uta_water_step_1_allowance")
     assert allowance.attributes["friendly_name"] == "Water Tariff Step 1 Allowance (Quarterly)"
     assert allowance.attributes["resets"] == "quarter" and "allowance_this_bill" not in allowance.attributes
+
+
+async def test_switching_to_a_plan_without_steps_removes_the_step_sensors(hass, sydney, freezer, water_entry):
+    """Choosing another water plan reloads the Water Tariff: diagnostics that don't apply to it go from the registry,
+    and come back with the same entity IDs on a plan they apply to."""
+    sydney_entry = MockConfigEntry(domain=DOMAIN, version=2, title="Sydney Water - Residential",
+                                   data={CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_sydneywater_residential"},
+                                   options={CONF_PLAN: _plan(SYDNEY_FILE), CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
+    sydney_entry.add_to_hass(hass)
+    hub = _hub(hass, water_entry)
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", water_entry)
+    registry = er.async_get(hass)
+    assert registry.async_get("sensor.uta_water_current_step") is not None
+
+    await hass.services.async_call("select", "select_option", {"entity_id": "select.uta_water_active_tariff_plan",
+                                                               "option": "Sydney Water - Residential"}, blocking=True)
+    await hass.async_block_till_done()
+    for gone in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance", "sensor.uta_water_current_step"):
+        assert registry.async_get(gone) is None, gone
+
+    await hass.services.async_call("select", "select_option", {"entity_id": "select.uta_water_active_tariff_plan",
+                                                               "option": "Goulburn Mulwaree Council - Residential"},
+                                   blocking=True)
+    await hass.async_block_till_done()
+    assert hass.states.get("sensor.uta_water_current_step") is not None
+    assert hass.states.get("sensor.uta_water_step_1_allowance").state == "800"
+    assert hub.options[CONF_WATER_ACTIVE_ENTRY] == water_entry.entry_id
