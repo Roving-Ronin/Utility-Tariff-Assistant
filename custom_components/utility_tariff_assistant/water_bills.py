@@ -18,11 +18,7 @@ import json
 from typing import Any
 from urllib.parse import urlencode
 
-from homeassistant.core import HomeAssistant
-from homeassistant.exceptions import ServiceValidationError
 
-from .const import DOMAIN
-from .engine import gas
 
 ISSUE_FORM_URL = "https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new"
 TEMPLATE = "water_rates.yml"
@@ -183,41 +179,3 @@ def request_link(plan: dict[str, Any] | None, data: dict[str, Any], meter_mm: in
         query.pop("data", None)
         url = f"{ISSUE_FORM_URL}?{urlencode(query)}"
     return url
-
-
-def bill_days(days: dict[date, float], start: date, end: date, kl: float) -> dict[date, float]:
-    """Days `start`-`end` carrying the bill's kL: the counted days scaled to it, else spread evenly."""
-    return gas.scale_to_reads(days, start, end, kl)
-
-
-async def async_read_bill(hass: HomeAssistant, bill: dict[str, Any], entity_id: str | None) -> dict[str, Any]:
-    """Ask the user's AI Task entity for a water bill's figures (a photo or PDF, as a media item)."""
-    if not hass.services.has_service("ai_task", "generate_data"):
-        raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_ai_task")
-    call: dict[str, Any] = {"task_name": "Read a water bill", "instructions": BILL_INSTRUCTIONS,
-                            "structure": BILL_STRUCTURE, "attachments": [bill]}
-    if entity_id:
-        call["entity_id"] = entity_id
-    reply = await hass.services.async_call("ai_task", "generate_data", call, blocking=True, return_response=True)
-    return clean_read(dict((reply or {}).get("data") or {}))
-
-
-def check_bill(start: date, end: date, today: date) -> None:
-    if end < start:
-        raise ValueError("the bill ends before it starts")
-    if end > today:
-        raise ValueError("the bill ends after today")
-    if (end - start).days > 400:
-        raise ValueError("a bill longer than 400 days")
-
-
-def kl_of(usage_kl: float | None, start_read: float | None, end_read: float | None) -> float:
-    if usage_kl is not None:
-        return usage_kl
-    if start_read is not None and end_read is not None:
-        if end_read < start_read:
-            raise ValueError("the end read is below the start read (a new meter? give the kL used)")
-        return end_read - start_read
-    raise ValueError("give the kL used, or both meter reads")
-
-

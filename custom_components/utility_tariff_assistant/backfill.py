@@ -10,7 +10,6 @@ can't be told from hourly figures. Running it again replaces what it counted, it
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
-from functools import partial
 import logging
 from typing import Any
 
@@ -18,7 +17,7 @@ from homeassistant.config_entries import ConfigEntry, ConfigEntryState
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ServiceValidationError
 
-from .active import ActiveRuntime, load_cost_key, plan_entries
+from .active import ActiveRuntime, plan_entries
 from .const import CONF_CL_SENSORS, CONF_EXPORT_SENSOR, CONF_IMPORT_SENSOR, DOMAIN, STREAM_EXPORT, STREAM_IMPORT
 from .engine.meter import HISTORY_DAYS
 from .runtime import TariffRuntime
@@ -56,26 +55,6 @@ async def async_statistics(
     return out
 
 
-async def async_gas_statistics(
-    hass: HomeAssistant, entity_id: str, start: datetime
-) -> tuple[list[tuple[datetime, float]], str | None]:
-    """The gas meter's hourly `change` from `start`, in its own unit (m³ stays m³: the heat value is applied per
-    bill), and that unit."""
-    from homeassistant.components.recorder import get_instance  # noqa: PLC0415  (only with the recorder)
-    from homeassistant.components.recorder.statistics import (  # noqa: PLC0415
-        get_metadata,
-        statistics_during_period,
-    )
-
-    recorder = get_instance(hass)
-    # The recorder's executor takes positional arguments only
-    metadata = await recorder.async_add_executor_job(partial(get_metadata, hass, statistic_ids={entity_id}))
-    unit = (metadata.get(entity_id) or (None, {}))[1].get("unit_of_measurement")
-    rows = await recorder.async_add_executor_job(
-        statistics_during_period, hass, start, None, {entity_id}, "hour", None, {"change"})
-    return [(start_, change) for start_, _end, change in _changes(rows.get(entity_id) or [])], unit
-
-
 def _sensors(hub: ConfigEntry) -> dict[str, str]:
     """Active tariff's energy sensors by what they count: import, export, controlled_load_<slot>."""
     sensors = {STREAM_IMPORT: hub.options.get(CONF_IMPORT_SENSOR), STREAM_EXPORT: hub.options.get(CONF_EXPORT_SENSOR)}
@@ -92,7 +71,7 @@ async def async_backfill(hass: HomeAssistant, hub: ConfigEntry) -> dict[str, Any
     if not sensors:
         raise ServiceValidationError(translation_domain=DOMAIN, translation_key="no_energy_sensors")
     today = active.today()
-    # From the last bill's start, so each plan's Bill Estimate - Last Bill is filled in too (the comparison)
+    # From the last bill's start (tiers that reset per bill count from this bill's start; the last bill's is kept)
     last_bill = active.billing().start_for(active.bill_start() - timedelta(days=1))
     start_day = max(last_bill, today - timedelta(days=HISTORY_DAYS))
     in_use = active.plan_runtime
@@ -105,16 +84,6 @@ async def async_backfill(hass: HomeAssistant, hub: ConfigEntry) -> dict[str, Any
         for stream, entity_id in runtime.sources.items():
             if entity_id in found:  # no statistics: its meter carries on as it was
                 runtime.async_replay(stream, start, found[entity_id])
-
-    if in_use is not None:
-        days: dict[str, dict[Any, tuple[float, float]]] = {}
-        for what, key in ((STREAM_IMPORT, "import_cost"), (STREAM_EXPORT, "export_compensation")):
-            if sensors.get(what) in found and what in in_use.ledgers:
-                days[key] = in_use.ledgers[what].day_totals()
-        for slot, load_id in in_use.loads.items():
-            if sensors.get(f"controlled_load_{slot}") in found and load_id in in_use.ledgers:
-                days[load_cost_key(slot)] = in_use.ledgers[load_id].day_totals()
-        active.async_rebuild(start_day, days)
 
     return {
         "from": start_day.isoformat(),

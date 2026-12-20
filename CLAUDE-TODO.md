@@ -10,8 +10,8 @@ in CLAUDE.md and its item here goes (git history keeps the design notes).
 ### Option 1: UTA provides tariffs, UBA tracks usage and bills, one shared engine
 **Status (2026-12-20):** decided (maintainer 2026-12-19); the split is in both repos' CLAUDE.md. Released: stage 1 (UTE
 v0.1.0b1), stage 2 (v2.0.0b7: this repo uses the package), stage 3 (UBA v0.1.0b8 / b9 counts gas and water), stage 4
-(UBA v0.1.0b11, UTE 0.4.x, v2.0.0b10: UBA compares plans). **Stage 5 being built (2026-12-20): UTA drops what has
-moved.** **No migrations** (maintainer 2026-12-20: the only user, no automations; deleting and reinstalling is fine
+(UBA v0.1.0b11, UTE 0.4.x, v2.0.0b10: UBA compares plans). **Stage 5 built for v2.0.0b11 (2026-12-20): UTA drops what
+has moved.** **No migrations** (maintainer 2026-12-20: the only user, no automations; deleting and reinstalling is fine
 where quicker): old entities and store keys are just left behind or dropped.
 - **Goes**: Active Tariff's totals (import cost, export compensation, supply charge(s), demand, control loads' cost and
   supply; today / total / lifetime), `calibrate`, snapshots and the plan log, **Cheapest Plan**, the plan entries' **bill

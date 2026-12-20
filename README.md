@@ -115,14 +115,13 @@ Needs Home Assistant 2026.11 or newer.
    read (CovaU, Red Energy; quarterly reads too). For meter reads, or a read a day or two off the usual date, run
    the **Start bill period** action (today, or the read date on your bill, up to 100 days back: the days since are
    counted again). If your bill prints a **Next Scheduled Meter Read Date**, enter it as the **Next scheduled meter read**: the
-   next bill period starts the day after it by itself. Caps that reset each bill and demand charges follow these periods. They're set once: every plan
+   next bill period starts the day after it by itself. Caps that reset each bill follow these periods. They're set once: every plan
    counts the same readings toward its own caps.
    When Active Tariff is set up it **backfills the bill period so far** from Home Assistant's long-term statistics
-   of those sensors, so Today and Total (and capped-rate counters) don't start at zero. Run **Backfill from
+   of those sensors, so capped-rate counters (and the price a cap decides) don't start at zero. Run **Backfill from
    statistics** (`utility_tariff_assistant.backfill`) after changing the sensors or the bill dates: it counts the
    bill period again (up to 100 days), replacing what was counted for it. Statistics are hourly, so an hour that
-   crosses a :30 boundary is shared half and half; demand charges aren't rebuilt (a peak half hour can't be told
-   from hourly figures).
+   crosses a :30 boundary is shared half and half.
 3. **Add more plans** the same way (a plan you're switching to, or comparing). They're added alongside; the plan
    in use only changes when you choose another.
 
@@ -134,14 +133,16 @@ Needs Home Assistant 2026.11 or newer.
 > | For | Electricity | Gas | Water |
 > | --- | --- | --- | --- |
 > | Price now (with forecasts) | `sensor.uta_grid_import_price`, `sensor.uta_grid_export_price` | `sensor.uta_gas_import_price_m3` (or `_mj` for an MJ meter) | `sensor.uta_water_import_price` |
-> | Total cost (Energy dashboard's *entity tracking the total costs*) | `sensor.uta_grid_import_cost_lifetime`, `sensor.uta_grid_export_compensation_lifetime` | `sensor.uta_gas_import_cost_lifetime` | `sensor.uta_water_usage_cost_lifetime` |
 >
 > These follow the plan in use. Switch plans with the **Plan** select (`select.uta_grid_active_tariff_plan`, and
 > the gas and water ones), or schedule a switch, and every tool reading them gets the new prices with nothing to
 > change. Each imported plan also has its own price sensors (`sensor.<plan>_import_price`...): they keep pricing
-> that plan whether or not you're on it, which is what lets you keep several plans side by side and compare them
-> (the Cheapest Plan sensors, and Utility Bill Assistant's comparisons). Use those for comparing, not for the
-> Energy dashboard or a battery optimiser, or you'll keep pricing a plan after you've left it.
+> that plan whether or not you're on it, which is what lets you keep several plans side by side. Use those for
+> comparing, not for the Energy dashboard or a battery optimiser, or you'll keep pricing a plan after you've left it.
+>
+> **Costs, bills and comparisons** (what you've spent, bills entered, which plan is cheapest on your usage, solar
+> and battery savings) are [Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s: it
+> reads these plans and prices them the same way, with the same engine. Utility Tariff Assistant provides the tariffs.
 
 ### Active Tariff: the plan you're on
 
@@ -150,19 +151,11 @@ Needs Home Assistant 2026.11 or newer.
 | `select.uta_grid_active_tariff_plan` | The plan you're on, from your imported plans ("Plan") |
 | `sensor.uta_grid_import_price` | Price now, `AUD/kWh`, with forecasts (below). **Energy dashboard:** Grid consumption → *Use an entity with current price*. **HAEO, Nimbus:** the import price sensor |
 | `sensor.uta_grid_export_price` | Feed-in price now (positive: what you're paid), with forecasts |
-| `sensor.uta_grid_import_cost_lifetime` | $ for energy bought, ever-increasing. **Energy dashboard:** *Use an entity tracking the total costs* (instead of the price entity) |
-| `sensor.uta_grid_export_compensation_lifetime` | $ earned for energy fed in, ever-increasing. **Energy dashboard:** Return to grid → total compensation |
 | `sensor.uta_grid_supply_charge_rate` | The plan in use's daily supply charge ($/day), following it like the grid prices (attribute `active_plan`) |
-| `sensor.uta_grid_supply_charge_lifetime` | Supply charges so far, a whole day at a time (attribute `days_counted`) |
-| `sensor.uta_grid_demand_charge_lifetime` | Only when one of your plans has a demand charge |
 | `sensor.uta_grid_controlled_load_1_price` | Only with a control load 1 energy sensor set: the plan in use's control-load price now, with forecasts (same for `_2`) |
-| `sensor.uta_grid_controlled_load_1_cost_lifetime`, `…_supply_charge_lifetime` | The control load's energy cost, and its own daily supply charge (kept apart from the house's; same for `_2`) |
 | `sensor.uta_grid_controlled_load_1_supply_charge_rate` | The plan in use's daily fee for that control load ($/day; 0 when it has none) |
-| `sensor.uta_grid_supply_charges_lifetime` | With a control load sensor set: the house's and the control loads' supply charges added up (attribute `daily_rate`) |
 
-Every `_lifetime` also comes as `_today` (since midnight, "Import Cost - Today") and `_total` (this bill period so
-far, see **Bill periods**: "Import Cost - Total"), e.g. `sensor.uta_grid_supply_charge_total`. Each plan
-shows its own rates: `sensor.<plan>_supply_charge` (AUD/day) and, for its control loads,
+Each plan shows its own rates: `sensor.<plan>_supply_charge` (AUD/day) and, for its control loads,
 `sensor.<plan>_controlled_load_1_price` / `_supply_charge`.
 
 **Price sensor attributes** (laid out as [Amber Express](https://github.com/hass-energy/amber-express) publishes
@@ -187,7 +180,7 @@ The forecasts aren't recorded in history. For EMHASS, for example:
 **Switching plans:** choose another in `select.uta_grid_active_tariff_plan`, in Active Tariff → Configure, or with the
 **Set active plan** action (`utility_tariff_assistant.set_active_plan`, by plan entry or device), e.g. from an
 automation on the day you change retailer. From that moment the grid sensors follow the new plan; their names,
-history and the totals carry on. If you remove the plan in use, Active Tariff shows *No active plan* (and a
+history carry on. If you remove the plan in use, Active Tariff shows *No active plan* (and a
 repair) until you choose one: it never picks another on its own.
 
 **Switching later:** add the new plan ahead of time, then in Active Tariff → Configure choose **Switch to plan** and
@@ -198,36 +191,9 @@ for cancels it with a repair.
 
 ### Plan comparison
 
-Every plan you've added counts the same meter readings, in use or not, so each knows what it would come to on
-your usage: `sensor.<plan>_bill_estimate_total` ("Bill Estimate - Total": this bill so far) and
-`sensor.<plan>_bill_estimate_last_bill` (the last bill), each with its parts as attributes (`supply`, `usage`,
-`control_loads`, `demand`, `feed_in`, `start`, `end`, `days`, and `complete`: every day of it counted). Discounts
-aren't included. **To compare a plan you're not on, add it**: it doesn't become active, it just counts alongside.
-The backfill fills both from your statistics (from the last bill's start), so they're useful straight away.
-
-`sensor.uta_grid_cheapest_plan` ("Cheapest Plan") names the cheapest for this bill so far, with `saving_this_bill`
-and every plan ranked in `plans` (`plan`, `entity_id`, `in_use`, `this_bill`, `last_bill`, `vs_in_use`,
-`vs_in_use_last_bill`, `start`, `complete`). Its `actual` attribute is what **Active Tariff** counted, on whichever
-plan was in use each day, so a switch part-way through a bill shows here: `this_bill`, `last_bill`, `start`,
-`complete`, `last_bill_complete`, and `plans_used` / `plans_used_last_bill` (each plan and the day it started).
-
-**Plan comparison card:** the integration ships a dashboard card, loaded for you (no resource to add): Edit
-dashboard → Add card → **Plan comparison** (`type: custom:uta-plan-comparison-card`). Plans cheapest first, with
-**Cheapest** and **In use** badges, the saving, a bar per plan, this bill and last bill, and ⚠ where not every day
-was counted; click a plan for its estimate. Above them, an **Actual** row: Active Tariff's own figure, listing the
-plans it was on when you switched mid-bill. Options: `title`, `show_actual`, `show_last_bill`, `show_bars`, `sort`
-(`this_bill` or `last_bill`). Or a plain Markdown card from the same sensor:
-
-```yaml
-type: markdown
-title: Plan comparison
-content: >-
-  | Plan | This bill | Last bill | vs in use |
-  |:--|--:|--:|--:|
-  {% for p in state_attr('sensor.uta_grid_cheapest_plan', 'plans') or [] -%}
-  | {{ p.plan | replace(' ', '&nbsp;') }}{% if p.in_use %} <ha-icon icon="mdi:check-circle"></ha-icon>&nbsp;**in&nbsp;use**{% endif %}{% if loop.first %} <ha-icon icon="mdi:trophy"></ha-icon>&nbsp;**cheapest**{% endif %} | ${{ '%.2f' % p.this_bill }} | {{ '$%.2f' % p.last_bill if p.last_bill is not none else '-' }} | {{ '%+.2f' % p.vs_in_use if p.vs_in_use and not p.in_use else '-' }} |
-  {% endfor %}
-```
+Comparing plans on your own usage (this bill, the last, with and without solar and the battery) is
+[Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s: **add each plan you want to
+compare here** (it doesn't become active), and Utility Bill Assistant prices every one of them.
 
 ### Gas Tariff
 
@@ -241,96 +207,49 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 | --- | --- |
 | `select.uta_gas_active_tariff_plan` | The gas plan you're on |
 | `sensor.uta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
-| `sensor.uta_gas_usage_mj` | Gas used in MJ, ever-increasing. **Energy dashboard:** Gas consumption, with `sensor.uta_gas_import_cost_lifetime` as its cost |
-| `sensor.uta_gas_usage_m3` | The same in your meter's m³ |
-| `sensor.uta_gas_usage_mj_today` / `_total`, `…_usage_m3_today` / `_total` | Gas used today and this bill so far, in MJ and m³ |
-| `sensor.uta_gas_import_cost_today` / `_total` / `_lifetime` | Gas cost today, this bill so far, ever |
-| `sensor.uta_gas_supply_charge_today` / `_total` / `_lifetime`, `…_supply_charge_rate` | The daily supply charge |
-| `sensor.uta_gas_bill_today` / `_total` / `_lifetime` | The gas bill: usage + supply charge, today, this bill so far, ever |
-| `number.uta_gas_meter_reading` | **Meter Reading**: what the gas meter should show now, in m³. Type in what it does show (below) |
-| `sensor.uta_gas_cheapest_plan` | Your gas plans ranked on this bill's usage |
+| `sensor.uta_gas_supply_charge_rate` | The plan in use's daily supply charge |
 
-Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge`, `_bill_estimate_total` /
-`_last_bill` and library updates.
+Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge` and library updates. Gas usage,
+bills and costs are Utility Bill Assistant's.
 
 **How gas is priced:** retailers price gas in MJ, and most plans' blocks are per day ("the first 20.7 MJ a day at
 5.1c"). Basic gas meters aren't read daily, so a bill applies a block as its daily limit times the bill's days,
-however the gas was used; Utility Tariff Assistant prices the bill period the same way. MJ = m³ x heat value x
-correction factor, and both change from bill to bill. When the bill comes, run **Enter gas bill**
-(`utility_tariff_assistant.enter_gas_bill`) with its dates, heat value, correction factor and, if you like, the meter
-reads and the next scheduled read: its days are priced again with its figures (scaled to the reads), and the next
-gas bill period starts the day after it ends. Until the next bill is entered, its days use the last bill's figures.
-
-**No gas meter sensor?** Most gas meters aren't connected to Home Assistant, and none is needed. Type what the meter
-shows into **Meter Reading** whenever you read it (or run **Record gas meter reading**,
-`utility_tariff_assistant.record_gas_meter_reading`, from an automation): the first reading is the starting point,
-and each one after spreads the gas used since evenly over the days in between. A bill's start and end reads (Enter
-gas bill) do the same for its days, and they win: a bill's reads are definitive, so a hand reading never changes the
-days a bill covers, and a bill entered later sets its own days and recounts the days after it from its end read.
-Typed a reading wrong, or got a new meter? Run the action with **Correct the
-reading only**: the reading moves (lower too) and no gas is counted.
-
-**With a gas meter sensor**, Meter Reading follows it. If it drifts from the dial (a pulse counter that misses
-pulses, say), type the dial's figure in: the reading lines up from then on, and your usage and costs stay as the
-sensor counted them. Its attributes keep the last few corrections, so you can see how far it drifts.
+however the gas was used; the price sensors show the next MJ's price the same way, from the gas meter's count this bill
+(MJ = m³ x heat value x correction factor, from the gas settings). Without a gas meter sensor, the first block's price.
 
 **Victoria:** AEMO publishes each heating value zone's figure every day. Choose your **Heating value zone** in the
-gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used for days no
-entered bill covers, updated weekly without any action from you.
+gas settings (zones are named by place: Ballarat, Geelong, Healesville...) and those figures are used, updated weekly
+without any action from you.
 
 ### Water Tariff
 
 Adding your first water plan asks how its charges apply to your home: your **water meter** (optional: a running total
 in L, kL or m³), your **meter size** when the plan prices sizes (most houses have 20 mm), whether you're **connected
 to sewer**, any charges only some homes pay (a stormwater area), your own figure for charges set by property value
-(SA Water, Water Corporation, Melbourne's Parks charge), how the notice bills fixed charges, and when your water bill
+(SA Water, Water Corporation, Melbourne's Parks charge), and when your water bill
 periods start (meter reads by default: most are quarterly). Active Tariff then has a **Water Tariff** device.
 
 | Entity | What it is |
 | --- | --- |
 | `select.uta_water_active_tariff_plan` | The water plan you're on |
 | `sensor.uta_water_import_price` | The next kL's price (the step this bill has reached; sewerage usage included on sewer), per m³ (= kL) |
-| `sensor.uta_water_usage` | Water used in m³ (= kL), ever-increasing. **Energy dashboard:** Water consumption, with `sensor.uta_water_usage_cost_lifetime` as its cost |
 | `sensor.uta_water_fixed_charges_rate` | Your fixed charges a day (water access, sewerage, others), each in its attributes |
-| `sensor.uta_water_usage_cost_today` / `_total` / `_lifetime` | Usage cost today, this bill so far, ever |
-| `sensor.uta_water_fixed_charges_today` / `_total` / `_lifetime` | Fixed charges today, this bill so far, ever |
-| `sensor.uta_water_bill_today` / `_total` / `_lifetime` | The water bill: usage cost plus the fixed charges **Water bill includes** names |
-| `number.uta_water_meter_reading` | **Meter Reading**: what the water meter should show now, in kL. Type in what it does show (below) |
 
-Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates.
+Each water plan has its own `sensor.<plan>_import_price` and `_fixed_charges` and library updates. Water usage,
+bills and costs are Utility Bill Assistant's.
 
 **How water is priced:** usage steps "per day" are the daily limit times the bill's days (Goulburn: 0.8 kL a day for
 a 20 mm meter, then the higher price), as a quarterly read is billed; quarterly and yearly steps likewise (yearly
 from 1 July). Only charges on the **water notice** count: a council that puts water access or sewerage on its rates
-notice (Queanbeyan-Palerang, Yass Valley) has those left out of the plan. Fixed charges come by the day, or, for a
-council that bills a quarter of each yearly charge every calendar quarter in advance (Goulburn), as that quarter on
-its first day. Without a water meter the fixed charges still add up; usage comes from your meter readings and
-bills (below).
+notice (Queanbeyan-Palerang, Yass Valley) has those left out of the plan. Without a water meter sensor, the first
+step's price.
 
-**Water bill includes** (in the Water Tariff's settings) chooses what the Water Bill totals add to usage: nothing,
-water access, water access and sewerage (the default), or everything on the notice (drainage, Parks and other charges
-too). Use it to match the entity you pick as the Energy dashboard's water cost ("Use an entity tracking the total
-costs"). Changing it recounts every bill so far, and the totals' recorded history is rewritten to match, so the
-dashboard shows no jump. (The last ten days' 5-minute statistics keep the old make-up until they age out.)
-
-**Entering water bills:** the **Enter water bill** action takes a bill's start and end with the kL used (or its
-meter reads), spreads them over the bill's days, prices them on your plan and starts the next water bill period the
-day after.
-
-**Water meter readings:** without a water meter sensor, type what the meter shows into **Meter Reading** whenever
-you read it (or run **Record water meter reading**, `utility_tariff_assistant.record_water_meter_reading`): the
-water used since the last reading is spread over the days in between and priced, so usage costs keep up between
-bills. **Correct the reading only** fixes a wrong reading or starts a new meter without counting water. With a
-meter sensor, typing the dial's figure lines Meter Reading up with it, leaving usage as the sensor counted it. **Read water bill** has an AI Task entity read a
-bill's photo or PDF from the media browser (figures only: dates, reads, kL, prices; never names, addresses or account
-numbers) and can enter it for you. Its response includes a pre-filled link to report your area's water prices to the
-plan library; a water plan's settings have the same link (**Report this area's water prices**). Neither sends your
-postcode or the bill anywhere: you add the postcode on GitHub, and only figures go in the request.
+**Report this area's water prices** (a water plan's settings) builds a pre-filled link to the plan library's water
+request form from the plan's own prices. It never sends your postcode anywhere: you add it on GitHub.
 
 **Already have your water or gas meter in the Energy dashboard?** Setup suggests it, so the Water or Gas Tariff counts
 the same meter. Keep it in the Energy dashboard and set its cost to "Use an entity with current price":
-`sensor.uta_water_import_price` for water, `sensor.uta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ). Don't
-add `sensor.uta_water_usage` or `sensor.uta_gas_usage_mj` as well, or the same water or gas is counted twice.
+`sensor.uta_water_import_price` for water, `sensor.uta_gas_import_price_m3` for an m³ gas meter (`_mj` for MJ).
 
 ### Each imported plan
 
@@ -353,15 +272,15 @@ tools (Energy Manager, scripts) can read them; see [docs/using-plans.md](docs/us
 
 ## What the numbers mean (and don't)
 
-**They are estimates measured in Home Assistant, not your bill.** They come from your own energy sensors, on
-Home Assistant's clock, and won't match the retailer's figures to the cent. Smart-meter data is in 30-minute
-intervals and the retailer rounds per line item; your inverter or CT clamp measures differently.
+**Prices are the plan's; what counts toward a cap is measured in Home Assistant.** The capped-rate sensors come from
+your own energy sensors, on Home Assistant's clock, and won't match the retailer's meter to the kWh. Costs and bills
+are Utility Bill Assistant's.
 
 How energy is shared between periods: the energy between two readings is taken as used evenly over the time
 between them. When a period boundary (or midnight) falls in between, the energy is split in proportion to the
 time either side, and each part is priced at its own rate. (The Energy dashboard's price-entity method prices
-each reading at the price when it arrives; the cost totals don't have that lag.) If Home Assistant was stopped,
-the energy used meanwhile is spread over the time it was down.
+each reading at the price when it arrives.) If Home Assistant was stopped, the energy used meanwhile is spread over
+the time it was down.
 
 Caps are split exactly: with "first 50 kWh/day free from 11:00 to 14:00, then shoulder", the 50th kWh is free and
 the 51st is charged at shoulder, both counted toward the *Free* cap. The price sensor changes to the shoulder rate
@@ -370,40 +289,13 @@ as soon as the cap is used up. Without grid energy sensors, a capped rate is ass
 A drop of under 1% in a source reading is ignored as sensor jitter; a bigger drop is taken as the meter
 resetting to zero.
 
-The cost and compensation totals show the kWh behind them (`energy_kwh`) and the average rate paid (`average_rate`),
-and which grid sensor they count (`source`). Totals are written at most every 30 seconds (every reading still
-counts), so a meter that reports every few seconds doesn't fill the history database.
-
-**Set total** (`utility_tariff_assistant.calibrate`) sets one of the totals, e.g. to match a bill:
-
-```yaml
-action: utility_tariff_assistant.calibrate
-target:
-  entity_id: sensor.uta_grid_import_cost_lifetime
-data:
-  value: 412.37
-```
-
-It carries on counting from that value. Its `last_reset` moves to that moment, so the Energy dashboard starts a new
-cycle there instead of counting the jump as cost.
-
-The supply charge total adds each day at midnight at the rate of the plan in use then, from the day Active Tariff
-was set up. A control load's own daily charge has its own total, counted only while its energy sensor is set
-(many plans list control-load rates for every household, with the circuit or without). Discounts and
-concessions aren't included yet.
-
 **Control loads** (off-peak hot water, pool pumps: a circuit on its own meter): set **Control load 1** (and
 **2**) energy sensors in Active Tariff's options. Each plan's control loads are matched to them by the number in
 their name ("Controlled Load 2" uses the second), otherwise in order; if a plan's only load says CL2 but yours is
 on the first sensor, change it in that plan's options (**Match the plan's control loads to your meters**).
 
-**Demand charges** (plans that charge for your highest half hour in a window, e.g. weekdays 5pm-8pm): each plan
-gets a `sensor.<plan>_demand_<charge>_peak` (kW) per demand charge, measured from the grid import sensor: the
-highest 30-minute reading in the charge's windows this month (or billing cycle, or rolling 12 months, as the plan
-says), with the rate, days counted and the charge so far as attributes. `sensor.uta_grid_demand_charge_lifetime` on
-Active Tariff is the running $ total for the plan in use: peak kW x rate x days, as Energy Made Easy explains it. A
-new, higher peak re-prices the earlier days of the month, so the total jumps by the difference. A rolling 12-month
-charge only knows the months it has measured.
+**Demand charges** (plans that charge for your highest half hour in a window, e.g. weekdays 5pm-8pm) aren't a
+price per kWh, so no sensor here shows them: Utility Bill Assistant includes them when it prices a plan on your usage.
 
 ## Plan format in brief
 

@@ -45,8 +45,6 @@ from .const import (
 )
 from .engine import (
     BillingCycle,
-    DemandCharge,
-    DemandMeter,
     Ledger,
     Period,
     Plan,
@@ -95,11 +93,6 @@ class TariffRuntime:
             stream: Ledger(resolver, stream, billing) for stream in self.sources
         }
         self.source_ok: dict[str, bool] = dict.fromkeys(self.sources, False)
-        # Demand charges, measured from grid import (none without it)
-        self.demand: dict[str, DemandMeter] = (
-            {c.id: DemandMeter(resolver, c.id, billing) for c in self.demand_charges()}
-            if STREAM_IMPORT in self.sources else {}
-        )
         self._store: Store[dict[str, Any]] = Store(
             hass, STORAGE_VERSION, f"{DOMAIN}.{entry.entry_id}"
         )
@@ -189,21 +182,6 @@ class TariffRuntime:
                     seen.setdefault(period.id, period)
         return list(seen.values())
 
-    def demand_charges(self) -> list[DemandCharge]:
-        """Demand charges across plan versions, by id, the latest version's wins (its name and rate)."""
-        seen: dict[str, DemandCharge] = {}
-        for plan in self.resolver.versions:
-            for charge in plan.demand:
-                seen[charge.id] = charge
-        return list(seen.values())
-
-    def demand_total(self, now: datetime | None = None) -> float | None:
-        """Every demand charge so far, $ (None without the grid import sensor)."""
-        if STREAM_IMPORT not in self.sources:
-            return None
-        now = now or dt_util.utcnow()
-        return sum(meter.total(now) for meter in self.demand.values())
-
     def used(self, stream: str, period_id: str) -> float | None:
         """kWh counted toward `period_id`'s cap in its current reset (None without an energy sensor)."""
         ledger = self.ledgers.get(stream)
@@ -211,59 +189,6 @@ class TariffRuntime:
             return None
         return ledger.used_for_tiers(dt_util.utcnow()).get(period_id, 0.0)
 
-    def bill_estimate(self, which: str = "total") -> dict[str, Any] | None:
-        """What this plan comes to on your readings for this bill so far (`total`) or the last bill (`last_bill`):
-        supply charges for the days, usage, control loads (their energy and own fee, for the metered ones), demand,
-        less feed-in. None without an energy sensor, or before a last bill has been counted."""
-        if not self.ledgers:
-            return None
-        meter = self.ledgers.get(STREAM_IMPORT) or next(iter(self.ledgers.values()))
-        today = self.resolver.local(dt_util.utcnow()).date()
-        current = meter.buckets.get("cycle")
-        if current is None:
-            return None
-        if which == "total":
-            start, last, pick = current.start, today, lambda ledger: ledger.buckets.get("cycle")
-        else:
-            previous = meter.previous.get("cycle")
-            if previous is None:
-                return None
-            start, last = previous.start, current.start - timedelta(days=1)
-            pick = lambda ledger: ledger.previous.get("cycle")  # noqa: E731
-        cost = {STREAM_IMPORT: 0.0, STREAM_EXPORT: 0.0, "controlled_load": 0.0}
-        for stream, ledger in self.ledgers.items():
-            bucket = pick(ledger)
-            if bucket is None or bucket.start != start:
-                continue
-            kind = stream if stream in (STREAM_IMPORT, STREAM_EXPORT) else "controlled_load"
-            cost[kind] += bucket.total_cost
-        days = (last - start).days + 1
-        supply = load_supply = 0.0
-        day = start
-        while day <= last:
-            supply += self.resolver.plan_for(day).supply_charge
-            load_supply += sum(self.load_supply(slot, day) for slot, load_id in self.loads.items()
-                               if load_id in self.ledgers)
-            day += timedelta(days=1)
-        demand = sum(m.charge_between(start, last) for m in self.demand.values())
-        total = supply + cost[STREAM_IMPORT] + cost["controlled_load"] + load_supply + demand - cost[STREAM_EXPORT]
-        # Every meter counted from the bill's first day (or backfilled): the latest start decides
-        starts = [ledger.since for ledger in self.ledgers.values()]
-        since = None if None in starts else max(starts, default=None)
-        return {
-            "total": round(total, 2),
-            "supply": round(supply, 2),
-            "usage": round(cost[STREAM_IMPORT], 2),
-            "control_loads": round(cost["controlled_load"] + load_supply, 2),
-            "demand": round(demand, 2),
-            "feed_in": round(cost[STREAM_EXPORT], 2),
-            "start": start.isoformat(),
-            "end": last.isoformat(),
-            "days": days,
-            "complete": since is not None and since <= start,  # every day of it counted (or backfilled)
-        }
-
-    @callback
     def async_replay(self, stream: str, start: datetime, changes: list[tuple[datetime, datetime, float]]) -> None:
         """Count `stream` again from `start` with Home Assistant's statistics (a backfill), then carry on from the
         live sensor. Energy since the last statistics row (at most five minutes) isn't counted."""
@@ -290,12 +215,6 @@ class TariffRuntime:
                 except (KeyError, TypeError, ValueError) as err:
                     _LOGGER.warning("Could not restore %s meters: %s", stream, err)
             ledger.roll(dt_util.utcnow())
-        for charge_id, meter in self.demand.items():
-            if saved := stored.get("demand", {}).get(charge_id):
-                try:
-                    meter.restore(saved)
-                except (KeyError, TypeError, ValueError) as err:
-                    _LOGGER.warning("Could not restore the %s demand meter: %s", charge_id, err)
 
         if self.sources:
             self._unsubs.append(
@@ -320,7 +239,6 @@ class TariffRuntime:
     def _data(self) -> dict[str, Any]:
         return {
             "ledgers": {s: ledger.to_dict() for s, ledger in self.ledgers.items()},
-            "demand": {charge_id: meter.to_dict() for charge_id, meter in self.demand.items()},
         }
 
     @callback
@@ -363,9 +281,6 @@ class TariffRuntime:
         moment = moment or state.last_updated
         before = self.ledgers[stream].used_for_tiers(moment)
         changed = self.ledgers[stream].add_reading(value, moment)
-        if stream == STREAM_IMPORT:
-            for meter in self.demand.values():
-                changed |= meter.add_reading(value, moment)
         # A cap being reached changes the price and the forecast.
         tiers_moved = changed and self._tier_crossed(stream, before, moment)
         if changed:

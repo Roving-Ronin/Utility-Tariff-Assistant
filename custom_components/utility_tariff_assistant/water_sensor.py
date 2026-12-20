@@ -1,14 +1,14 @@
-"""Water sensors: the Water Tariff device on Active Tariff (price, usage, fixed charges, totals), and each water plan's.
+"""Water sensors: the Water Tariff device on Active Tariff (price, fixed charges a day), and each water plan's.
 
-Named with their device, as gas's: the Water Tariff page shows "Usage Cost - Total", elsewhere it's "Water Tariff
-Usage Cost - Total". Entity IDs are set here, never from the plan: `sensor.uta_water_*`, and `sensor.<slug>_*`.
+Named with their device, as gas's: the Water Tariff page shows "Usage Price", elsewhere it's "Water Tariff Usage
+Price". Entity IDs are set here, never from the plan: `sensor.uta_water_*`, and `sensor.<slug>_*`.
 """
 
 from __future__ import annotations
 
 from typing import Any
 
-from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, SensorStateClass
+from homeassistant.components.sensor import SensorEntity, SensorStateClass
 from homeassistant.const import UnitOfVolume
 from homeassistant.core import callback
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
@@ -17,11 +17,6 @@ from homeassistant.util import dt as dt_util
 
 from .const import CONF_SLUG, DOMAIN, WATER_DEVICE, WATER_SLUG, WATER_UNIQUE_ID, signal_water
 from .water_runtime import WaterPlanRuntime, WaterRuntime
-
-PERIODS = ("today", "total", "lifetime")
-TOTALS = ("usage_cost", "fixed_charges", "bill")
-ICONS = {"usage_cost": "mdi:water-pump", "fixed_charges": "mdi:water-check", "bill": "mdi:receipt-text"}
-
 
 def water_device() -> DeviceInfo:
     return DeviceInfo(identifiers={(DOMAIN, WATER_UNIQUE_ID)}, name=WATER_DEVICE,
@@ -65,10 +60,7 @@ class WaterTariffEntity(WaterEntity):
 
 
 def water_tariff_entities(runtime: WaterRuntime) -> list[SensorEntity]:
-    entities: list[SensorEntity] = [WaterPriceSensor(runtime), WaterUsageSensor(runtime),
-                                    WaterFixedRateSensor(runtime)]
-    entities += [WaterTotalSensor(runtime, key, period) for key in TOTALS for period in PERIODS]
-    return entities
+    return [WaterPriceSensor(runtime), WaterFixedRateSensor(runtime)]
 
 
 class WaterPriceSensor(WaterTariffEntity):
@@ -95,28 +87,6 @@ class WaterPriceSensor(WaterTariffEntity):
                                                            "value": self._attr_native_value}]}
 
 
-class WaterUsageSensor(WaterTariffEntity):
-    """Water counted since set up, in m³ (= kL), for the Energy dashboard's water."""
-
-    _attr_state_class = SensorStateClass.TOTAL_INCREASING
-    _attr_device_class = SensorDeviceClass.WATER
-    _attr_native_unit_of_measurement = UnitOfVolume.CUBIC_METERS
-    _attr_suggested_display_precision = 3
-    _attr_icon = "mdi:water-outline"
-
-    def __init__(self, runtime: WaterRuntime) -> None:
-        super().__init__(runtime, "usage")
-
-    @property
-    def available(self) -> bool:
-        # A meter sensor, readings entered by hand or a bill entered (maintainer 2026-12-19)
-        return self.runtime.unit is not None or self.runtime.read_date is not None or bool(self.runtime.bills)
-
-    def _update(self) -> None:
-        self._attr_native_value = round(self.runtime.lifetime_kl, 4)
-        self._attr_extra_state_attributes = {"meter": self.runtime.sensor, "meter_unit": self.runtime.unit}
-
-
 class WaterFixedRateSensor(WaterTariffEntity):
     """The home's fixed charges a day (water access, sewerage, other on the water notice), each in the attributes."""
 
@@ -139,42 +109,7 @@ class WaterFixedRateSensor(WaterTariffEntity):
         self._attr_extra_state_attributes = {
             **self._plan(), "charges": {f.id: {"name": f.name, "per_day": round(f.per_day, 4)} for f in fixed},
             "meter_mm": settings["meter_mm"], "sewered": settings["sewered"],
-            "fixed_billing": settings["fixed_billing"],
         }
-
-
-class WaterTotalSensor(WaterTariffEntity):
-    """Usage cost, fixed charges or the Water bill (both): today, this bill (Total), all time."""
-
-    _attr_device_class = SensorDeviceClass.MONETARY
-    _attr_state_class = SensorStateClass.TOTAL
-    _attr_suggested_display_precision = 2
-
-    def __init__(self, runtime: WaterRuntime, key: str, period: str) -> None:
-        self.key, self.period = key, period
-        super().__init__(runtime, f"{key}_{period}")
-        self._attr_icon = ICONS[key]
-
-    def _update(self) -> None:
-        plan = self.runtime.plan_runtime
-        totals = self.runtime.totals()
-        if plan is None or not totals:
-            self._attr_native_value = None
-            return
-        self._attr_native_unit_of_measurement = plan.currency
-        self._attr_native_value = round(totals[self.key][self.period], 4)
-        today = dt_util.now().date()
-        start = {"today": today, "total": self.runtime.billing().start_for(today)}.get(self.period)
-        self._attr_last_reset = dt_util.start_of_local_day(start) if start else None
-        attributes = self._plan()
-        if self.key == "fixed_charges" and self.period == "total":
-            attributes["charges"] = self.runtime.fixed_detail()
-        if self.period == "total":
-            attributes["bill_start"] = self.runtime.billing().start_for(today).isoformat()
-        self._attr_extra_state_attributes = attributes
-
-
-# ----- a water plan entry -------------------------------------------------------------------------------------
 
 
 class WaterPlanEntity(WaterEntity):
