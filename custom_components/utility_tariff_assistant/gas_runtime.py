@@ -148,6 +148,13 @@ class GasRuntime:
             return zone, correction
         return float(self.options.get(CONF_GAS_HEATING_VALUE) or gas.TYPICAL_HEATING_VALUE), correction
 
+    def factors_source(self, day: date) -> tuple[str, str]:
+        """Where each of factors(day) comes from: (heating value's, correction's), each zone / setting / typical."""
+        correction = "setting" if self.options.get(CONF_GAS_CORRECTION) else "typical"
+        if self.zone_value(day) is not None:
+            return "zone", correction
+        return ("setting" if self.options.get(CONF_GAS_HEATING_VALUE) else "typical"), correction
+
     def zone_value(self, day: date) -> float | None:
         """The heating value zone's figure for a day, else its latest in the ZONE_STALE_DAYS before it."""
         if not self.zone_values:

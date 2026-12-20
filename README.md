@@ -208,6 +208,7 @@ gas-only setup no Electricity Tariff); its settings open on a choice of Electric
 | `select.uta_gas_active_tariff_plan` | The gas plan you're on |
 | `sensor.uta_gas_import_price_mj` / `_m3` | The next MJ's price (the block this bill has reached), and the same per m³ |
 | `sensor.uta_gas_supply_charge_rate` | The plan in use's daily supply charge |
+| `sensor.uta_gas_heating_value` / `_correction_factor` | Diagnostic: the heat value (MJ/m³) and correction factor turning m³ into MJ today, and where each came from (Victorian zone, your setting or typical). They belong to your gas network and your meter, not a plan, so every gas plan uses them |
 
 Each gas plan has its own `sensor.<plan>_import_price_mj` / `_m3`, `_supply_charge` and library updates. Gas usage,
 bills and costs are Utility Bill Assistant's.

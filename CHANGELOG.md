@@ -4,6 +4,20 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b12 (2026-12-20)
+
+A pre-release: it installs from HACS with "Show beta versions" on.
+
+### TL;DR
+- **Gas heating value and correction factor sensors** on the Gas Tariff device (diagnostics), with where each figure
+  came from
+
+### Added
+- `sensor.uta_gas_heating_value` (MJ/m³) and `sensor.uta_gas_correction_factor`: the figures turning the gas meter's m³
+  into MJ today, which the m³ price and the block reached are worked out with. They belong to your gas network and your
+  meter, not to a plan, so every gas plan uses the same pair. Each has a **Source** attribute: the Victorian heating
+  value zone (AEMO, with the zone), your setting, or typical. Before, they were only attributes on the price sensors.
+
 ## v2.0.0b11 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on.
