@@ -180,22 +180,6 @@ def assemble_plan(draft: Draft, today: date) -> dict[str, Any]:
     return plan
 
 
-def plan_filename(plan: dict[str, Any]) -> str:
-    """Library-style file name: Retailer-PlanSlug-Region-DNSP-YYYYMMDD.json."""
-
-    def camel(text: str) -> str:
-        return "".join(w[:1].upper() + w[1:] for w in re.split(r"[^A-Za-z0-9]+", text or "") if w) or "Unknown"
-
-    parts = [
-        camel(plan.get("retailer", "")),
-        camel(plan.get("plan", "")),
-        plan.get("region", "XX"),
-        camel(plan.get("dnsp", "")) if plan.get("dnsp") else "AnyDNSP",
-        str(plan.get("effective_from", "")).replace("-", ""),
-    ]
-    return "-".join(parts) + ".json"
-
-
 def summary(plan: dict[str, Any]) -> str:
     """Plain lines describing a plan's periods, for the review step. Data only."""
     lines = [f"{plan['retailer']} {plan['plan']} ({plan['region']}, {plan.get('dnsp', '-')})",

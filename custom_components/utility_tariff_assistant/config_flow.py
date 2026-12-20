@@ -65,7 +65,6 @@ from .const import (
     CONF_POSTCODE,
     CONF_SOURCE,
     DOMAIN,
-    BUILT_PLANS_DIR,
     PLAN_BROWSER_URL,
     SOURCE_BUILD,
     SOURCE_FILE,
@@ -86,7 +85,6 @@ from .plan_source import (
     check_plan,
     parse_plan_text,
     read_plan_file,
-    write_plan_file,
 )
 from . import wizard
 from .engine import default_slots
@@ -1056,25 +1054,21 @@ class PlanSteps:
         return await self._async_after_stream("export")
 
     async def async_step_build_review(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """Show the plan; save it to a file and use it, or start again."""
+        """Show the plan; use it (pinned in the entry, as every plan is), or start again."""
         plan = wizard.assemble_plan(self._draft, dt_util.now().date())
-        filename = wizard.plan_filename(plan)
         schema = vol.Schema(
             {vol.Required("action", default="save"): _select(["save", "start_over"], "review_action")}
         )
-        placeholders = {"summary": wizard.summary(plan), "file": f"{BUILT_PLANS_DIR}/{filename}"}
+        placeholders = {"summary": wizard.summary(plan)}
         if user_input is None:
             return self._plan_form("build_review", schema, **placeholders)
         if user_input["action"] == "start_over":
             return await self.async_step_build()
         try:
             await self.hass.async_add_executor_job(check_plan, plan)
-            path = await self.hass.async_add_executor_job(
-                write_plan_file, self.hass.config.config_dir, filename, plan
-            )
         except PlanError as err:
             return self._plan_form("build_review", schema, err, **placeholders)
-        return await self._async_plan_ready(plan, {CONF_SOURCE: SOURCE_BUILD, CONF_PLAN_PATH: path})
+        return await self._async_plan_ready(plan, {CONF_SOURCE: SOURCE_BUILD})
 
 
 class EnergyTariffConfigFlow(PlanSteps, ConfigFlow, domain=DOMAIN):

@@ -100,8 +100,8 @@ Needs Home Assistant 2026.11 or newer.
      and customer type first (the retailers selling there are then listed, from Energy Made Easy; you can type
      another), then retailer, plan name, start date and daily supply charge; then import and feed-in, each one
      rate all the time or time of use, with caps if the plan has them ("first 50 kWh a day free, then
-     Shoulder"). You check a summary before saving. The plan is saved to `utility_tariff_assistant/plans/` in your
-     config folder and can be shared with the library afterwards.
+     Shoulder"). You check a summary before saving. The plan is kept in the entry, like any other, and can be shared with
+     the library afterwards (**Configure → Share this plan**).
    - **Paste plan JSON** or a **plan file in my config folder** (see *Plan format* below).
 
    The plan is added as **"Retailer - Plan"** (e.g. *CovaU - SolarMax TOU*: customer type, state and network are
@@ -265,11 +265,11 @@ With a plan named *CovaU - SolarMax TOU*:
 Entity IDs come from the plan when you add it and never change after: installing an update, or replacing the plan
 (**Configure → Replace the tariff plan**), keeps every name, ID and history.
 
-### Plan files for other tools
+### Plans in other tools
 
-Each plan's JSON is written to `utility_tariff_assistant/active/<entity prefix>.json` in your config folder, and
-the plan in use to `utility_tariff_assistant/active/active.json`, kept up to date when you switch or update. Other
-tools (Energy Manager, scripts) can read them; see [docs/using-plans.md](docs/using-plans.md).
+Utility Tariff Assistant writes nothing to your config folder: each plan is kept in its entry, and other data in
+Home Assistant's own storage. Other tools read prices from the price sensors (with their forecasts), or plans from
+the shared library; see [docs/using-plans.md](docs/using-plans.md).
 
 ## What the numbers mean (and don't)
 

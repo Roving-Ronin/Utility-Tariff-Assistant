@@ -13,7 +13,6 @@ from homeassistant.data_entry_flow import FlowResultType
 from custom_components.utility_tariff_assistant import wizard
 from custom_components.utility_tariff_assistant.const import (
     CONF_PLAN,
-    CONF_PLAN_PATH,
     CONF_PLAN_SOURCE,
     CONF_SOURCE,
     DOMAIN,
@@ -75,11 +74,9 @@ def test_flat_with_rate_after_cap_and_custom_days():
     assert wizard.window("custom", ["sat", "mon"], "07:00", "09:00")["days"] == ["mon", "sat"]
 
 
-def test_ids_and_filename():
+def test_ids():
     assert wizard.slug_id("Off-peak (EV)") == "off_peak_ev"
     assert wizard.unique_id("Peak", {"peak"}) == "peak_2"
-    plan = wizard.assemble_plan(_solarmax_like(), TODAY)
-    assert wizard.plan_filename(plan) == "Covau-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
 
 
 def test_library_filters():
@@ -171,11 +168,8 @@ async def test_build_flow(hass, sydney, aioclient_mock):
         {"days": "weekdays", "start": "07:00", "end": "09:00"},
         {"days": "weekdays", "start": "17:00", "end": "20:00"},
     ]
-    path = options[CONF_PLAN_SOURCE][CONF_PLAN_PATH]
-    assert options[CONF_PLAN_SOURCE][CONF_SOURCE] == SOURCE_BUILD
-    assert path == "utility_tariff_assistant/plans/Covau-SolarMaxResidentialTOU-NSW-EssentialEnergy-20260701.json"
-    saved = json.loads((Path(hass.config.config_dir) / path).read_text(encoding="utf-8"))
-    assert saved == plan
+    assert options[CONF_PLAN_SOURCE] == {CONF_SOURCE: SOURCE_BUILD}
+    assert not (Path(hass.config.config_dir) / "utility_tariff_assistant").exists()  # nothing written to the config folder
 
 
 async def test_build_start_over(hass, sydney):
@@ -216,16 +210,6 @@ async def test_build_from_options_replaces_plan(hass, sydney, entry, aioclient_m
     # Same entry, same entity IDs and name: only the plan changed
     assert entry.title == "CovaU - SolarMax TOU"
     assert hass.states.get("sensor.uta_covau_solarmaxtou_import_price").state == "0.31"
-
-
-def test_write_plan_file_never_overwrites(tmp_path):
-    from custom_components.utility_tariff_assistant.plan_source import write_plan_file
-
-    first = write_plan_file(str(tmp_path), "A-B-NSW-X-20260701.json", {"a": 1})
-    second = write_plan_file(str(tmp_path), "A-B-NSW-X-20260701.json", {"a": 2})
-    assert first == "utility_tariff_assistant/plans/A-B-NSW-X-20260701.json"
-    assert second == "utility_tariff_assistant/plans/A-B-NSW-X-20260701-2.json"
-    assert json.loads((tmp_path / first).read_text())["a"] == 1
 
 
 def test_current_hides_ended_plans():
