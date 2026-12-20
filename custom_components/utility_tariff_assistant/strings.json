@@ -1221,6 +1221,81 @@
           }
         }
       },
+      "water_step_1_allowance_day": {
+        "name": "Step 1 Allowance (Daily)",
+        "state_attributes": {
+          "resets": {
+            "name": "Resets",
+            "state": {
+              "day": "Daily (applied over the bill)",
+              "quarter": "Quarterly",
+              "year": "Yearly (from 1 July)"
+            }
+          },
+          "step_1_rate": {
+            "name": "Step 1 rate"
+          },
+          "rate_above": {
+            "name": "Rate above the allowance"
+          },
+          "allowance_this_bill": {
+            "name": "Allowance this bill"
+          },
+          "used_this_bill": {
+            "name": "Used this bill"
+          }
+        }
+      },
+      "water_step_1_allowance_quarter": {
+        "name": "Step 1 Allowance (Quarterly)",
+        "state_attributes": {
+          "resets": {
+            "name": "Resets",
+            "state": {
+              "day": "Daily (applied over the bill)",
+              "quarter": "Quarterly",
+              "year": "Yearly (from 1 July)"
+            }
+          },
+          "step_1_rate": {
+            "name": "Step 1 rate"
+          },
+          "rate_above": {
+            "name": "Rate above the allowance"
+          },
+          "allowance_this_bill": {
+            "name": "Allowance this bill"
+          },
+          "used_this_bill": {
+            "name": "Used this bill"
+          }
+        }
+      },
+      "water_step_1_allowance_year": {
+        "name": "Step 1 Allowance (Yearly)",
+        "state_attributes": {
+          "resets": {
+            "name": "Resets",
+            "state": {
+              "day": "Daily (applied over the bill)",
+              "quarter": "Quarterly",
+              "year": "Yearly (from 1 July)"
+            }
+          },
+          "step_1_rate": {
+            "name": "Step 1 rate"
+          },
+          "rate_above": {
+            "name": "Rate above the allowance"
+          },
+          "allowance_this_bill": {
+            "name": "Allowance this bill"
+          },
+          "used_this_bill": {
+            "name": "Used this bill"
+          }
+        }
+      },
       "water_plan_import_price": {
         "name": "Usage Price"
       },

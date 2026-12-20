@@ -127,10 +127,13 @@ async def test_water_tariff_counts_the_meter_for_the_price(hass, sydney, freezer
     assert allowance.state == "800" and allowance.attributes["unit_of_measurement"] == "L"
     assert allowance.attributes["resets"] == "day" and allowance.attributes["rate_above"] == pytest.approx(4.89)
     assert allowance.attributes["allowance_this_bill"] == 2400 and allowance.attributes["used_this_bill"] == 3000
+    # The name says how often it resets; the entity ID doesn't (it can't follow a plan)
+    assert allowance.attributes["friendly_name"] == "Water Tariff Step 1 Allowance (Daily)"
     registry = er.async_get(hass)
     for diagnostic in ("sensor.uta_water_meter_size", "sensor.uta_water_step_1_allowance"):
         assert registry.async_get(diagnostic).entity_category == EntityCategory.DIAGNOSTIC
         assert "state_class" not in hass.states.get(diagnostic).attributes  # no long-term statistics
+        assert registry.async_get(diagnostic).options["sensor"]["suggested_display_precision"] == 0  # 800 L, not 800.00
     for gone in ("sensor.uta_water_usage", "sensor.uta_water_usage_cost_total", "sensor.uta_water_fixed_charges_total",
                  "sensor.uta_water_bill_total", "number.uta_water_meter_reading"):
         assert hass.states.get(gone) is None, gone
@@ -303,3 +306,17 @@ async def test_report_this_areas_prices(hass, sydney, freezer, water_entry):
 
 # ----- meter readings by hand and the Meter Reading (maintainer 2026-12-19) ---------------------------------------
 
+
+
+async def test_a_quarterly_allowance_is_named_so(hass, sydney, freezer):
+    """Riverina Water's first step resets each quarter: the name says so, the entity ID stays the same."""
+    plan = _plan("plans/AU/Water/NSW/RiverinaWater/RiverinaWater-Residential-NSW-RiverinaWater-20260701.json")
+    entry = MockConfigEntry(domain=DOMAIN, version=2, title="Riverina Water - Residential",
+                            data={CONF_KIND: KIND_PLAN, CONF_SLUG: "uta_riverinawater_residential"},
+                            options={CONF_PLAN: plan, CONF_PLAN_SOURCE: {CONF_SOURCE: SOURCE_PASTE}})
+    entry.add_to_hass(hass)
+    _hub(hass, entry)
+    await _start(hass, freezer, "2026-12-03T09:00:00+11:00", entry)
+    allowance = hass.states.get("sensor.uta_water_step_1_allowance")
+    assert allowance.attributes["friendly_name"] == "Water Tariff Step 1 Allowance (Quarterly)"
+    assert allowance.attributes["resets"] == "quarter" and "allowance_this_bill" not in allowance.attributes
