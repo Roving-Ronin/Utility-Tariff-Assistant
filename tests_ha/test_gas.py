@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 import pytest
+from homeassistant.const import EntityCategory
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
@@ -108,6 +109,12 @@ async def test_gas_tariff_counts_the_meter_for_the_price(hass, sydney, freezer, 
     assert price.attributes["mj_this_bill"] == pytest.approx(10 * 0.9708 * 38.66, abs=0.1)
     assert _num(hass, "sensor.uta_gas_import_price_m3") == pytest.approx(tiers[-1]["rate"] * 38.66 * 0.9708, abs=1e-6)
     assert hass.states.get("select.uta_gas_active_tariff_plan").state == "AGL - Residential Seniors"
+    # The figures converting m³ to MJ: the home's and the network's, not a plan's, so diagnostics on the Gas Tariff
+    heating, correction = hass.states.get("sensor.uta_gas_heating_value"), hass.states.get("sensor.uta_gas_correction_factor")
+    assert float(heating.state) == 38.66 and heating.attributes["unit_of_measurement"] == "MJ/m³"
+    assert heating.attributes["source"] == "setting" and correction.attributes["source"] == "setting"
+    assert float(correction.state) == 0.9708
+    assert er.async_get(hass).async_get("sensor.uta_gas_heating_value").entity_category == EntityCategory.DIAGNOSTIC
     for gone in ("sensor.uta_gas_usage_mj", "sensor.uta_gas_import_cost_total", "sensor.uta_gas_bill_total",
                  "sensor.uta_gas_cheapest_plan", f"sensor.{SLUG}_bill_estimate_total", "number.uta_gas_meter_reading"):
         assert hass.states.get(gone) is None, gone
@@ -295,6 +302,9 @@ async def test_heating_value_zone_gives_the_days_heating_value(hass, sydney, fre
     assert runtime.factors(date(2026, 12, 2)) == (39.1, 0.9708)  # the zone's value, the setup's correction
     assert runtime.factors(date(2026, 12, 3)) == (39.1, 0.9708)  # not out yet: the latest within 10 days
     assert runtime.factors(date(2026, 12, 20)) == (38.66, 0.9708)  # 18 days old: the setup's figures
+    heating = hass.states.get("sensor.uta_gas_heating_value")
+    assert float(heating.state) == 39.1 and heating.attributes["source"] == "zone"
+    assert heating.attributes["heating_zone"] == "441"
 
     # The settings list household zones only
     result = await hass.config_entries.options.async_init(gas_hub.entry_id)

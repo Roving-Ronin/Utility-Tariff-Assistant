@@ -1152,6 +1152,34 @@
       "gas_supply_charge_rate": {
         "name": "Supply Charge Rate"
       },
+      "gas_heating_value": {
+        "name": "Heating Value",
+        "state_attributes": {
+          "source": {
+            "name": "Source",
+            "state": {
+              "zone": "Victorian heating value zone (AEMO)",
+              "setting": "Your setting",
+              "typical": "Typical"
+            }
+          },
+          "heating_zone": {
+            "name": "Heating value zone"
+          }
+        }
+      },
+      "gas_correction_factor": {
+        "name": "Correction Factor",
+        "state_attributes": {
+          "source": {
+            "name": "Source",
+            "state": {
+              "setting": "Your setting",
+              "typical": "Typical"
+            }
+          }
+        }
+      },
       "gas_plan_import_price_mj": {
         "name": "Import Price (MJ)"
       },

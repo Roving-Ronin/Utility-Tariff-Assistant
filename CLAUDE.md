@@ -218,7 +218,9 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   fuel**: "Electricity Tariff" (identifiers `active_tariff`) and "Gas Tariff" (`active_gas_tariff`; made only once gas
   is used: `gas_sensor` or `gas_active_entry` in Active Tariff's options). Gas entities are named with their device
   (`has_entity_name`, translated): "Import Price (MJ)" on the device page, "Gas Tariff Import Price (MJ)" elsewhere.
-  Entity IDs: `sensor.uta_gas_import_price_mj` / `_m3`, `…_supply_charge_rate`, `select.uta_gas_active_tariff_plan`;
+  Entity IDs: `sensor.uta_gas_import_price_mj` / `_m3`, `…_supply_charge_rate`, `select.uta_gas_active_tariff_plan`,
+  and **diagnostic** `…_heating_value` (MJ/m³) / `…_correction_factor` (maintainer 2026-12-20: the network's and the
+  home's figures, not a plan's; `GasFactorSensor`, today's `factors` with `factors_source`: zone / setting / typical);
   unique IDs `active_gas_tariff_<key>`. Gas plan entries: `{entry_id}_import_price` (`sensor.<slug>_import_price_mj`),
   `_import_price_m3`, `_supply_charge`, `update.<slug>_plan`. Options (`gas_*`): `gas_sensor` (m³, or an energy sensor
   in MJ/kWh), `gas_active_entry`, `gas_heating_value`, `gas_correction`, `gas_heating_zone`, `gas_billing_*` (gas's own

@@ -1,4 +1,5 @@
-"""Gas sensors: the Gas Tariff device on Active Tariff (prices, supply charge rate), and each gas plan's.
+"""Gas sensors: the Gas Tariff device on Active Tariff (prices, supply charge rate, the heating value and correction
+factor used for m³), and each gas plan's.
 
 Named with their device (maintainer 2026-12-11): the Gas Tariff page shows "Import Price (MJ)", elsewhere it's
 "Gas Tariff Import Price (MJ)". Entity IDs are set here, never from the plan: `sensor.uta_gas_*`, and
@@ -10,12 +11,13 @@ from __future__ import annotations
 from typing import Any
 
 from homeassistant.components.sensor import SensorEntity, SensorStateClass
+from homeassistant.const import EntityCategory
 from homeassistant.core import callback
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.util import dt as dt_util
 
-from .const import CONF_SLUG, DOMAIN, GAS_DEVICE, GAS_SLUG, GAS_UNIQUE_ID, signal_gas
+from .const import CONF_GAS_HEATING_ZONE, CONF_SLUG, DOMAIN, GAS_DEVICE, GAS_SLUG, GAS_UNIQUE_ID, signal_gas
 from .engine import gas
 from .gas_runtime import GasPlanRuntime, GasRuntime
 
@@ -57,7 +59,8 @@ class GasTariffEntity(GasEntity):
 
 
 def gas_tariff_entities(runtime: GasRuntime) -> list[SensorEntity]:
-    return [GasPriceSensor(runtime, "MJ"), GasPriceSensor(runtime, "m³"), GasSupplyRateSensor(runtime)]
+    return [GasPriceSensor(runtime, "MJ"), GasPriceSensor(runtime, "m³"), GasSupplyRateSensor(runtime),
+            GasFactorSensor(runtime, "heating_value"), GasFactorSensor(runtime, "correction_factor")]
 
 
 class GasPriceSensor(GasTariffEntity):
@@ -110,6 +113,36 @@ class GasSupplyRateSensor(GasTariffEntity):
         self._attr_native_unit_of_measurement = f"{plan.currency}/d"
         self._attr_native_value = round(plan.supply_rate(dt_util.now().date()), 6)
         self._attr_extra_state_attributes = self._plan()
+
+
+class GasFactorSensor(GasTariffEntity):
+    """The heating value or pressure correction factor converting the meter's m³ to MJ today (maintainer 2026-12-20).
+    The gas network's and the home's figures, not a plan's: the same for every gas plan. Diagnostic: they explain the
+    m³ price rather than being one. Source: the Victorian zone's AEMO value, else the setting, else typical."""
+
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+    _attr_state_class = SensorStateClass.MEASUREMENT
+
+    def __init__(self, runtime: GasRuntime, key: str) -> None:
+        super().__init__(runtime, key)
+        self.key = key
+        if key == "heating_value":
+            self._attr_native_unit_of_measurement = "MJ/m³"
+            self._attr_suggested_display_precision = 2
+            self._attr_icon = "mdi:fire-circle"
+        else:
+            self._attr_suggested_display_precision = 4
+            self._attr_icon = "mdi:gauge"
+
+    def _update(self) -> None:
+        today = dt_util.now().date()
+        values, sources = self.runtime.factors(today), self.runtime.factors_source(today)
+        index = 0 if self.key == "heating_value" else 1
+        self._attr_native_value = values[index]
+        attributes: dict[str, Any] = {"source": sources[index]}
+        if sources[index] == "zone":
+            attributes["heating_zone"] = self.runtime.options.get(CONF_GAS_HEATING_ZONE)
+        self._attr_extra_state_attributes = attributes
 
 
 # ----- a gas plan entry ---------------------------------------------------------------------------------------
