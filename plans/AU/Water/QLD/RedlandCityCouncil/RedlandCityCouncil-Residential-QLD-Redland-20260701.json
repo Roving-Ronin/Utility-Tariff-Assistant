@@ -1,0 +1,87 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Redland",
+  "retailer": "Redland City Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.redland.qld.gov.au/files/assets/public/v/3/rates-fees-and-infringements/documents/rcc-revenue-statement-2026-27.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 415.68,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater fixed access",
+      "kind": "sewerage",
+      "rate": 1008.25,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 415.68
+      },
+      {
+        "mm": 25,
+        "supply_charge": 649.48
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1064.12
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1662.68
+      },
+      {
+        "mm": 50,
+        "supply_charge": 2597.96
+      },
+      {
+        "mm": 80,
+        "supply_charge": 6650.8
+      },
+      {
+        "mm": 100,
+        "supply_charge": 10391.88
+      },
+      {
+        "mm": 150,
+        "supply_charge": 23381.68
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.421,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water fixed access by meter size ($415.68 a year for 20 mm), $4.421/kL usage (bulk water $3.517 + council $0.904), on the quarterly rates notice. The wastewater charge is set in sewer units: $40.33 a unit, a residential lot assessed at 25 units, taken as $1,008.25 a year (check against a Redland rates notice). The revenue statement read showed no separate island water prices. Charges are GST-free. From: Redland City Council: Revenue Statement 2026-2027."
+}

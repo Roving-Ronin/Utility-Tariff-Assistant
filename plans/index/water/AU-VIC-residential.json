@@ -16,6 +16,32 @@
       "source_checked": "2026-12-11"
     },
     {
+      "file": "plans/AU/Water/VIC/CentralHighlandsWater/CentralHighlandsWater-Residential-VIC-CentralHighlandsWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Central Highlands Water",
+      "retailer": "Central Highlands Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/ColibanWater/ColibanWater-Residential-VIC-ColibanWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Coliban Water",
+      "retailer": "Coliban Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/VIC/GreaterWesternWater/GreaterWesternWater-Residential-VIC-GWWCentral-20260701.json",
       "country": "AU",
       "region": "VIC",

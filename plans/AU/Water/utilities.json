@@ -2715,6 +2715,366 @@
           "notes": "Residential water access by meter size ($294 for 20 mm, $459 for 25 mm; larger: 32 mm $754, 40 mm $1,172, 50 mm $1,833, 65 mm $3,098, 80 mm $4,692, 100 mm $7,328), $4.47/kL with no steps, read and billed quarterly; residential wastewater access $1,679 (20 mm) or $2,625 (25 mm), no residential sewer usage charge. Only 20 and 25 mm are sized here (the policy gives wastewater for those two). Council sends rates and water notices and the policy doesn't say which carries which charge; by the library's rule they're taken as on the water notice. Check against a Byron water notice."
         }
       ]
+    },
+    {
+      "utility": "Logan Water",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Logan",
+          "lgas": [
+            "Logan"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.logan.qld.gov.au/residents/rates/charges-and-exemptions/charges-on-my-rate-notice",
+        "document": "Logan City Council: Charges on my rate notice (web page, 2026/27)"
+      },
+      "plans": [
+        {
+          "area": "Logan",
+          "plan": "Residential",
+          "access": {
+            "rate": 342.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.6405
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater (sewerage) charge",
+              "kind": "sewerage",
+              "rate": 878.4,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "notes": "Logan City Council's water and wastewater, on its quarterly rate notice: water service $85.50 a quarter ($342 a year), wastewater $219.60 a quarter ($878.40 a year) for a standard residential property, and $4.6405/kL usage: the Queensland Government bulk water charge ($3.5170/kL in 2026/27) plus council's $1.1235/kL."
+        }
+      ]
+    },
+    {
+      "utility": "Redland City Council",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Redland",
+          "lgas": [
+            "Redland"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.redland.qld.gov.au/files/assets/public/v/3/rates-fees-and-infringements/documents/rcc-revenue-statement-2026-27.pdf",
+        "document": "Redland City Council: Revenue Statement 2026-2027"
+      },
+      "plans": [
+        {
+          "area": "Redland",
+          "plan": "Residential",
+          "access": {
+            "rate": 415.68,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.421
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater fixed access",
+              "kind": "sewerage",
+              "rate": 1008.25,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 415.68
+              },
+              {
+                "mm": 25,
+                "supply_charge": 649.48
+              },
+              {
+                "mm": 32,
+                "supply_charge": 1064.12
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1662.68
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2597.96
+              },
+              {
+                "mm": 80,
+                "supply_charge": 6650.8
+              },
+              {
+                "mm": 100,
+                "supply_charge": 10391.88
+              },
+              {
+                "mm": 150,
+                "supply_charge": 23381.68
+              }
+            ]
+          },
+          "notes": "Water fixed access by meter size ($415.68 a year for 20 mm), $4.421/kL usage (bulk water $3.517 + council $0.904), on the quarterly rates notice. The wastewater charge is set in sewer units: $40.33 a unit, a residential lot assessed at 25 units, taken as $1,008.25 a year (check against a Redland rates notice). The revenue statement read showed no separate island water prices."
+        }
+      ]
+    },
+    {
+      "utility": "Townsville City Council",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Townsville",
+          "lgas": [
+            "Townsville"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.townsville.qld.gov.au/__data/assets/pdf_file/0030/278706/Schedule-of-Rates-and-Charges-2026-2027.pdf",
+        "document": "Townsville City Council: Schedule of Rates and Charges 2026/2027"
+      },
+      "plans": [
+        {
+          "area": "Townsville",
+          "plan": "Residential Standard Plan",
+          "access": {
+            "rate": 1175.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 772,
+                "rate": 0.0
+              },
+              {
+                "rate": 4.5
+              }
+            ],
+            "reset": "year"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Residential sewerage",
+              "kind": "sewerage",
+              "rate": 924.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "notes": "The default residential plan: $1,175 a year covers up to 772 kL in the consumption year, then $4.50/kL excess; residential sewerage $924 a year. Owners can opt into the Water Watchers Plan instead (each August)."
+        },
+        {
+          "area": "Townsville",
+          "plan": "Residential Water Watchers Plan",
+          "access": {
+            "rate": 531.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 2.13
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Residential sewerage",
+              "kind": "sewerage",
+              "rate": 924.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "notes": "The opt-in two-part plan: $531 a year fixed access and $2.13/kL for all water used; residential sewerage $924 a year. Without opting in, a home is on the Standard Plan."
+        }
+      ]
+    },
+    {
+      "utility": "Cairns Regional Council",
+      "state": "QLD",
+      "areas": [
+        {
+          "area": "Cairns",
+          "lgas": [
+            "Cairns"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.cairns.qld.gov.au/__data/assets/pdf_file/0011/735383/Clause-No.-5.7.pdf",
+        "document": "Cairns Regional Council: Special Budget Meeting 17 June 2026, clauses 5.6 (sewerage) and 5.7 (water utility charges 2026/27)"
+      },
+      "plans": [
+        {
+          "area": "Cairns",
+          "plan": "Residential",
+          "access": {
+            "rate": 473.2,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 2.05
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Residential sewerage standard charge",
+              "kind": "sewerage",
+              "rate": 1030.8,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "notes": "Residential water access $473.20 a year and $2.05/kL, meters read and usage accounts issued three times a year; residential sewerage standard charge $1,030.80 a year (clause 5.6). The resolutions don't say which charges are on the rates notice and which on the water usage account; by the library's rule they're taken as on the water notice."
+        }
+      ]
+    },
+    {
+      "utility": "Central Highlands Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "Central Highlands Water",
+          "lgas": [
+            "Ballarat",
+            "Hepburn",
+            "Central Goldfields",
+            "Pyrenees"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://cdn.chw.net.au/chwmedia/chw/home_business/26-27%20fees%20and%20tariffs/2026-27-published-pricing-schedule-final-approved-25-06-2026.pdf",
+        "document": "Central Highlands Water: Pricing schedule 1 July 2026 to 30 June 2027"
+      },
+      "plans": [
+        {
+          "area": "Central Highlands Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 250.04,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 175,
+                "rate": 2.4724
+              },
+              {
+                "rate": 2.9672
+              }
+            ],
+            "reset": "year"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater access fee",
+              "kind": "sewerage",
+              "rate": 829.36,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "notes": "Residential water access $250.04 a year, $2.4724/kL for the first 175 kL a year then $2.9672/kL; wastewater access $829.36 a year. Amphitheatre, Raglan and Redbank pay lower usage prices ($1.1488 / $1.4921), and a group of small towns has its own wastewater line: not separate plans."
+        }
+      ]
+    },
+    {
+      "utility": "Coliban Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "Coliban Water",
+          "lgas": [
+            "Greater Bendigo",
+            "Mount Alexander",
+            "Loddon",
+            "Campaspe"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://coliban.com.au/files/2026-06/Coliban_Water_Schedule_of_Fees_and_Charges_2026-2027.pdf",
+        "document": "Coliban Water: Schedule of Fees and Charges 2026-2027"
+      },
+      "plans": [
+        {
+          "area": "Coliban Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 295.54,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 2.9028
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage access",
+              "kind": "sewerage",
+              "rate": 888.22,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 295.54
+              },
+              {
+                "mm": 25,
+                "supply_charge": 461.82
+              },
+              {
+                "mm": 32,
+                "supply_charge": 756.67
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1182.35
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1847.45
+              },
+              {
+                "mm": 80,
+                "supply_charge": 4729.53
+              },
+              {
+                "mm": 100,
+                "supply_charge": 7389.92
+              },
+              {
+                "mm": 150,
+                "supply_charge": 16627.35
+              }
+            ]
+          },
+          "notes": "Water access by meter size ($295.54 a year for 20 mm or less), treated water $2.9028/kL with no steps, sewerage access $888.22 a year (no residential sewer usage charge). Untreated supplies ($1.4511/kL: Borung, Dingee, Jarklin, Macorna, Mitiamo, Mysia, Wychitella, parts of Elmore, Goornong, Kyneton) and Elmore's sewer rebate are not separate plans. Macedon Ranges towns Coliban supplies aren't mapped here (Greater Western Water's area there)."
+        }
+      ]
     }
   ]
 }

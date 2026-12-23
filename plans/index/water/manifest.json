@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-23T15:22:24Z",
+  "updated_at": "2026-12-23T15:55:20Z",
   "parts": [
     {
       "country": "AU",
@@ -72,13 +72,17 @@
       "region": "QLD",
       "customer_type": "residential",
       "file": "plans/index/water/AU-QLD-residential.json",
-      "plans": 4,
-      "ongoing": 4,
+      "plans": 9,
+      "ongoing": 9,
       "last_end": null,
       "dnsps": [
+        "Cairns",
         "Gold Coast",
+        "Logan",
         "Moreton Bay",
         "Noosa",
+        "Redland",
+        "Townsville",
         "Urban Utilities"
       ]
     },
@@ -111,11 +115,13 @@
       "region": "VIC",
       "customer_type": "residential",
       "file": "plans/index/water/AU-VIC-residential.json",
-      "plans": 5,
-      "ongoing": 5,
+      "plans": 7,
+      "ongoing": 7,
       "last_end": null,
       "dnsps": [
         "Barwon Water",
+        "Central Highlands Water",
+        "Coliban Water",
         "GWW Central",
         "GWW Western",
         "South East Water",

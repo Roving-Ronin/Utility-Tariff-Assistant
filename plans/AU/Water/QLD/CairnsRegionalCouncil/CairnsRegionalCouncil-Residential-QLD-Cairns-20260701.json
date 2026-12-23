@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Cairns",
+  "retailer": "Cairns Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.cairns.qld.gov.au/__data/assets/pdf_file/0011/735383/Clause-No.-5.7.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 473.2,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Residential sewerage standard charge",
+      "kind": "sewerage",
+      "rate": 1030.8,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.05,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water access $473.20 a year and $2.05/kL, meters read and usage accounts issued three times a year; residential sewerage standard charge $1,030.80 a year (clause 5.6). The resolutions don't say which charges are on the rates notice and which on the water usage account; by the library's rule they're taken as on the water notice. Charges are GST-free. From: Cairns Regional Council: Special Budget Meeting 17 June 2026, clauses 5.6 (sewerage) and 5.7 (water utility charges 2026/27)."
+}

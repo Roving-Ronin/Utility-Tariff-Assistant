@@ -1,0 +1,87 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Coliban Water",
+  "retailer": "Coliban Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://coliban.com.au/files/2026-06/Coliban_Water_Schedule_of_Fees_and_Charges_2026-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 295.54,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access",
+      "kind": "sewerage",
+      "rate": 888.22,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 295.54
+      },
+      {
+        "mm": 25,
+        "supply_charge": 461.82
+      },
+      {
+        "mm": 32,
+        "supply_charge": 756.67
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1182.35
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1847.45
+      },
+      {
+        "mm": 80,
+        "supply_charge": 4729.53
+      },
+      {
+        "mm": 100,
+        "supply_charge": 7389.92
+      },
+      {
+        "mm": 150,
+        "supply_charge": 16627.35
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.9028,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water access by meter size ($295.54 a year for 20 mm or less), treated water $2.9028/kL with no steps, sewerage access $888.22 a year (no residential sewer usage charge). Untreated supplies ($1.4511/kL: Borung, Dingee, Jarklin, Macorna, Mitiamo, Mysia, Wychitella, parts of Elmore, Goornong, Kyneton) and Elmore's sewer rebate are not separate plans. Macedon Ranges towns Coliban supplies aren't mapped here (Greater Western Water's area there). Charges are GST-free. From: Coliban Water: Schedule of Fees and Charges 2026-2027."
+}

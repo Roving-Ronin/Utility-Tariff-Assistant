@@ -1,0 +1,59 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Townsville",
+  "retailer": "Townsville City Council",
+  "plan": "Residential Standard Plan",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.townsville.qld.gov.au/__data/assets/pdf_file/0030/278706/Schedule-of-Rates-and-Charges-2026-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1175.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Residential sewerage",
+      "kind": "sewerage",
+      "rate": 924.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 772,
+            "rate": 0.0
+          },
+          {
+            "rate": 4.5
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "The default residential plan: $1,175 a year covers up to 772 kL in the consumption year, then $4.50/kL excess; residential sewerage $924 a year. Owners can opt into the Water Watchers Plan instead (each August). Charges are GST-free. From: Townsville City Council: Schedule of Rates and Charges 2026/2027."
+}
