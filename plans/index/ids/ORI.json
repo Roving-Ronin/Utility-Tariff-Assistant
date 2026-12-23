@@ -374,6 +374,24 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "ORI1133211MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-ORI1133211MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133211MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133213MRE3": [
       {
         "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-QLD-Energex-20261001.json",
@@ -391,6 +409,63 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133213MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1)",
+        "plan_id": "ORI1133213MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133214MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL2-ORI1133214MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL2)",
+        "plan_id": "ORI1133214MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133219MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1CL2-ORI1133219MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1 + CL2)",
+        "plan_id": "ORI1133219MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133221MRE3": [
@@ -490,11 +565,29 @@
         "plan_id": "ORI1133223MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133223MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133223MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133224MRE3": [
@@ -588,12 +681,31 @@
         "plan_id": "ORI1133226MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133226MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1CL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1 + CL2)",
+        "plan_id": "ORI1133226MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133227MRE3": [
@@ -672,7 +784,7 @@
         "plan_id": "ORI1133229MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -681,6 +793,28 @@
           "4352"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133229MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-ORI1133229MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1)",
+        "plan_id": "ORI1133229MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "4352"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133230MRE3": [
@@ -713,12 +847,31 @@
         "plan_id": "ORI1133231MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133231MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL2)",
+        "plan_id": "ORI1133231MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133232MRE5": [
@@ -966,12 +1119,31 @@
         "plan_id": "ORI1133243MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133243MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1)",
+        "plan_id": "ORI1133243MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133244MRE5": [
@@ -1234,11 +1406,29 @@
         "plan_id": "ORI1133257MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133257MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133257MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133259MRE3": [
@@ -1252,12 +1442,31 @@
         "plan_id": "ORI1133259MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133259MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
+        "plan_id": "ORI1133259MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133260MRE5": [
@@ -1373,12 +1582,31 @@
         "plan_id": "ORI1133265MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133265MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL2)",
+        "plan_id": "ORI1133265MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133269MRE2": [
@@ -1700,12 +1928,31 @@
         "plan_id": "ORI1133287MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133287MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-ORI1133287MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
+        "plan_id": "ORI1133287MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133288MRE3": [
@@ -1719,12 +1966,31 @@
         "plan_id": "ORI1133288MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133288MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL2-ORI1133288MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL2)",
+        "plan_id": "ORI1133288MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133289MRE3": [
@@ -1738,11 +2004,29 @@
         "plan_id": "ORI1133289MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133289MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-ORI1133289MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133289MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133290MRE3": [
@@ -1756,12 +2040,31 @@
         "plan_id": "ORI1133290MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133290MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1-ORI1133290MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1)",
+        "plan_id": "ORI1133290MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133291MRE3": [
@@ -1953,12 +2256,31 @@
         "plan_id": "ORI1133298MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133298MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1)",
+        "plan_id": "ORI1133298MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133299MRE3": [
@@ -1990,12 +2312,31 @@
         "plan_id": "ORI1133300MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133300MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133300MRE6-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL2)",
+        "plan_id": "ORI1133300MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133302MRE6": [
@@ -2132,6 +2473,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1133306MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133306MRE6-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1 + CL2)",
+        "plan_id": "ORI1133306MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133310MRE5": [
       {
         "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-Energex-20261001.json",
@@ -2148,6 +2508,24 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133310MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133310MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133314MRE3": [
@@ -2406,6 +2784,24 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1133346MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-ORI1133346MRE6-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133346MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133347MRE5": [
       {
         "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133347MRE5-QLD-Energex-20261001.json",
@@ -2417,12 +2813,31 @@
         "plan_id": "ORI1133347MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133347MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133347MRE6-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1 + CL2)",
+        "plan_id": "ORI1133347MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133348MRE5": [
@@ -2436,12 +2851,31 @@
         "plan_id": "ORI1133348MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133348MRE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133348MRE6-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1)",
+        "plan_id": "ORI1133348MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133349MRE7": [
@@ -2455,12 +2889,31 @@
         "plan_id": "ORI1133349MRE7",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133349MRE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133349MRE8-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL2)",
+        "plan_id": "ORI1133349MRE8",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133350MRE3": [
@@ -2618,12 +3071,31 @@
         "plan_id": "ORI1133423MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133423MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI1133423MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133424MRE3": [
@@ -2637,12 +3109,31 @@
         "plan_id": "ORI1133424MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133424MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1CL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI1133424MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133425MRE5": [
@@ -2746,11 +3237,29 @@
         "plan_id": "ORI1133430MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133430MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133430MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133432MRE5": [
@@ -2829,12 +3338,31 @@
         "plan_id": "ORI1133438MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133438MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI1133438MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133440MRE2": [
@@ -2931,6 +3459,81 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1133464MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-ORI1133464MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133464MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133465MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1-ORI1133465MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI1133465MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133466MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL2-ORI1133466MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI1133466MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133467MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1CL2-ORI1133467MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI1133467MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133623MRE6": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-Ausgrid-20261217.json",
@@ -2949,6 +3552,99 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133631MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133631MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133635MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI1133635MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1 + CL2)",
+        "plan_id": "ORI1133635MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133639MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-ORI1133639MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133639MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133640MRE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL2)",
+        "plan_id": "ORI1133640MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1133643MRE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI1133643MRE4-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1 + CL2)",
+        "plan_id": "ORI1133643MRE4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -5355,12 +6051,31 @@
         "plan_id": "ORI1153081MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1153081MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1)",
+        "plan_id": "ORI1153081MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1153082MRE2": [
@@ -7326,12 +8041,31 @@
         "plan_id": "ORI1165367MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165367MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1 + CL2)",
+        "plan_id": "ORI1165367MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165375MRE1": [
@@ -7656,11 +8390,29 @@
         "plan_id": "ORI1165415MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165415MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165415MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165415MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165416MRE1": [
@@ -7857,12 +8609,31 @@
         "plan_id": "ORI1165427MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165427MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1CL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1 + CL2)",
+        "plan_id": "ORI1165427MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165432MRE1": [
@@ -8106,12 +8877,31 @@
         "plan_id": "ORI1165443MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165443MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL2)",
+        "plan_id": "ORI1165443MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165446MRE1": [
@@ -8514,12 +9304,31 @@
         "plan_id": "ORI1165473MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165473MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165473MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL2)",
+        "plan_id": "ORI1165473MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165474MRE1": [
@@ -8533,12 +9342,31 @@
         "plan_id": "ORI1165474MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165474MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165474MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1)",
+        "plan_id": "ORI1165474MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165479MRE1": [
@@ -9108,12 +9936,31 @@
         "plan_id": "ORI1202128MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202128MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryChargeCL1-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1)",
+        "plan_id": "ORI1202128MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202129MRE2": [
@@ -9127,12 +9974,31 @@
         "plan_id": "ORI1202129MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202129MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryChargeCL2-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL2)",
+        "plan_id": "ORI1202129MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202130MRE2": [
@@ -9146,12 +10012,31 @@
         "plan_id": "ORI1202130MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202130MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryChargeCL1CL2-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge (CL1 + CL2)",
+        "plan_id": "ORI1202130MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202131MRE2": [
@@ -9165,11 +10050,29 @@
         "plan_id": "ORI1202131MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202131MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryCharge-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Charge",
+        "plan_id": "ORI1202131MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202132MRE2": [
@@ -9314,12 +10217,31 @@
         "plan_id": "ORI1202294MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202294MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL2-ORI1202294MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL2)",
+        "plan_id": "ORI1202294MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202296MRE1": [
@@ -9558,12 +10480,31 @@
         "plan_id": "ORI1202311MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202311MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1CL2-ORI1202311MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1 + CL2)",
+        "plan_id": "ORI1202311MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202312MRE1": [
@@ -9698,12 +10639,31 @@
         "plan_id": "ORI1202320MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202320MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1)",
+        "plan_id": "ORI1202320MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202326MRE1": [
@@ -9717,11 +10677,29 @@
         "plan_id": "ORI1202326MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202326MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202326MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202327MRE1": [
@@ -9735,12 +10713,31 @@
         "plan_id": "ORI1202327MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202327MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1-ORI1202327MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1)",
+        "plan_id": "ORI1202327MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202329MRE1": [
@@ -10011,11 +11008,29 @@
         "plan_id": "ORI1202357MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202357MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-ORI1202357MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202357MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202358MRE1": [
@@ -10246,12 +11261,31 @@
         "plan_id": "ORI1202388MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202388MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202388MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1)",
+        "plan_id": "ORI1202388MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202391MRE1": [
@@ -10322,12 +11356,31 @@
         "plan_id": "ORI1202402MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202402MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202402MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1 + CL2)",
+        "plan_id": "ORI1202402MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202406MRE1": [
@@ -10359,11 +11412,29 @@
         "plan_id": "ORI1202408MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202408MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202408MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1202408MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202410MRE1": [
@@ -10377,12 +11448,31 @@
         "plan_id": "ORI1202410MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202410MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202410MRE2-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL2)",
+        "plan_id": "ORI1202410MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202416MRE1": [
@@ -10848,12 +11938,31 @@
         "plan_id": "ORI1206301MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1206301MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL1-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL1)",
+        "plan_id": "ORI1206301MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1206302MRE1": [
@@ -10867,12 +11976,31 @@
         "plan_id": "ORI1206302MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1206302MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL2-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL2)",
+        "plan_id": "ORI1206302MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1206303MRE1": [
@@ -10886,11 +12014,29 @@
         "plan_id": "ORI1206303MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1206303MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryEarner-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner",
+        "plan_id": "ORI1206303MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1206304MRE1": [
@@ -10904,12 +12050,31 @@
         "plan_id": "ORI1206304MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-20",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1206304MRE2": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BatteryEarnerCL1CL2-QLD-Energex-20261221.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Battery Earner (CL1 + CL2)",
+        "plan_id": "ORI1206304MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-21",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1206305MRE1": [
@@ -14900,6 +16065,25 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI909017MRE12": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-ORI909017MRE12-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL2)",
+        "plan_id": "ORI909017MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI909018MRE5": [
       {
         "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI909018MRE5-ACT-Evoenergy-20261001.json",
@@ -15013,12 +16197,31 @@
         "plan_id": "ORI909029MRE11",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI909029MRE12": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI909029MRE12-QLD-Energex-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1)",
+        "plan_id": "ORI909029MRE12",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI909034MRE5": [

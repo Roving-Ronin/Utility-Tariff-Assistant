@@ -6265,6 +6265,217 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SUM1228250MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1CL2-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1228250MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228251MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1228251MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228252MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL2-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1228252MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228253MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaver-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1228253MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228254MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverdemand-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (demand)",
+        "plan_id": "SUM1228254MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228255MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1demand-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1, demand)",
+        "plan_id": "SUM1228255MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228256MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL2demand-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2, demand)",
+        "plan_id": "SUM1228256MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228257MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1CL2demand-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2, demand)",
+        "plan_id": "SUM1228257MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228258MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1CL2-SUM1228258MRE1-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1228258MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228259MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL1-SUM1228259MRE1-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1228259MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1228260MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/Sumo/Sumo-SummerSaverCL2-SUM1228260MRE1-QLD-Energex-20261216.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1228260MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "SUM1228261MRE1": [
       {
         "file": "plans/AU/Electricity/SA/Sumo/Sumo-SummerSaver-SA-SAPowerNetworks-20261216.json",

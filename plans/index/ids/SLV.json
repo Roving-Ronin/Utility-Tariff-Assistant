@@ -190,6 +190,24 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "SLV1228221MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/EziPower/EziPower-Basic-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Basic",
+        "plan_id": "SLV1228221MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "SLV1228222MRE1": [
       {
         "file": "plans/AU/Electricity/SA/EziPower/EziPower-Basic-SA-SAPowerNetworks-20261215.json",
@@ -450,6 +468,24 @@
         "plan": "Ezi Peak Business",
         "plan_id": "SLV1230750MBE1",
         "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SLV1230751MRE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/EziPower/EziPower-Peak-QLD-Energex-20261218.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak",
+        "plan_id": "SLV1230751MRE1",
+        "customer_type": "residential",
         "effective_from": "2026-12-18",
         "effective_to": "2028-06-30",
         "plan_types": [

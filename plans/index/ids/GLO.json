@@ -1594,11 +1594,29 @@
         "plan_id": "GLO1176088MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176088MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRate-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate)-Energex",
+        "plan_id": "GLO1176088MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176089MRE2": [
@@ -1612,12 +1630,31 @@
         "plan_id": "GLO1176089MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176089MRE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateCTL-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate CTL)-Energex",
+        "plan_id": "GLO1176089MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176090MRE2": [
