@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Central Tablelands",
+  "retailer": "Central Tablelands Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.ctw.nsw.gov.au/water-account/fees-and-charges/",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 424.0,
+    "unit": "per_year"
+  },
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 424.0
+      },
+      {
+        "mm": 25,
+        "supply_charge": 663.0
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1086.0
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1696.0
+      },
+      {
+        "mm": 50,
+        "supply_charge": 2650.0
+      },
+      {
+        "mm": 80,
+        "supply_charge": 6784.0
+      },
+      {
+        "mm": 100,
+        "supply_charge": 10600.0
+      },
+      {
+        "mm": 150,
+        "supply_charge": 23850.0
+      },
+      {
+        "mm": 200,
+        "supply_charge": 42400.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.33,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Central Tablelands County Council (water only, no sewer): availability charge by meter size ($424 a year for 20 mm) and $4.33/kL residential/rural with no steps, on its quarterly water account (with the access charges). Supplies Blayney, Carcoar, Lyndhurst, Mandurama and Millthorpe (Blayney), Grenfell and Quandialla (Weddin), and Canowindra, Cargo, Cudal, Eugowra, Manildra and Moorbel (Cabonne; Cargo's postcode 2800 is mostly Orange, so not mapped), plus rural customers around Cowra. Sewer is the shire councils' (their rates notices), so not in this plan. Charges are GST-free. From: Central Tablelands Water: Fees and Charges (web page, 2026/27)."
+}

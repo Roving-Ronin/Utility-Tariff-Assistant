@@ -1,0 +1,91 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Shoalhaven",
+  "retailer": "Shoalhaven City Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.shoalwater.nsw.gov.au/Your-account/Fees-and-charges/Water-and-sewer-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 176.0,
+    "unit": "per_year",
+    "billed_on": "water_bill"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewer charge",
+      "kind": "sewerage",
+      "rate": 1199.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 176.0,
+        "charges": {
+          "sewerage": 1199.0
+        }
+      },
+      {
+        "mm": 25,
+        "supply_charge": 294.0,
+        "charges": {
+          "sewerage": 1671.0
+        }
+      },
+      {
+        "mm": 32,
+        "supply_charge": 473.0,
+        "charges": {
+          "sewerage": 2552.0
+        }
+      },
+      {
+        "mm": 40,
+        "supply_charge": 743.0,
+        "charges": {
+          "sewerage": 3384.0
+        }
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1166.0,
+        "charges": {
+          "sewerage": 4785.0
+        }
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.03,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Shoalhaven Water (Shoalhaven City Council). One usage price, no steps. Water and sewer charges rise with the meter size (20-50 mm here; larger sizes are in the council's Fees and Charges). Billed quarterly on the water account, meters read about every 90 days. The web page gives no year: its usage price ($3.03/kL) is the one the adopted 2026-27 budget set. Charges are GST-free. From: Shoalhaven Water: Water and sewer charges (web page, 2026-27: usage $3.03/kL as in the adopted 2026-27 budget)."
+}

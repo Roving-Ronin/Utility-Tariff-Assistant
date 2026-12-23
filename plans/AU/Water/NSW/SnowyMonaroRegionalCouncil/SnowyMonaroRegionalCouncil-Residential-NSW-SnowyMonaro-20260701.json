@@ -1,0 +1,126 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Snowy Monaro",
+  "retailer": "Snowy Monaro Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.snowymonaro.nsw.gov.au/files/assets/public/v/4/council/fees-amp-charges/2026%E2%80%932027-adopted-fees-and-charges-30-06-2026.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 351.0,
+    "unit": "per_year",
+    "billed_on": "water_bill"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater access",
+      "kind": "sewerage",
+      "rate": 1224.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 351.0,
+        "charges": {
+          "sewerage": 1224.0
+        }
+      },
+      {
+        "mm": 25,
+        "supply_charge": 549.0,
+        "charges": {
+          "sewerage": 1911.0
+        }
+      },
+      {
+        "mm": 32,
+        "supply_charge": 900.0,
+        "charges": {
+          "sewerage": 3132.0
+        }
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1404.0,
+        "charges": {
+          "sewerage": 4893.0
+        }
+      },
+      {
+        "mm": 50,
+        "supply_charge": 2193.0,
+        "charges": {
+          "sewerage": 7644.0
+        }
+      },
+      {
+        "mm": 65,
+        "supply_charge": 3708.0,
+        "charges": {
+          "sewerage": 12918.0
+        }
+      },
+      {
+        "mm": 75,
+        "supply_charge": 4935.0,
+        "charges": {
+          "sewerage": 17199.0
+        }
+      },
+      {
+        "mm": 80,
+        "supply_charge": 5616.0,
+        "charges": {
+          "sewerage": 19569.0
+        }
+      },
+      {
+        "mm": 100,
+        "supply_charge": 8775.0,
+        "charges": {
+          "sewerage": 30576.0
+        }
+      },
+      {
+        "mm": 150,
+        "supply_charge": 19743.0,
+        "charges": {
+          "sewerage": 68793.0
+        }
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.17,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential potable water $4.17/kL, no steps (Eucumbene Cove's non-potable water is free); residential wastewater has no usage charge. The residential water access charge is new for 2026-27 ($351 for 20 mm); larger connections pay the non-residential access charges, and wastewater access rises with the connection size too. Water and wastewater are billed three times a year (from July, November and March), the annual charges in three equal parts. Charges are GST-free. From: Snowy Monaro Regional Council: Fees and Charges 2026-2027 (adopted 26 June 2026), pages 78-80."
+}

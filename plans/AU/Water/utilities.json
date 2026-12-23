@@ -1884,6 +1884,570 @@
           "notes": "Water usage: Tariff 1, then Tariff 2 over 5 kL a day averaged over each billing cycle. The water availability charge is on the council's rates notice, so it isn't in this plan (the library covers the water notice only). The sewerage charge is taken as on the water notice (the price list doesn't say)."
         }
       ]
+    },
+    {
+      "utility": "Shoalhaven City Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Shoalhaven",
+          "lgas": [
+            "Shoalhaven"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.shoalwater.nsw.gov.au/Your-account/Fees-and-charges/Water-and-sewer-charges",
+        "document": "Shoalhaven Water: Water and sewer charges (web page, 2026-27: usage $3.03/kL as in the adopted 2026-27 budget)"
+      },
+      "plans": [
+        {
+          "area": "Shoalhaven",
+          "plan": "Residential",
+          "access": {
+            "rate": 176.0,
+            "unit": "per_year",
+            "billed_on": "water_bill"
+          },
+          "usage": {
+            "rate": 3.03
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewer charge",
+              "kind": "sewerage",
+              "rate": 1199.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 176.0,
+                "charges": {
+                  "sewerage": 1199.0
+                }
+              },
+              {
+                "mm": 25,
+                "supply_charge": 294.0,
+                "charges": {
+                  "sewerage": 1671.0
+                }
+              },
+              {
+                "mm": 32,
+                "supply_charge": 473.0,
+                "charges": {
+                  "sewerage": 2552.0
+                }
+              },
+              {
+                "mm": 40,
+                "supply_charge": 743.0,
+                "charges": {
+                  "sewerage": 3384.0
+                }
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1166.0,
+                "charges": {
+                  "sewerage": 4785.0
+                }
+              }
+            ]
+          },
+          "notes": "Shoalhaven Water (Shoalhaven City Council). One usage price, no steps. Water and sewer charges rise with the meter size (20-50 mm here; larger sizes are in the council's Fees and Charges). Billed quarterly on the water account, meters read about every 90 days. The web page gives no year: its usage price ($3.03/kL) is the one the adopted 2026-27 budget set."
+        }
+      ]
+    },
+    {
+      "utility": "Eurobodalla Shire Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Eurobodalla",
+          "lgas": [
+            "Eurobodalla"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.esc.nsw.gov.au/__data/assets/pdf_file/0004/266701/Operational-Plan-2026-27.pdf",
+        "document": "Eurobodalla Shire Council: Operational Plan 2026-27, Revenue Policy, pages 81-85"
+      },
+      "plans": [
+        {
+          "area": "Eurobodalla",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.37
+          },
+          "notes": "Water usage $4.37/kL, no steps, on the water usage account sent three times a year (April, August, December); an account for 0-2 kL is charged a $10 minimum (not in this plan). The water access charge ($426 for 20 mm) and the residential sewer charge ($1,230) are on the annual rates notice, so they aren't in this plan (the library covers the water notice only). Residential sewer has no usage charge."
+        }
+      ]
+    },
+    {
+      "utility": "Bega Valley Shire Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Bega Valley",
+          "lgas": [
+            "Bega Valley"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.begavalley.nsw.gov.au/For-Residents/Rates-and-Charges/Rates-Explained/Water-and-Sewerage-charges",
+        "document": "Bega Valley Shire Council: Water and Sewerage charges (web page, 2026-27)"
+      },
+      "plans": [
+        {
+          "area": "Bega Valley",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.1
+          },
+          "notes": "Water usage $4.10/kL, no steps, billed four times a year. The water access charge ($326 a year for 20 mm, rising with the square of the connection size) and the residential sewer access charge ($1,645) are on the annual rates and charges notice, so they aren't in this plan (the library covers the water notice only). Residential sewer has no usage charge."
+        }
+      ]
+    },
+    {
+      "utility": "Snowy Monaro Regional Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Snowy Monaro",
+          "lgas": [
+            "Snowy Monaro"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.snowymonaro.nsw.gov.au/files/assets/public/v/4/council/fees-amp-charges/2026%E2%80%932027-adopted-fees-and-charges-30-06-2026.pdf",
+        "document": "Snowy Monaro Regional Council: Fees and Charges 2026-2027 (adopted 26 June 2026), pages 78-80"
+      },
+      "plans": [
+        {
+          "area": "Snowy Monaro",
+          "plan": "Residential",
+          "access": {
+            "rate": 351.0,
+            "unit": "per_year",
+            "billed_on": "water_bill"
+          },
+          "usage": {
+            "rate": 4.17
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater access",
+              "kind": "sewerage",
+              "rate": 1224.0,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 351.0,
+                "charges": {
+                  "sewerage": 1224.0
+                }
+              },
+              {
+                "mm": 25,
+                "supply_charge": 549.0,
+                "charges": {
+                  "sewerage": 1911.0
+                }
+              },
+              {
+                "mm": 32,
+                "supply_charge": 900.0,
+                "charges": {
+                  "sewerage": 3132.0
+                }
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1404.0,
+                "charges": {
+                  "sewerage": 4893.0
+                }
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2193.0,
+                "charges": {
+                  "sewerage": 7644.0
+                }
+              },
+              {
+                "mm": 65,
+                "supply_charge": 3708.0,
+                "charges": {
+                  "sewerage": 12918.0
+                }
+              },
+              {
+                "mm": 75,
+                "supply_charge": 4935.0,
+                "charges": {
+                  "sewerage": 17199.0
+                }
+              },
+              {
+                "mm": 80,
+                "supply_charge": 5616.0,
+                "charges": {
+                  "sewerage": 19569.0
+                }
+              },
+              {
+                "mm": 100,
+                "supply_charge": 8775.0,
+                "charges": {
+                  "sewerage": 30576.0
+                }
+              },
+              {
+                "mm": 150,
+                "supply_charge": 19743.0,
+                "charges": {
+                  "sewerage": 68793.0
+                }
+              }
+            ]
+          },
+          "notes": "Residential potable water $4.17/kL, no steps (Eucumbene Cove's non-potable water is free); residential wastewater has no usage charge. The residential water access charge is new for 2026-27 ($351 for 20 mm); larger connections pay the non-residential access charges, and wastewater access rises with the connection size too. Water and wastewater are billed three times a year (from July, November and March), the annual charges in three equal parts."
+        }
+      ]
+    },
+    {
+      "utility": "Oberon Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Oberon",
+          "lgas": [
+            "Oberon"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.oberon.nsw.gov.au/Rates-and-Finance/Rates",
+        "document": "Oberon Council: Rates (web page, 2026/27)"
+      },
+      "plans": [
+        {
+          "area": "Oberon",
+          "plan": "Residential",
+          "access": {
+            "rate": 511.1,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.36
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Residential sewer access",
+              "kind": "sewerage",
+              "rate": 253.5,
+              "unit": "per_year"
+            },
+            {
+              "id": "sewerage_usage",
+              "name": "Residential sewer usage (fixed)",
+              "kind": "sewerage",
+              "rate": 682.0,
+              "unit": "per_year"
+            }
+          ],
+          "notes": "Oberon township. Water consumption $4.36/kL, no steps. The residential wastewater charge is $935.50 a year: an access charge ($253.50) and a fixed residential usage charge ($682.00). Charges taken as on the water notice (the page doesn't say which notice carries them)."
+        }
+      ]
+    },
+    {
+      "utility": "Port Macquarie-Hastings Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Port Macquarie-Hastings",
+          "lgas": [
+            "Port Macquarie-Hastings"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.pmhc.nsw.gov.au/Residents/Rates-charges/Fees-and-charges",
+        "document": "Port Macquarie-Hastings Council: Fees and charges (web page, 2026/27)"
+      },
+      "plans": [
+        {
+          "area": "Port Macquarie-Hastings",
+          "plan": "Residential",
+          "access": {
+            "rate": 212.68,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 270,
+                "rate": 4.44
+              },
+              {
+                "rate": 8.84
+              }
+            ],
+            "reset": "year"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Wastewater (connected or available)",
+              "kind": "sewerage",
+              "rate": 1223.95,
+              "unit": "per_year"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 212.68
+              },
+              {
+                "mm": 25,
+                "supply_charge": 332.6
+              },
+              {
+                "mm": 32,
+                "supply_charge": 544.4
+              },
+              {
+                "mm": 40,
+                "supply_charge": 848.28
+              },
+              {
+                "mm": 50,
+                "supply_charge": 1325.48
+              },
+              {
+                "mm": 80,
+                "supply_charge": 3390.6
+              },
+              {
+                "mm": 100,
+                "supply_charge": 5297.4
+              },
+              {
+                "mm": 150,
+                "supply_charge": 11918.48
+              },
+              {
+                "mm": 200,
+                "supply_charge": 21186.84
+              }
+            ]
+          },
+          "notes": "Tier 1 ($4.44/kL) up to the yearly threshold, tier 2 ($8.84/kL) above it; the threshold is 270 kL for a 20 mm service (larger services have higher thresholds, in the council's 2026/27 Fees and Charges, not here, so a larger meter is priced on the 20 mm threshold: check your bill). Pressure sewer systems pay $1,191.25 instead of $1,223.95. Water is billed quarterly; charges taken as on the water notice (the page doesn't say which notice carries them)."
+        }
+      ]
+    },
+    {
+      "utility": "Bathurst Regional Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Bathurst",
+          "lgas": [
+            "Bathurst"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.bathurst.nsw.gov.au/files/content/public/v/1/minutes-and-agendas/ordinary-meeting-of-council-17-june-2026-minutes/ordinary-meeting-of-council-17-june-2026-minutes/reports/8.3.7-20262027-rate-levy-%E2%80%93-making-the-rates/8.3.7-20262027-rate-levy-%E2%80%93-making-the-rates.pdf",
+        "document": "Bathurst Regional Council: Ordinary Meeting 17 June 2026, report 8.3.7 2026/2027 Rate Levy - Making the Rates, pages 3-6"
+      },
+      "plans": [
+        {
+          "area": "Bathurst",
+          "plan": "Residential",
+          "access": {
+            "rate": 0.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 250,
+                "rate": 3.81
+              },
+              {
+                "rate": 5.71
+              }
+            ],
+            "reset": "year"
+          },
+          "notes": "Residential filtered water: $3.81/kL for the first 250 kL, then $5.71/kL. The resolution doesn't say over what period the 250 kL counts; taken as a year (check against a Bathurst water account). The water availability charge ($202 for 20 mm, by meter size to $11,419 for 150 mm) is on the July rates notice (council's water page), and the residential sewer charge ($899, one rate) is an annual charge taken as on the rates notice too, so neither is in this plan (the library covers the water notice only). Residential raw (unfiltered) water is $1.70/kL to 250 kL then $2.55/kL, and the Hillview Estate supply $3.97/kL then $7.94/kL (availability $162): not separate plans."
+        }
+      ]
+    },
+    {
+      "utility": "Cowra Shire Council",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Cowra",
+          "lgas": [
+            "Cowra"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.cowracouncil.com.au/files/assets/public/v/1/council/governance-and-transparency/council-fees-and-charges/revenue-policy-adoption-june-2026-portrait-for-customer-service-adopted-22-june-2026.pdf",
+        "document": "Cowra Shire Council: Revenue Policy, Rates & Annual Charges 2026-2027 (adopted 22 June 2026), pages 2-5"
+      },
+      "plans": [
+        {
+          "area": "Cowra",
+          "plan": "Residential",
+          "access": {
+            "rate": 348.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 3.93
+          },
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 348.0
+              },
+              {
+                "mm": 25,
+                "supply_charge": 543.0
+              },
+              {
+                "mm": 32,
+                "supply_charge": 893.0
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1395.0
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2179.0
+              }
+            ]
+          },
+          "notes": "Residential water: access charge by meter size ($348 for 20 mm, up 13.5%) and $3.93/kL with no steps (unchanged). Meters are read every four months; council's rates page says water accounts consist of a water access charge and a water usage charge. The residential sewer charges ($925 access plus a fixed $203 sewerage usage charge a year) aren't said to be on the water account, so they're taken as on the rates notice and left out of this plan (the library covers the water notice only). Residential raw water is $447 access (20 mm) and $4.10/kL: not a separate plan. Cowra's water supply also serves parts of Hilltops and Weddin (not mapped here)."
+        }
+      ]
+    },
+    {
+      "utility": "Central Tablelands Water",
+      "state": "NSW",
+      "areas": [
+        {
+          "area": "Central Tablelands",
+          "lgas": [
+            "Blayney",
+            "Weddin"
+          ],
+          "postcodes": [
+            "2804",
+            "2806",
+            "2864",
+            "2865"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.ctw.nsw.gov.au/water-account/fees-and-charges/",
+        "document": "Central Tablelands Water: Fees and Charges (web page, 2026/27)"
+      },
+      "plans": [
+        {
+          "area": "Central Tablelands",
+          "plan": "Residential",
+          "access": {
+            "rate": 424.0,
+            "unit": "per_year"
+          },
+          "usage": {
+            "rate": 4.33
+          },
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 424.0
+              },
+              {
+                "mm": 25,
+                "supply_charge": 663.0
+              },
+              {
+                "mm": 32,
+                "supply_charge": 1086.0
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1696.0
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2650.0
+              },
+              {
+                "mm": 80,
+                "supply_charge": 6784.0
+              },
+              {
+                "mm": 100,
+                "supply_charge": 10600.0
+              },
+              {
+                "mm": 150,
+                "supply_charge": 23850.0
+              },
+              {
+                "mm": 200,
+                "supply_charge": 42400.0
+              }
+            ]
+          },
+          "notes": "Central Tablelands County Council (water only, no sewer): availability charge by meter size ($424 a year for 20 mm) and $4.33/kL residential/rural with no steps, on its quarterly water account (with the access charges). Supplies Blayney, Carcoar, Lyndhurst, Mandurama and Millthorpe (Blayney), Grenfell and Quandialla (Weddin), and Canowindra, Cargo, Cudal, Eugowra, Manildra and Moorbel (Cabonne; Cargo's postcode 2800 is mostly Orange, so not mapped), plus rural customers around Cowra. Sewer is the shire councils' (their rates notices), so not in this plan."
+        }
+      ]
     }
   ]
 }

@@ -158,8 +158,14 @@ Later: the badges in HA's library steps.
 Later: a plan comparison (two plans' cost for a typical day).
 
 ## Next
-- **Every NSW water utility in the library** (maintainer 2026-12-20). **Status (2026-12-20):** not started; the order
-  (by region from the Southern Tablelands, or by population) is the maintainer's to pick. No feed: each goes into
+- **Every NSW water utility in the library** (maintainer 2026-12-20). **Status (2026-12-23):** batch 1 in a PR:
+  Shoalhaven, Eurobodalla, Bega Valley, Snowy Monaro, Oberon, Port Macquarie-Hastings, Bathurst, Cowra, Central Tablelands Water (working out from the Southern
+  Tablelands, the maintainer having said "do councils" without an order). Their postcodes were added to
+  `plans/AU/Water/postcodes.json` from `councils.json`'s shares (the same 10% rule) as the ABS files can't be fetched
+  here: the next **Water Postcodes (ABS)** run rebuilds it the same way. Bathurst's 250 kL step is taken as yearly (unstated). Started and left for a later batch:
+  Lithgow (2026-27 document not found yet), Hay (2026/27 figures found:
+  filtered access $180, $1.43/kL to 300 kL then $2.14, sewer $900; which notice not found),
+  Singleton ($2.84/kL; sewer $989.31 on the rates notice). No feed: each goes into
   `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
   `fees_page` in `plans/AU/Water/providers.json`), with the pages as `source.document`, then `build_water_plans.py`
   (and `--check`), water tests; `needs_review` until confirmed. Rates-notice charges stay out; quirks (combined access
