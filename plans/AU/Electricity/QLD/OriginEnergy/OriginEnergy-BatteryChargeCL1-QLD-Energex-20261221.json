@@ -1,0 +1,121 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Energex",
+  "retailer": "Origin Energy",
+  "plan": "Origin Battery Charge (CL1)",
+  "plan_id": "ORI1202128MRE3",
+  "customer_type": "residential",
+  "effective_from": "2026-12-21",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1202128MRE3",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.778531,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.312,
+        "windows": [
+          {
+            "days": "all",
+            "start": "22:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.2826,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:00",
+            "end": "11:00"
+          },
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "free_usage_periods",
+        "name": "Free usage periods",
+        "rate": 0.0,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.43605,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "PEAK",
+        "rate": 0.11,
+        "windows": [
+          {
+            "days": "all",
+            "start": "18:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "OFF PEAK",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled load 1",
+          "rate": 0.17626,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1202128MRE3@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAPER_BILL, PAYMENT_PROCESSING, DISCONNECT_NON_PAY."
+}
