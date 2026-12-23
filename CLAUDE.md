@@ -559,6 +559,21 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   error; a key with no file (404) is "not found". `plans/index.json` (everything in one file) was retired after v0.1.0b8 (maintainer 2026-12-02: the
   only tester); releases up to b7 can't open the library any more. `--check` compares the manifest and every part.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
+- **Fair use notes** (maintainer 2026-12-23: "where ever a Fair Use Policy applies, UTA should include a note / link
+  to it"): a retailer's fair use policy that limits free (or cheap) usage **without a price** isn't in Energy Made
+  Easy's data (checked 2026-12-23: OVO's Free 4 record names only its plan page and general terms; of the free-period
+  plans' records read, only Solar Sharer offers mention a cap, and that one is priced), so `plans/AU/fair_use.json`
+  (hand-kept, `uta_fair_use`) lists them: retailer, a plan-name pattern, `free_period_only` (a $0 import period), the
+  policy's link, what it says (one sentence, no full stop: `scripts/fair_use.py` finds its own note by that) and when
+  it was checked. **Only the retailer's own published policy counts**, never guides or comparison sites. A cap with a
+  price (Solar Sharer's 24 kWh reasonable use charge, GloBird's and CovaU's 50 kWh) is a tier in the plan, not a
+  fair use note; a 24 kWh figure that only ends the plan (OVO: "routinely in excess of 24kWh per day"; usage above it
+  is still $0) must never become a tier. `fair_use.apply` puts one note, "Fair use (<retailer>'s policy, <url>): ...",
+  in a plan's notes (replacing an older one, removing one that no longer applies); the importer applies it to every
+  plan it converts, `python scripts/fair_use.py --write` brings the library's files up to date (notes only, so
+  reviewed plans too) and `--check` runs in the Plans workflow. The plan browser makes `https://` links in notes
+  clickable (`linked`, text nodes only). First entries: OVO (Free 4 / Free 3 / EV Plan, 41 plans), Powershop (EV Day:
+  none in the library yet).
 - Never commit anything from energy-manager-tariffs (no licence). Its one-off importer (it seeded the library) was
   removed 2026-12-23 (maintainer: UTA sources from Energy Made Easy; Energy Manager v2 reads UTA's library, not the
   other way round), with the tests that cloned that repo on every run.

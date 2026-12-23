@@ -158,6 +158,13 @@ Later: the badges in HA's library steps.
 Later: a plan comparison (two plans' cost for a typical day).
 
 ## Next
+- **Fair use policies: the other retailers** (maintainer 2026-12-23). **Status (2026-12-23):** OVO and Powershop in
+  `plans/AU/fair_use.json`. GloBird: its FOUR4FREE terms have no fair use policy (its plan page says "fair usage
+  conditions" apply; its 50 kWh cap is priced, in the plans); left out until a policy is found. Still to read, each
+  retailer's own policy (only retailers with free-window or EV plans in the library): CovaU, Origin, Kogan, 1st
+  Energy, Tango, Alinta, ENGIE, Sumo, AGL, EnergyAustralia, Red, GEE, Dodo, Amber, Lumo, iO, Momentum. Noted in
+  passing: EnergyAustralia's Solar Sharer says its 24 kWh cap is "calculated across your billing period" (an
+  average over the bill), where the library resets it daily: check that plan's tier reset.
 - **Every NSW water utility in the library** (maintainer 2026-12-20). **Status (2026-12-23):** batch 1 in a PR:
   Shoalhaven, Eurobodalla, Bega Valley, Snowy Monaro, Oberon, Port Macquarie-Hastings, Bathurst, Cowra, Central Tablelands Water (working out from the Southern
   Tablelands, the maintainer having said "do councils" without an order). Their postcodes were added to

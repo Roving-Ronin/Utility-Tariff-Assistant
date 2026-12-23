@@ -27,6 +27,8 @@ jobs:
         run: python scripts/build_index.py --check
       - name: Check the water plans match plans/AU/Water/utilities.json
         run: python scripts/build_water_plans.py --check
+      - name: Check the fair use notes match plans/AU/fair_use.json
+        run: python scripts/fair_use.py --check
       - name: Build the plan browser
         run: |
           node --check site/app.js

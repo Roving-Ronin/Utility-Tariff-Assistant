@@ -30,6 +30,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_eme_retailers as eme  # noqa: E402  (http_json, brand list; also puts the engine on sys.path)
 from _common import PLANS_DIR, dump_json, plan_files, plan_relpath, slug  # noqa: E402
+import fair_use  # noqa: E402  (retailers' fair use policies, as a note: plans/AU/fair_use.json)
 from engine import validate_plan  # noqa: E402
 from engine.plan_ids import plan_ids_of  # noqa: E402
 from engine.plan_names import short_plan_name  # noqa: E402
@@ -489,6 +490,7 @@ def run(
     allowed = PRICING["all"] if gas else PRICING[pricing]  # gas plans are all single rate
     # Each distributor's postcodes, for each plan's excluded_postcodes (gas: no table yet, so none)
     networks = network_postcodes(PLANS_DIR / "AU" / "Gas" / "postcodes.json") if gas else network_postcodes()
+    fair_use_table = fair_use.load()
     listed: set[tuple[str, str]] = set()  # (family, DNSP) of everything on the list, converted or not
     unconverted: dict[str, str] = {}  # plan ID -> why its data didn't convert
     incoming: list[dict[str, Any]] = []
@@ -560,6 +562,7 @@ def run(
                 if plan["dnsp"] not in known + new:
                     continue
                 excluded_postcodes(plan, included, networks)
+                fair_use.apply(plan, fair_use_table)
                 result = validate_plan(plan, today=today)
                 if not result.ok:
                     report.invalid.append(f"{plan_id} ({plan['dnsp']}): {'; '.join(result.errors[:3])}")
