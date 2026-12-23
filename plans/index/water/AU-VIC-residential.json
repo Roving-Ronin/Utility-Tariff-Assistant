@@ -120,6 +120,19 @@
       "source_checked": "2026-12-11"
     },
     {
+      "file": "plans/AU/Water/VIC/WannonWater/WannonWater-Residential-VIC-WannonWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Wannon Water",
+      "retailer": "Wannon Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/VIC/YarraValleyWater/YarraValleyWater-Residential-VIC-YarraValleyWater-20260701.json",
       "country": "AU",
       "region": "VIC",

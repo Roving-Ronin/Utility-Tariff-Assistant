@@ -1,0 +1,57 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "WA",
+  "dnsp": "Bunbury",
+  "retailer": "Aqwest",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49580.pdf/$FILE/Water%20Services%20Regulations%20Amendment%20(Fees%20and%20Charges)%20Regulations%202026%20-%20%5B00-00-00%5D.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Perth",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 290.68,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 150,
+            "rate": 1.2
+          },
+          {
+            "up_to_kl": 350,
+            "rate": 2.22
+          },
+          {
+            "up_to_kl": 500,
+            "rate": 3.18
+          },
+          {
+            "rate": 3.95
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Aqwest (Bunbury Water Corporation), from the state's 2026/27 water charges regulations: residential service charge $290.68 a lot, then $1.20/kL to 150 kL, $2.22 to 350 kL, $3.18 to 500 kL and $3.95/kL above, by the volume in the consumption year. Aqwest supplies water only; Bunbury's wastewater is Water Corporation's, on its own bill, so it isn't in this plan. Charges are GST-free. From: Water Services Regulations Amendment (Fees and Charges) Regulations 2026, Schedule 1 (Bunbury Water Corporation)."
+}

@@ -185,8 +185,12 @@ Later: a plan comparison (two plans' cost for a typical day).
   (2026-12-24): Mackay (usage only: access and sewer on the rates notice), Fitzroy River Water (Rockhampton), Bundaberg
   (half-yearly steps as `bill` resets), Gippsland Water, Goulburn Valley Water, North East Water (Wodonga, Wangaratta,
   Benalla prices). Left: Wide Bay Water (Fraser Coast: only the usage price found, $2.76/kL), Coffs Harbour and Tweed
-  (no 2026-27 figures found). **Batch 5**: Aqwest (Bunbury), Busselton Water, Water Corporation
-  country, Gladstone, Lower Murray Water, Wannon Water, Orange, Dubbo, Tamworth.
+  (no 2026-27 figures found). **Batch 5** (2026-12-24): Aqwest (Bunbury) and Busselton Water (from WA's 2026 water
+  charges regulations), Wannon Water (group A towns). Left: Water Corporation country towns (the regulations' town
+  classes are in Schedules 10 and 11, not read yet), Lower Murray Water (its quarterly step limits change with the
+  season: 50 / 100 kL in Jul-Sep and Apr-Jun, 100 / 200 kL in Oct-Mar, which the format can't express; sewerage is a
+  formula), Gladstone (five schemes; only Agnes Water's $5.29/kL found), Orange, Dubbo, Tamworth (no adopted 2026-27
+  water figures found).
   No feed: each goes into
   `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
   `fees_page` in `plans/AU/Water/providers.json`), with the pages as `source.document`, then `build_water_plans.py`
