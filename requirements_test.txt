@@ -3,3 +3,6 @@ holidays>=0.109,<0.110  # 0.110 needs python-dateutil 4; Home Assistant (botocor
 jsonschema>=4.26.0
 pytest>=8.0
 pytest-homeassistant-custom-component
+# habluetooth 10 dropped `recover_adapter`, which the test plugin's Home Assistant (2026.10.4) patches at every test's
+# start (2026-12-21: every test errored in Utility Bill Assistant). Lift once the plugin pins a Home Assistant made for it.
+habluetooth<10
