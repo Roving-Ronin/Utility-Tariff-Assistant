@@ -353,15 +353,27 @@ def test_sold_at_hides_plans_excluded_at_the_postcode():
 
 
 def test_plan_types_filter():
-    """The library step's rule: a price shape ticked, and Demand / Controlled load exactly as ticked."""
-    entries = [{"file": "a", "plan_types": ["Single rate"]}, {"file": "b", "plan_types": ["Time of use", "Demand"]},
-               {"file": "c", "plan_types": ["Time of use", "Controlled load"]}, {"file": "d", "plan_types": ["Time of use"]},
+    """The library step's rule: a price shape ticked, and Demand / Controlled Load exactly as ticked."""
+    entries = [{"file": "a", "plan_types": ["Single Rate"]}, {"file": "b", "plan_types": ["Time of Use", "Demand"]},
+               {"file": "c", "plan_types": ["Time of Use", "Controlled Load"]}, {"file": "d", "plan_types": ["Time of Use"]},
                {"file": "gas"}]
-    assert wizard.types_present(entries) == ["Single rate", "Time of use", "Demand", "Controlled load"]
+    assert wizard.types_present(entries) == ["Single Rate", "Time of Use", "Demand", "Controlled Load"]
     files = lambda wanted: [e["file"] for e in wizard.of_types(entries, wanted)]  # noqa: E731
     assert files([]) == ["a", "b", "c", "d", "gas"]
-    assert files(["Time of use"]) == ["d"]  # no demand or controlled load plans
-    assert files(["Single rate", "Time of use"]) == ["a", "d"]  # either price shape
-    assert files(["Time of use", "Controlled load"]) == ["c"]
-    assert files(["Controlled load"]) == ["c"]  # any price shape
-    assert files(["Demand", "Controlled load"]) == []
+    assert files(["Time of Use"]) == ["d"]  # no demand or controlled load plans
+    assert files(["Single Rate", "Time of Use"]) == ["a", "d"]  # either price shape
+    assert files(["Time of Use", "Controlled Load"]) == ["c"]
+    assert files(["Controlled Load"]) == ["c"]  # any price shape
+    assert files(["Demand", "Controlled Load"]) == []
+
+
+def test_ev_plan_filters_only_when_ticked():
+    """EV Plan (maintainer 2026-12-23): ticked, only plans sold for EVs; unticked, they list with the rest."""
+    entries = [{"file": "ev", "plan_types": ["Time of Use", "EV Plan"]}, {"file": "tou", "plan_types": ["Time of Use"]},
+               {"file": "ev_cl", "plan_types": ["Time of Use", "Controlled Load", "EV Plan"]}]
+    assert wizard.types_present(entries) == ["Time of Use", "Controlled Load", "EV Plan"]
+    assert "ev_plan" in wizard.PLAN_TYPE_KEYS
+    files = lambda wanted: [e["file"] for e in wizard.of_types(entries, wanted)]  # noqa: E731
+    assert files(["Time of Use"]) == ["ev", "tou"]
+    assert files(["EV Plan"]) == ["ev"]
+    assert files(["EV Plan", "Controlled Load"]) == ["ev_cl"]

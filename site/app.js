@@ -373,12 +373,18 @@ function rateText(period, periods, unit = "kWh") {
   return [parts.join(", "), h("span", { class: "muted" }, ` (${unit === "MJ" ? "blocks" : "caps"} ${reset})`)];
 }
 
-// In this order in the Plan type filter; a plan can be several (Time of use with Demand and Controlled load)
-const PLAN_TYPES = ["Single rate", "Time of use", "Demand", "Controlled load"];
+// In this order in the Plan type filter; a plan can be several (Time of Use with Demand and Controlled Load). EV Plan:
+// the plan's name says it's sold for electric vehicles (engine.plan_types.is_ev_plan; Energy Made Easy has no field)
+const PLAN_TYPES = ["Single Rate", "Time of Use", "Demand", "Controlled Load", "EV Plan"];
 
-// Single rate and Time of use describe the import prices, so ticking both means either; the rest must all be there
-// (Time of use + Demand: time-of-use plans with a demand charge)
-const PRICE_SHAPES = ["Single rate", "Time of use"];
+// Single Rate and Time of Use describe the import prices, so ticking both means either; the rest must all be there
+// (Time of Use + Demand: time-of-use plans with a demand charge)
+const PRICE_SHAPES = ["Single Rate", "Time of Use"];
+
+// A type from a link, whatever its case: links made before the names went title case (2026-12-23) say "Time of use"
+function planType(name) {
+  return PLAN_TYPES.find((t) => t.toLowerCase() === name.trim().toLowerCase());
+}
 
 function typesMatch(entry, types) {
   const has = entry.plan_types || [];
@@ -570,7 +576,7 @@ async function renderList(params) {
     customer, retailer: pick("retailer"), dnsp: pick("dnsp"),
     // The state filter applies with or without a postcode; a postcode with no networks known gives its own state
     region: pick("state") === "all" ? "" : pick("state") || (postcode && !postcode.networks.length ? postcode.region || "" : ""),
-    types: fuel !== "electricity" ? [] : pick("type").split(",").filter((t) => PLAN_TYPES.includes(t)),
+    types: fuel !== "electricity" ? [] : pick("type").split(",").map(planType).filter(Boolean),
     q: pick("q").toLowerCase(), confirmed: params.get("confirmed") === "1", all: params.get("all") === "1",
     differs: params.get("differs") === "1",  // the weekly check covers gas too (2026-12-11)
     postcode: postcode && postcode.region ? postcode.code : "",
@@ -903,11 +909,11 @@ async function renderPlan(file) {
     if (plan[key] && plan[key].periods) streams.append(streamCard(plan, STREAM_LABEL[key], plan[key].periods, null, key === "export" ? "sell" : "buy"));
   }
   view.append(streams);
-  // Controlled loads on their own row, two to a row, so import and feed-in always sit side by side
+  // Controlled Loads on their own row, two to a row, so import and feed-in always sit side by side
   const loads = h("div", { class: "grid-2", style: "margin-top:16px" });
   for (const load of plan.controlled_load || []) {
     const charge = load.supply_charge ? h("p", { class: "muted" }, `Supply charge ${dollars(load.supply_charge.rate)} per day`) : null;
-    loads.append(streamCard(plan, `Controlled load: ${load.name}`, load.periods, charge));
+    loads.append(streamCard(plan, `Controlled Load: ${load.name}`, load.periods, charge));
   }
   if (loads.children.length) view.append(loads);
 

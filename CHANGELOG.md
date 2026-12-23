@@ -4,6 +4,34 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b16 (2026-12-23)
+
+A pre-release: it installs from HACS with "Show beta versions" on. Needs Utility Tariff Engine 0.6.0 (installed with
+it); update Utility Bill Assistant to v0.1.0b23 at the same time.
+
+### TL;DR
+- **EV Plan** in the library's Plan type step and the plan browser's filter: plans whose name says they're sold for
+  electric vehicles
+- Plan types are in title case: Single Rate, Time of Use, Demand, Controlled Load, EV Plan
+- Nine more NSW water utilities in the library
+
+### Added
+- **EV Plan** plan type. Energy Made Easy has no field for it, so it's found by the plan's name: "EV" as its own
+  capitals ("The EV Plan", "EVMax", "EASYEV", "EV Flex Charge") or "electric vehicle". Ticked, only EV plans list;
+  unticked, they list with the rest. About a hundred plans today (ENGIE, OVO, GloBird, CovaU, Synergy).
+- Water plans for Shoalhaven, Eurobodalla, Bega Valley, Snowy Monaro, Oberon, Port Macquarie-Hastings, Bathurst, Cowra
+  and Central Tablelands Water (2026-27 prices; rates-notice charges left out, as for every water plan).
+
+### Changed
+- Plan type names are title case. They're values in the library's index, so v2.0.0b15's Plan type step no longer
+  matches them: update to this release. Plan browser links with the old names still work.
+- The library no longer writes a plan a second time when Energy Made Easy keeps listing it after its end date (194
+  such copies merged into the originals).
+
+### Removed
+- The one-off Energy Manager importer and its tests (the library comes from Energy Made Easy; Energy Manager reads
+  this library).
+
 ## v2.0.0b15 (2026-12-20)
 
 A pre-release: it installs from HACS with "Show beta versions" on. Needs Utility Tariff Engine 0.5.0 (installed with

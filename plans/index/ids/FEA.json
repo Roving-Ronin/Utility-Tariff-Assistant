@@ -15,8 +15,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-04"
       }
@@ -34,8 +34,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -53,7 +53,7 @@
         "effective_from": "2026-09-15",
         "effective_to": "2026-12-01",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-11-21"
       }
@@ -71,7 +71,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -89,7 +89,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -389,7 +389,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -689,7 +689,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-03"
       }
@@ -707,7 +707,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -725,8 +725,8 @@
         "effective_from": "2026-09-15",
         "effective_to": "2026-12-01",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-11-21"
       }
@@ -744,8 +744,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -1045,7 +1045,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -1345,8 +1345,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -1646,8 +1646,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -1665,7 +1665,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -1965,7 +1965,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-04"
       }
@@ -1983,8 +1983,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -2002,8 +2002,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -2303,7 +2303,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -2321,8 +2321,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -2622,7 +2622,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -2640,7 +2640,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -2662,7 +2662,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",
@@ -2684,8 +2684,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -2703,8 +2703,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -3004,8 +3004,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-11-21"
       }
@@ -3023,7 +3023,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -3041,7 +3041,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -3341,7 +3341,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -3363,8 +3363,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -3382,8 +3382,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -3683,8 +3683,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -3706,7 +3706,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -4006,8 +4006,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -4025,8 +4025,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-03"
       }
@@ -4044,7 +4044,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -4344,8 +4344,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-04"
       }
@@ -4363,7 +4363,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -4663,8 +4663,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-04"
       }
@@ -4682,7 +4682,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",
@@ -4704,8 +4704,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -4727,7 +4727,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -4745,8 +4745,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -5046,8 +5046,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-03"
       }
@@ -5065,7 +5065,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5083,8 +5083,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -5106,7 +5106,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5124,7 +5124,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5142,8 +5142,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5161,7 +5161,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-03"
       }
@@ -5179,7 +5179,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5197,8 +5197,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -5498,7 +5498,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-04"
       }
@@ -5516,8 +5516,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5535,8 +5535,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -5558,7 +5558,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-03"
       }
@@ -5576,8 +5576,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5595,8 +5595,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-11-21"
       }
@@ -5614,7 +5614,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-11-21"
       }
@@ -5632,7 +5632,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -5650,7 +5650,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -5949,7 +5949,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -6248,8 +6248,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -6548,7 +6548,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -6847,8 +6847,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -7147,7 +7147,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -7446,8 +7446,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -7746,8 +7746,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -8046,8 +8046,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -8346,7 +8346,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -8645,8 +8645,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -8945,7 +8945,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -9244,7 +9244,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2311",
@@ -9543,7 +9543,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2311",
@@ -9842,8 +9842,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -10142,8 +10142,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2311",
@@ -10442,7 +10442,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10503,7 +10503,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10564,8 +10564,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10626,7 +10626,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10687,8 +10687,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10749,7 +10749,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10810,8 +10810,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10872,8 +10872,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10934,8 +10934,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -10996,7 +10996,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11057,8 +11057,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11119,7 +11119,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11180,7 +11180,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11241,7 +11241,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11302,8 +11302,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11364,8 +11364,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2648",
@@ -11426,8 +11426,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11445,8 +11445,8 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11464,7 +11464,7 @@
         "effective_from": "2026-09-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11482,8 +11482,8 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11505,8 +11505,8 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11528,7 +11528,7 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-11-21"
       }
@@ -11546,8 +11546,8 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-11-21"
       }
@@ -11565,7 +11565,7 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11587,8 +11587,8 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-03"
       }
@@ -11606,7 +11606,7 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11628,8 +11628,8 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11651,7 +11651,7 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11673,8 +11673,8 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11696,8 +11696,8 @@
         "effective_from": "2026-09-22",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-03"
       }
@@ -11715,7 +11715,7 @@
         "effective_from": "2026-09-22",
         "effective_to": "2026-12-16",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11737,7 +11737,7 @@
         "effective_from": "2026-10-19",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-03"
       }
@@ -11755,7 +11755,7 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11773,8 +11773,8 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11792,7 +11792,7 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11810,7 +11810,7 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11828,7 +11828,7 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11846,8 +11846,8 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-01"
       }
@@ -11865,8 +11865,8 @@
         "effective_from": "2026-11-25",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -11884,8 +11884,8 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11907,7 +11907,7 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11929,7 +11929,7 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11951,8 +11951,8 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11974,7 +11974,7 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "excluded_postcodes": [
           "2109",
@@ -11996,7 +11996,7 @@
         "effective_from": "2026-12-10",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "excluded_postcodes": [
           "2109",

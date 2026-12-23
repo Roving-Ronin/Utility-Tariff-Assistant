@@ -83,7 +83,7 @@
           "plan_types": "Select the type of electricity plan"
         },
         "data_description": {
-          "plan_types": "Tick Single rate and Time of use to list either. Demand and Controlled load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out."
+          "plan_types": "Tick Single Rate and Time of Use to list either. Demand and Controlled Load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out. EV Plan lists only plans sold for electric vehicles (named so by the retailer); unticked, they list with the rest."
         }
       },
       "library_plan": {
@@ -555,7 +555,7 @@
           "plan_types": "Select the type of electricity plan"
         },
         "data_description": {
-          "plan_types": "Tick Single rate and Time of use to list either. Demand and Controlled load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out."
+          "plan_types": "Tick Single Rate and Time of Use to list either. Demand and Controlled Load are what the plan includes: tick one to list plans with it, leave it unticked to leave them out. EV Plan lists only plans sold for electric vehicles (named so by the retailer); unticked, they list with the rest."
         }
       },
       "library_plan": {
@@ -1023,10 +1023,11 @@
     },
     "plan_type": {
       "options": {
-        "single_rate": "Single rate",
-        "time_of_use": "Time of use",
+        "single_rate": "Single Rate",
+        "time_of_use": "Time of Use",
         "demand": "Demand (includes)",
-        "controlled_load": "Controlled load (includes)"
+        "controlled_load": "Controlled Load (includes)",
+        "ev_plan": "EV Plan"
       }
     }
   },

@@ -19,7 +19,7 @@
           "LUM1002053SRE5"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -41,7 +41,7 @@
           "LUM1002053SRE6"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -59,8 +59,8 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -78,8 +78,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -97,7 +97,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -115,7 +115,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -137,7 +137,7 @@
           "LUM1002053SRE5"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -159,7 +159,7 @@
           "LUM1002053SRE6"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -177,7 +177,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -195,7 +195,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -213,7 +213,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -231,7 +231,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -249,8 +249,8 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -268,8 +268,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -287,7 +287,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -305,7 +305,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -323,7 +323,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -341,7 +341,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -359,7 +359,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -377,7 +377,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -399,7 +399,7 @@
           "LUM145168SRE17"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -421,7 +421,7 @@
           "LUM145168SRE18"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -443,7 +443,7 @@
           "LUM145168SRE17"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -465,7 +465,7 @@
           "LUM145168SRE18"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -483,7 +483,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -501,7 +501,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -519,7 +519,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -537,7 +537,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -555,8 +555,8 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -574,8 +574,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -593,7 +593,7 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -611,7 +611,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -629,7 +629,7 @@
         "effective_from": "2026-09-08",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -651,7 +651,7 @@
           "LUM203103MRE24"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -669,8 +669,8 @@
         "effective_from": "2026-07-01",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -688,8 +688,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -707,7 +707,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -725,7 +725,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -743,7 +743,7 @@
         "effective_from": "2026-07-01",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-02"
       }
@@ -761,7 +761,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -779,8 +779,8 @@
         "effective_from": "2026-09-08",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -798,8 +798,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -817,7 +817,7 @@
         "effective_from": "2026-11-17",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -839,7 +839,7 @@
           "LUM203103MRE24"
         ],
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -857,7 +857,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -875,7 +875,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -893,7 +893,7 @@
         "effective_from": "2026-09-08",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -911,7 +911,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -929,7 +929,7 @@
         "effective_from": "2026-09-08",
         "effective_to": "2026-12-15",
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -947,7 +947,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate"
+          "Single Rate"
         ],
         "source_checked": "2026-12-18"
       }
@@ -965,8 +965,8 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -984,8 +984,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -1003,7 +1003,7 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-02"
       }
@@ -1021,7 +1021,7 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use"
+          "Time of Use"
         ],
         "source_checked": "2026-12-18"
       }
@@ -1039,8 +1039,8 @@
         "effective_from": "2026-09-01",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -1058,8 +1058,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Single rate",
-          "Controlled load"
+          "Single Rate",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }
@@ -1077,8 +1077,8 @@
         "effective_from": "2026-11-17",
         "effective_to": "2026-12-14",
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-02"
       }
@@ -1096,8 +1096,8 @@
         "effective_from": "2026-12-15",
         "effective_to": null,
         "plan_types": [
-          "Time of use",
-          "Controlled load"
+          "Time of Use",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-18"
       }

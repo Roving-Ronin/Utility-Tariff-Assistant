@@ -731,8 +731,8 @@ class PlanSteps:
         return wizard.filter_entries(wizard.sold_at(self._entries, self._postcode), **self._lib)
 
     async def async_step_library_plan_type(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """Plan type (maintainer 2026-12-18), as the plan browser's filter: Single rate / Time of use / Demand /
-        Controlled load, from the index's `plan_types`. Only the types the retailer's plans have; skipped when
+        """Plan type (maintainer 2026-12-18), as the plan browser's filter: Single Rate / Time of Use / Demand /
+        Controlled Load / EV Plan, from the index's `plan_types`. Only the types the retailer's plans have; skipped when
         they're all the same kind (gas and water have none)."""
         plans = self._retailer_plans()
         present = wizard.types_present(plans)
