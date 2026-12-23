@@ -334,6 +334,46 @@ CENTS_LIMITS = {
 }
 
 
+# A daily limit no home or small business reaches (maintainer 2026-12-24): Energy Made Easy sometimes gives a yearly
+# figure with `period` P1D (CovaU SolarMax VIC's feed-in, 10,950 kWh "a day" = 30 x 365, the 30 kWh a day its NSW
+# SolarMax plans give; Sumo Sunrise Plus, 3,650 = 10 x 365). Daily business blocks seen are about 330 kWh (a yearly
+# network block averaged per day), well under this.
+DAILY_LIMIT_MAX = 1000
+
+
+def _fix_yearly_limits(plan: dict[str, Any], notes: list[str]) -> None:
+    """Daily kWh limits too big to be daily: a whole number of days' worth (a multiple of 365) is a yearly figure,
+    taken per day (÷365) with a note; any other is kept as published with a note to check it. The plan stays
+    `needs_review`."""
+
+    def stream(periods: list[dict[str, Any]], label: str) -> None:
+        for period in periods:
+            tiers = period.get("tiers") or []
+            limits = [t["up_to_kwh"] for t in tiers if "up_to_kwh" in t]
+            if period.get("tier_reset") != "day" or not limits or max(limits) < DAILY_LIMIT_MAX:
+                continue
+            what = f"{label} '{period.get('name')}'"
+            shown = ", ".join(f"{v:,g}" for v in limits)
+            if all(float(v).is_integer() and v % 365 == 0 for v in limits):
+                for t in tiers:
+                    if "up_to_kwh" in t:
+                        t["up_to_kwh"] = round(t["up_to_kwh"] / 365, 6)
+                daily = ", ".join(f"{t['up_to_kwh']:g}" for t in tiers if "up_to_kwh" in t)
+                notes.append(f"Energy Made Easy gives the {what} limit as {shown} kWh a day, a yearly figure "
+                             f"(365 x {daily}): taken as {daily} kWh a day; check it against the BPID.")
+            else:
+                notes.append(f"Energy Made Easy gives the {what} limit as {shown} kWh a day, more than a home uses: "
+                             "kept as published; check it against the BPID.")
+
+    if plan.get("fuel", "electricity") != "electricity":
+        return
+    stream(plan["import"]["periods"], "import")
+    if "export" in plan:
+        stream(plan["export"]["periods"], "feed-in")
+    for load in plan.get("controlled_load") or []:
+        stream(load["periods"], load["name"])
+
+
 def _fix_cents(plan: dict[str, Any], notes: list[str]) -> None:
     """Prices too big to be dollars, taken as cents (÷100) with a note; the plan stays `needs_review`."""
 
@@ -1531,6 +1571,7 @@ def _build(
         plan["customer_type"] = customer
     cents: list[str] = []
     _fix_cents(plan, cents)
+    _fix_yearly_limits(plan, cents)
     if cents:
         plan["notes"] = " ".join([plan["notes"], *cents])
         notes += [n for n in cents if n not in notes]

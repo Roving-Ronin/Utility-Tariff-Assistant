@@ -65,7 +65,7 @@
         "name": "Feed-in",
         "tiers": [
           {
-            "up_to_kwh": 3650.0,
+            "up_to_kwh": 10.0,
             "rate": 0.01
           },
           {
@@ -97,5 +97,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SPA808795MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy."
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA808795MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. Energy Made Easy gives the feed-in 'Feed-in' limit as 3,650 kWh a day, a yearly figure (365 x 10): taken as 10 kWh a day; check it against the BPID."
 }

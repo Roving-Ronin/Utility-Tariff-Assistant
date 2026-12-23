@@ -65,7 +65,7 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGL1056035MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kwh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'For the first 8kwh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, LATE_PAYMENT, RECONNECTION.",
+  "notes": "Converted from Energy Made Easy (CDR) plan AGL1056035MRE3@EME; charges include GST (CDR ex GST x1.1). Feed-in 'For the first 8kwh': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'For the first 8kwh' on Energy Made Easy. Fees: CONNECTION, DISCONNECT_MOVE_OUT, DISCONNECT_NON_PAY, LATE_PAYMENT, RECONNECTION. Energy Made Easy gives the import 'General Supply All Time' limit as 3,900 kWh a day, more than a home uses: kept as published; check it against the BPID.",
   "excluded_postcodes": [
     "2109",
     "2314"
