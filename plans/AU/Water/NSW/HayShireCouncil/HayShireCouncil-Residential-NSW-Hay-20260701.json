@@ -1,0 +1,59 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Hay",
+  "retailer": "Hay Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.hay.nsw.gov.au/Portals/0/Fees and Charges - Revenue Policy 2026-2027.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 180.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage residential charge",
+      "kind": "sewerage",
+      "rate": 900.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 300,
+            "rate": 1.43
+          },
+          {
+            "rate": 2.14
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Filtered water: access $180 a year, $1.43/kL to 300 kL then $2.14/kL; residential sewerage $900 a year. The policy doesn't say over what period the 300 kL counts (taken as a year) or which charges are on the water notice rather than the rates notice (council sends both); by the library's rule they're taken as on the water notice. Check against a Hay water notice. Raw water (access $459, 46c/kL) is a separate supply, not a separate plan. Charges are GST-free. From: Hay Shire Council: Revenue Policy 2026/2027, page 4."
+}

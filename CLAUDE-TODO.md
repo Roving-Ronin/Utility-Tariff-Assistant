@@ -172,7 +172,13 @@ Later: a plan comparison (two plans' cost for a typical day).
   here: the next **Water Postcodes (ABS)** run rebuilds it the same way. Bathurst's 250 kL step is taken as yearly (unstated). Started and left for a later batch:
   Lithgow (2026-27 document not found yet), Hay (2026/27 figures found:
   filtered access $180, $1.43/kL to 300 kL then $2.14, sewer $900; which notice not found),
-  Singleton ($2.84/kL; sewer $989.31 on the rates notice). No feed: each goes into
+  Singleton ($2.84/kL; sewer $989.31 on the rates notice). **Batch 2 (2026-12-24)** in a PR: Hay, Singleton,
+  Ballina, Albury, Byron (adopted 2026-27 figures found; Albury's from the budget's pricing model). Hay, Albury and Byron
+  don't say which notice carries which charge (taken as the water notice, flagged); Hay's 300 kL and Albury's 225 kL
+  steps taken as yearly. Looked at and left (no adopted 2026-27 figures found yet): Lithgow (access $515, sewer $1,240;
+  usage not found), Dubbo ($2.57/kL; access and sewer not found), Parkes ($2.25/kL; access and sewer not found), Tweed,
+  Kempsey (pages show older years), Moree Plains (draft only), Orange, Tamworth, Armidale (new structure from July 2026).
+  No feed: each goes into
   `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
   `fees_page` in `plans/AU/Water/providers.json`), with the pages as `source.document`, then `build_water_plans.py`
   (and `--check`), water tests; `needs_review` until confirmed. Rates-notice charges stay out; quirks (combined access
