@@ -1,0 +1,65 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "WA",
+  "dnsp": "Busselton",
+  "retailer": "Busselton Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49580.pdf/$FILE/Water%20Services%20Regulations%20Amendment%20(Fees%20and%20Charges)%20Regulations%202026%20-%20%5B00-00-00%5D.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Perth",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 253.13,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 150,
+            "rate": 1.26
+          },
+          {
+            "up_to_kl": 350,
+            "rate": 1.76
+          },
+          {
+            "up_to_kl": 500,
+            "rate": 2.01
+          },
+          {
+            "up_to_kl": 700,
+            "rate": 2.65
+          },
+          {
+            "up_to_kl": 1000,
+            "rate": 3.72
+          },
+          {
+            "rate": 3.81
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Busselton Water, from the state's 2026/27 water charges regulations: residential service charge $253.13 a lot, then steps by the volume in the consumption year ($1.26/kL to 150 kL up to $3.81/kL above 1,000 kL). Busselton Water supplies water to Busselton and Dunsborough only; wastewater is Water Corporation's, on its own bill, and other towns in the shire are on Water Corporation water. Charges are GST-free. From: Water Services Regulations Amendment (Fees and Charges) Regulations 2026, Schedule 2 (Busselton Water Corporation)."
+}

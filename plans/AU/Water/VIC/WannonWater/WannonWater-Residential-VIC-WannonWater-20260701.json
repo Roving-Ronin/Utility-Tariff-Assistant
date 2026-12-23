@@ -1,0 +1,100 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Wannon Water",
+  "retailer": "Wannon Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.esc.vic.gov.au/sites/default/files/documents/Wannon%20Water%20-%202026-27%20Tariff%20schedule.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 197.31,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage service charge",
+      "kind": "sewerage",
+      "rate": 889.18,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 197.31
+      },
+      {
+        "mm": 25,
+        "supply_charge": 294.11
+      },
+      {
+        "mm": 32,
+        "supply_charge": 791.53
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1385.91
+      },
+      {
+        "mm": 50,
+        "supply_charge": 2178.12
+      },
+      {
+        "mm": 80,
+        "supply_charge": 3168.65
+      },
+      {
+        "mm": 100,
+        "supply_charge": 4582.01
+      },
+      {
+        "mm": 150,
+        "supply_charge": 6400.66
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 0.438,
+            "rate": 1.8697
+          },
+          {
+            "up_to_kl": 0.822,
+            "rate": 2.8637
+          },
+          {
+            "rate": 4.296
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Usage charge group A (Warrnambool, Hamilton, Portland, Port Fairy, Camperdown, Terang, Cobden, Koroit and others): blocks of $1.8697/kL to 438 L a day, $2.8637 to 822 L a day, then $4.2960 (daily limits, averaged over the bill); water service by connection size ($197.31 a year for up to 20 mm); residential sewerage $889.18 a year in every town. Group B towns (Peterborough, Port Campbell, Timboon, Casterton, Coleraine and others) pay a higher service charge ($356.56 for 20 mm) and lower usage: not a separate plan. Charges are GST-free. From: Wannon Water: approved 2026-27 maximum prices (Essential Services Commission)."
+}

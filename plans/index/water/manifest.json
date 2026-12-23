@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-23T15:57:50Z",
+  "updated_at": "2026-12-23T15:59:38Z",
   "parts": [
     {
       "country": "AU",
@@ -118,8 +118,8 @@
       "region": "VIC",
       "customer_type": "residential",
       "file": "plans/index/water/AU-VIC-residential.json",
-      "plans": 10,
-      "ongoing": 10,
+      "plans": 11,
+      "ongoing": 11,
       "last_end": null,
       "dnsps": [
         "Barwon Water",
@@ -131,6 +131,7 @@
         "Goulburn Valley Water",
         "North East Water",
         "South East Water",
+        "Wannon Water",
         "Yarra Valley Water"
       ]
     },
@@ -139,10 +140,12 @@
       "region": "WA",
       "customer_type": "residential",
       "file": "plans/index/water/AU-WA-residential.json",
-      "plans": 1,
-      "ongoing": 1,
+      "plans": 3,
+      "ongoing": 3,
       "last_end": null,
       "dnsps": [
+        "Bunbury",
+        "Busselton",
         "Perth"
       ]
     }

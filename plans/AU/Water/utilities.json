@@ -3530,6 +3530,202 @@
           "notes": "The prices for Wodonga, Wangaratta, Benalla, Yarrawonga, Baranduda, Kiewa and Tangambalanga: water fixed service by connection size ($281.48 a year for 20 mm; Eskdale $422.22), $3.0892/kL, wastewater $324.45 a year. North East Water's other town groups pay more (Bright, Beechworth, Myrtleford, Rutherglen: water $309.63 / wastewater $389.34; the smaller towns more again): not separate plans, so their councils aren't mapped here."
         }
       ]
+    },
+    {
+      "utility": "Aqwest",
+      "state": "WA",
+      "areas": [
+        {
+          "area": "Bunbury",
+          "lgas": [
+            "Bunbury"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49580.pdf/$FILE/Water%20Services%20Regulations%20Amendment%20(Fees%20and%20Charges)%20Regulations%202026%20-%20%5B00-00-00%5D.pdf",
+        "document": "Water Services Regulations Amendment (Fees and Charges) Regulations 2026, Schedule 1 (Bunbury Water Corporation)"
+      },
+      "plans": [
+        {
+          "area": "Bunbury",
+          "plan": "Residential",
+          "access": {
+            "rate": 290.68,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 150,
+                "rate": 1.2
+              },
+              {
+                "up_to_kl": 350,
+                "rate": 2.22
+              },
+              {
+                "up_to_kl": 500,
+                "rate": 3.18
+              },
+              {
+                "rate": 3.95
+              }
+            ],
+            "reset": "year"
+          },
+          "notes": "Aqwest (Bunbury Water Corporation), from the state's 2026/27 water charges regulations: residential service charge $290.68 a lot, then $1.20/kL to 150 kL, $2.22 to 350 kL, $3.18 to 500 kL and $3.95/kL above, by the volume in the consumption year. Aqwest supplies water only; Bunbury's wastewater is Water Corporation's, on its own bill, so it isn't in this plan."
+        }
+      ]
+    },
+    {
+      "utility": "Busselton Water",
+      "state": "WA",
+      "areas": [
+        {
+          "area": "Busselton",
+          "lgas": [
+            "Busselton"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49580.pdf/$FILE/Water%20Services%20Regulations%20Amendment%20(Fees%20and%20Charges)%20Regulations%202026%20-%20%5B00-00-00%5D.pdf",
+        "document": "Water Services Regulations Amendment (Fees and Charges) Regulations 2026, Schedule 2 (Busselton Water Corporation)"
+      },
+      "plans": [
+        {
+          "area": "Busselton",
+          "plan": "Residential",
+          "access": {
+            "rate": 253.13,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 150,
+                "rate": 1.26
+              },
+              {
+                "up_to_kl": 350,
+                "rate": 1.76
+              },
+              {
+                "up_to_kl": 500,
+                "rate": 2.01
+              },
+              {
+                "up_to_kl": 700,
+                "rate": 2.65
+              },
+              {
+                "up_to_kl": 1000,
+                "rate": 3.72
+              },
+              {
+                "rate": 3.81
+              }
+            ],
+            "reset": "year"
+          },
+          "notes": "Busselton Water, from the state's 2026/27 water charges regulations: residential service charge $253.13 a lot, then steps by the volume in the consumption year ($1.26/kL to 150 kL up to $3.81/kL above 1,000 kL). Busselton Water supplies water to Busselton and Dunsborough only; wastewater is Water Corporation's, on its own bill, and other towns in the shire are on Water Corporation water."
+        }
+      ]
+    },
+    {
+      "utility": "Wannon Water",
+      "state": "VIC",
+      "areas": [
+        {
+          "area": "Wannon Water",
+          "lgas": [
+            "Warrnambool",
+            "Moyne",
+            "Corangamite",
+            "Glenelg",
+            "Southern Grampians"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://www.esc.vic.gov.au/sites/default/files/documents/Wannon%20Water%20-%202026-27%20Tariff%20schedule.pdf",
+        "document": "Wannon Water: approved 2026-27 maximum prices (Essential Services Commission)"
+      },
+      "plans": [
+        {
+          "area": "Wannon Water",
+          "plan": "Residential",
+          "access": {
+            "rate": 197.31,
+            "unit": "per_year"
+          },
+          "usage": {
+            "steps": [
+              {
+                "up_to_kl": 0.438,
+                "rate": 1.8697
+              },
+              {
+                "up_to_kl": 0.822,
+                "rate": 2.8637
+              },
+              {
+                "rate": 4.296
+              }
+            ],
+            "reset": "day"
+          },
+          "charges": [
+            {
+              "id": "sewerage",
+              "name": "Sewerage service charge",
+              "kind": "sewerage",
+              "rate": 889.18,
+              "unit": "per_year",
+              "billed_on": "water_bill"
+            }
+          ],
+          "meter_sizes": {
+            "default": 20,
+            "sizes": [
+              {
+                "mm": 20,
+                "supply_charge": 197.31
+              },
+              {
+                "mm": 25,
+                "supply_charge": 294.11
+              },
+              {
+                "mm": 32,
+                "supply_charge": 791.53
+              },
+              {
+                "mm": 40,
+                "supply_charge": 1385.91
+              },
+              {
+                "mm": 50,
+                "supply_charge": 2178.12
+              },
+              {
+                "mm": 80,
+                "supply_charge": 3168.65
+              },
+              {
+                "mm": 100,
+                "supply_charge": 4582.01
+              },
+              {
+                "mm": 150,
+                "supply_charge": 6400.66
+              }
+            ]
+          },
+          "notes": "Usage charge group A (Warrnambool, Hamilton, Portland, Port Fairy, Camperdown, Terang, Cobden, Koroit and others): blocks of $1.8697/kL to 438 L a day, $2.8637 to 822 L a day, then $4.2960 (daily limits, averaged over the bill); water service by connection size ($197.31 a year for up to 20 mm); residential sewerage $889.18 a year in every town. Group B towns (Peterborough, Port Campbell, Timboon, Casterton, Coleraine and others) pay a higher service charge ($356.56 for 20 mm) and lower usage: not a separate plan."
+        }
+      ]
     }
   ]
 }

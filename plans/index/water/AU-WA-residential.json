@@ -3,6 +3,32 @@
   "version": 1,
   "plans": [
     {
+      "file": "plans/AU/Water/WA/Aqwest/Aqwest-Residential-WA-Bunbury-20260701.json",
+      "country": "AU",
+      "region": "WA",
+      "dnsp": "Bunbury",
+      "retailer": "Aqwest",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/WA/BusseltonWater/BusseltonWater-Residential-WA-Busselton-20260701.json",
+      "country": "AU",
+      "region": "WA",
+      "dnsp": "Busselton",
+      "retailer": "Busselton Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/WA/WaterCorporation/WaterCorporation-Residential-WA-Perth-20260701.json",
       "country": "AU",
       "region": "WA",
