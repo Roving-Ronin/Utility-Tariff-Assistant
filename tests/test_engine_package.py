@@ -37,6 +37,6 @@ def test_shared_modules_are_the_package_s_own():
 
 
 def test_library_tooling_stays_here():
-    for name in ("importers.cdr", "importers.energy_manager", "library_paths", "postcodes", "plan_ids", "plan_names"):
+    for name in ("importers.cdr", "library_paths", "postcodes", "plan_ids", "plan_names"):
         module = importlib.import_module(f"engine.{name}")
         assert module.__name__.startswith("engine.")

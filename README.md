@@ -351,7 +351,7 @@ Energy Made Easy page is the easiest source).
 
 Or, as a pull request:
 
-1. Write the plan file (or convert one: `python scripts/import_energy_manager.py --write <file>`).
+1. Write the plan file.
 2. Put it at `plans/<country>/<Fuel>/<region>/<Retailer>/<Retailer>-<PlanSlug>-<Region>-<DNSP>-<YYYYMMDD>.json`.
 3. Run `python scripts/validate_plans.py` and `python scripts/build_index.py`.
 4. Open a pull request. The Plans workflow re-runs both checks.
@@ -360,7 +360,6 @@ Or, as a pull request:
 
 ```
 pip install -r requirements_test.txt
-bash scripts/fetch_fixtures.sh   # importer fixtures from energy-manager-tariffs
 python -m pytest
 ```
 
@@ -369,12 +368,9 @@ python -m pytest
 | `custom_components/utility_tariff_assistant/engine/` | Rate engine and metering: plan model, resolver, forecast, validator, ledger. No Home Assistant imports, so the plan scripts and CI use it directly. |
 | `custom_components/utility_tariff_assistant/` | The integration: config flow, runtime (state tracking, timers, storage), sensors. |
 | `plans/` | Shared plan library, plus the generated index (`plans/index/`, one file per state and customer type, and `plans/index/ids/` to look plans up by plan ID). |
-| `scripts/` | `validate_plans.py`, `build_index.py`, `import_energy_manager.py`, `fetch_eme_retailers.py` (see *Retailer coverage*). |
+| `scripts/` | `validate_plans.py`, `build_index.py`, `fetch_eme_retailers.py` (see *Retailer coverage*). |
 | `tests/` | Engine tests (run with just `holidays`, `jsonschema`, `pytest`). |
 | `tests_ha/` | Integration tests with `pytest-homeassistant-custom-component`. |
-
-The importer tests use plan files from energy-manager-tariffs. They are fetched rather than committed because
-that repository has no licence file; without them those tests are skipped.
 
 ### Retailer coverage
 

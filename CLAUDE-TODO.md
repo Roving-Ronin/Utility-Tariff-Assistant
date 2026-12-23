@@ -198,8 +198,6 @@ Later: a plan comparison (two plans' cost for a typical day).
   drop entries after a few years if it grows.
 - **Use live Energy Made Easy in Home Assistant**: state → DNSP → retailer → plan converted on the spot, with the
   library as fallback.
-- **Export to Energy Manager** (maintainer 2026-12-02): `engine/importers/energy_manager.py` is kept as a reference
-  for its format.
 - **Wholesale-priced retailers** (Amber, Localvolts: prices follow the market, updated every 5 minutes): no fixed
   plan exists to convert. Would need a live price source (their APIs, or an existing HA integration's price
   sensor) as a plan's import/export price, metered by the same ledgers.
