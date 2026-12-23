@@ -1,0 +1,40 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Singleton",
+  "retailer": "Singleton Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.singleton.nsw.gov.au/Live/Residents/Water-and-Sewer/Your-Water-and-Sewer-Charges/Charges-Explained",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.84,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water usage $2.84/kL with no steps (the 450 kL step no longer applies to residential customers from 1 July 2024), on the water usage account issued three times a year. The water service access charge (by meter size) and the residential sewer access charge ($989.31) are on the rates notice (council's page), so neither is in this plan (the library covers the water notice only). Jerrys Plains has its own access charge, also on the rates notice. Charges are GST-free. From: Singleton Council: Charges Explained (web page, 2026/2027)."
+}

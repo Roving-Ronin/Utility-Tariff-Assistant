@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-23T12:41:51Z",
+  "updated_at": "2026-12-23T15:22:24Z",
   "parts": [
     {
       "country": "AU",
@@ -20,13 +20,16 @@
       "region": "NSW",
       "customer_type": "residential",
       "file": "plans/index/water/AU-NSW-residential.json",
-      "plans": 24,
-      "ongoing": 24,
+      "plans": 29,
+      "ongoing": 29,
       "last_end": null,
       "dnsps": [
+        "Albury",
+        "Ballina",
         "Bathurst",
         "Bega Valley",
         "Boorowa",
+        "Byron",
         "Central Coast",
         "Central Tablelands",
         "Cootamundra-Gundagai",
@@ -34,6 +37,7 @@
         "Eurobodalla",
         "Goulburn",
         "Harden",
+        "Hay",
         "Hunter Water",
         "Marulan",
         "Oberon",
@@ -41,6 +45,7 @@
         "Queanbeyan-Palerang",
         "Riverina Water",
         "Shoalhaven",
+        "Singleton",
         "Snowy Monaro",
         "Snowy Valleys",
         "Sydney Water",

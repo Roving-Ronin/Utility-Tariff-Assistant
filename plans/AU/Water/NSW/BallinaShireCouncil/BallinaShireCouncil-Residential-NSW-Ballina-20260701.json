@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ballina",
+  "retailer": "Ballina Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.ballina.nsw.gov.au/Residents/Water-and-Wastewater/Water-Billing",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 350,
+            "rate": 3.17
+          },
+          {
+            "rate": 4.76
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Drinking water $3.17/kL for the first 350 kL in a financial year, then $4.76/kL, billed quarterly on the water notice. Residential water and wastewater access charges are on the annual rates notice (council's page), so they're not in this plan (the library covers the water notice only). Recycled water ($2.54/kL, where connected) is not a separate plan. Charges are GST-free. From: Ballina Shire Council: Water Billing, Pricing structure 2026/27 (web page)."
+}

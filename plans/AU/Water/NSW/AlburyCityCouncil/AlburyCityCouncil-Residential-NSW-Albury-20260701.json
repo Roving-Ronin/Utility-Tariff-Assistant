@@ -1,0 +1,100 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Albury",
+  "retailer": "Albury City Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://hdp-au-prod-app-albury-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/2917/7631/9515/Water_Wastewater_Pricing_Comparison_2026-27_Budget.PDF",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 173.1,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Residential sewerage",
+      "kind": "sewerage",
+      "rate": 855.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 173.1
+      },
+      {
+        "mm": 25,
+        "supply_charge": 271.5
+      },
+      {
+        "mm": 32,
+        "supply_charge": 446.1
+      },
+      {
+        "mm": 40,
+        "supply_charge": 694.5
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1083.0
+      },
+      {
+        "mm": 65,
+        "supply_charge": 1839.3
+      },
+      {
+        "mm": 80,
+        "supply_charge": 2784.0
+      },
+      {
+        "mm": 100,
+        "supply_charge": 4341.0
+      },
+      {
+        "mm": 150,
+        "supply_charge": 9762.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 225,
+            "rate": 1.76
+          },
+          {
+            "rate": 2.91
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water access (connected) by meter size ($173.10 for 20 mm), $1.76/kL for the first 225 kL a year then $2.91/kL, residential sewerage $855 a year (flat, by the standard discharge factor). From the 2026-27 budget's pricing model, published with the draft budget: check it against the adopted Revenue Policy. It doesn't say which notice carries which charge; by the library's rule they're taken as on the water notice. Check against an Albury water account. Charges are GST-free. From: AlburyCity: 2026-2027 Budget Water & Sewer Pricing Model."
+}
