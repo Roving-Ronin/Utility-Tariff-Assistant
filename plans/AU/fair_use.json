@@ -1,0 +1,23 @@
+{
+  "format": "uta_fair_use",
+  "version": 1,
+  "about": "Retailers' fair use policies that limit a plan's free (or cheap) usage without a price: Energy Made Easy's data doesn't carry them, so they're kept by hand and added to matching plans as a note (scripts/fair_use.py). Only the retailer's own published policy counts. A cap with a price (Solar Sharer's 24 kWh reasonable use charge, GloBird's and CovaU's 50 kWh) is in the plan's rates, not here. A note is one sentence: no full stop in it (the script finds its own note by that).",
+  "retailers": [
+    {
+      "retailer": "OVO Energy",
+      "plans": "Free 4|Free 3|EV Plan",
+      "free_period_only": true,
+      "url": "https://help.ovoenergy.com.au/terms/fair-use/",
+      "note": "routinely using more than 24 kWh a day, or using it for a business, isn't fair use: OVO can end the plan with written notice and move the account to its Standard Retail Contract; the free period has no other limit or charge",
+      "checked": "2026-12-23"
+    },
+    {
+      "retailer": "Powershop",
+      "plans": "EV Day",
+      "free_period_only": true,
+      "url": "https://powershop.com.au/customer-terms-and-conditions/energy-offers-terms-and-conditions",
+      "note": "usage that significantly exceeds your usage history, or isn't principally household use, isn't fair use: Powershop can end the plan with at least 20 business days' written notice and move the account to a standing offer or another market contract; no kWh figure is set",
+      "checked": "2026-12-23"
+    }
+  ]
+}

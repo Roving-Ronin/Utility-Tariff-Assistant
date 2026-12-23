@@ -381,6 +381,12 @@ const PLAN_TYPES = ["Single Rate", "Time of Use", "Demand", "Controlled Load", "
 // (Time of Use + Demand: time-of-use plans with a demand charge)
 const PRICE_SHAPES = ["Single Rate", "Time of Use"];
 
+// Notes as text with their https links made clickable (a fair use policy, plans/AU/fair_use.json); text nodes only
+function linked(text) {
+  return String(text).split(/(https:\/\/[^\s)]+)/).map((part, i) =>
+    i % 2 ? h("a", { href: part, rel: "noopener noreferrer", target: "_blank" }, part) : part);
+}
+
 // A type from a link, whatever its case: links made before the names went title case (2026-12-23) say "Time of use"
 function planType(name) {
   return PLAN_TYPES.find((t) => t.toLowerCase() === name.trim().toLowerCase());
@@ -932,7 +938,7 @@ async function renderPlan(file) {
 }
 
 function finishPlan(view, plan, text) {
-  if (plan.notes) view.append(h("div", { class: "card", style: "margin-top:16px" }, h("strong", {}, "Notes: "), plan.notes));
+  if (plan.notes) view.append(h("div", { class: "card", style: "margin-top:16px" }, h("strong", {}, "Notes: "), ...linked(plan.notes)));
   view.append(h("details", {}, h("summary", {}, "Plan JSON"), h("pre", { class: "json" }, text)));
   app.replaceChildren(view);
   document.title = `${plan.retailer} ${plan.plan}: Utility Tariff Assistant`;
