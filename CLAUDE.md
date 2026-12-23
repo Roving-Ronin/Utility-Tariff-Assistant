@@ -58,7 +58,6 @@ work, not the retailers' prices (EME's CC BY excludes third-party content); subm
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements_test.txt
-bash scripts/fetch_fixtures.sh           # importer fixtures (energy-manager-tariffs has no licence: fetched, never committed)
 python -m pytest -q                      # tests/ (engine) + tests_ha/ (real in-process Home Assistant, no network)
 pip install ruff && ruff check .        # lint incl. security rules (ruff.toml); Tests workflow runs it
 pip install zizmor actionlint-py && zizmor . && actionlint   # workflow security + syntax; Security workflow runs both
@@ -107,7 +106,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 (`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
 | `engine/library_paths.py` | Where a plan lives: `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`FUEL_FOLDERS`, `fuel_folder`, `PLAN_PATH`); `current_path` maps the layout before the fuel folders. Shared by the scripts, Home Assistant (update check, Confirm and share links) and the plan browser's `currentPath`. Pure |
 | `engine/postcodes.py` | Point → postcode (`find`: inside a simplified outline (v2; a box when it collapsed or v1), nearest representative point among those; `inside` False = a guess) and `state_of`. Pure |
-| `engine/importers/` | Converters from other formats: `energy_manager.py` (energy-manager-tariffs), `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
+| `engine/importers/` | Converters from other formats: `cdr.py` (Energy Made Easy / CDR plan detail; also the shared CDR distributor → DNSP/state map). Pure |
 | `SCHEMA_PATH` (Utility Tariff Engine) | The plan format's JSON Schema, in the package (`engine.SCHEMA_PATH`), for editors and CI; `validate.py` adds the cross-field rules |
 | `plan_source.py` | Library fetch (index manifest and parts, plans, postcode table), file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
 | `wizard.py` | Build-a-plan answers → plan dict (`assemble_plan`), file names, review summary; library filtering (country → state → DNSP → retailer → plan, newest first). Pure |
@@ -537,7 +536,9 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   error; a key with no file (404) is "not found". `plans/index.json` (everything in one file) was retired after v0.1.0b8 (maintainer 2026-12-02: the
   only tester); releases up to b7 can't open the library any more. `--check` compares the manifest and every part.
 - Rates include GST, per kWh, in dollars. `needs_review: true` until checked against EME / the BPID.
-- Never commit anything from energy-manager-tariffs (no licence): convert, check, and record the source in `notes`.
+- Never commit anything from energy-manager-tariffs (no licence). Its one-off importer (it seeded the library) was
+  removed 2026-12-23 (maintainer: UTA sources from Energy Made Easy; Energy Manager v2 reads UTA's library, not the
+  other way round), with the tests that cloned that repo on every run.
 - Files directly in `plans/` (`checks.json`, `retired.json`: any country, keyed by plan path), a country's own data
   in its folder (`plans/AU/retailers.json`, `plans/AU/postcodes.json`: from Energy Made Easy) and `plans/index/` are generated
   data; plans are only read from `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`_common.plan_files`: an upper-case country

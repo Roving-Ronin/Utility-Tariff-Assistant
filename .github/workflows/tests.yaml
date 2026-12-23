@@ -40,8 +40,5 @@ jobs:
       - name: Install test requirements
         run: pip install -r requirements_test.txt
 
-      - name: Fetch energy-manager-tariffs fixtures
-        run: bash scripts/fetch_fixtures.sh
-
       - name: Run tests
         run: python -m pytest -q
