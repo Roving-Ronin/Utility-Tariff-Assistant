@@ -1,0 +1,99 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Port Macquarie-Hastings",
+  "retailer": "Port Macquarie-Hastings Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.pmhc.nsw.gov.au/Residents/Rates-charges/Fees-and-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 212.68,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater (connected or available)",
+      "kind": "sewerage",
+      "rate": 1223.95,
+      "unit": "per_year"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 212.68
+      },
+      {
+        "mm": 25,
+        "supply_charge": 332.6
+      },
+      {
+        "mm": 32,
+        "supply_charge": 544.4
+      },
+      {
+        "mm": 40,
+        "supply_charge": 848.28
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1325.48
+      },
+      {
+        "mm": 80,
+        "supply_charge": 3390.6
+      },
+      {
+        "mm": 100,
+        "supply_charge": 5297.4
+      },
+      {
+        "mm": 150,
+        "supply_charge": 11918.48
+      },
+      {
+        "mm": 200,
+        "supply_charge": 21186.84
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 270,
+            "rate": 4.44
+          },
+          {
+            "rate": 8.84
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Tier 1 ($4.44/kL) up to the yearly threshold, tier 2 ($8.84/kL) above it; the threshold is 270 kL for a 20 mm service (larger services have higher thresholds, in the council's 2026/27 Fees and Charges, not here, so a larger meter is priced on the 20 mm threshold: check your bill). Pressure sewer systems pay $1,191.25 instead of $1,223.95. Water is billed quarterly; charges taken as on the water notice (the page doesn't say which notice carries them). Charges are GST-free. From: Port Macquarie-Hastings Council: Fees and charges (web page, 2026/27)."
+}

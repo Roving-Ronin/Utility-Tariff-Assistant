@@ -1,0 +1,56 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Oberon",
+  "retailer": "Oberon Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.oberon.nsw.gov.au/Rates-and-Finance/Rates",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 511.1,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Residential sewer access",
+      "kind": "sewerage",
+      "rate": 253.5,
+      "unit": "per_year"
+    },
+    {
+      "id": "sewerage_usage",
+      "name": "Residential sewer usage (fixed)",
+      "kind": "sewerage",
+      "rate": 682.0,
+      "unit": "per_year"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.36,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Oberon township. Water consumption $4.36/kL, no steps. The residential wastewater charge is $935.50 a year: an access charge ($253.50) and a fixed residential usage charge ($682.00). Charges taken as on the water notice (the page doesn't say which notice carries them). Charges are GST-free. From: Oberon Council: Rates (web page, 2026/27)."
+}

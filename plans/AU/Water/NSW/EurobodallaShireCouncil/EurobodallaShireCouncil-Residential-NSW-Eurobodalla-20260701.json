@@ -1,0 +1,40 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Eurobodalla",
+  "retailer": "Eurobodalla Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.esc.nsw.gov.au/__data/assets/pdf_file/0004/266701/Operational-Plan-2026-27.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.37,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water usage $4.37/kL, no steps, on the water usage account sent three times a year (April, August, December); an account for 0-2 kL is charged a $10 minimum (not in this plan). The water access charge ($426 for 20 mm) and the residential sewer charge ($1,230) are on the annual rates notice, so they aren't in this plan (the library covers the water notice only). Residential sewer has no usage charge. Charges are GST-free. From: Eurobodalla Shire Council: Operational Plan 2026-27, Revenue Policy, pages 81-85."
+}

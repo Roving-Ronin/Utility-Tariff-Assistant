@@ -1,0 +1,40 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Bega Valley",
+  "retailer": "Bega Valley Shire Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.begavalley.nsw.gov.au/For-Residents/Rates-and-Charges/Rates-Explained/Water-and-Sewerage-charges",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.1,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water usage $4.10/kL, no steps, billed four times a year. The water access charge ($326 a year for 20 mm, rising with the square of the connection size) and the residential sewer access charge ($1,645) are on the annual rates and charges notice, so they aren't in this plan (the library covers the water notice only). Residential sewer has no usage charge. Charges are GST-free. From: Bega Valley Shire Council: Water and Sewerage charges (web page, 2026-27)."
+}

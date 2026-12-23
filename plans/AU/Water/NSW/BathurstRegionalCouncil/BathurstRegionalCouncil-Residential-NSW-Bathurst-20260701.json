@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Bathurst",
+  "retailer": "Bathurst Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.bathurst.nsw.gov.au/files/content/public/v/1/minutes-and-agendas/ordinary-meeting-of-council-17-june-2026-minutes/ordinary-meeting-of-council-17-june-2026-minutes/reports/8.3.7-20262027-rate-levy-%E2%80%93-making-the-rates/8.3.7-20262027-rate-levy-%E2%80%93-making-the-rates.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 250,
+            "rate": 3.81
+          },
+          {
+            "rate": 5.71
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential filtered water: $3.81/kL for the first 250 kL, then $5.71/kL. The resolution doesn't say over what period the 250 kL counts; taken as a year (check against a Bathurst water account). The water availability charge ($202 for 20 mm, by meter size to $11,419 for 150 mm) is on the July rates notice (council's water page), and the residential sewer charge ($899, one rate) is an annual charge taken as on the rates notice too, so neither is in this plan (the library covers the water notice only). Residential raw (unfiltered) water is $1.70/kL to 250 kL then $2.55/kL, and the Hillview Estate supply $3.97/kL then $7.94/kL (availability $162): not separate plans. Charges are GST-free. From: Bathurst Regional Council: Ordinary Meeting 17 June 2026, report 8.3.7 2026/2027 Rate Levy - Making the Rates, pages 3-6."
+}
