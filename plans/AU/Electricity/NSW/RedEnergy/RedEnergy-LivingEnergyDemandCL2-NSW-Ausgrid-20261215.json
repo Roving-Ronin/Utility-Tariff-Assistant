@@ -1,0 +1,213 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Red Energy",
+  "plan": "Red Living Energy Demand (CL2)",
+  "plan_id": "RED552237MRE21",
+  "customer_type": "residential",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552237MRE21",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.2815,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.3135,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "14:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.26697,
+        "windows": [
+          {
+            "days": "all",
+            "start": "22:00",
+            "end": "07:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.26697,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 6.85,
+            "rate": 0.025
+          },
+          {
+            "rate": 0.011
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.067,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.025,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "days": "all",
+            "start": "21:00",
+            "end": "10:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_feed_in_tariffs_fit",
+        "name": "Solar feed-in tariffs (FIT)",
+        "rate": 0.025,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "high_season_demand",
+      "name": "High Season Demand",
+      "rate": 0.275,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar",
+            "jun_aug"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "low_season_demand",
+      "name": "Low Season Demand",
+      "rate": 0.165,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "14:00",
+          "end": "20:00",
+          "seasons": [
+            "apr_may",
+            "sep_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.05478,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.198,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552237MRE21@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

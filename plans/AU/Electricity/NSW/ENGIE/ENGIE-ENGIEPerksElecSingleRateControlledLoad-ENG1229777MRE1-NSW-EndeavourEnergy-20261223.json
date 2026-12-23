@@ -1,0 +1,103 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "ENGIE",
+  "plan": "NSW- -ENGIE - Perks Elec (Single Rate Controlled Load)",
+  "plan_id": "ENG1229777MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229777MRE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.99012,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 14.0,
+            "rate": 0.33726
+          },
+          {
+            "rate": 0.33726
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "single_rate_controlled_load",
+      "name": "Single Rate Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Single Rate Controlled Load",
+          "rate": 0.22077,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229777MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 20% Guaranteed Discount (guaranteed, percentOfBill 0.2). Incentive: My NRMA Membership. Fees: LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2113",
+    "2119",
+    "2120",
+    "2126",
+    "2159",
+    "2198",
+    "2200",
+    "2213",
+    "2214",
+    "2233",
+    "2250",
+    "2257",
+    "2283",
+    "2304",
+    "2323",
+    "2325",
+    "2328",
+    "2329",
+    "2330",
+    "2536",
+    "2580",
+    "2622",
+    "2751",
+    "2800"
+  ]
+}

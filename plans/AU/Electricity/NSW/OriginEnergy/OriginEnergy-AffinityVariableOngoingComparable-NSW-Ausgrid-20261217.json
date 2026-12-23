@@ -1,0 +1,55 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "Origin Energy",
+  "plan": "Origin Affinity Variable Ongoing - Comparable",
+  "plan_id": "ORI1133232MRE6",
+  "customer_type": "residential",
+  "effective_from": "2026-12-17",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1133232MRE6",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.49589,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.29821,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1133232MRE6@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Solar FIT' on Energy Made Easy. Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, DISCONNECT_NON_PAY, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "ENGIE",
+  "plan": "NSW -ENGIE - GreenPower Elec",
+  "plan_id": "ENG1229246MRE2",
+  "customer_type": "residential",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229246MRE2",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.72206,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 13.0,
+            "rate": 0.35002
+          },
+          {
+            "rate": 0.35002
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229246MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 19% Guaranteed Discount (guaranteed, percentOfBill 0.19). Incentive: ENGIE 100% GreenPower. Fees: DISCONNECTION, DISCONNECTION, RECONNECTION, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "2320",
+    "2539",
+    "2577",
+    "2611",
+    "2790",
+    "2849",
+    "4352",
+    "4357",
+    "4380",
+    "4382",
+    "4383",
+    "4384",
+    "4385",
+    "4387",
+    "4388",
+    "4390",
+    "4406",
+    "4422",
+    "4486",
+    "4487",
+    "4494",
+    "4496",
+    "4497",
+    "4498"
+  ]
+}

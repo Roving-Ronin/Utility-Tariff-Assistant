@@ -6345,6 +6345,717 @@
         ],
         "source_checked": "2026-12-18"
       }
+    ],
+    "SUM1229970MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229970MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229971MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229971MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229972MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1229972MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229973MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1229973MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229974MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229974MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229975MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229975MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229976MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1229976MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229977MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1229977MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229978MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229978MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229979MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229979MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229980MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1229980MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229981MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1229981MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229982MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-SUM1229982MRE1-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229982MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229983MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-SUM1229983MRE1-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229983MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229984MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-SUM1229984MRE1-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1229984MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229985MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-SUM1229985MRE1-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1229985MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229986MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-SUM1229986MRE1-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229986MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229987MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-SUM1229987MRE1-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229987MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229988MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-SUM1229988MRE1-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1229988MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229989MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-SUM1229989MRE1-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1229989MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229990MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverdemand-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (demand)",
+        "plan_id": "SUM1229990MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229991MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1demand-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1, demand)",
+        "plan_id": "SUM1229991MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229992MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2demand-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2, demand)",
+        "plan_id": "SUM1229992MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229993MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2demand-NSW-EssentialEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2, demand)",
+        "plan_id": "SUM1229993MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229994MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverdemand-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (demand)",
+        "plan_id": "SUM1229994MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229995MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2demand-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2, demand)",
+        "plan_id": "SUM1229995MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229996MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1demand-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1, demand)",
+        "plan_id": "SUM1229996MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229997MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2demand-NSW-EndeavourEnergy-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2, demand)",
+        "plan_id": "SUM1229997MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229998MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaver-SUM1229998MRE1-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver",
+        "plan_id": "SUM1229998MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1229999MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1-SUM1229999MRE1-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1)",
+        "plan_id": "SUM1229999MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1230000MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2-SUM1230000MRE1-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2)",
+        "plan_id": "SUM1230000MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1230001MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL2-SUM1230001MRE1-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL2)",
+        "plan_id": "SUM1230001MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1230002MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverdemand-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (demand)",
+        "plan_id": "SUM1230002MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1230003MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1demand-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1, demand)",
+        "plan_id": "SUM1230003MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SUM1230005MRE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/Sumo/Sumo-SummerSaverCL1CL2demand-NSW-Ausgrid-20261216.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Sumo",
+        "plan": "Sumo Summer Saver (CL1 + CL2, demand)",
+        "plan_id": "SUM1230005MRE1",
+        "customer_type": "residential",
+        "effective_from": "2026-12-16",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Demand",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
     ]
   }
 }
