@@ -16280,6 +16280,440 @@
         "source_checked": "2026-12-09"
       }
     ],
+    "BLU1225657MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225657MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225658MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225658MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225659MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-BLU1225659MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225659MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225660MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225660MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225661MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225661MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225662MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (demand)",
+        "plan_id": "BLU1225662MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225665MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225665MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225666MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (demand)",
+        "plan_id": "BLU1225666MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225667MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-BLU1225667MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225667MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225668MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-BLU1225668MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225668MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225671MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1, demand)",
+        "plan_id": "BLU1225671MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225673MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-BLU1225673MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225673MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225674MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225674MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225675MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-BLU1225675MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225675MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225677MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225677MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225678MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-BLU1225678MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225678MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225679MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225679MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225682MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2, demand)",
+        "plan_id": "BLU1225682MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225683MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-BLU1225683MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225683MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225684MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-BLU1225684MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225684MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225685MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-BLU1225685MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225685MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225686MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-BLU1225686MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225686MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225687MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Sprint2026-SA-SAPowerNetworks-20261214.json",
@@ -16296,6 +16730,44 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1225688MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026demand-BLU1225688MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (demand)",
+        "plan_id": "BLU1225688MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225689MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-BLU1225689MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225689MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1225690MBE1": [
@@ -16316,6 +16788,195 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1225691MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1demand-BLU1225691MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1, demand)",
+        "plan_id": "BLU1225691MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225692MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225692MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225693MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-BLU1225693MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1)",
+        "plan_id": "BLU1225693MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225694MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-BLU1225694MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225694MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225695MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2, demand)",
+        "plan_id": "BLU1225695MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225697MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2demand-BLU1225697MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2, demand)",
+        "plan_id": "BLU1225697MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225698MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2-BLU1225698MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL2)",
+        "plan_id": "BLU1225698MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225699MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-BLU1225699MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225699MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225700MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (CL1, demand)",
+        "plan_id": "BLU1225700MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225701MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Sprint2026-BLU1225701MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16332,6 +16993,440 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1225704MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225704MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225705MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225705MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225706MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-BLU1225706MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225706MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225707MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225707MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225708MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225708MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225709MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (demand)",
+        "plan_id": "BLU1225709MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225712MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225712MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225713MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (demand)",
+        "plan_id": "BLU1225713MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225714MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-BLU1225714MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225714MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225715MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-BLU1225715MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225715MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225718MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1, demand)",
+        "plan_id": "BLU1225718MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225720MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-BLU1225720MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225720MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225721MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225721MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225722MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-BLU1225722MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225722MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225724MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225724MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225725MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-BLU1225725MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225725MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225726MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225726MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225729MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2, demand)",
+        "plan_id": "BLU1225729MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225730MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-BLU1225730MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225730MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225731MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-BLU1225731MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225731MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225732MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-BLU1225732MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225732MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225733MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-BLU1225733MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225733MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1225734MBE1": [
@@ -16352,6 +17447,44 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1225735MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026demand-BLU1225735MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (demand)",
+        "plan_id": "BLU1225735MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225736MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-BLU1225736MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225736MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225737MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Megawatt2026-BLU1225737MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16368,6 +17501,195 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1225738MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1demand-BLU1225738MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1, demand)",
+        "plan_id": "BLU1225738MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225739MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225739MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225740MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-BLU1225740MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1)",
+        "plan_id": "BLU1225740MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225741MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-BLU1225741MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225741MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225742MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2, demand)",
+        "plan_id": "BLU1225742MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225744MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2demand-BLU1225744MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2, demand)",
+        "plan_id": "BLU1225744MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225745MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2-BLU1225745MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL2)",
+        "plan_id": "BLU1225745MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225746MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-BLU1225746MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225746MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225747MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (CL1, demand)",
+        "plan_id": "BLU1225747MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1225748MBE1": [
@@ -16388,6 +17710,440 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226352MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226352MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226353MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226353MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226354MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-BLU1226354MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226354MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226355MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226355MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226356MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226356MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226357MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (demand)",
+        "plan_id": "BLU1226357MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226360MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226360MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226361MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (demand)",
+        "plan_id": "BLU1226361MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226362MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-BLU1226362MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226362MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226363MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-BLU1226363MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226363MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226366MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1, demand)",
+        "plan_id": "BLU1226366MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226368MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-BLU1226368MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226368MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226369MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226369MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226370MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-BLU1226370MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226370MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226372MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226372MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226373MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-BLU1226373MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226373MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226374MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226374MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226377MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2, demand)",
+        "plan_id": "BLU1226377MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226378MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-BLU1226378MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226378MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226379MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-BLU1226379MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226379MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226380MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-BLU1226380MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226380MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226381MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-BLU1226381MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226381MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226382MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse010-SA-SAPowerNetworks-20261214.json",
@@ -16404,6 +18160,44 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226383MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010demand-BLU1226383MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (demand)",
+        "plan_id": "BLU1226383MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226384MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-BLU1226384MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226384MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226385MBE1": [
@@ -16424,6 +18218,195 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226386MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1demand-BLU1226386MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1, demand)",
+        "plan_id": "BLU1226386MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226387MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226387MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226388MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-BLU1226388MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1)",
+        "plan_id": "BLU1226388MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226389MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-BLU1226389MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226389MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226390MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2, demand)",
+        "plan_id": "BLU1226390MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226392MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2demand-BLU1226392MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2, demand)",
+        "plan_id": "BLU1226392MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226393MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2-BLU1226393MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL2)",
+        "plan_id": "BLU1226393MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226394MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-BLU1226394MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226394MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226395MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (CL1, demand)",
+        "plan_id": "BLU1226395MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226396MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse010-BLU1226396MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16440,6 +18423,440 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226397MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226397MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226398MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226398MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226399MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-BLU1226399MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226399MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226400MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226400MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226401MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226401MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226402MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (demand)",
+        "plan_id": "BLU1226402MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226405MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226405MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226406MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (demand)",
+        "plan_id": "BLU1226406MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226407MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-BLU1226407MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226407MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226408MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-BLU1226408MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226408MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226411MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1, demand)",
+        "plan_id": "BLU1226411MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226413MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-BLU1226413MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226413MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226414MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226414MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226415MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-BLU1226415MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226415MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226417MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226417MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226418MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-BLU1226418MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226418MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226419MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226419MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226422MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2, demand)",
+        "plan_id": "BLU1226422MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226423MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-BLU1226423MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226423MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226424MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-BLU1226424MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226424MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226425MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-BLU1226425MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226425MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226426MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-BLU1226426MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226426MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226427MBE1": [
@@ -16460,6 +18877,44 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226428MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140demand-BLU1226428MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (demand)",
+        "plan_id": "BLU1226428MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226429MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-BLU1226429MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226429MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226430MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse1140-BLU1226430MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16476,6 +18931,195 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226431MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1demand-BLU1226431MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1, demand)",
+        "plan_id": "BLU1226431MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226432MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226432MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226433MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-BLU1226433MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1)",
+        "plan_id": "BLU1226433MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226434MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-BLU1226434MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226434MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226435MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2, demand)",
+        "plan_id": "BLU1226435MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226437MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2demand-BLU1226437MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2, demand)",
+        "plan_id": "BLU1226437MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226438MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2-BLU1226438MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL2)",
+        "plan_id": "BLU1226438MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226439MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-BLU1226439MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226439MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226440MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (CL1, demand)",
+        "plan_id": "BLU1226440MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226441MBE1": [
@@ -16496,6 +19140,440 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226442MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226442MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226443MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226443MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226444MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-BLU1226444MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226444MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226445MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226445MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226446MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226446MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226447MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (demand)",
+        "plan_id": "BLU1226447MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226450MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226450MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226451MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (demand)",
+        "plan_id": "BLU1226451MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226452MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-BLU1226452MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226452MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226453MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-BLU1226453MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226453MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226456MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1, demand)",
+        "plan_id": "BLU1226456MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226458MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-BLU1226458MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226458MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226459MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226459MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226460MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-BLU1226460MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226460MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226462MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226462MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226463MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-BLU1226463MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226463MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226464MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226464MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226467MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2, demand)",
+        "plan_id": "BLU1226467MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226468MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-BLU1226468MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226468MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226469MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-BLU1226469MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226469MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226470MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-BLU1226470MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226470MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226471MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-BLU1226471MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226471MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226472MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse41100-SA-SAPowerNetworks-20261214.json",
@@ -16512,6 +19590,44 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226473MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100demand-BLU1226473MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (demand)",
+        "plan_id": "BLU1226473MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226474MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-BLU1226474MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226474MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226475MBE1": [
@@ -16532,6 +19648,195 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226476MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1demand-BLU1226476MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1, demand)",
+        "plan_id": "BLU1226476MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226477MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226477MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226478MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-BLU1226478MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1)",
+        "plan_id": "BLU1226478MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226479MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-BLU1226479MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226479MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226480MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2, demand)",
+        "plan_id": "BLU1226480MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226482MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2demand-BLU1226482MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2, demand)",
+        "plan_id": "BLU1226482MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226483MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2-BLU1226483MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL2)",
+        "plan_id": "BLU1226483MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226484MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-BLU1226484MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226484MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226485MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (CL1, demand)",
+        "plan_id": "BLU1226485MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226486MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse41100-BLU1226486MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16548,6 +19853,440 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226487MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226487MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226488MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226488MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226489MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-BLU1226489MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226489MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226490MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226490MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226491MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226491MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226492MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (demand)",
+        "plan_id": "BLU1226492MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226495MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226495MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226496MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (demand)",
+        "plan_id": "BLU1226496MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226497MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-BLU1226497MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226497MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226498MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-BLU1226498MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226498MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226501MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1, demand)",
+        "plan_id": "BLU1226501MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226503MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-BLU1226503MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226503MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226504MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226504MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226505MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-BLU1226505MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226505MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226507MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226507MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226508MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-BLU1226508MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226508MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226509MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226509MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226512MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2, demand)",
+        "plan_id": "BLU1226512MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226513MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-BLU1226513MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226513MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226514MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-BLU1226514MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226514MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226515MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-BLU1226515MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226515MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226516MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-BLU1226516MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226516MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226517MBE1": [
@@ -16568,6 +20307,44 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1226518MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160demand-BLU1226518MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (demand)",
+        "plan_id": "BLU1226518MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226519MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-BLU1226519MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226519MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226520MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Pulse101160-BLU1226520MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16584,6 +20361,195 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1226521MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1demand-BLU1226521MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1, demand)",
+        "plan_id": "BLU1226521MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226522MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226522MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226523MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-BLU1226523MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1)",
+        "plan_id": "BLU1226523MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226524MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-BLU1226524MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226524MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226525MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2, demand)",
+        "plan_id": "BLU1226525MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226527MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2demand-BLU1226527MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2, demand)",
+        "plan_id": "BLU1226527MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226528MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2-BLU1226528MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL2)",
+        "plan_id": "BLU1226528MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226529MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-BLU1226529MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226529MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226530MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (CL1, demand)",
+        "plan_id": "BLU1226530MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1226531MBE1": [
@@ -16604,6 +20570,440 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1227565MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227565MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227566MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227566MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227567MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-BLU1227567MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227567MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227568MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227568MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227569MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227569MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227570MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Expressdemand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (demand)",
+        "plan_id": "BLU1227570MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227573MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227573MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227574MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Expressdemand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (demand)",
+        "plan_id": "BLU1227574MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227575MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-BLU1227575MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227575MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227576MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-BLU1227576MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227576MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227579MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1, demand)",
+        "plan_id": "BLU1227579MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227581MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-BLU1227581MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227581MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227582MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227582MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227583MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-BLU1227583MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227583MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227585MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227585MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227586MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-BLU1227586MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227586MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227587MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227587MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227590MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2, demand)",
+        "plan_id": "BLU1227590MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227591MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-BLU1227591MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227591MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227592MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-BLU1227592MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227592MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227593MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-BLU1227593MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227593MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227594MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-BLU1227594MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227594MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1227595MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Express-SA-SAPowerNetworks-20261214.json",
@@ -16622,6 +21022,44 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "BLU1227596MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Expressdemand-BLU1227596MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (demand)",
+        "plan_id": "BLU1227596MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227597MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-BLU1227597MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227597MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1227598MBE1": [
       {
         "file": "plans/AU/Electricity/SA/BlueNRG/BlueNRG-Express-BLU1227598MBE1-SA-SAPowerNetworks-20261214.json",
@@ -16638,6 +21076,195 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "BLU1227599MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1demand-BLU1227599MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1, demand)",
+        "plan_id": "BLU1227599MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227600MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227600MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227601MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-BLU1227601MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1)",
+        "plan_id": "BLU1227601MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227602MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-BLU1227602MBE1-NSW-EssentialEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227602MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227603MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2demand-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2, demand)",
+        "plan_id": "BLU1227603MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227605MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2demand-BLU1227605MBE1-NSW-EndeavourEnergy-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2, demand)",
+        "plan_id": "BLU1227605MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227606MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL2-BLU1227606MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL2)",
+        "plan_id": "BLU1227606MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227607MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-BLU1227607MBE1-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227607MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227608MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1demand-NSW-Ausgrid-20261214.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (CL1, demand)",
+        "plan_id": "BLU1227608MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1227609MBE1": [

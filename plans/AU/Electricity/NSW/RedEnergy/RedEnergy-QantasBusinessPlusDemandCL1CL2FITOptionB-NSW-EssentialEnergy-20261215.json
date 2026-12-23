@@ -1,0 +1,166 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "Red Energy",
+  "plan": "Red Qantas Business Plus Demand (FIT Option B) (CL1 + CL2)",
+  "plan_id": "RED552495MBE17",
+  "customer_type": "business",
+  "feed_in_option": "B",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552495MBE17",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 3.11047,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.41778,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.36344,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.24145,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "surplus_fit",
+        "name": "Surplus FiT",
+        "tiers": [
+          {
+            "up_to_kwh": 7.5,
+            "rate": 0.0275
+          },
+          {
+            "rate": 0.0176
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "smart_fit",
+        "name": "Smart FiT",
+        "rate": 0.176,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_fit",
+        "name": "Solar FiT",
+        "rate": 0.0275,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "business_demand",
+      "name": "Business Demand",
+      "rate": 0.363,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.19888,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.23969,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552495MBE17@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Business Demand': times read from its description. Demand charge 'Business Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Business Demand' is per kVA; counted as kW (power factor 1). Demand charge 'Business Demand' mentions public holidays; check how they're counted. Feed-in 'Surplus FiT': the data gives its 7.5 kWh limit per P1Y, but its text says per day: per day was used. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option B."
+}
