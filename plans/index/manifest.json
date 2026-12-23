@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-23T08:07:33Z",
+  "updated_at": "2026-12-23T09:55:03Z",
   "parts": [
     {
       "country": "AU",
@@ -46,7 +46,7 @@
       "region": "NSW",
       "customer_type": "residential",
       "file": "plans/index/AU-NSW-residential.json",
-      "plans": 4508,
+      "plans": 4451,
       "ongoing": 3275,
       "last_end": "2028-06-30",
       "dnsps": [
@@ -60,7 +60,7 @@
       "region": "QLD",
       "customer_type": "business",
       "file": "plans/index/AU-QLD-business.json",
-      "plans": 596,
+      "plans": 577,
       "ongoing": 421,
       "last_end": "2028-06-30",
       "dnsps": [
@@ -73,7 +73,7 @@
       "region": "QLD",
       "customer_type": "residential",
       "file": "plans/index/AU-QLD-residential.json",
-      "plans": 1095,
+      "plans": 987,
       "ongoing": 629,
       "last_end": "2028-06-30",
       "dnsps": [
@@ -98,7 +98,7 @@
       "region": "SA",
       "customer_type": "residential",
       "file": "plans/index/AU-SA-residential.json",
-      "plans": 436,
+      "plans": 426,
       "ongoing": 294,
       "last_end": "2028-06-30",
       "dnsps": [

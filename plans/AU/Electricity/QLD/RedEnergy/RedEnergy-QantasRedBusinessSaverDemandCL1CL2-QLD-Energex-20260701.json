@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Red Energy",
-  "plan": "Qantas Red Business Saver Demand (CL1 + CL2)",
+  "plan": "Qantas Red Business Saver Demand",
   "plan_id": "RED887567MBE5",
   "customer_type": "business",
   "effective_from": "2026-07-01",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED887567MBE5",
-    "checked": "2026-12-10"
+    "checked": "2026-12-17"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",

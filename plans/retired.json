@@ -1,7 +1,7 @@
 {
   "format": "uta_retired_plans",
   "version": 1,
-  "updated_at": "2026-12-10T02:47:59Z",
+  "updated_at": "2026-12-23T09:55:02Z",
   "plans": {
     "plans/AU/Electricity/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoice-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-10",
@@ -3868,83 +3868,83 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-BCNADemandCL2-NSW-Ausgrid-20261027.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552163MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552169MRE20-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552274MRE19-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552165MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552166MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552167MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552181MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552182MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552170MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552175MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552180MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemand-RED552226MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemand-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-RED552241MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionA-RED552221MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionA-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-RED552221MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-RED552228MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-RED552228MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-RED552237MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionA-RED552239MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionA-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-RED552239MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-NSW-EssentialEnergy-20261014.json": {
@@ -3952,7 +3952,7 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-RED552229MRE19-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json": {
@@ -3960,7 +3960,7 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-RED552229MRE19-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandRED552221MRE20FITOptionA-NSW-EssentialEnergy-20261014.json": {
@@ -4044,15 +4044,15 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUSeasonalCLFITOptionB-RED552263MRE23-NSW-EndeavourEnergy-20261117.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitional-RED552279MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitional-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-RED552281MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL2-RED552257MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EssentialEnergy-20261014.json": {
@@ -4060,15 +4060,15 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552310MRE20-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552313MRE19-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552315MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EssentialEnergy-20261014.json": {
@@ -4076,43 +4076,43 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552391MRE19-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552392MRE20-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552394MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552393MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552395MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552396MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552398MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552397MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552399MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552400MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-NSW-EssentialEnergy-20261117.json": {
@@ -4120,15 +4120,15 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1FITOptionA-NSW-EssentialEnergy-20261117.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-RED552425MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-RED552421MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-RED552429MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandFITOptionA-NSW-EssentialEnergy-20261117.json": {
@@ -4204,43 +4204,43 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledSunSoakCL1CL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL1-RED552435MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL2-RED552434MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552311MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552312MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552357MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552314MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552318MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552308MRE21-NSW-EndeavourEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-EndeavourEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552309MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552317MRE20-NSW-EssentialEnergy-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-NSW-EssentialEnergy-20261117.json": {
@@ -4248,15 +4248,15 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2FITOptionA-NSW-EssentialEnergy-20261117.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-RED552345MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-RED552349MRE21-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-RED552346MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandFITOptionA-NSW-EssentialEnergy-20261117.json": {
@@ -4332,15 +4332,15 @@
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverSunSoakCL1CL2-NSW-EssentialEnergy-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitional-RED552358MRE19-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitional-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL1-RED552364MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL1-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL2-RED552354MRE20-NSW-Ausgrid-20261014.json": {
-      "renamed": "2026-12-10",
+      "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL2-NSW-Ausgrid-20261014.json"
     },
     "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-RedBCNA-NSW-Ausgrid-20261027.json": {
@@ -5595,9 +5595,449 @@
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BCNADemand-QLD-Energex-20261027.json"
     },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaver-RED906850MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1-RED906840MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1CL2-RED906868MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL2-RED906856MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemand-RED906832MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1-RED906863MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1CL2-RED887564MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL2-RED906857MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFT-RED906841MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFTCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaver-RED836074MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED836070MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED836072MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED836076MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemand-RED836079MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-RED836071MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2-RED889580MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-RED836080MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2-RED1005175MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1-RED1005165MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1CL2-RED1005174MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL2-RED1005160MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2-RED836073MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1-RED836078MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1CL2-RED889581MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL2-RED836081MRE7-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-RED636152MRE14-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1-RED636162MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1CL2-RED636156MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL2-RED636163MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemand-RED636158MRE14-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1-RED636159MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1CL2-RED889586MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL2-RED636153MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2-RED1005152MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1-RED1005158MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1CL2-RED1005185MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL2-RED1005157MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2-RED636160MRE14-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1-RED636157MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1CL-RED889587MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1CL-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL2-RED636166MRE15-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL2-QLD-Energex-20260701.json"
+    },
     "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2nocontrolledload-QLD-Energex-20261111.json": {
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2-QLD-Energex-20261111.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-RED906829MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1CL2-RED906826MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-RED906869MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-RED906827MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1CL2-RED887569MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-RED906839MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-RED906830MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemand-RED887567MBE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFT-RED906828MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFT-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFTCL1-RED906852MBE4-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFTCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaver-RED552332MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552416MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552412MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552410MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552415MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-RED552383MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-RED552377MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1CL2-RED889584MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-RED552380MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1-RED1005155MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1CL2-RED1005168MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2-RED552382MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1-RED552381MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1CL2-RED889585MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL2-RED552379MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552330MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552327MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552329MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemand-RED552300MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-RED552293MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1CL2-RED889582MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-RED552292MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2-RED1005159MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1-RED1005154MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1CL2-RED1005163MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2-RED552298MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1-RED552296MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1CL2-RED889583MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL2-RED552299MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-RED689579MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-RED689575MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1-RED689559MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1CL2-RED689569MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL2-RED689564MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemand-RED689566MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1-RED689587MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1CL2-RED889591MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL2-RED689585MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2-RED1005161MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1-RED1005180MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1CL2-RED1005171MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL2-RED1005162MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2-RED689573MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2C-RED689570MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2C-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1-RED689565MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1CL2-RED689553MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL2-RED689598MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemand-RED689574MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1-RED689611MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1CL2-RED889589MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL2-RED689581MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2-RED1005170MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1-RED1005179MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1CL2-RED1005176MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL2-RED1005164MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2-RED689600MRE12-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1-RED689562MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1CL2-RED889590MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL2-RED689554MRE13-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL2-QLD-Energex-20260701.json"
     },
     "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RedBCNA-QLD-Energex-20261027.json": {
       "renamed": "2026-12-02",
@@ -5638,6 +6078,74 @@
     "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RedPower5TOUIntervalV2RED1216715MRE1-QLD-Energex-20261111.json": {
       "renamed": "2026-12-02",
       "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-Power5TOUIntervalV2CL2-QLD-Energex-20261111.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemand-RED899459MRE5-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2-RED1005188MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1-RED1005189MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1CL2-RED1005190MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL2-RED1005191MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaver-RED552668MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaver-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1-RED552670MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1CL2-RED552648MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL2-RED552657MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemand-RED552650MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemand-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL1-RED552658MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL2-RED552632MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandV2-RED1005182MRE2-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2-RED552635MRE16-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1-RED552666MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1CL2-RED889596MRE6-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json"
+    },
+    "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL2-RED552671MRE17-QLD-Energex-20260701.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL2-QLD-Energex-20260701.json"
     },
     "plans/AU/Electricity/QLD/Sumo/Sumo-Static-QLD-Energex-20261118.json": {
       "renamed": "2026-12-10",
@@ -5706,6 +6214,46 @@
     "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdParty-SA-SAPowerNetworks-20261001.json": {
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdPartyCL1-SA-SAPowerNetworks-20261001.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203089MRE22-SA-SAPowerNetworks-20260908.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20260908.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-LUM203101MRE26-SA-SAPowerNetworks-20260908.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-SA-SAPowerNetworks-20260908.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUCL-LUM203107MRE24-SA-SAPowerNetworks-20260908.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUCL-SA-SAPowerNetworks-20260908.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSR-LUM1116704SRE2-SA-SAPowerNetworks-20260901.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSR-SA-SAPowerNetworks-20260901.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSRCL-LUM1116703SRE2-SA-SAPowerNetworks-20260901.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSRCL-SA-SAPowerNetworks-20260901.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTU-LUM1116702SRE2-SA-SAPowerNetworks-20260901.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTU-SA-SAPowerNetworks-20260901.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTUCL-LUM1116705SRE2-SA-SAPowerNetworks-20260901.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTUCL-SA-SAPowerNetworks-20260901.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM145166SRE17-SA-SAPowerNetworks-20261117.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20261117.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002049SRE5-SA-SAPowerNetworks-20261117.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-SA-SAPowerNetworks-20261117.json"
+    },
+    "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUCL-LUM145165SRE17-SA-SAPowerNetworks-20260901.json": {
+      "renamed": "2026-12-23",
+      "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUCL-SA-SAPowerNetworks-20260901.json"
     },
     "plans/AU/Electricity/SA/OVOEnergy/OVOEnergy-TheOnePlan-SA-SAPowerNetworks-20261001.json": {
       "renamed": "2026-12-10",

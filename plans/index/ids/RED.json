@@ -588,23 +588,6 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2-RED1005152MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (Demand V2)",
-        "plan_id": "RED1005152MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -644,48 +627,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1-RED1005154MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (Demand V2) (CL1)",
-        "plan_id": "RED1005154MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005155MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(Demand V2) (CL1)",
-        "plan_id": "RED1005155MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1-RED1005155MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -740,48 +687,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL2-RED1005157MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (Demand V2) (CL2)",
-        "plan_id": "RED1005157MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005158MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (Demand V2) (CL1)",
-        "plan_id": "RED1005158MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1-RED1005158MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -815,47 +726,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2-RED1005159MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (Demand V2)",
-        "plan_id": "RED1005159MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005160MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (Demand V2) (CL2)",
-        "plan_id": "RED1005160MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL2-RED1005160MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -889,47 +765,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2-RED1005161MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(Demand V2)",
-        "plan_id": "RED1005161MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005162MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(Demand V2) (CL2)",
-        "plan_id": "RED1005162MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL2-RED1005162MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -964,24 +805,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandV2CL1CL2-RED1005163MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005163MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -1002,48 +825,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL2-RED1005164MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (Demand V2) (CL2)",
-        "plan_id": "RED1005164MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005165MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (Demand V2) (CL1)",
-        "plan_id": "RED1005165MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1-RED1005165MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1097,24 +884,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandV2CL1CL2-RED1005168MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005168MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -1134,47 +903,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2-RED1005170MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (Demand V2)",
-        "plan_id": "RED1005170MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005171MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005171MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1CL2-RED1005171MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1229,24 +963,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2CL1CL2-RED1005174MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005174MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -1266,47 +982,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandV2-RED1005175MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (Demand V2)",
-        "plan_id": "RED1005175MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005176MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005176MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1CL2-RED1005176MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1361,24 +1042,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandV2CL1-RED1005179MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (Demand V2) (CL1)",
-        "plan_id": "RED1005179MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -1399,30 +1062,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandV2CL1-RED1005180MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(Demand V2) (CL1)",
-        "plan_id": "RED1005180MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005182MRE2": [
       {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandV2-RED1005182MRE2-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandV2CL1CL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1438,47 +1083,11 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-16"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005182MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
       }
     ],
     "RED1005185MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005185MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandV2CL1CL2-RED1005185MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1532,47 +1141,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2-RED1005188MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (Demand V2)",
-        "plan_id": "RED1005188MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005189MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (Demand V2) (CL1)",
-        "plan_id": "RED1005189MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1-RED1005189MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -1607,48 +1181,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL1CL2-RED1005190MRE2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (Demand V2) (CL1 + CL2)",
-        "plan_id": "RED1005190MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED1005191MRE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver (Demand V2) (CL2)",
-        "plan_id": "RED1005191MRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandV2CL2-RED1005191MRE2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -7044,26 +6582,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552163MRE19-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
-        "plan_id": "RED552163MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -7124,23 +6642,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552165MRE21-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1)",
-        "plan_id": "RED552165MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -7166,27 +6667,6 @@
     "RED552166MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1)",
-        "plan_id": "RED552166MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552166MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -7233,23 +6713,6 @@
     "RED552167MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1)",
-        "plan_id": "RED552167MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED552167MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -7319,22 +6782,6 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552169MRE20-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
-        "plan_id": "RED552169MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -7359,23 +6806,6 @@
     "RED552170MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL2)",
-        "plan_id": "RED552170MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552170MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -7569,27 +6999,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552175MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL2)",
-        "plan_id": "RED552175MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -7749,23 +7158,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED552180MRE21-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL2)",
-        "plan_id": "RED552180MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -7804,46 +7196,12 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552181MRE21-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1 + CL2)",
-        "plan_id": "RED552181MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552182MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1 + CL2)",
-        "plan_id": "RED552182MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED552182MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -8589,48 +7947,10 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionA-RED552221MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A) (CL1 + CL2)",
-        "plan_id": "RED552221MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "A",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       },
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B) (CL1 + CL2)",
-        "plan_id": "RED552221MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "B",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2FITOptionB-RED552221MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -8822,27 +8142,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemand-RED552226MRE19-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand",
-        "plan_id": "RED552226MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -8923,48 +8222,10 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionA-RED552228MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A) (CL1)",
-        "plan_id": "RED552228MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "A",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       },
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B) (CL1)",
-        "plan_id": "RED552228MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "B",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1FITOptionB-RED552228MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -9040,46 +8301,10 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionA-RED552229MRE19-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A)",
-        "plan_id": "RED552229MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "A",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       },
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B)",
-        "plan_id": "RED552229MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "B",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandFITOptionB-RED552229MRE19-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -9316,28 +8541,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-RED552237MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (CL2)",
-        "plan_id": "RED552237MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -9406,48 +8609,10 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionA-RED552239MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option A) (CL2)",
-        "plan_id": "RED552239MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "A",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       },
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (FIT Option B) (CL2)",
-        "plan_id": "RED552239MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "feed_in_option": "B",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2FITOptionB-RED552239MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -9532,28 +8697,6 @@
     "RED552241MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (CL1)",
-        "plan_id": "RED552241MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-RED552241MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -10182,27 +9325,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL2-RED552257MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Transitional) (CL2)",
-        "plan_id": "RED552257MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -10787,22 +9909,6 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaver-RED552274MRE19-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
-        "plan_id": "RED552274MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -10997,26 +10103,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitional-RED552279MRE19-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Transitional)",
-        "plan_id": "RED552279MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -11068,27 +10154,6 @@
     "RED552281MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Transitional) (CL1)",
-        "plan_id": "RED552281MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-LivingEnergySaverTOUTransitionalCL1-RED552281MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -11225,48 +10290,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-RED552292MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (CL2)",
-        "plan_id": "RED552292MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552293MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (CL1)",
-        "plan_id": "RED552293MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-RED552293MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -11388,23 +10417,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1-RED552296MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Interval V2) (CL1)",
-        "plan_id": "RED552296MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -11459,45 +10471,12 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2-RED552298MRE16-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Interval V2)",
-        "plan_id": "RED552298MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552299MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Interval V2) (CL2)",
-        "plan_id": "RED552299MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL2-RED552299MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -11530,46 +10509,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemand-RED552300MRE16-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand",
-        "plan_id": "RED552300MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552308MRE21": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL2)",
-        "plan_id": "RED552308MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552308MRE21-NSW-EndeavourEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -11608,27 +10553,6 @@
     "RED552309MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL2)",
-        "plan_id": "RED552309MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552309MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -11687,22 +10611,6 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552310MRE20-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
-        "plan_id": "RED552310MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -11727,27 +10635,6 @@
     "RED552311MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1)",
-        "plan_id": "RED552311MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552311MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -11807,23 +10694,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552312MRE21-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1)",
-        "plan_id": "RED552312MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -11849,22 +10719,6 @@
     "RED552313MRE19": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
-        "plan_id": "RED552313MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552313MRE19-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -11914,23 +10768,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552314MRE21-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1 + CL2)",
-        "plan_id": "RED552314MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -11956,26 +10793,6 @@
     "RED552315MRE19": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
-        "plan_id": "RED552315MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaver-RED552315MRE19-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -12071,23 +10888,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552317MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL2)",
-        "plan_id": "RED552317MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -12113,23 +10913,6 @@
     "RED552318MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1 + CL2)",
-        "plan_id": "RED552318MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552318MRE20-NSW-EssentialEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Essential Energy",
@@ -12475,23 +11258,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1CL2-RED552327MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1 + CL2)",
-        "plan_id": "RED552327MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -12549,46 +11315,12 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL2-RED552329MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL2)",
-        "plan_id": "RED552329MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552330MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1)",
-        "plan_id": "RED552330MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552330MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -12627,22 +11359,6 @@
     "RED552332MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaver-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver",
-        "plan_id": "RED552332MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaver-RED552332MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -13438,27 +12154,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemand-RED552345MRE19-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand",
-        "plan_id": "RED552345MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -13488,28 +12183,6 @@
     "RED552346MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (CL2)",
-        "plan_id": "RED552346MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL2-RED552346MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -13710,28 +12383,6 @@
     "RED552349MRE21": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (CL1)",
-        "plan_id": "RED552349MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverDemandCL1-RED552349MRE21-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -13985,27 +12636,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL2-RED552354MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Transitional) (CL2)",
-        "plan_id": "RED552354MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14140,23 +12770,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverCL1-RED552357MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (CL1)",
-        "plan_id": "RED552357MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14182,26 +12795,6 @@
     "RED552358MRE19": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitional-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Transitional)",
-        "plan_id": "RED552358MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitional-RED552358MRE19-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -14457,27 +13050,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverTOUTransitionalCL1-RED552364MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Transitional) (CL1)",
-        "plan_id": "RED552364MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14641,24 +13213,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-RED552377MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (CL1)",
-        "plan_id": "RED552377MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14714,47 +13268,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL2-RED552379MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Interval V2) (CL2)",
-        "plan_id": "RED552379MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552380MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (CL2)",
-        "plan_id": "RED552380MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-RED552380MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -14788,23 +13307,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1-RED552381MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Interval V2) (CL1)",
-        "plan_id": "RED552381MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14823,45 +13325,12 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2-RED552382MRE16-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Interval V2)",
-        "plan_id": "RED552382MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552383MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand",
-        "plan_id": "RED552383MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-RED552383MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -14937,22 +13406,6 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552391MRE19-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
-        "plan_id": "RED552391MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -14977,22 +13430,6 @@
     "RED552392MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
-        "plan_id": "RED552392MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552392MRE20-NSW-EndeavourEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -15042,23 +13479,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552393MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1)",
-        "plan_id": "RED552393MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -15084,26 +13504,6 @@
     "RED552394MRE19": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
-        "plan_id": "RED552394MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552394MRE19-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -15165,27 +13565,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552395MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1)",
-        "plan_id": "RED552395MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -15215,23 +13594,6 @@
     "RED552396MRE21": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1)",
-        "plan_id": "RED552396MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552396MRE21-NSW-EndeavourEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -15283,23 +13645,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552397MRE20-NSW-EssentialEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Essential Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL2)",
-        "plan_id": "RED552397MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -15325,23 +13670,6 @@
     "RED552398MRE21": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1 + CL2)",
-        "plan_id": "RED552398MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552398MRE21-NSW-EndeavourEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -15397,27 +13725,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552399MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL2)",
-        "plan_id": "RED552399MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -15447,23 +13754,6 @@
     "RED552400MRE21": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-NSW-EndeavourEnergy-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Endeavour Energy",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL2)",
-        "plan_id": "RED552400MRE21",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552400MRE21-NSW-EndeavourEnergy-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Endeavour Energy",
@@ -15849,23 +14139,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1CL2-RED552410MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1 + CL2)",
-        "plan_id": "RED552410MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -15891,23 +14164,6 @@
     "RED552412MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL1)",
-        "plan_id": "RED552412MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL1-RED552412MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -15995,45 +14251,12 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledCL2-RED552415MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled (CL2)",
-        "plan_id": "RED552415MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552416MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled",
-        "plan_id": "RED552416MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-RED552416MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -16237,28 +14460,6 @@
     "RED552421MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (CL1)",
-        "plan_id": "RED552421MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1-RED552421MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -16560,27 +14761,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemand-RED552425MRE19-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand",
-        "plan_id": "RED552425MRE19",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -16850,28 +15030,6 @@
     "RED552429MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (CL2)",
-        "plan_id": "RED552429MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL2-RED552429MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -17245,27 +15403,6 @@
           "2109",
           "2314"
         ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL2-RED552434MRE20-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Transitional) (CL2)",
-        "plan_id": "RED552434MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -17295,27 +15432,6 @@
     "RED552435MRE20": [
       {
         "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL1-NSW-Ausgrid-20261014.json",
-        "country": "AU",
-        "region": "NSW",
-        "dnsp": "Ausgrid",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Transitional) (CL1)",
-        "plan_id": "RED552435MRE20",
-        "customer_type": "residential",
-        "effective_from": "2026-10-14",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "excluded_postcodes": [
-          "2109",
-          "2314"
-        ],
-        "source_checked": "2026-12-09"
-      },
-      {
-        "file": "plans/AU/Electricity/NSW/RedEnergy/RedEnergy-QantasRedSaverBundledTOUTransitionalCL1-RED552435MRE20-NSW-Ausgrid-20261014.json",
         "country": "AU",
         "region": "NSW",
         "dnsp": "Ausgrid",
@@ -20950,24 +19066,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL2-RED552632MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (CL2)",
-        "plan_id": "RED552632MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -21058,22 +19156,6 @@
     "RED552635MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (TOU Interval V2)",
-        "plan_id": "RED552635MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2-RED552635MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -21783,23 +19865,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1CL2-RED552648MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (CL1 + CL2)",
-        "plan_id": "RED552648MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -21844,23 +19909,6 @@
     "RED552650MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemand-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand",
-        "plan_id": "RED552650MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemand-RED552650MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -22112,47 +20160,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL2-RED552657MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (CL2)",
-        "plan_id": "RED552657MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552658MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver Demand (CL1)",
-        "plan_id": "RED552658MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverDemandCL1-RED552658MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -22574,23 +20587,6 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1-RED552666MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (TOU Interval V2) (CL1)",
-        "plan_id": "RED552666MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -22645,22 +20641,6 @@
     "RED552668MRE16": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaver-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver",
-        "plan_id": "RED552668MRE16",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaver-RED552668MRE16-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -22730,46 +20710,12 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverCL1-RED552670MRE17-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (CL1)",
-        "plan_id": "RED552670MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED552671MRE17": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (TOU Interval V2) (CL2)",
-        "plan_id": "RED552671MRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL2-RED552671MRE17-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -28460,46 +26406,12 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-RED636152MRE14-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver",
-        "plan_id": "RED636152MRE14",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED636153MRE15": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver Demand (CL2)",
-        "plan_id": "RED636153MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL2-RED636153MRE15-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -28533,23 +26445,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1CL2-RED636156MRE15-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (CL1 + CL2)",
-        "plan_id": "RED636156MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -28569,46 +26464,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1-RED636157MRE15-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (TOU Interval V2) (CL1)",
-        "plan_id": "RED636157MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED636158MRE14": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemand-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver Demand",
-        "plan_id": "RED636158MRE14",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemand-RED636158MRE14-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -28642,46 +26503,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1-RED636159MRE15-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver Demand (CL1)",
-        "plan_id": "RED636159MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED636160MRE14": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (TOU Interval V2)",
-        "plan_id": "RED636160MRE14",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2-RED636160MRE14-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -28731,46 +26558,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL1-RED636162MRE15-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (CL1)",
-        "plan_id": "RED636162MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED636163MRE15": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (CL2)",
-        "plan_id": "RED636163MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverCL2-RED636163MRE15-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -28828,23 +26621,6 @@
     "RED636166MRE15": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (TOU Interval V2) (CL2)",
-        "plan_id": "RED636166MRE15",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL2-RED636166MRE15-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29443,46 +27219,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1CL2-RED689553MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (CL1 + CL2)",
-        "plan_id": "RED689553MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689554MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (TOU Interval V2) (CL2)",
-        "plan_id": "RED689554MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL2-RED689554MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29515,46 +27257,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1-RED689559MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled (CL1)",
-        "plan_id": "RED689559MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689562MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (TOU Interval V2) (CL1)",
-        "plan_id": "RED689562MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1-RED689562MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29587,46 +27295,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL2-RED689564MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled (CL2)",
-        "plan_id": "RED689564MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689565MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (CL1)",
-        "plan_id": "RED689565MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL1-RED689565MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29659,46 +27333,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemand-RED689566MRE12-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled Demand",
-        "plan_id": "RED689566MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689569MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled (CL1 + CL2)",
-        "plan_id": "RED689569MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledCL1CL2-RED689569MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29731,45 +27371,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2C-RED689570MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(TOU Interval V2) (CL2)",
-        "plan_id": "RED689570MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689573MRE12": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled(TOU Interval V2)",
-        "plan_id": "RED689573MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledTOUIntervalV2-RED689573MRE12-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29801,45 +27408,12 @@
           "Time of use",
           "Demand"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemand-RED689574MRE12-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Demand",
-        "plan_id": "RED689574MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689575MRE12": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled",
-        "plan_id": "RED689575MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-RED689575MRE12-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29870,46 +27444,12 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-RED689579MRE12-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver",
-        "plan_id": "RED689579MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689581MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Demand (CL2)",
-        "plan_id": "RED689581MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL2-RED689581MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -29962,48 +27502,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL2-RED689585MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled Demand (CL2)",
-        "plan_id": "RED689585MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED689587MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled Demand (CL1)",
-        "plan_id": "RED689587MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1-RED689587MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -30056,23 +27560,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverCL2-RED689598MRE13-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (CL2)",
-        "plan_id": "RED689598MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -30098,22 +27585,6 @@
     "RED689600MRE12": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (TOU Interval V2)",
-        "plan_id": "RED689600MRE12",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2-RED689600MRE12-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -30188,24 +27659,6 @@
     "RED689611MRE13": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Demand (CL1)",
-        "plan_id": "RED689611MRE13",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1-RED689611MRE13-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -36694,47 +34147,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1-RED836070MRE7-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1)",
-        "plan_id": "RED836070MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED836071MRE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (CL1)",
-        "plan_id": "RED836071MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1-RED836071MRE7-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -36768,23 +34186,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL1CL2-RED836072MRE7-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL1 + CL2)",
-        "plan_id": "RED836072MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -36803,44 +34204,12 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2-RED836073MRE6-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Interval V2)",
-        "plan_id": "RED836073MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED836074MRE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaver-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver",
-        "plan_id": "RED836074MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaver-RED836074MRE6-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -36878,23 +34247,6 @@
     "RED836076MRE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (CL2)",
-        "plan_id": "RED836076MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverCL2-RED836076MRE7-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -36946,46 +34298,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1-RED836078MRE7-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Interval V2) (CL1)",
-        "plan_id": "RED836078MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED836079MRE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemand-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand",
-        "plan_id": "RED836079MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemand-RED836079MRE6-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37019,47 +34337,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL2-RED836080MRE7-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (CL2)",
-        "plan_id": "RED836080MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED836081MRE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Interval V2) (CL2)",
-        "plan_id": "RED836081MRE7",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL2-RED836081MRE7-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37400,30 +34683,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1CL2-RED887564MBE5-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver Demand (CL1 + CL2)",
-        "plan_id": "RED887564MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED887567MBE5": [
       {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemand-RED887567MBE5-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandCL1CL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37439,47 +34704,11 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-17"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandCL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Saver Demand (CL1 + CL2)",
-        "plan_id": "RED887567MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
       }
     ],
     "RED887569MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Plus Demand (CL1 + CL2)",
-        "plan_id": "RED887569MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1CL2-RED887569MBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37514,47 +34743,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverDemandCL1CL2-RED889580MRE5-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver Demand (CL1 + CL2)",
-        "plan_id": "RED889580MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED889581MRE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Saver (TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889581MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySaverTOUIntervalV2CL1CL2-RED889581MRE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37588,47 +34782,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverDemandCL1CL2-RED889582MRE5-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Demand (CL1 + CL2)",
-        "plan_id": "RED889582MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED889583MRE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver (TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889583MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverTOUIntervalV2CL1CL2-RED889583MRE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37662,47 +34821,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledDemandCL1CL2-RED889584MRE5-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled Demand (CL1 + CL2)",
-        "plan_id": "RED889584MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED889585MRE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Saver Bundled(TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889585MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSaverBundledTOUIntervalV2CL1CL2-RED889585MRE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37736,47 +34860,12 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverDemandCL1CL2-RED889586MRE6-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver Demand (CL1 + CL2)",
-        "plan_id": "RED889586MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED889587MRE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1CL-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Living Energy Solar Saver (TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889587MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaverTOUIntervalV2CL1CL-RED889587MRE6-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37810,24 +34899,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverDemandCL1CL2-RED889589MRE6-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Demand (CL1 + CL2)",
-        "plan_id": "RED889589MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
@@ -37847,47 +34918,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverTOUIntervalV2CL1CL2-RED889590MRE6-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver (TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889590MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-16"
       }
     ],
     "RED889591MRE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Solar Saver Bundled Demand (CL1 + CL2)",
-        "plan_id": "RED889591MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundledDemandCL1CL2-RED889591MRE6-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -37986,23 +35022,6 @@
     "RED889596MRE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1CL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Wildlife Saver (TOU Interval V2) (CL1 + CL2)",
-        "plan_id": "RED889596MRE6",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-WildlifeSaverTOUIntervalV2CL1CL2-RED889596MRE6-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -41462,7 +38481,7 @@
     ],
     "RED899459MRE5": [
       {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemand-RED899459MRE5-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandCL2-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -41478,24 +38497,6 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-16"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-RotaryD9815SaverDemandCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Rotary D9815 Saver Demand (CL2)",
-        "plan_id": "RED899459MRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
       }
     ],
     "RED899460MRE5": [
@@ -41818,47 +38819,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1CL2-RED906826MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Plus (CL1 + CL2)",
-        "plan_id": "RED906826MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906827MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Plus Demand (CL1)",
-        "plan_id": "RED906827MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-RED906827MBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -41891,45 +38857,12 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFT-RED906828MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Saver (WIFT)",
-        "plan_id": "RED906828MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906829MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Plus (CL1)",
-        "plan_id": "RED906829MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-RED906829MBE4-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -41962,46 +38895,12 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-RED906830MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Saver (CL1 + CL2)",
-        "plan_id": "RED906830MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906832MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemand-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver Demand",
-        "plan_id": "RED906832MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemand-RED906832MBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -42089,23 +38988,6 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1-RED906839MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Saver (CL1)",
-        "plan_id": "RED906839MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
@@ -42125,29 +39007,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1-RED906840MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver (CL1)",
-        "plan_id": "RED906840MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906841MBE4": [
       {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFT-RED906841MBE4-QLD-Energex-20260701.json",
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFTCL1-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -42162,23 +39027,6 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-17"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFTCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver (WIFT) (CL1)",
-        "plan_id": "RED906841MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
       }
     ],
     "RED906842MBE4": [
@@ -42253,45 +39101,12 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaver-RED906850MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver",
-        "plan_id": "RED906850MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906852MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFTCL1-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Saver (WIFT) (CL1)",
-        "plan_id": "RED906852MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFTCL1-RED906852MBE4-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -42343,47 +39158,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL2-RED906856MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver (CL2)",
-        "plan_id": "RED906856MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906857MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver Demand (CL2)",
-        "plan_id": "RED906857MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL2-RED906857MBE5-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",
@@ -42456,24 +39236,6 @@
           "Demand",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandCL1-RED906863MBE5-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver Demand (CL1)",
-        "plan_id": "RED906863MBE5",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Demand",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
@@ -42512,46 +39274,12 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1CL2-RED906868MBE4-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Red Business Saver (CL1 + CL2)",
-        "plan_id": "RED906868MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
         "source_checked": "2026-12-17"
       }
     ],
     "RED906869MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-QLD-Energex-20260701.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Red Energy",
-        "plan": "Qantas Red Business Plus (CL2)",
-        "plan_id": "RED906869MBE4",
-        "customer_type": "business",
-        "effective_from": "2026-07-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-10"
-      },
-      {
-        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-RED906869MBE4-QLD-Energex-20260701.json",
         "country": "AU",
         "region": "QLD",
         "dnsp": "Energex",

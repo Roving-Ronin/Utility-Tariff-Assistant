@@ -211,6 +211,20 @@ def test_a_plan_that_comes_back_reopens_its_file(eme, library):
     assert plan["effective_to"] == "2026-12-15" and imp.NOT_LISTED not in plan["notes"]
 
 
+def test_a_plan_still_listed_after_its_end_date_isnt_written_again(eme, library):
+    # December 2026: plans ending on the 15th stayed on Energy Made Easy for a few days. The library file had passed
+    # its own end date, so each came back as a second file under its plan ID name (194 of them). Same plan ID, start
+    # date and prices: it's the same plan, already in the library.
+    detail = offer(eme, "COV62@EME")
+    detail["data"]["effectiveTo"] = "2026-12-15T00:00:00Z"
+    run(eme, today=date(2026, 12, 10))
+    before = plans_in(library)
+    report = run(eme, today=date(2026, 12, 16))
+    assert not report.written and not report.updated and not report.withdrawn
+    assert any("still listed after it ended" in line for line in report.already)
+    assert plans_in(library) == before
+
+
 def test_a_new_id_with_the_same_name_replaces_the_one_that_went(eme, library):
     offer(eme, "COV7@EME", name="Everyday Saver")
     run(eme)
