@@ -92,8 +92,8 @@ def test_plan_types_for_the_filter():
     one = {"import": {"periods": [{"id": "anytime", "rate": 0.3, "default": True}]}}
     tou = {"import": {"periods": [{"id": "peak"}, {"id": "off_peak", "default": True}]},
            "demand": [{"id": "demand"}], "controlled_load": [{"id": "cl1"}]}
-    assert build_site.plan_types(one) == ["Single rate"]
-    assert build_site.plan_types(tou) == ["Time of use", "Demand", "Controlled load"]
+    assert build_site.plan_types(one) == ["Single Rate"]
+    assert build_site.plan_types(tou) == ["Time of Use", "Demand", "Controlled Load"]
 
 
 def test_eme_checks_reach_the_site(monkeypatch):

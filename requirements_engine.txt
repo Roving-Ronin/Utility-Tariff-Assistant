@@ -1,1 +1,1 @@
-utility-tariff-engine==0.5.0  # the pricing engine; keep in step with manifest.json's requirements (a test checks)
+utility-tariff-engine==0.6.0  # the pricing engine; keep in step with manifest.json's requirements (a test checks)

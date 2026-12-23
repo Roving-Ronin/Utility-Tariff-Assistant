@@ -101,7 +101,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `engine/loads.py` | (Utility Tariff Engine) Controlled loads → the household's two controlled-load meters (`default_slots`: the number in the id or name, else order; `load_slots`: with the entry's override). Pure |
 | `engine/billing.py` | (Utility Tariff Engine) `BillingCycle`: when bill periods start (monthly on a day, every N days, meter reads; starts by hand). Pure |
 | `engine/plan_ids.py` | Plan IDs: `clean_plan_id` (case, spaces, @EME), `plan_id_key` (the lookup file), `plan_family` / `plan_version`. Pure |
-| `engine/plan_types.py` | (Utility Tariff Engine) Plan types (Single rate, Time of use, Demand, Controlled load): `plan_types` and `types_match`, for the index, the plan browser's filter and the library's Plan type step. Pure |
+| `engine/plan_types.py` | (Utility Tariff Engine) Plan types (Single Rate, Time of Use, Demand, Controlled Load, EV Plan: see "Plan types" below): `plan_types`, `is_ev_plan` and `types_match`, for the index, the plan browser's filter and the library's Plan type step. Pure |
 | `engine/plan_names.py` | `short_plan_name`: the plan's name without state, network, a repeated retailer name and (for entry titles and entity slugs, not file names) the customer type. Pure. The library pickers' labels use it too
 (`wizard.picker_name`, maintainer 2026-12-10: customer type kept; the retailer's word kept when it's the plan's brand, 'Red BCNA') |
 | `engine/library_paths.py` | Where a plan lives: `plans/<CC>/<Fuel>/<region>/<Retailer>/` (`FUEL_FOLDERS`, `fuel_folder`, `PLAN_PATH`); `current_path` maps the layout before the fuel folders. Shared by the scripts, Home Assistant (update check, Confirm and share links) and the plan browser's `currentPath`. Pure |
@@ -465,11 +465,34 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   the state, none (WA, or none of those networks in the library yet) gives the first digit's state's (`state_of`). Blank goes to the state
   step. Kept on Active tariff (an optional option, no migration: absent = none); the first plan carries it in
   its own options for `async_step_import`. Diagnostics redact it.
+- **Plan types** (UTE `plan_types`, UTE v0.6.0 / UTA v2.0.0b16; one list for the index, the plan browser's filter and
+  the library's Plan type step), title case (maintainer 2026-12-23: Single Rate, Time of Use, Demand, Controlled Load,
+  EV Plan; they were "Single rate", "Time of use", "Controlled load" before). Electricity only (gas and water have
+  none); a plan can be several, listed in that order:
+  - **Single Rate / Time of Use**: one import period, or more than one.
+  - **Demand**: the plan has demand charges. **Controlled Load**: it has controlled loads.
+  - **EV Plan** (maintainer 2026-12-23): **found by the plan's name, nothing else**, because Energy Made Easy has no
+    field for it (checked 2026-12-23: the CDR plan detail's eligibility types, pricing models and controlled-load
+    types name no electric vehicles; retailers say it only in the plan's name and description). `is_ev_plan(name)`:
+    "EV" as its own capitals, not inside a longer capitalised word (`(?<![A-Z])EV|EV(?![A-Z])`: "The EV Plan" (OVO),
+    "EVMax" (CovaU), "EASYEV" (GloBird), "EV Flex Charge" (ENGIE), "EV Add On" (Synergy), but not "LEVEL"), or
+    "electric vehicle" in any case. Only the `plan` field is read: the whole file or its notes caught CovaU SolarMax
+    (an "EV" elsewhere in its text). 108 index entries on 2026-12-23 (ENGIE 42, OVO 41, GloBird 14, CovaU 10,
+    Synergy 1). A plan with a cheap overnight rate that isn't sold as an EV plan isn't one: a price-based "cheap
+    overnight" type was offered and not chosen (maintainer 2026-12-23). A retailer naming EV plans another way
+    (no "EV", no "electric vehicle") needs the pattern widened, with its tests (UTE `tests/test_plan_types.py`).
+  - Filtering (`types_match`): a price shape ticked (both = either, none = either), Demand and Controlled Load
+    **exactly as ticked** (unticked = only plans without them), **EV Plan only when ticked** (unticked = EV Plans list
+    with the rest: a plan sold for EVs suits anyone else as well).
+  - The names are values in the index that released versions read: renaming one breaks the Plan type step of
+    versions with the old names until they update (b15 after the title-case change), so release the rename with the
+    engine pin. The plan browser takes a link's `type=` in any case (`planType`), so links made before still work.
 - **Plan type step** (`library_plan_type`, maintainer 2026-12-18): after the retailer, tick boxes (`SelectSelectorMode.LIST`,
-  "Select the type of electricity plan"): Single rate, Time of use, Demand (includes), Controlled load (includes);
+  "Select the type of electricity plan"): Single Rate, Time of Use, Demand (includes), Controlled Load (includes), EV
+  Plan (as above);
   only the types the retailer's plans have, skipped when they're all one kind (and for gas and water). Rule
   (`engine.plan_types.types_match`; maintainer 2026-12-18, v2.0.0b3): one of the price shapes ticked (both = either,
-  none = either), and Demand and Controlled load **exactly as ticked** (Time of use alone = Time of use plans without
+  none = either), and Demand and Controlled Load **exactly as ticked** (Time of Use alone = Time of Use plans without
   demand or controlled load); nothing ticked = every plan. Stricter than the plan browser's filter (`typesMatch`, where
   unticked extras still list). Index entries carry `plan_types` (electricity, `build_index`, the same
   `engine.plan_types.plan_types` as `build_site`). Nothing left re-shows it (`library_no_plan_type`).
@@ -648,7 +671,7 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   postcode, while a new postcode clears the state (maintainer 2026-12-11). Plan files are contributor text: the page
   builds the DOM with text nodes only (`h()`), never `innerHTML`, and links only `http(s)` source URLs. Its
   timeline mirrors `Window.segments`/`covers` and `Resolver._period` (first non-default match wins): change them
-  together. Its **Report a problem** link uses the same form field ids as `share.py`. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (Single rate / Time of use by import periods, plus Demand, Controlled load: a plan can be several). Ticked types must all be there, except Single rate + Time of use, which means either. It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
+  together. Its **Report a problem** link uses the same form field ids as `share.py`. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of Use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (the same `plan_types`: see "Plan types"; a plan can be several). Ticked types must all be there, except Single Rate + Time of Use, which means either (unticked EV Plan, Demand and Controlled Load still list there). It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
   (two per row). Rates show in dollars under "Rate ($/kWh)"; the period id is a hover title only; seasons show as month ranges ("Nov – Mar") from
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on

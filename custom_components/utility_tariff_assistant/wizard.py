@@ -15,7 +15,7 @@ from typing import Any
 
 from .engine.plan_ids import clean_plan_id, plan_family, plan_version
 from .engine.plan_names import short_plan_name as engine_short_plan_name
-from .engine.plan_types import CONTROLLED_LOAD, DEMAND, PLAN_TYPES, SINGLE_RATE, TIME_OF_USE, types_match
+from .engine.plan_types import CONTROLLED_LOAD, DEMAND, EV_PLAN, PLAN_TYPES, SINGLE_RATE, TIME_OF_USE, types_match
 from .engine.postcodes import state_of
 
 COUNTRIES = ("AU",)
@@ -242,7 +242,7 @@ def filter_entries(entries: list[dict[str, Any]], **criteria: str) -> list[dict[
 
 # The Plan type step's option keys (selector keys are lower case) -> the index's names
 PLAN_TYPE_KEYS = {"single_rate": SINGLE_RATE, "time_of_use": TIME_OF_USE, "demand": DEMAND,
-                  "controlled_load": CONTROLLED_LOAD}
+                  "controlled_load": CONTROLLED_LOAD, "ev_plan": EV_PLAN}
 
 
 def types_present(entries: list[dict[str, Any]]) -> list[str]:
