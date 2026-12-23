@@ -42,6 +42,32 @@
       "source_checked": "2026-12-11"
     },
     {
+      "file": "plans/AU/Water/VIC/GippslandWater/GippslandWater-Residential-VIC-GippslandWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Gippsland Water",
+      "retailer": "Gippsland Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/GoulburnValleyWater/GoulburnValleyWater-Residential-VIC-GoulburnValleyWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Goulburn Valley Water",
+      "retailer": "Goulburn Valley Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/VIC/GreaterWesternWater/GreaterWesternWater-Residential-VIC-GWWCentral-20260701.json",
       "country": "AU",
       "region": "VIC",
@@ -60,6 +86,19 @@
       "region": "VIC",
       "dnsp": "GWW Western",
       "retailer": "Greater Western Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/VIC/NorthEastWater/NorthEastWater-Residential-VIC-NorthEastWater-20260701.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "North East Water",
+      "retailer": "North East Water",
       "plan": "Residential",
       "plan_id": null,
       "customer_type": "residential",

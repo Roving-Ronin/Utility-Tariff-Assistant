@@ -1,0 +1,87 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Gippsland Water",
+  "retailer": "Gippsland Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.gippswater.com.au/sites/default/files/2026-06/Full%20schedule%20of%20tariffs%202026-27.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 199.61,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage (connected)",
+      "kind": "sewerage",
+      "rate": 917.18,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 199.61
+      },
+      {
+        "mm": 25,
+        "supply_charge": 199.61
+      },
+      {
+        "mm": 32,
+        "supply_charge": 511.71
+      },
+      {
+        "mm": 40,
+        "supply_charge": 798.72
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1248.14
+      },
+      {
+        "mm": 80,
+        "supply_charge": 3195.64
+      },
+      {
+        "mm": 100,
+        "supply_charge": 4992.9
+      },
+      {
+        "mm": 150,
+        "supply_charge": 11449.97
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 2.5324,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water service availability by meter size ($199.61 a year for 20 and 25 mm), treated water $2.5324/kL with no steps, residential sewerage $917.18 a year; the same in every town. Raw water ($1.5280/kL) is not a separate plan. Charges are GST-free. From: Gippsland Water: Full schedule of tariffs 2026-27."
+}

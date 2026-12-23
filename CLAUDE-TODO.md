@@ -181,9 +181,11 @@ Later: a plan comparison (two plans' cost for a typical day).
   **Major centres first** (maintainer 2026-12-24: capitals done, then the large centres, then back to the small NSW
   councils), one PR a batch. **Batch 3** (2026-12-24): Logan, Redland, Townsville (Standard and Water Watchers plans),
   Cairns, Central Highlands Water (Ballarat), Coliban Water (Bendigo). Left: Toowoomba (no council price document
-  found, only others' summaries), Unitywater Sunshine Coast (its price page couldn't be opened here). **Batch 4**:
-  Mackay, Fitzroy River Water (Rockhampton), Bundaberg, Wide Bay Water (Fraser Coast), Gippsland Water, Goulburn Valley
-  Water, North East Water, Coffs Harbour, Tweed. **Batch 5**: Aqwest (Bunbury), Busselton Water, Water Corporation
+  found, only others' summaries), Unitywater Sunshine Coast (its price page couldn't be opened here). **Batch 4**
+  (2026-12-24): Mackay (usage only: access and sewer on the rates notice), Fitzroy River Water (Rockhampton), Bundaberg
+  (half-yearly steps as `bill` resets), Gippsland Water, Goulburn Valley Water, North East Water (Wodonga, Wangaratta,
+  Benalla prices). Left: Wide Bay Water (Fraser Coast: only the usage price found, $2.76/kL), Coffs Harbour and Tweed
+  (no 2026-27 figures found). **Batch 5**: Aqwest (Bunbury), Busselton Water, Water Corporation
   country, Gladstone, Lower Murray Water, Wannon Water, Orange, Dubbo, Tamworth.
   No feed: each goes into
   `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
