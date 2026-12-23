@@ -1,0 +1,150 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "Red Energy",
+  "plan": "Red Qantas Plan Bundled Demand (FIT Option B) (CL2)",
+  "plan_id": "RED552426MRE23",
+  "customer_type": "residential",
+  "feed_in_option": "B",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED552426MRE23",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.145,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.40084,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.15048,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "17:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off Peak",
+        "rate": 0.15334,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "surplus_fit",
+        "name": "Surplus FiT",
+        "tiers": [
+          {
+            "up_to_kwh": 7.5,
+            "rate": 0.025
+          },
+          {
+            "rate": 0.016
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "smart_fit",
+        "name": "Smart FiT",
+        "rate": 0.154,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_fit",
+        "name": "Solar FiT",
+        "rate": 0.025,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "residential_demand",
+      "name": "Residential Demand",
+      "rate": 0.19613,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "controlled_load_2",
+      "name": "Controlled Load 2",
+      "supply_charge": {
+        "rate": 0.14718,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 2",
+          "rate": 0.22506,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552426MRE23@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Residential Demand': times read from its description. Demand charge 'Residential Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Residential Demand' is per kVA; counted as kW (power factor 1). Demand charge 'Residential Demand' mentions public holidays; check how they're counted. Feed-in 'Surplus FiT': the data gives its 7.5 kWh limit per P1Y, but its text says per day: per day was used. Incentive: Qantas Points. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option B."
+}

@@ -1,0 +1,169 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Ausgrid",
+  "retailer": "ENGIE",
+  "plan": "NSW -ENGIE_GreenPower_Elec (Single Rate Controlled Load)",
+  "plan_id": "ENG1229184MRE2",
+  "customer_type": "residential",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229184MRE2",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_may": [
+      4,
+      5
+    ],
+    "jun_aug": [
+      6,
+      7,
+      8
+    ],
+    "sep_oct": [
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.85284,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "summer_peak",
+        "name": "Summer Peak",
+        "rate": 0.60192,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "21:00",
+            "seasons": [
+              "nov_mar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non_summer_non_winter_off_peak",
+        "name": "Non-Summer Non-Winter Off Peak",
+        "rate": 0.24035,
+        "windows": [
+          {
+            "days": "weekdays",
+            "all_day": true,
+            "seasons": [
+              "apr_may",
+              "sep_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "non_summer_non_winter_shoulder",
+        "name": "Non-Summer Non-Winter Shoulder",
+        "rate": 0.24035,
+        "windows": [
+          {
+            "days": "weekends",
+            "all_day": true,
+            "seasons": [
+              "apr_may",
+              "sep_oct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_peak",
+        "name": "Winter Peak",
+        "rate": 0.60192,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "21:00",
+            "seasons": [
+              "jun_aug"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_off_peak",
+        "name": "Winter Off Peak",
+        "rate": 0.24035,
+        "windows": [
+          {
+            "days": "all",
+            "start": "21:00",
+            "end": "15:00",
+            "seasons": [
+              "jun_aug"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_off_peak",
+        "name": "Summer Off Peak",
+        "rate": 0.24035,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "single_rate_controlled_load",
+      "name": "Single Rate Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Single Rate Controlled Load",
+          "rate": 0.23001,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229184MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 19% Guaranteed Discount (guaranteed, percentOfBill 0.19). Incentive: ENGIE 100% GreenPower. Fees: DISCONNECTION, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but Ausgrid's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2109",
+    "2314"
+  ]
+}

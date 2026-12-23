@@ -1,0 +1,68 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Essential Energy",
+  "retailer": "Sumo",
+  "plan": "Sumo Summer Saver (CL2)",
+  "plan_id": "SUM1229980MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-16",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1229980MRE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.51899,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.30976,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "general_controlled_load_2_usage",
+      "name": "General Controlled Load 2 Usage",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "General Controlled Load 2 Usage",
+          "rate": 0.15961,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1229980MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Feed-in is called 'Sumo Zero Feed-In: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION."
+}

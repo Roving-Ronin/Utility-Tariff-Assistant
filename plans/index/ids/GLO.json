@@ -1184,7 +1184,7 @@
         "plan_id": "GLO1176082MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use"
         ],
@@ -1193,6 +1193,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176082MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRate-NSW-Ausgrid-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate)-Ausgrid",
+        "plan_id": "GLO1176082MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176083MRE2": [
@@ -1206,7 +1228,7 @@
         "plan_id": "GLO1176083MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -1216,6 +1238,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176083MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateCTL-NSW-Ausgrid-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate CTL)-Ausgrid",
+        "plan_id": "GLO1176083MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176084MRE2": [
@@ -1229,12 +1274,31 @@
         "plan_id": "GLO1176084MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use",
           "Controlled load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176084MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTL-NSW-EndeavourEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible CTL)-Endeavour",
+        "plan_id": "GLO1176084MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176085MRE2": [
@@ -1248,11 +1312,29 @@
         "plan_id": "GLO1176085MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176085MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexible-NSW-EndeavourEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible)-Endeavour",
+        "plan_id": "GLO1176085MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176086MRE2": [
@@ -1266,7 +1348,7 @@
         "plan_id": "GLO1176086MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use"
         ],
@@ -1316,6 +1398,67 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "GLO1176086MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexible-NSW-EssentialEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible)-Essential",
+        "plan_id": "GLO1176086MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2648",
+          "2715",
+          "2717",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880",
+          "3644",
+          "3691",
+          "3707",
+          "4352",
+          "4357",
+          "4380",
+          "4382",
+          "4383",
+          "4384",
+          "4385",
+          "4387",
+          "4388",
+          "4390",
+          "4406",
+          "4422",
+          "4486",
+          "4487",
+          "4494",
+          "4496",
+          "4497",
+          "4498"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "GLO1176087MRE2": [
       {
         "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTL-NSW-EssentialEnergy-20261001.json",
@@ -1327,7 +1470,7 @@
         "plan_id": "GLO1176087MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -1376,6 +1519,68 @@
           "4498"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "GLO1176087MRE3": [
+      {
+        "file": "plans/AU/Electricity/NSW/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTL-NSW-EssentialEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible CTL)-Essential",
+        "plan_id": "GLO1176087MRE3",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2648",
+          "2715",
+          "2717",
+          "2732",
+          "2733",
+          "2735",
+          "2736",
+          "2737",
+          "2738",
+          "2739",
+          "2790",
+          "2817",
+          "2818",
+          "2822",
+          "2826",
+          "2836",
+          "2838",
+          "2878",
+          "2879",
+          "2880",
+          "3644",
+          "3691",
+          "3707",
+          "4352",
+          "4357",
+          "4380",
+          "4382",
+          "4383",
+          "4384",
+          "4385",
+          "4387",
+          "4388",
+          "4390",
+          "4406",
+          "4422",
+          "4486",
+          "4487",
+          "4494",
+          "4496",
+          "4497",
+          "4498"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "GLO1176088MRE2": [

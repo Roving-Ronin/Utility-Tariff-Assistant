@@ -351,6 +351,29 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1133210MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL2)",
+        "plan_id": "ORI1133210MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133213MRE3": [
       {
         "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-QLD-Energex-20261001.json",
@@ -421,7 +444,7 @@
         "plan_id": "ORI1133222MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -431,6 +454,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133222MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1)",
+        "plan_id": "ORI1133222MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133223MRE3": [
@@ -580,7 +626,7 @@
         "plan_id": "ORI1133228MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -590,6 +636,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133228MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1CL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1 + CL2)",
+        "plan_id": "ORI1133228MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133229MRE3": [
@@ -663,7 +732,7 @@
         "plan_id": "ORI1133232MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -672,6 +741,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133232MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133232MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133233MRE3": [
@@ -894,7 +985,7 @@
         "plan_id": "ORI1133244MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -904,6 +995,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133244MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1)",
+        "plan_id": "ORI1133244MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133245MRE2": [
@@ -973,7 +1087,7 @@
         "plan_id": "ORI1133249MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -982,6 +1096,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133249MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133249MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133251MRE2": [
@@ -1052,7 +1188,7 @@
         "plan_id": "ORI1133256MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1062,6 +1198,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133256MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL2)",
+        "plan_id": "ORI1133256MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133257MRE3": [
@@ -1112,7 +1271,7 @@
         "plan_id": "ORI1133260MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1122,6 +1281,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133260MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
+        "plan_id": "ORI1133260MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133262MRE2": [
@@ -1816,6 +1998,29 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1133302MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133302MRE6-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL2)",
+        "plan_id": "ORI1133302MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1133304MRE5": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-NSW-Ausgrid-20261001.json",
@@ -1827,7 +2032,7 @@
         "plan_id": "ORI1133304MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1837,6 +2042,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133304MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1)",
+        "plan_id": "ORI1133304MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133305MRE5": [
@@ -1850,7 +2078,7 @@
         "plan_id": "ORI1133305MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -1860,6 +2088,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133305MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1133305MRE6-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1 + CL2)",
+        "plan_id": "ORI1133305MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133306MRE5": [
@@ -1928,7 +2179,7 @@
         "plan_id": "ORI1133316MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -1937,6 +2188,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133316MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133316MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133331MRE3": [
@@ -2281,7 +2554,7 @@
         "plan_id": "ORI1133420MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -2291,6 +2564,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133420MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1CL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI1133420MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133422MRE3": [
@@ -2360,7 +2656,7 @@
         "plan_id": "ORI1133425MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -2369,6 +2665,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133425MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133425MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133429MRE5": [
@@ -2382,7 +2700,7 @@
         "plan_id": "ORI1133429MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -2392,6 +2710,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133429MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI1133429MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133430MRE3": [
@@ -2423,7 +2764,7 @@
         "plan_id": "ORI1133432MRE5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -2433,6 +2774,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133432MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI1133432MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1133435MRE3": [
@@ -2565,6 +2929,28 @@
           "Controlled load"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1133623MRE6": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133623MRE6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1135000SRE2": [
@@ -3915,6 +4301,370 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1140503MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1-ORI1140503MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1)",
+        "plan_id": "ORI1140503MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140504MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL1CL2-ORI1140504MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL1 + CL2)",
+        "plan_id": "ORI1140504MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140505MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparableCL2-ORI1140505MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable (CL2)",
+        "plan_id": "ORI1140505MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140506MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-ORI1140506MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1140506MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140507MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-ORI1140507MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1140507MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140508MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1-ORI1140508MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1)",
+        "plan_id": "ORI1140508MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140509MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL2-ORI1140509MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL2)",
+        "plan_id": "ORI1140509MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140510MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClubCL1CL2-ORI1140510MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club (CL1 + CL2)",
+        "plan_id": "ORI1140510MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140511MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1140511MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1 + CL2)",
+        "plan_id": "ORI1140511MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140512MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1140512MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL2)",
+        "plan_id": "ORI1140512MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140513MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarketC-ORI1140513MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market (CL1)",
+        "plan_id": "ORI1140513MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140514MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-ORI1140514MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1140514MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140519MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1CL2-ORI1140519MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1 + CL2)",
+        "plan_id": "ORI1140519MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140520MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL1-ORI1140520MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL1)",
+        "plan_id": "ORI1140520MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140521MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-ORI1140521MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1140521MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140522MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitchCL2-ORI1140522MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch (CL2)",
+        "plan_id": "ORI1140522MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1140527MRE4": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnect-NSW-Ausgrid-20261015.json",
@@ -4004,6 +4754,97 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1140531MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-ORI1140531MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL2)",
+        "plan_id": "ORI1140531MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140532MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI1140532MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1)",
+        "plan_id": "ORI1140532MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140533MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI1140533MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1 + CL2)",
+        "plan_id": "ORI1140533MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1140534MRE5": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-ORI1140534MRE5-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1140534MRE5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1140683MRE4": [
@@ -6637,7 +7478,7 @@
         "plan_id": "ORI1165395MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -6646,6 +7487,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165395MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165395MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165397MRE1": [
@@ -6811,7 +7674,7 @@
         "plan_id": "ORI1165416MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate"
         ],
@@ -6820,6 +7683,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165416MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165416MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165418MRE1": [
@@ -6888,7 +7773,7 @@
         "plan_id": "ORI1165425MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use"
         ],
@@ -6897,6 +7782,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165425MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165425MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165425MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165426MRE1": [
@@ -6969,7 +7876,7 @@
         "plan_id": "ORI1165432MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -6979,6 +7886,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165432MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1)",
+        "plan_id": "ORI1165432MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165433MRE1": [
@@ -6992,7 +7922,7 @@
         "plan_id": "ORI1165433MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7002,6 +7932,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165433MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1CL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1 + CL2)",
+        "plan_id": "ORI1165433MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165435MRE1": [
@@ -7015,7 +7968,7 @@
         "plan_id": "ORI1165435MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7025,6 +7978,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165435MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165435MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL2)",
+        "plan_id": "ORI1165435MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165437MRE1": [
@@ -7038,7 +8014,7 @@
         "plan_id": "ORI1165437MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7048,6 +8024,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165437MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL2)",
+        "plan_id": "ORI1165437MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165439MRE1": [
@@ -7061,7 +8060,7 @@
         "plan_id": "ORI1165439MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7071,6 +8070,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165439MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165439MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1)",
+        "plan_id": "ORI1165439MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165443MRE1": [
@@ -7103,7 +8125,7 @@
         "plan_id": "ORI1165446MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use"
         ],
@@ -7112,6 +8134,28 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165446MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-ORI1165446MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165446MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165449MRE1": [
@@ -7200,7 +8244,7 @@
         "plan_id": "ORI1165456MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Time of use",
           "Controlled load"
@@ -7210,6 +8254,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165456MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165456MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1 + CL2)",
+        "plan_id": "ORI1165456MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Time of use",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165461MRE1": [
@@ -7401,7 +8468,7 @@
         "plan_id": "ORI1165472MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -7411,6 +8478,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165472MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165472MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1 + CL2)",
+        "plan_id": "ORI1165472MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1165473MRE1": [
@@ -7653,7 +8743,7 @@
         "plan_id": "ORI1165493MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -7663,6 +8753,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1165493MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165493MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL2)",
+        "plan_id": "ORI1165493MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1168833MRE3": [
@@ -8141,7 +9254,7 @@
         "plan_id": "ORI1202296MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -8151,6 +9264,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202296MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL2-ORI1202296MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL2)",
+        "plan_id": "ORI1202296MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202297MRE1": [
@@ -8399,7 +9535,7 @@
         "plan_id": "ORI1202315MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -8409,6 +9545,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202315MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1CL2-ORI1202315MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1 + CL2)",
+        "plan_id": "ORI1202315MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202318MRE1": [
@@ -8516,7 +9675,7 @@
         "plan_id": "ORI1202329MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -8526,6 +9685,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202329MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBillsCL1-ORI1202329MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills (CL1)",
+        "plan_id": "ORI1202329MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202333MRE1": [
@@ -8845,7 +10027,7 @@
         "plan_id": "ORI1202364MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -8855,6 +10037,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1202364MRE2": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1202364MRE2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1)",
+        "plan_id": "ORI1202364MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1202367MRE1": [
@@ -12913,7 +14118,7 @@
         "plan_id": "ORI908999MRE13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -12923,6 +14128,52 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI908999MRE14": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1)",
+        "plan_id": "ORI908999MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI909000MRE14": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL1-ORI909000MRE14-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL1 + CL2)",
+        "plan_id": "ORI909000MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI909001MRE5": [
@@ -13066,7 +14317,7 @@
         "plan_id": "ORI909026MRE13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "plan_types": [
           "Single rate",
           "Controlled load"
@@ -13076,6 +14327,29 @@
           "2314"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI909026MRE14": [
+      {
+        "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitchCL2-NSW-Ausgrid-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch (CL2)",
+        "plan_id": "ORI909026MRE14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "plan_types": [
+          "Single rate",
+          "Controlled load"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI909029MRE11": [
