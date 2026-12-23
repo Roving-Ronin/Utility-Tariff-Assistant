@@ -197,17 +197,35 @@ def reopenable(plan: dict[str, Any]) -> bool:
     return UNCONVERTIBLE in notes or NOT_LISTED in notes
 
 
-def library_plans(dnsps: set[str], customer: str, today: date, fuel: str = "electricity") -> list[LibraryPlan]:
+def library_plans(dnsps: set[str], customer: str, today: date, fuel: str = "electricity",
+                  ended_only: bool = False) -> list[LibraryPlan]:
     """Current library plans of this fuel with a plan ID on these distributors, for this customer type (and ones we
-    ended, which are reopened if they come back: `reopenable`)."""
+    ended, which are reopened if they come back: `reopenable`). With `ended_only`, the others: plans past their own
+    end date, which Energy Made Easy can go on listing for a few days (`ended_twin`)."""
     out = []
     for path in plan_files(fuel=FUEL_FOLDERS[fuel]):
         plan = json.loads(path.read_text(encoding="utf-8"))
-        ended = plan.get("effective_to") and plan["effective_to"] < today.isoformat() and not reopenable(plan)
-        if (plan.get("plan_id") and plan.get("dnsp") in dnsps and not ended
+        ended = bool(plan.get("effective_to") and plan["effective_to"] < today.isoformat() and not reopenable(plan))
+        if (plan.get("plan_id") and plan.get("dnsp") in dnsps and ended == ended_only
                 and (plan.get("customer_type") or customer) == customer):
             out.append(LibraryPlan(path, plan))
     return out
+
+
+def ended_twin(plan: dict[str, Any], ended: list[LibraryPlan]) -> LibraryPlan | None:
+    """The library file a listed plan already is, though the file has passed its own end date: same plan ID,
+    distributor, feed-in option and start date, and the same prices. Energy Made Easy lists some plans for days
+    after they end; without this each came back as a second file under its plan ID name (194 in December 2026,
+    merged into the originals on 2026-12-23)."""
+    for lp in ended:
+        if (base_id(lp.plan["plan_id"]) in plan_ids_of(plan) and lp.plan.get("dnsp") == plan["dnsp"]
+                and lp.plan.get("feed_in_option") == plan.get("feed_in_option")
+                and lp.plan.get("effective_from") == plan["effective_from"]):
+            candidate = json.loads(json.dumps(plan))
+            keep_ids(lp.plan, candidate)
+            if same_pricing(lp.plan, candidate):
+                return lp
+    return None
 
 
 def _windows(period: dict[str, Any]) -> str:
@@ -676,7 +694,12 @@ def run(
         report.withdrawn.append(f"{old.plan['retailer']} {old.plan['plan']} ({old.plan['dnsp']}, "
                                 f"{old.plan['plan_id']}): {old.path.name}")
 
+    ended = library_plans(wanted_dnsps, customer, today, fuel, ended_only=True) if unmatched else []
     for plan in unmatched:
+        if (twin := ended_twin(plan, ended)) is not None:
+            report.already.append(f"{plan['retailer']} {plan['plan']} ({plan['dnsp']}, {plan['plan_id']}): "
+                                  f"still listed after it ended ({twin.path.name})")
+            continue
         target = add(plan)
         report.written.append({**{k: plan[k] for k in ("retailer", "plan", "dnsp", "effective_from", "plan_id")},
                                "file": str(target.relative_to(PLANS_DIR.parent))})

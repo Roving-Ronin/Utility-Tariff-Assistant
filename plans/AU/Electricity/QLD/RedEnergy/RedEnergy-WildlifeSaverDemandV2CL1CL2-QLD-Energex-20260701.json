@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Red Energy",
-  "plan": "Red Wildlife Saver (Demand V2) (CL1 + CL2)",
+  "plan": "Red Wildlife Saver (Demand V2)",
   "plan_id": "RED1005182MRE2",
   "customer_type": "residential",
   "effective_from": "2026-07-01",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED1005182MRE2",
-    "checked": "2026-12-10"
+    "checked": "2026-12-16"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",

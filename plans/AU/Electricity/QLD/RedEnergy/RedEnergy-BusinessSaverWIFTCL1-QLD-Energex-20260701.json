@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Red Energy",
-  "plan": "Red Business Saver (WIFT) (CL1)",
+  "plan": "Red Business Saver (WIFT)",
   "plan_id": "RED906841MBE4",
   "customer_type": "business",
   "effective_from": "2026-07-01",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED906841MBE4",
-    "checked": "2026-12-10"
+    "checked": "2026-12-17"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",

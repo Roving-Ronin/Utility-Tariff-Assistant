@@ -5,7 +5,7 @@
   "region": "QLD",
   "dnsp": "Energex",
   "retailer": "Red Energy",
-  "plan": "Red Rotary D9815 Saver Demand (CL2)",
+  "plan": "Red Rotary D9815 Saver Demand",
   "plan_id": "RED899459MRE5",
   "customer_type": "residential",
   "effective_from": "2026-07-01",
@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED899459MRE5",
-    "checked": "2026-12-10"
+    "checked": "2026-12-16"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",

@@ -686,7 +686,11 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   ended if any list couldn't be read. **A plan we ended that comes back is reopened in its own file**
   (`reopenable`: `NOT_LISTED` or `UNCONVERTIBLE` in its notes; kept in `library_plans` after its end; maintainer
   2026-12-10: Red Energy's NSW plans left for 4 days and came back as 57 duplicate files, merged into the originals
-  with the copies in `retired.json` as renamed). A new version doesn't extend such a plan's end date. A new ID with the same retailer, name, DNSP and customer type as one that went: its
+  with the copies in `retired.json` as renamed). A new version doesn't extend such a plan's end date. **A plan
+  still listed after its own end date isn't written again** (`ended_twin`: an ended library file with the same plan
+  ID, DNSP, feed-in option, start date and prices is the plan, reported as already in the library; 2026-12-23:
+  plans ending 2026-12-15 stayed listed for days and came back as 194 copies under their plan-ID names, merged into
+  the short-name originals with the copies in `retired.json` as renamed, as on 2026-12-10). A new ID with the same retailer, name, DNSP and customer type as one that went: its
   replacement. New files end the old one the day before and **keep its period ids and names** (`keep_ids`: same
   name, else same times; tier `use_period` follows; a rate past a cap that is still the old overflow period's rate
   becomes that `use_period` again; the old period order when it changes no period at any time), so meters carry on

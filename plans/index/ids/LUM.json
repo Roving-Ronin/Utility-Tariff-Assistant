@@ -4,26 +4,6 @@
   "plans": {
     "LUM1002049SRE5": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002049SRE5-SA-SAPowerNetworks-20261117.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Standing Offer Flat Rate",
-        "plan_id": "LUM1002049SRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-11-17",
-        "effective_to": "2026-12-15",
-        "plan_ids": [
-          "LUM1002049SRE5",
-          "LUM1002053SRE5"
-        ],
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-SA-SAPowerNetworks-20261117.json",
         "country": "AU",
         "region": "SA",
@@ -41,7 +21,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1002049SRE6": [
@@ -142,26 +122,6 @@
     ],
     "LUM1002053SRE5": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-LUM1002049SRE5-SA-SAPowerNetworks-20261117.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Standing Offer Flat Rate",
-        "plan_id": "LUM1002049SRE5",
-        "customer_type": "residential",
-        "effective_from": "2026-11-17",
-        "effective_to": "2026-12-15",
-        "plan_ids": [
-          "LUM1002049SRE5",
-          "LUM1002053SRE5"
-        ],
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferFlatRate-SA-SAPowerNetworks-20261117.json",
         "country": "AU",
         "region": "SA",
@@ -179,7 +139,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1002053SRE6": [
@@ -242,22 +202,6 @@
     ],
     "LUM1116702SRE2": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTU-LUM1116702SRE2-SA-SAPowerNetworks-20260901.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Solar Sharer Offer (Flexible Ref: TU)",
-        "plan_id": "LUM1116702SRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTU-SA-SAPowerNetworks-20260901.json",
         "country": "AU",
         "region": "SA",
@@ -271,7 +215,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1116702SRE3": [
@@ -294,23 +238,6 @@
     ],
     "LUM1116703SRE2": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSRCL-LUM1116703SRE2-SA-SAPowerNetworks-20260901.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Solar Sharer Offer (Flexible Ref: SRCL)",
-        "plan_id": "LUM1116703SRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSRCL-SA-SAPowerNetworks-20260901.json",
         "country": "AU",
         "region": "SA",
@@ -325,7 +252,7 @@
           "Time of use",
           "Controlled load"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1116703SRE3": [
@@ -349,22 +276,6 @@
     ],
     "LUM1116704SRE2": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSR-LUM1116704SRE2-SA-SAPowerNetworks-20260901.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Solar Sharer Offer (Flexible Ref: SR)",
-        "plan_id": "LUM1116704SRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefSR-SA-SAPowerNetworks-20260901.json",
         "country": "AU",
         "region": "SA",
@@ -378,7 +289,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1116704SRE3": [
@@ -401,22 +312,6 @@
     ],
     "LUM1116705SRE2": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTUCL-LUM1116705SRE2-SA-SAPowerNetworks-20260901.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Solar Sharer Offer (Flexible Ref: TUCL)",
-        "plan_id": "LUM1116705SRE2",
-        "customer_type": "residential",
-        "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-SolarSharerOfferFlexibleRefTUCL-SA-SAPowerNetworks-20260901.json",
         "country": "AU",
         "region": "SA",
@@ -430,7 +325,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM1116705SRE3": [
@@ -453,22 +348,6 @@
     ],
     "LUM145165SRE17": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUCL-LUM145165SRE17-SA-SAPowerNetworks-20260901.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Standing Offer (TOUCL)",
-        "plan_id": "LUM145165SRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-09-01",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOfferTOUCL-SA-SAPowerNetworks-20260901.json",
         "country": "AU",
         "region": "SA",
@@ -482,7 +361,7 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM145165SRE18": [
@@ -505,26 +384,6 @@
     ],
     "LUM145166SRE17": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM145166SRE17-SA-SAPowerNetworks-20261117.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Standing Offer",
-        "plan_id": "LUM145166SRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-11-17",
-        "effective_to": "2026-12-15",
-        "plan_ids": [
-          "LUM145166SRE17",
-          "LUM145168SRE17"
-        ],
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20261117.json",
         "country": "AU",
         "region": "SA",
@@ -542,7 +401,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM145166SRE18": [
@@ -569,26 +428,6 @@
     ],
     "LUM145168SRE17": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM145166SRE17-SA-SAPowerNetworks-20261117.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Standing Offer",
-        "plan_id": "LUM145166SRE17",
-        "customer_type": "residential",
-        "effective_from": "2026-11-17",
-        "effective_to": "2026-12-15",
-        "plan_ids": [
-          "LUM145166SRE17",
-          "LUM145168SRE17"
-        ],
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-StandingOffer-SA-SAPowerNetworks-20261117.json",
         "country": "AU",
         "region": "SA",
@@ -606,7 +445,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM145168SRE18": [
@@ -779,22 +618,6 @@
     ],
     "LUM203089MRE22": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203089MRE22-SA-SAPowerNetworks-20260908.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Lumo Basic",
-        "plan_id": "LUM203089MRE22",
-        "customer_type": "residential",
-        "effective_from": "2026-09-08",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Time of use"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20260908.json",
         "country": "AU",
         "region": "SA",
@@ -808,7 +631,7 @@
         "plan_types": [
           "Time of use"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM203089MRE23": [
@@ -945,23 +768,6 @@
     ],
     "LUM203101MRE26": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-LUM203101MRE26-SA-SAPowerNetworks-20260908.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Lumo Basic (CL1)",
-        "plan_id": "LUM203101MRE26",
-        "customer_type": "residential",
-        "effective_from": "2026-09-08",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate",
-          "Controlled load"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicCL1-SA-SAPowerNetworks-20260908.json",
         "country": "AU",
         "region": "SA",
@@ -976,7 +782,7 @@
           "Single rate",
           "Controlled load"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM203101MRE27": [
@@ -1076,22 +882,6 @@
     ],
     "LUM203107MRE24": [
       {
-        "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUCL-LUM203107MRE24-SA-SAPowerNetworks-20260908.json",
-        "country": "AU",
-        "region": "SA",
-        "dnsp": "SA Power Networks",
-        "retailer": "Lumo Energy (SA)",
-        "plan": "Lumo Basic (TOUCL)",
-        "plan_id": "LUM203107MRE24",
-        "customer_type": "residential",
-        "effective_from": "2026-09-08",
-        "effective_to": "2026-12-15",
-        "plan_types": [
-          "Single rate"
-        ],
-        "source_checked": "2026-12-18"
-      },
-      {
         "file": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-BasicTOUCL-SA-SAPowerNetworks-20260908.json",
         "country": "AU",
         "region": "SA",
@@ -1105,7 +895,7 @@
         "plan_types": [
           "Single rate"
         ],
-        "source_checked": "2026-12-04"
+        "source_checked": "2026-12-18"
       }
     ],
     "LUM203107MRE25": [
