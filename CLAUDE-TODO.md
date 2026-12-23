@@ -178,6 +178,13 @@ Later: a plan comparison (two plans' cost for a typical day).
   steps taken as yearly. Looked at and left (no adopted 2026-27 figures found yet): Lithgow (access $515, sewer $1,240;
   usage not found), Dubbo ($2.57/kL; access and sewer not found), Parkes ($2.25/kL; access and sewer not found), Tweed,
   Kempsey (pages show older years), Moree Plains (draft only), Orange, Tamworth, Armidale (new structure from July 2026).
+  **Major centres first** (maintainer 2026-12-24: capitals done, then the large centres, then back to the small NSW
+  councils), one PR a batch. **Batch 3** (2026-12-24): Logan, Redland, Townsville (Standard and Water Watchers plans),
+  Cairns, Central Highlands Water (Ballarat), Coliban Water (Bendigo). Left: Toowoomba (no council price document
+  found, only others' summaries), Unitywater Sunshine Coast (its price page couldn't be opened here). **Batch 4**:
+  Mackay, Fitzroy River Water (Rockhampton), Bundaberg, Wide Bay Water (Fraser Coast), Gippsland Water, Goulburn Valley
+  Water, North East Water, Coffs Harbour, Tweed. **Batch 5**: Aqwest (Bunbury), Busselton Water, Water Corporation
+  country, Gladstone, Lower Murray Water, Wannon Water, Orange, Dubbo, Tamworth.
   No feed: each goes into
   `plans/AU/Water/utilities.json` by hand from its adopted 2026-27 Revenue Policy / Fees & Charges (start from its
   `fees_page` in `plans/AU/Water/providers.json`), with the pages as `source.document`, then `build_water_plans.py`

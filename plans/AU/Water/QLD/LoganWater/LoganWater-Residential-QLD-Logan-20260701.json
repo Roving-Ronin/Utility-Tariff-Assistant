@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Logan",
+  "retailer": "Logan Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.logan.qld.gov.au/residents/rates/charges-and-exemptions/charges-on-my-rate-notice",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 342.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater (sewerage) charge",
+      "kind": "sewerage",
+      "rate": 878.4,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 4.6405,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Logan City Council's water and wastewater, on its quarterly rate notice: water service $85.50 a quarter ($342 a year), wastewater $219.60 a quarter ($878.40 a year) for a standard residential property, and $4.6405/kL usage: the Queensland Government bulk water charge ($3.5170/kL in 2026/27) plus council's $1.1235/kL. Charges are GST-free. From: Logan City Council: Charges on my rate notice (web page, 2026/27)."
+}

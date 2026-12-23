@@ -1,0 +1,59 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Central Highlands Water",
+  "retailer": "Central Highlands Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://cdn.chw.net.au/chwmedia/chw/home_business/26-27%20fees%20and%20tariffs/2026-27-published-pricing-schedule-final-approved-25-06-2026.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 250.04,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater access fee",
+      "kind": "sewerage",
+      "rate": 829.36,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 175,
+            "rate": 2.4724
+          },
+          {
+            "rate": 2.9672
+          }
+        ],
+        "tier_reset": "year",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Residential water access $250.04 a year, $2.4724/kL for the first 175 kL a year then $2.9672/kL; wastewater access $829.36 a year. Amphitheatre, Raglan and Redbank pay lower usage prices ($1.1488 / $1.4921), and a group of small towns has its own wastewater line: not separate plans. Charges are GST-free. From: Central Highlands Water: Pricing schedule 1 July 2026 to 30 June 2027."
+}
