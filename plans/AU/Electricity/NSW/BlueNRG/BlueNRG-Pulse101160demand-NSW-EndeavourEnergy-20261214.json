@@ -1,0 +1,112 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "Blue NRG",
+  "plan": "Blue Pulse 101-160 (demand)",
+  "plan_id": "BLU1226496MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1226496MBE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.40976,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general_supply_all_time",
+        "name": "General Supply All Time",
+        "rate": 0.275066,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "peak_demand_nov_mar",
+      "name": "Peak Demand (Nov – Mar)",
+      "rate": 0.26598,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "peak_demand_apr_oct",
+      "name": "Peak Demand (Apr – Oct)",
+      "rate": 0.13112,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "apr_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1226496MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, LATE_PAYMENT."
+}

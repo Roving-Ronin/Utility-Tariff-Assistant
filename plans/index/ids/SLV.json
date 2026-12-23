@@ -284,6 +284,64 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "SLV1228228MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-BasicBusiness-NSW-EndeavourEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Basic Business",
+        "plan_id": "SLV1228228MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SLV1228229MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-BasicBusiness-NSW-EssentialEnergy-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Basic Business",
+        "plan_id": "SLV1228229MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SLV1228230MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-BasicBusiness-NSW-Ausgrid-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Basic Business",
+        "plan_id": "SLV1228230MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "SLV1230745MRE1": [
       {
         "file": "plans/AU/Electricity/NSW/EziPower/EziPower-Peak-NSW-Ausgrid-20261218.json",
@@ -294,6 +352,28 @@
         "plan": "Ezi Peak",
         "plan_id": "SLV1230745MRE1",
         "customer_type": "residential",
+        "effective_from": "2026-12-18",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SLV1230746MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-PeakBusiness-NSW-Ausgrid-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1230746MBE1",
+        "customer_type": "business",
         "effective_from": "2026-12-18",
         "effective_to": "2028-06-30",
         "plan_types": [
@@ -324,6 +404,24 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "SLV1230748MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-PeakBusiness-NSW-EndeavourEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1230748MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "SLV1230749MRE1": [
       {
         "file": "plans/AU/Electricity/NSW/EziPower/EziPower-Peak-NSW-EssentialEnergy-20261218.json",
@@ -334,6 +432,24 @@
         "plan": "Ezi Peak",
         "plan_id": "SLV1230749MRE1",
         "customer_type": "residential",
+        "effective_from": "2026-12-18",
+        "effective_to": "2028-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "SLV1230750MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/EziPower/EziPower-PeakBusiness-NSW-EssentialEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "Ezi Power",
+        "plan": "Ezi Peak Business",
+        "plan_id": "SLV1230750MBE1",
+        "customer_type": "business",
         "effective_from": "2026-12-18",
         "effective_to": "2028-06-30",
         "plan_types": [
