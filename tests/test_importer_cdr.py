@@ -1054,3 +1054,32 @@ def test_gas_networks_are_matched_exactly():
     assert cdr_module.map_gas_distributor("Jemena Country Network") == ("Jemena Country Network", "NSW")
     assert map_distributor("Jemena Country Network") == ("Jemena", "VIC")  # why gas has its own map
     assert cdr_module.map_gas_distributor("Somewhere Gas") is None
+
+
+def test_a_yearly_limit_given_as_daily_is_taken_per_day(solarmax_cdr):
+    """CovaU SolarMax VIC (2026-12-24): feed-in 10,950 kWh "a day" (P1D) = 30 x 365."""
+    fit = solarmax_cdr["data"]["electricityContract"]["solarFeedInTariff"][0]["timeVaryingTariffs"][0]
+    fit["rates"][0]["volume"] = 10950
+    conversion = convert(solarmax_cdr, date(2026, 7, 1))
+    (plan,) = conversion.plans
+    super_fit = next(p for p in plan["export"]["periods"] if p.get("tiers"))
+    assert super_fit["tiers"][0]["up_to_kwh"] == 30
+    assert "10,950 kWh a day, a yearly figure (365 x 30): taken as 30 kWh a day" in plan["notes"]
+
+
+def test_an_impossible_daily_limit_that_isnt_yearly_is_kept_with_a_note(solarmax_cdr):
+    tou = solarmax_cdr["data"]["electricityContract"]["tariffPeriod"][0]["timeOfUseRates"][2]
+    tou["rates"][0]["volume"] = 3900  # AGL Solar Savers' figure: not a whole number of days' worth
+    (plan,) = convert(solarmax_cdr, date(2026, 7, 1)).plans
+    free = next(p for p in plan["import"]["periods"] if p.get("tiers"))
+    assert free["tiers"][0]["up_to_kwh"] == 3900
+    assert "3,900 kWh a day, more than a home uses: kept as published" in plan["notes"]
+
+
+def test_business_daily_blocks_are_left_alone(solarmax_cdr):
+    tou = solarmax_cdr["data"]["electricityContract"]["tariffPeriod"][0]["timeOfUseRates"][2]
+    tou["rates"][0]["volume"] = 328.7671  # a yearly network block averaged per day, as published
+    (plan,) = convert(solarmax_cdr, date(2026, 7, 1)).plans
+    free = next(p for p in plan["import"]["periods"] if p.get("tiers"))
+    assert free["tiers"][0]["up_to_kwh"] == 328.7671
+    assert "kWh a day" not in plan["notes"]

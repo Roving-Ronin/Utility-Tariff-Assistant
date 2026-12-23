@@ -403,6 +403,13 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   above $2 (with GST) or a daily supply charge above $20 is taken ÷100 when that lands in 5c-$1.50/kWh or
   20c-$10/day, with a note ("…taken as 22.748c/kWh (cents entered as dollars); check it against the BPID"); else
   the plan is skipped. The plan stays `needs_review`. The thresholds are reviewed yearly (CLAUDE-TODO).
+- **Yearly limits given as daily** (maintainer 2026-12-24; `DAILY_LIMIT_MAX` = 1,000 kWh, `_fix_yearly_limits`): EME
+  sometimes gives a yearly limit with `period` P1D (CovaU SolarMax VIC's feed-in, 10,950 kWh "a day" = 30 x 365, the 30
+  kWh its NSW SolarMax gives; Sumo Sunrise Plus VIC, 3,650 = 10 x 365). A daily limit of 1,000 kWh or more that is a
+  multiple of 365 is taken per day (÷365), with a note; one that isn't (AGL Residential Solar Savers' 3,900 / 4,600 /
+  4,900) is kept with a note to check it. Business daily blocks (about 330 kWh: a yearly network block per day) are
+  under the line and left alone. The 49 library files were fixed in place (2026-12-24); reviewed and hand-made plans
+  (Synergy K1, Horizon K2's 1,650 kWh) are never changed.
 - **Where a plan is sold** (2026-12-02): the CDR detail's `geography.includedPostcodes` (AGL's Smart Saver on
   Essential Energy leaves out 2580, 2582, 2620). The importer stores `excluded_postcodes`: the plan's distributor's
   postcodes in `plans/AU/postcodes.json` that the list leaves out (`excluded_postcodes()`; none when there's no list).

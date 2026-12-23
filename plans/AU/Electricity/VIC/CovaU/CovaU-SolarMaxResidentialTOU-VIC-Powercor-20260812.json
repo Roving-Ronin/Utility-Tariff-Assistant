@@ -86,7 +86,7 @@
         "name": "Export Rate 1",
         "tiers": [
           {
-            "up_to_kwh": 10950.0,
+            "up_to_kwh": 30.0,
             "rate": 0.15
           },
           {
@@ -113,5 +113,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan COV803340MR@VEC; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan COV803340MR@VEC; charges include GST (CDR ex GST x1.1). Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, OTHER. Energy Made Easy gives the feed-in 'Export Rate 1' limit as 10,950 kWh a day, a yearly figure (365 x 30): taken as 30 kWh a day; check it against the BPID."
 }
