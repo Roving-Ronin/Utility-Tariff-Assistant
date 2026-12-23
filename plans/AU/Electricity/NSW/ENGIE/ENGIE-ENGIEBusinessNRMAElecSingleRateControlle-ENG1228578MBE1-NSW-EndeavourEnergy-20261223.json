@@ -1,0 +1,123 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "ENGIE",
+  "plan": "NSW_ -ENGIE - Business NRMA Elec (Single Rate Controlled Load)",
+  "plan_id": "ENG1228578MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1228578MBE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.58016,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.4356,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "13:00",
+            "end": "20:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.3619,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "07:00",
+            "end": "13:00"
+          },
+          {
+            "days": "weekdays",
+            "start": "20:00",
+            "end": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-Peak",
+        "rate": 0.2849,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "single_rate_controlled_load",
+      "name": "Single Rate Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Single Rate Controlled Load",
+          "rate": 0.22077,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1228578MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 22% Guaranteed Discount (guaranteed, percentOfBill 0.22). Fees: LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2113",
+    "2119",
+    "2120",
+    "2126",
+    "2159",
+    "2198",
+    "2200",
+    "2213",
+    "2214",
+    "2233",
+    "2250",
+    "2257",
+    "2283",
+    "2304",
+    "2323",
+    "2325",
+    "2328",
+    "2329",
+    "2330",
+    "2536",
+    "2580",
+    "2622",
+    "2751",
+    "2800"
+  ]
+}
