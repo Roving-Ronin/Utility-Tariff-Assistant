@@ -10,7 +10,7 @@
   "customer_type": "residential",
   "feed_in_option": "A",
   "effective_from": "2026-11-17",
-  "effective_to": null,
+  "effective_to": "2026-12-14",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552350MRE22",

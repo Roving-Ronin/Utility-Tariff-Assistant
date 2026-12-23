@@ -1,0 +1,157 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "Sumo",
+  "plan": "Sumo Summer Saver (CL1 + CL2, demand)",
+  "plan_id": "SUM1229995MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-16",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=SUM1229995MRE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "apr_oct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "nov_mar": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.37522,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "solar_sponge",
+        "name": "Solar Sponge",
+        "rate": 0.22803,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.30734,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "low_season_peak_demand",
+      "name": "Low season peak demand",
+      "rate": 0.11704,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "apr_oct"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    },
+    {
+      "id": "high_season_peak_demand",
+      "name": "High season peak demand",
+      "rate": 0.25311,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "weekdays",
+          "start": "16:00",
+          "end": "20:00",
+          "seasons": [
+            "nov_mar"
+          ]
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [
+    {
+      "id": "general_controlled_load_1_usage",
+      "name": "General Controlled Load 1 Usage",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "General Controlled Load 1 Usage",
+          "rate": 0.17017,
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "general_controlled_load_2_usage",
+      "name": "General Controlled Load 2 Usage",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "General Controlled Load 2 Usage",
+          "rate": 0.17017,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SUM1229995MRE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Low season peak demand': times read from its description. Demand charge 'Low season peak demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High season peak demand': times read from its description. Demand charge 'High season peak demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in rates are listed for 2026-04-01 to 2026-12-31 only; used all year. Feed-in is called 'Sumo Zero Feed-In: Single Rate Feed In Tariff' on Energy Made Easy. Fees: CONNECTION."
+}

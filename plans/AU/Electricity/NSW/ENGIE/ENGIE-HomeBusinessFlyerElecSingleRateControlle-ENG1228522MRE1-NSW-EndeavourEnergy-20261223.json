@@ -1,0 +1,203 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Endeavour Energy",
+  "retailer": "ENGIE",
+  "plan": "NSW-ENGIE Home Business Flyer Elec (Single Rate Controlled Load)",
+  "plan_id": "ENG1228522MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1228522MRE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "summer_peak": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "winter_peak": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supply_charge": {
+    "rate": 1.99012,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "summer_peak",
+        "name": "Summer Peak",
+        "rate": 0.47135,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_solar_sponge",
+        "name": "Summer Solar Sponge",
+        "rate": 0.12342,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "14:00",
+            "seasons": [
+              "summer_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_peak",
+        "name": "Winter Peak",
+        "rate": 0.46563,
+        "windows": [
+          {
+            "days": "weekdays",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "winter_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_off_peak",
+        "name": "Winter Off Peak",
+        "rate": 0.35684,
+        "windows": [
+          {
+            "days": "all",
+            "start": "14:00",
+            "end": "16:00",
+            "seasons": [
+              "winter_peak"
+            ]
+          },
+          {
+            "days": "all",
+            "start": "20:00",
+            "end": "10:00",
+            "seasons": [
+              "winter_peak"
+            ]
+          },
+          {
+            "days": "weekends",
+            "start": "16:00",
+            "end": "20:00",
+            "seasons": [
+              "winter_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "winter_solar_sponge",
+        "name": "Winter Solar Sponge",
+        "rate": 0.12342,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "14:00",
+            "seasons": [
+              "winter_peak"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summer_off_peak",
+        "name": "Summer Off Peak",
+        "rate": 0.35684,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "single_rate_controlled_load",
+      "name": "Single Rate Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Single Rate Controlled Load",
+          "rate": 0.22077,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1228522MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 13% Guaranteed Discount (guaranteed, percentOfBill 0.13). Incentive: Velocity Points. Fees: LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but Endeavour Energy's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet.",
+  "excluded_postcodes": [
+    "2113",
+    "2119",
+    "2120",
+    "2126",
+    "2159",
+    "2198",
+    "2200",
+    "2213",
+    "2214",
+    "2233",
+    "2250",
+    "2257",
+    "2283",
+    "2304",
+    "2323",
+    "2325",
+    "2328",
+    "2329",
+    "2330",
+    "2536",
+    "2580",
+    "2622",
+    "2751",
+    "2800"
+  ]
+}
