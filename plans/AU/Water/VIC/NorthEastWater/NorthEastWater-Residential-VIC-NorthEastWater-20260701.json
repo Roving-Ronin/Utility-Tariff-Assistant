@@ -1,0 +1,91 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "North East Water",
+  "retailer": "North East Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.newater.com.au/about-us/fees-charges/fees-charges-2026-27",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 281.48,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Wastewater fixed service charge",
+      "kind": "sewerage",
+      "rate": 324.45,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 281.48
+      },
+      {
+        "mm": 25,
+        "supply_charge": 434.85
+      },
+      {
+        "mm": 32,
+        "supply_charge": 706.81
+      },
+      {
+        "mm": 40,
+        "supply_charge": 1099.39
+      },
+      {
+        "mm": 50,
+        "supply_charge": 1712.82
+      },
+      {
+        "mm": 80,
+        "supply_charge": 4371.11
+      },
+      {
+        "mm": 100,
+        "supply_charge": 6824.84
+      },
+      {
+        "mm": 150,
+        "supply_charge": 15344.81
+      },
+      {
+        "mm": 200,
+        "supply_charge": 27272.89
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 3.0892,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "The prices for Wodonga, Wangaratta, Benalla, Yarrawonga, Baranduda, Kiewa and Tangambalanga: water fixed service by connection size ($281.48 a year for 20 mm; Eskdale $422.22), $3.0892/kL, wastewater $324.45 a year. North East Water's other town groups pay more (Bright, Beechworth, Myrtleford, Rutherglen: water $309.63 / wastewater $389.34; the smaller towns more again): not separate plans, so their councils aren't mapped here. Charges are GST-free. From: North East Water: Fees and charges 2026-27 (web page)."
+}

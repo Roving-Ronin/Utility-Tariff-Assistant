@@ -1,0 +1,100 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Bundaberg",
+  "retailer": "Bundaberg Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.bundaberg.qld.gov.au/files/sharedassets/public/v/1/documents/2026-2027-revenue-statement.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 512.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage charge",
+      "kind": "sewerage",
+      "rate": 1009.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 512.0
+      },
+      {
+        "mm": 25,
+        "supply_charge": 800.0
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1311.0
+      },
+      {
+        "mm": 40,
+        "supply_charge": 2050.0
+      },
+      {
+        "mm": 50,
+        "supply_charge": 3203.0
+      },
+      {
+        "mm": 80,
+        "supply_charge": 8198.0
+      },
+      {
+        "mm": 100,
+        "supply_charge": 12810.0
+      },
+      {
+        "mm": 150,
+        "supply_charge": 28823.0
+      },
+      {
+        "mm": 200,
+        "supply_charge": 51240.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 150,
+            "rate": 1.6
+          },
+          {
+            "rate": 2.6
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water infrastructure charge by meter size ($512 a year for 20 mm potable), $1.60/kL for the first 150 kL a half year then $2.60/kL (meters read six-monthly; the steps reset each read, so set the water bill periods to the reads); residential sewerage $1,009 a year (one charge per house). The revenue statement doesn't say which notice carries which charge; taken as the water notice by the library's rule. Non-potable areas (Burnett Downs Yard, Sylvan Woods: $410, $1.30 / $2.10) are not separate plans. Charges are GST-free. From: Bundaberg Regional Council: Revenue Statement 2026-27."
+}

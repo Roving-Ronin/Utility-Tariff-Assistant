@@ -1,0 +1,104 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Rockhampton",
+  "retailer": "Fitzroy River Water",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.rockhamptonregion.qld.gov.au/files/assets/public/v/2/corporate-services/finance/budget/20262027-budget.pdf",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 620.0,
+    "unit": "per_year"
+  },
+  "charges": [
+    {
+      "id": "sewerage",
+      "name": "Sewerage access (Rockhampton)",
+      "kind": "sewerage",
+      "rate": 988.0,
+      "unit": "per_year",
+      "billed_on": "water_bill"
+    }
+  ],
+  "meter_sizes": {
+    "default": 20,
+    "sizes": [
+      {
+        "mm": 20,
+        "supply_charge": 620.0
+      },
+      {
+        "mm": 25,
+        "supply_charge": 914.0
+      },
+      {
+        "mm": 32,
+        "supply_charge": 1498.0
+      },
+      {
+        "mm": 40,
+        "supply_charge": 2336.0
+      },
+      {
+        "mm": 50,
+        "supply_charge": 3650.0
+      },
+      {
+        "mm": 80,
+        "supply_charge": 8215.0
+      },
+      {
+        "mm": 100,
+        "supply_charge": 14600.0
+      },
+      {
+        "mm": 150,
+        "supply_charge": 32845.0
+      },
+      {
+        "mm": 200,
+        "supply_charge": 56960.0
+      }
+    ]
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 75,
+            "rate": 1.25
+          },
+          {
+            "up_to_kl": 150,
+            "rate": 1.9
+          },
+          {
+            "rate": 3.8
+          }
+        ],
+        "tier_reset": "quarter",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Rockhampton Regional Council's water business: access by meter size ($620 a year for 20 mm), quarterly steps of $1.25/kL to 75 kL, $1.90/kL to 150 kL, then $3.80/kL; the same water prices in Gracemere and Mount Morgan. Residential sewerage access $988 in Rockhampton (Gracemere $1,247, Mount Morgan $1,169: not separate plans). Water access is on the quarterly Water Usage Notice; the budget doesn't say which notice carries sewerage, taken as the water notice by the library's rule. Charges are GST-free. From: Rockhampton Regional Council: Budget 2026/27 (Revenue Statement)."
+}

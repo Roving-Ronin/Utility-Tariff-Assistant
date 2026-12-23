@@ -1,0 +1,49 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 3,
+  "fuel": "water",
+  "unit": "kL",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Mackay",
+  "retailer": "Mackay Regional Council",
+  "plan": "Residential",
+  "customer_type": "residential",
+  "effective_from": "2026-07-01",
+  "effective_to": null,
+  "source": {
+    "type": "retailer_factsheet",
+    "url": "https://www.mackay.qld.gov.au/Residents/Water-and-Sewer/Water-Notices",
+    "checked": "2026-12-11"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.0,
+    "unit": "per_year"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_kl": 150,
+            "rate": 2.24
+          },
+          {
+            "rate": 3.32
+          }
+        ],
+        "tier_reset": "bill",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Water notices every six months (May and November): $2.24/kL for the first 150 kL in the half year, then $3.32/kL; the steps reset each notice, so set the water bill periods to the half-yearly reads. The annual water access charge ($502.20) and the sewerage charge are on the rates notice, so they're not in this plan (the library covers the water notice only). Charges are GST-free. From: Mackay Regional Council: Water Notices (web page, rates current for 2026/2027)."
+}

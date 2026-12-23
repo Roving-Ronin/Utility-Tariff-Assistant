@@ -3,6 +3,19 @@
   "version": 1,
   "plans": [
     {
+      "file": "plans/AU/Water/QLD/BundabergRegionalCouncil/BundabergRegionalCouncil-Residential-QLD-Bundaberg-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Bundaberg",
+      "retailer": "Bundaberg Regional Council",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/QLD/CairnsRegionalCouncil/CairnsRegionalCouncil-Residential-QLD-Cairns-20260701.json",
       "country": "AU",
       "region": "QLD",
@@ -29,11 +42,37 @@
       "source_checked": "2026-12-11"
     },
     {
+      "file": "plans/AU/Water/QLD/FitzroyRiverWater/FitzroyRiverWater-Residential-QLD-Rockhampton-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Rockhampton",
+      "retailer": "Fitzroy River Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
       "file": "plans/AU/Water/QLD/LoganWater/LoganWater-Residential-QLD-Logan-20260701.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Logan",
       "retailer": "Logan Water",
+      "plan": "Residential",
+      "plan_id": null,
+      "customer_type": "residential",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_checked": "2026-12-11"
+    },
+    {
+      "file": "plans/AU/Water/QLD/MackayRegionalCouncil/MackayRegionalCouncil-Residential-QLD-Mackay-20260701.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Mackay",
+      "retailer": "Mackay Regional Council",
       "plan": "Residential",
       "plan_id": null,
       "customer_type": "residential",
