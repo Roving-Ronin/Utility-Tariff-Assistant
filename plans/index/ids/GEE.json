@@ -10283,6 +10283,122 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "GEE1230481MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlat-NSW-Ausgrid-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "GEE Energy",
+        "plan": "Business Flat",
+        "plan_id": "GEE1230481MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230482MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlat-NSW-EndeavourEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "GEE Energy",
+        "plan": "Business Flat",
+        "plan_id": "GEE1230482MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230483MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlat-NSW-EssentialEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "GEE Energy",
+        "plan": "Business Flat",
+        "plan_id": "GEE1230483MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230484MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlex-NSW-Ausgrid-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "GEE Energy",
+        "plan": "Business Flex",
+        "plan_id": "GEE1230484MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230485MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlex-NSW-EndeavourEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "GEE Energy",
+        "plan": "Business Flex",
+        "plan_id": "GEE1230485MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230486MBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-BusinessFlex-NSW-EssentialEnergy-20261218.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "GEE Energy",
+        "plan": "Business Flex",
+        "plan_id": "GEE1230486MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-18",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "GEE1230498SRE1": [
       {
         "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferFlat-NSW-Ausgrid-20261222.json",
@@ -10462,6 +10578,122 @@
         "plan_types": [
           "Time of Use",
           "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230507SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessFlat-NSW-Ausgrid-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Flat",
+        "plan_id": "GEE1230507SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230508SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessFlat-NSW-EndeavourEnergy-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Flat",
+        "plan_id": "GEE1230508SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230509SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessFlat-NSW-EssentialEnergy-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Flat",
+        "plan_id": "GEE1230509SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230510SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessTimeofUse-NSW-Ausgrid-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Ausgrid",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Time of Use",
+        "plan_id": "GEE1230510SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "excluded_postcodes": [
+          "2109",
+          "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230511SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessTimeofUse-NSW-EndeavourEnergy-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Endeavour Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Time of Use",
+        "plan_id": "GEE1230511SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "GEE1230512SBE1": [
+      {
+        "file": "plans/AU/Electricity/NSW/GEEEnergy/GEEEnergy-StandingOfferBusinessTimeofUse-NSW-EssentialEnergy-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Essential Energy",
+        "retailer": "GEE Energy",
+        "plan": "GEE Standing Offer Business Time of Use",
+        "plan_id": "GEE1230512SBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
         ],
         "source_checked": "2026-12-23"
       }
