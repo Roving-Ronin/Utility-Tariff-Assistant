@@ -1,0 +1,80 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Energex",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Early Shift (CL1)",
+  "plan_id": "ORI1227516MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1227516MBE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.15995,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off peak",
+        "rate": 0.19591,
+        "windows": [
+          {
+            "days": "all",
+            "start": "06:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.42592,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.033,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load_1",
+      "name": "Controlled Load 1",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load 1",
+          "rate": 0.157124,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1227516MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FIT' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL, DISCONNECT_NON_PAY."
+}

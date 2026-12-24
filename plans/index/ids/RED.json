@@ -158,6 +158,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005045MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandV2CL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Demand V2) (CL1 + CL2)",
+        "plan_id": "RED1005045MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005047SBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2-RED1005047SBE2-QLD-Energex-20260701.json",
@@ -175,6 +195,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1005047SBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2-RED1005047SBE3-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2)",
+        "plan_id": "RED1005047SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005048MBE2": [
@@ -197,6 +236,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005048MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandV2CL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Demand V2) (CL1 + CL2)",
+        "plan_id": "RED1005048MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005050MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandV2CL1CL2-QLD-Energex-20260701.json",
@@ -215,6 +274,26 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED1005050MBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandV2CL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Demand V2) (CL1 + CL2)",
+        "plan_id": "RED1005050MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005051SBE2": [
@@ -237,6 +316,26 @@
         "source_checked": "2026-12-03"
       }
     ],
+    "RED1005051SBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL2-RED1005051SBE3-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL2)",
+        "plan_id": "RED1005051SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005052SBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL1-RED1005052SBE2-QLD-Energex-20260701.json",
@@ -255,6 +354,26 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED1005052SBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferDemandV2CL1-RED1005052SBE3-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer (Demand V2) (CL1)",
+        "plan_id": "RED1005052SBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005054MBE2": [
@@ -277,6 +396,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005054MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Demand V2) (CL1)",
+        "plan_id": "RED1005054MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005055MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandV2-QLD-Energex-20260701.json",
@@ -294,6 +433,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED1005055MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Demand V2)",
+        "plan_id": "RED1005055MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005056MBE2": [
@@ -316,6 +474,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005056MBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Demand V2) (CL1)",
+        "plan_id": "RED1005056MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005057MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandV2-QLD-Energex-20260701.json",
@@ -333,6 +511,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED1005057MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Demand V2)",
+        "plan_id": "RED1005057MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005058MBE2": [
@@ -355,6 +552,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005058MBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Demand V2) (CL2)",
+        "plan_id": "RED1005058MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005059MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandV2CL2-QLD-Energex-20260701.json",
@@ -375,6 +592,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005059MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (Demand V2) (CL2)",
+        "plan_id": "RED1005059MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005060MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverDemandV2-QLD-Energex-20260701.json",
@@ -392,6 +629,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED1005060MBE3": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (Demand V2)",
+        "plan_id": "RED1005060MBE3",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005061MBE2": [
@@ -414,6 +670,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED1005061MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Demand V2) (CL2)",
+        "plan_id": "RED1005061MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED1005063MBE2": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemandV2CL1-QLD-Energex-20260701.json",
@@ -432,6 +708,26 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED1005063MBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (Demand V2) (CL1)",
+        "plan_id": "RED1005063MBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED1005145MRE2": [
@@ -40876,6 +41172,26 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED887567MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business Demand (CL1 + CL2)",
+        "plan_id": "RED887567MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED887569MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1CL2-QLD-Energex-20260701.json",
@@ -40894,6 +41210,26 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED887569MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus Demand (CL1 + CL2)",
+        "plan_id": "RED887569MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED889580MRE5": [
@@ -41606,6 +41942,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED893783SBE4": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-StandingOfferFlatRate-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer Flat Rate",
+        "plan_id": "RED893783SBE4",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED893784SBE3": [
@@ -45452,6 +45807,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906826MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL1 + CL2)",
+        "plan_id": "RED906826MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906827MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusDemandCL1-QLD-Energex-20260701.json",
@@ -45472,6 +45846,26 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906827MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus Demand (CL1)",
+        "plan_id": "RED906827MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906828MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverWIFT-QLD-Energex-20260701.json",
@@ -45488,6 +45882,24 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906828MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessWIFT-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (WIFT)",
+        "plan_id": "RED906828MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906829MBE4": [
@@ -45509,6 +45921,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906829MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL1)",
+        "plan_id": "RED906829MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906830MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-QLD-Energex-20260701.json",
@@ -45526,6 +45957,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906830MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL1 + CL2)",
+        "plan_id": "RED906830MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906832MBE5": [
@@ -45547,6 +45997,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906832MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemand-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business Demand",
+        "plan_id": "RED906832MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906834MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverTOUIntervalV2-QLD-Energex-20261117.json",
@@ -45558,11 +46027,29 @@
         "plan_id": "RED906834MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906834MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessTOUIntervalV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (TOU Interval V2)",
+        "plan_id": "RED906834MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906837MBE4": [
@@ -45584,6 +46071,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906837MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL1CL2-RED906837MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL1 + CL2)",
+        "plan_id": "RED906837MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906838MBE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverTOUIntervalV2-QLD-Energex-20261117.json",
@@ -45595,11 +46101,29 @@
         "plan_id": "RED906838MBE7",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906838MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessTOUIntervalV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (TOU Interval V2)",
+        "plan_id": "RED906838MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906839MBE4": [
@@ -45621,6 +46145,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906839MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL1)",
+        "plan_id": "RED906839MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906840MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1-QLD-Energex-20260701.json",
@@ -45638,6 +46181,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906840MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL1)",
+        "plan_id": "RED906840MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906841MBE4": [
@@ -45659,6 +46221,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906841MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessWIFTCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (WIFT) (CL1)",
+        "plan_id": "RED906841MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906842MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL2-QLD-Energex-20260701.json",
@@ -45676,6 +46257,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906842MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL2)",
+        "plan_id": "RED906842MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906845MBE5": [
@@ -45698,6 +46298,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906845MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemandCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus Demand (CL2)",
+        "plan_id": "RED906845MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906848MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlus-QLD-Energex-20260701.json",
@@ -45716,6 +46336,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906848MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlus-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED906848MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906850MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaver-QLD-Energex-20260701.json",
@@ -45732,6 +46370,24 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906850MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-Business-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED906850MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906852MBE4": [
@@ -45753,6 +46409,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906852MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessWIFTCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (WIFT) (CL1)",
+        "plan_id": "RED906852MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906854MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusWIFTCL2-QLD-Energex-20260701.json",
@@ -45772,6 +46447,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906854MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusWIFTCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (WIFT) (CL2)",
+        "plan_id": "RED906854MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906856MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL2-QLD-Energex-20260701.json",
@@ -45789,6 +46483,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906856MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL2)",
+        "plan_id": "RED906856MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906857MBE5": [
@@ -45811,6 +46524,26 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906857MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business Demand (CL2)",
+        "plan_id": "RED906857MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906858MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverTOUIntervalV2CL2-QLD-Energex-20261117.json",
@@ -45822,12 +46555,31 @@
         "plan_id": "RED906858MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": "2026-12-17",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906858MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessTOUIntervalV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (TOU Interval V2) (CL2)",
+        "plan_id": "RED906858MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906859MBE5": [
@@ -45847,6 +46599,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906859MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusDemand-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus Demand",
+        "plan_id": "RED906859MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906863MBE5": [
@@ -45869,6 +46640,26 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906863MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessDemandCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business Demand (CL1)",
+        "plan_id": "RED906863MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906865MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverCL1-RED906865MBE4-QLD-Energex-20260701.json",
@@ -45886,6 +46677,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-17"
+      }
+    ],
+    "RED906865MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL1-RED906865MBE5-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL1)",
+        "plan_id": "RED906865MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906868MBE4": [
@@ -45907,6 +46717,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906868MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL1 + CL2)",
+        "plan_id": "RED906868MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906869MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL2-QLD-Energex-20260701.json",
@@ -45926,6 +46755,25 @@
         "source_checked": "2026-12-17"
       }
     ],
+    "RED906869MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL2)",
+        "plan_id": "RED906869MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906870MBE7": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverTOUIntervalV2CL1-QLD-Energex-20261117.json",
@@ -45937,12 +46785,31 @@
         "plan_id": "RED906870MBE7",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906870MBE9": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessTOUIntervalV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (TOU Interval V2) (CL1)",
+        "plan_id": "RED906870MBE9",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906871MBE4": [
@@ -45963,6 +46830,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906871MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlus-RED906871MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus",
+        "plan_id": "RED906871MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906876MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaver-QLD-Energex-20260701.json",
@@ -45981,6 +46866,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906876MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusiness-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED906876MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906881MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverTOUIntervalV2CL2-QLD-Energex-20261117.json",
@@ -45992,12 +46895,31 @@
         "plan_id": "RED906881MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": "2026-12-17",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906881MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessTOUIntervalV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (TOU Interval V2) (CL2)",
+        "plan_id": "RED906881MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906885MBE6": [
@@ -46011,12 +46933,31 @@
         "plan_id": "RED906885MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": "2026-12-17",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906885MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusTOUIntervalV2CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (TOU Interval V2) (CL2)",
+        "plan_id": "RED906885MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906886MBE4": [
@@ -46037,6 +46978,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906886MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusiness-RED906886MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business",
+        "plan_id": "RED906886MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906888MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaver-RED906888MBE4-QLD-Energex-20260701.json",
@@ -46055,6 +47014,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906888MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-Business-RED906888MBE5-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business",
+        "plan_id": "RED906888MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906892MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusTOUIntervalV2-QLD-Energex-20261117.json",
@@ -46066,11 +47043,29 @@
         "plan_id": "RED906892MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906892MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusTOUIntervalV2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (TOU Interval V2)",
+        "plan_id": "RED906892MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906897MBE4": [
@@ -46092,6 +47087,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906897MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL2-RED906897MBE5-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL2)",
+        "plan_id": "RED906897MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906898MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusWIFTCL1-QLD-Energex-20260701.json",
@@ -46109,6 +47123,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906898MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusWIFTCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (WIFT) (CL1)",
+        "plan_id": "RED906898MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906899MBE4": [
@@ -46130,6 +47163,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906899MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessWIFTCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (WIFT) (CL2)",
+        "plan_id": "RED906899MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906900MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL2-RED906900MBE4-QLD-Energex-20260701.json",
@@ -46147,6 +47199,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906900MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL2-RED906900MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL2)",
+        "plan_id": "RED906900MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906901MBE4": [
@@ -46168,6 +47239,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906901MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL2-RED906901MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL2)",
+        "plan_id": "RED906901MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906903MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusCL1-RED906903MBE4-QLD-Energex-20260701.json",
@@ -46187,6 +47277,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906903MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusCL1-RED906903MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (CL1)",
+        "plan_id": "RED906903MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906904MBE5": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverDemand-QLD-Energex-20260701.json",
@@ -46204,6 +47313,25 @@
           "Demand"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906904MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemand-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business Demand",
+        "plan_id": "RED906904MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906906MBE5": [
@@ -46226,6 +47354,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906906MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business Demand (CL1)",
+        "plan_id": "RED906906MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906908MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverWIFTCL2-QLD-Energex-20260701.json",
@@ -46243,6 +47391,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906908MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessWIFTCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (WIFT) (CL2)",
+        "plan_id": "RED906908MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906910MBE5": [
@@ -46265,6 +47432,26 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906910MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessDemandCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business Demand (CL2)",
+        "plan_id": "RED906910MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906911MBE4": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessSaverCL1CL2-RED906911MBE4-QLD-Energex-20260701.json",
@@ -46282,6 +47469,25 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906911MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL1CL2-RED906911MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL1 + CL2)",
+        "plan_id": "RED906911MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906913MBE4": [
@@ -46303,6 +47509,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906913MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessCL1CL2-RED906913MBE5-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (CL1 + CL2)",
+        "plan_id": "RED906913MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906914MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessSaverTOUIntervalV2CL1-QLD-Energex-20261117.json",
@@ -46314,12 +47539,31 @@
         "plan_id": "RED906914MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": "2026-12-17",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906914MBE7": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessTOUIntervalV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (TOU Interval V2) (CL1)",
+        "plan_id": "RED906914MBE7",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906916MBE4": [
@@ -46338,6 +47582,24 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906916MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusWIFT-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (WIFT)",
+        "plan_id": "RED906916MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906922MBE4": [
@@ -46359,6 +47621,25 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED906922MBE6": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasHomeBusinessCL1-RED906922MBE6-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Home Business (CL1)",
+        "plan_id": "RED906922MBE6",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "RED906923MBE6": [
       {
         "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasRedBusinessPlusTOUIntervalV2CL1-QLD-Energex-20261117.json",
@@ -46370,12 +47651,31 @@
         "plan_id": "RED906923MBE6",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": "2026-12-17",
+        "effective_to": "2026-12-14",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-03"
+      }
+    ],
+    "RED906923MBE8": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-QantasBusinessPlusTOUIntervalV2CL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Business Plus (TOU Interval V2) (CL1)",
+        "plan_id": "RED906923MBE8",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "RED906925MBE4": [
@@ -46394,6 +47694,24 @@
           "Single Rate"
         ],
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED906925MBE5": [
+      {
+        "file": "plans/AU/Electricity/QLD/RedEnergy/RedEnergy-BusinessWIFT-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Red Energy",
+        "plan": "Red Business (WIFT)",
+        "plan_id": "RED906925MBE5",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
       }
     ]
   }

@@ -9701,6 +9701,24 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "ORI1171760MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessDayShift-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift",
+        "plan_id": "ORI1171760MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1171761MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-BusinessDayShift-NSW-Ausgrid-20261215.json",
@@ -13389,6 +13407,81 @@
         "source_checked": "2026-12-18"
       }
     ],
+    "ORI1227515MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessEarlyShift-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift",
+        "plan_id": "ORI1227515MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1227516MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL1)",
+        "plan_id": "ORI1227516MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1227517MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL2)",
+        "plan_id": "ORI1227517MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1227518MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessEarlyShiftCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Early Shift (CL1 + CL2)",
+        "plan_id": "ORI1227518MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "ORI1227520MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-BusinessDayShiftCL1-NSW-Ausgrid-20261215.json",
@@ -13652,6 +13745,63 @@
           "Controlled Load"
         ],
         "source_checked": "2026-12-18"
+      }
+    ],
+    "ORI1227534MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessDayShiftCL1-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL1)",
+        "plan_id": "ORI1227534MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1227535MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessDayShiftCL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL2)",
+        "plan_id": "ORI1227535MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "ORI1227536MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/OriginEnergy/OriginEnergy-BusinessDayShiftCL1CL2-QLD-Energex-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Day Shift (CL1 + CL2)",
+        "plan_id": "ORI1227536MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
       }
     ],
     "ORI1228242MBE1": [

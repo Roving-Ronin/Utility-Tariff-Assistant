@@ -8633,38 +8633,11 @@
         "customer_type": "business",
         "effective_from": "2026-09-28",
         "effective_to": null,
-        "plan_ids": [
-          "BLU1176747MBE1",
-          "BLU1176748MBE1"
-        ],
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
-        "source_checked": "2026-12-03"
-      }
-    ],
-    "BLU1176748MBE1": [
-      {
-        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Lightning20262640ControlledLoad-QLD-Energex-20260928.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Blue NRG",
-        "plan": "Blue Lightning 2026 26-40 (Controlled Load)",
-        "plan_id": "BLU1176747MBE1",
-        "customer_type": "business",
-        "effective_from": "2026-09-28",
-        "effective_to": null,
-        "plan_ids": [
-          "BLU1176747MBE1",
-          "BLU1176748MBE1"
-        ],
-        "plan_types": [
-          "Time of Use",
-          "Controlled Load"
-        ],
-        "source_checked": "2026-12-03"
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1176749MBE1": [
@@ -10341,38 +10314,11 @@
         "customer_type": "business",
         "effective_from": "2026-09-28",
         "effective_to": null,
-        "plan_ids": [
-          "BLU1176831MBE1",
-          "BLU1176832MBE1"
-        ],
         "plan_types": [
           "Time of Use",
           "Controlled Load"
         ],
-        "source_checked": "2026-12-03"
-      }
-    ],
-    "BLU1176832MBE1": [
-      {
-        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Lightning2026101160ControlledLoad-QLD-Energex-20260928.json",
-        "country": "AU",
-        "region": "QLD",
-        "dnsp": "Energex",
-        "retailer": "Blue NRG",
-        "plan": "Blue Lightning 2026 101-160 (Controlled Load)",
-        "plan_id": "BLU1176831MBE1",
-        "customer_type": "business",
-        "effective_from": "2026-09-28",
-        "effective_to": null,
-        "plan_ids": [
-          "BLU1176831MBE1",
-          "BLU1176832MBE1"
-        ],
-        "plan_types": [
-          "Time of Use",
-          "Controlled Load"
-        ],
-        "source_checked": "2026-12-03"
+        "source_checked": "2026-12-23"
       }
     ],
     "BLU1176833MBE1": [
@@ -16401,6 +16347,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225663MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load)",
+        "plan_id": "BLU1225663MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225663MBE1",
+          "BLU1225672MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225664MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load, demand)",
+        "plan_id": "BLU1225664MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225664MBE1",
+          "BLU1225681MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225665MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026-NSW-EssentialEnergy-20261214.json",
@@ -16475,6 +16468,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225669MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225669MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225670MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (demand)",
+        "plan_id": "BLU1225670MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225671MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -16490,6 +16520,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225672MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load)",
+        "plan_id": "BLU1225663MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225663MBE1",
+          "BLU1225672MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -16551,6 +16604,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225676MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoad-BLU1225676MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load)",
+        "plan_id": "BLU1225676MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225676MBE1",
+          "BLU1225696MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225677MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL1-NSW-EndeavourEnergy-20261214.json",
@@ -16607,6 +16683,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225680MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026-BLU1225680MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026",
+        "plan_id": "BLU1225680MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225681MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load, demand)",
+        "plan_id": "BLU1225664MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225664MBE1",
+          "BLU1225681MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -16888,6 +17006,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225696MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Sprint2026ControlledLoad-BLU1225676MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Sprint 2026 (Controlled Load)",
+        "plan_id": "BLU1225676MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225676MBE1",
+          "BLU1225696MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225697MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Sprint2026CL2demand-BLU1225697MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -17116,6 +17257,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225710MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load)",
+        "plan_id": "BLU1225710MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225710MBE1",
+          "BLU1225719MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225711MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load, demand)",
+        "plan_id": "BLU1225711MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225711MBE1",
+          "BLU1225728MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225712MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026-NSW-EssentialEnergy-20261214.json",
@@ -17190,6 +17378,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225716MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225716MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225717MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (demand)",
+        "plan_id": "BLU1225717MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225718MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -17205,6 +17430,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225719MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load)",
+        "plan_id": "BLU1225710MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225710MBE1",
+          "BLU1225719MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -17266,6 +17514,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225723MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoad-BLU1225723MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load)",
+        "plan_id": "BLU1225723MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225723MBE1",
+          "BLU1225743MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225724MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL1-NSW-EndeavourEnergy-20261214.json",
@@ -17322,6 +17593,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225727MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026-BLU1225727MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026",
+        "plan_id": "BLU1225727MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1225728MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load, demand)",
+        "plan_id": "BLU1225711MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225711MBE1",
+          "BLU1225728MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -17603,6 +17916,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1225743MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Megawatt2026ControlledLoad-BLU1225723MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Megawatt 2026 (Controlled Load)",
+        "plan_id": "BLU1225723MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1225723MBE1",
+          "BLU1225743MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1225744MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Megawatt2026CL2demand-BLU1225744MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -17831,6 +18167,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226358MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load)",
+        "plan_id": "BLU1226358MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226358MBE1",
+          "BLU1226367MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226359MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load, demand)",
+        "plan_id": "BLU1226359MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226359MBE1",
+          "BLU1226376MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226360MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010-NSW-EssentialEnergy-20261214.json",
@@ -17905,6 +18288,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226364MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226364MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226365MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (demand)",
+        "plan_id": "BLU1226365MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226366MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -17920,6 +18340,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226367MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load)",
+        "plan_id": "BLU1226358MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226358MBE1",
+          "BLU1226367MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -17981,6 +18424,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226371MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoad-BLU1226371MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load)",
+        "plan_id": "BLU1226371MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226371MBE1",
+          "BLU1226391MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226372MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL1-NSW-EndeavourEnergy-20261214.json",
@@ -18037,6 +18503,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226375MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010-BLU1226375MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10",
+        "plan_id": "BLU1226375MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226376MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load, demand)",
+        "plan_id": "BLU1226359MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226359MBE1",
+          "BLU1226376MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -18318,6 +18826,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226391MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse010ControlledLoad-BLU1226371MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 0-10 (Controlled Load)",
+        "plan_id": "BLU1226371MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226371MBE1",
+          "BLU1226391MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226392MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse010CL2demand-BLU1226392MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -18546,6 +19077,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226403MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load)",
+        "plan_id": "BLU1226403MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226403MBE1",
+          "BLU1226412MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226404MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load, demand)",
+        "plan_id": "BLU1226404MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226404MBE1",
+          "BLU1226421MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226405MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140-NSW-EssentialEnergy-20261214.json",
@@ -18620,6 +19198,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226409MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226409MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226410MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (demand)",
+        "plan_id": "BLU1226410MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226411MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -18635,6 +19250,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226412MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load)",
+        "plan_id": "BLU1226403MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226403MBE1",
+          "BLU1226412MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -18696,6 +19334,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226416MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoad-BLU1226416MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load)",
+        "plan_id": "BLU1226416MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226416MBE1",
+          "BLU1226436MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226417MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL1-NSW-EndeavourEnergy-20261214.json",
@@ -18752,6 +19413,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226420MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140-BLU1226420MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40",
+        "plan_id": "BLU1226420MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226421MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load, demand)",
+        "plan_id": "BLU1226404MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226404MBE1",
+          "BLU1226421MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -19033,6 +19736,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226436MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse1140ControlledLoad-BLU1226416MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 11-40 (Controlled Load)",
+        "plan_id": "BLU1226416MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226416MBE1",
+          "BLU1226436MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226437MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse1140CL2demand-BLU1226437MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -19261,6 +19987,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226448MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load)",
+        "plan_id": "BLU1226448MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226448MBE1",
+          "BLU1226457MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226449MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load, demand)",
+        "plan_id": "BLU1226449MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226449MBE1",
+          "BLU1226466MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226450MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100-NSW-EssentialEnergy-20261214.json",
@@ -19335,6 +20108,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226454MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226454MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226455MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (demand)",
+        "plan_id": "BLU1226455MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226456MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -19350,6 +20160,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226457MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load)",
+        "plan_id": "BLU1226448MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226448MBE1",
+          "BLU1226457MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -19411,6 +20244,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226461MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoad-BLU1226461MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load)",
+        "plan_id": "BLU1226461MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226461MBE1",
+          "BLU1226481MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226462MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL1-NSW-EndeavourEnergy-20261214.json",
@@ -19467,6 +20323,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226465MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100-BLU1226465MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100",
+        "plan_id": "BLU1226465MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226466MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load, demand)",
+        "plan_id": "BLU1226449MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226449MBE1",
+          "BLU1226466MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -19748,6 +20646,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226481MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse41100ControlledLoad-BLU1226461MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 41-100 (Controlled Load)",
+        "plan_id": "BLU1226461MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226461MBE1",
+          "BLU1226481MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226482MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse41100CL2demand-BLU1226482MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -19976,6 +20897,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226493MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load)",
+        "plan_id": "BLU1226493MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226493MBE1",
+          "BLU1226502MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226494MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load, demand)",
+        "plan_id": "BLU1226494MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226494MBE1",
+          "BLU1226511MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226495MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160-NSW-EssentialEnergy-20261214.json",
@@ -20050,6 +21018,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226499MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226499MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226500MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160demand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (demand)",
+        "plan_id": "BLU1226500MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226501MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -20065,6 +21070,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226502MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load)",
+        "plan_id": "BLU1226493MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226493MBE1",
+          "BLU1226502MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -20126,6 +21154,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226506MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoad-BLU1226506MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load)",
+        "plan_id": "BLU1226506MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226506MBE1",
+          "BLU1226526MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226507MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL1-NSW-EndeavourEnergy-20261214.json",
@@ -20182,6 +21233,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226510MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160-BLU1226510MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160",
+        "plan_id": "BLU1226510MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1226511MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load, demand)",
+        "plan_id": "BLU1226494MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226494MBE1",
+          "BLU1226511MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -20463,6 +21556,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1226526MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Pulse101160ControlledLoad-BLU1226506MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Pulse 101-160 (Controlled Load)",
+        "plan_id": "BLU1226506MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1226506MBE1",
+          "BLU1226526MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1226527MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Pulse101160CL2demand-BLU1226527MBE1-NSW-EndeavourEnergy-20261214.json",
@@ -20691,6 +21807,53 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1227571MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load)",
+        "plan_id": "BLU1227571MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227571MBE1",
+          "BLU1227580MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227572MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load, demand)",
+        "plan_id": "BLU1227572MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227572MBE1",
+          "BLU1227589MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1227573MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-Express-NSW-EssentialEnergy-20261214.json",
@@ -20765,6 +21928,43 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1227577MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Express-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227577MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227578MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Expressdemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (demand)",
+        "plan_id": "BLU1227578MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Demand"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1227579MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1demand-NSW-EndeavourEnergy-20261214.json",
@@ -20780,6 +21980,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227580MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoad-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load)",
+        "plan_id": "BLU1227571MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227571MBE1",
+          "BLU1227580MBE1"
+        ],
+        "plan_types": [
+          "Time of Use",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
@@ -20841,6 +22064,29 @@
         "source_checked": "2026-12-23"
       }
     ],
+    "BLU1227584MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoad-BLU1227584MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load)",
+        "plan_id": "BLU1227584MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227584MBE1",
+          "BLU1227604MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
     "BLU1227585MBE1": [
       {
         "file": "plans/AU/Electricity/NSW/BlueNRG/BlueNRG-ExpressCL1-NSW-EndeavourEnergy-20261214.json",
@@ -20897,6 +22143,48 @@
         "excluded_postcodes": [
           "2109",
           "2314"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227588MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-Express-BLU1227588MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express",
+        "plan_id": "BLU1227588MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227589MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoaddemand-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load, demand)",
+        "plan_id": "BLU1227572MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227572MBE1",
+          "BLU1227589MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
+          "Demand",
+          "Controlled Load"
         ],
         "source_checked": "2026-12-23"
       }
@@ -21173,6 +22461,29 @@
         "plan_types": [
           "Single Rate",
           "Demand",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-23"
+      }
+    ],
+    "BLU1227604MBE1": [
+      {
+        "file": "plans/AU/Electricity/QLD/BlueNRG/BlueNRG-ExpressControlledLoad-BLU1227584MBE1-QLD-Energex-20261214.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Energex",
+        "retailer": "Blue NRG",
+        "plan": "Blue Express (Controlled Load)",
+        "plan_id": "BLU1227584MBE1",
+        "customer_type": "business",
+        "effective_from": "2026-12-14",
+        "effective_to": null,
+        "plan_ids": [
+          "BLU1227584MBE1",
+          "BLU1227604MBE1"
+        ],
+        "plan_types": [
+          "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-23"
