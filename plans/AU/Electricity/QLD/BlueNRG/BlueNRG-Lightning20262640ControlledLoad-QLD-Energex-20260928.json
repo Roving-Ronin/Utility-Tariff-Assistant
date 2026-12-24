@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1176747MBE1",
-    "checked": "2026-12-03"
+    "checked": "2026-12-23"
   },
   "currency": "AUD",
   "timezone": "Australia/Brisbane",
@@ -88,9 +88,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan BLU1176747MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, PAPER_BILL, LATE_PAYMENT. One plan for BLU1176747MBE1, BLU1176748MBE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
-  "plan_ids": [
-    "BLU1176747MBE1",
-    "BLU1176748MBE1"
-  ]
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1176747MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, PAPER_BILL, LATE_PAYMENT."
 }

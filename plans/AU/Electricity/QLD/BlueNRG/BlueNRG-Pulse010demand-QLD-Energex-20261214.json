@@ -1,0 +1,70 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Energex",
+  "retailer": "Blue NRG",
+  "plan": "Blue Pulse 0-10 (demand)",
+  "plan_id": "BLU1226365MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-14",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=BLU1226365MBE1",
+    "checked": "2026-12-23"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.12739,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "general_supply_all_time",
+        "name": "General Supply All Time",
+        "rate": 0.197527,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.022,
+        "default": true
+      }
+    ]
+  },
+  "demand": [
+    {
+      "id": "maximum_demand",
+      "name": "Maximum Demand",
+      "rate": 0.25872,
+      "unit": "per_kw_per_day",
+      "windows": [
+        {
+          "days": "all",
+          "start": "16:00",
+          "end": "21:00"
+        }
+      ],
+      "measure": {
+        "interval_minutes": 30,
+        "method": "max",
+        "over": "bill"
+      }
+    }
+  ],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan BLU1226365MBE1@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Maximum Demand': times read from its description. Demand charge 'Maximum Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Solar FiT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION, RECONNECTION, DD_DISHONOUR, PAPER_BILL, LATE_PAYMENT."
+}
