@@ -25,8 +25,8 @@ Assistant). Import the plans you're on (or
 considering) from the shared library, a file or pasted JSON, choose the one you're on, and get **price sensors
 with forecasts** that the Energy dashboard, HAEO, EMHASS and Nimbus read directly:
 
-- `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price`: the price now and the next 48 hours, for
-  the plan you're on. Switch plans and these keep their names and history.
+- `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price`: the price now and the next 3 days (1 to 7, your
+  choice), for the plan you're on. Switch plans and these keep their names and history.
 - **Capped rates** ("first 50 kWh free", "first 10 kWh at 15c") tracked against your grid energy sensors, so
   the price changes when the cap is used.
 - Running **totals** for import cost, export compensation, the daily supply charge and demand charges, kept across
@@ -167,8 +167,8 @@ them, so tools built for it work):
 | `period`, `period_name`, `tier`, `charged_as` | e.g. `free`, `Free`, `0`; `charged_as` is the period whose rate applies once a cap is used |
 | `active_plan`, `source_entity`, `retailer`, `plan`, `plan_id` | Which plan the price comes from |
 | `interpolation_mode` | `previous`: each price holds until the next point (HAEO needs this) |
-| `forecast` | `[{time, value}]`: now, then every :00 and :30 for 48 hours, plus any change in between. Read by Nimbus and HAEO |
-| `forecasts` | `[{start_time, end_time, per_kwh}]` in fixed 30-minute slots for 48 hours: Amber Electric's layout. Read by HAEO, and by EMHASS templates written for Amber |
+| `forecast` | `[{time, value}]`: now, then every :00 and :30 for the forecast length, plus any change in between. Read by Nimbus and HAEO |
+| `forecasts` | `[{start_time, end_time, per_kwh}]` in fixed 30-minute slots for the forecast length: Amber Electric's layout. Read by HAEO, and by EMHASS templates written for Amber |
 
 The forecasts aren't recorded in history. For EMHASS, for example:
 
@@ -176,6 +176,14 @@ The forecasts aren't recorded in history. For EMHASS, for example:
 "load_cost_forecast": {{ (state_attr('sensor.uta_grid_import_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
 "prod_price_forecast": {{ (state_attr('sensor.uta_grid_export_price', 'forecasts') | map(attribute='per_kwh') | list)[:48] }}
 ```
+
+`[:48]` is the next 24 hours (48 half-hour slots); use `[:96]` or `[:144]` for 48 or 72.
+
+**Forecast length:** Active Tariff → Configure → **Price forecast**, 1 to 7 days (default 3 days, 72 hours). It sets
+how far ahead the grid price sensors and the plan in use's own price sensors go. Your other plans' price sensors
+forecast a day ahead, enough to point an optimiser at one for a what-if run. A longer forecast makes the sensors'
+attributes bigger (about 25-30 KB each at 7 days); they're never recorded, but they're sent to the frontend and to
+anything listening for state changes, every half hour.
 
 **Switching plans:** choose another in `select.uta_grid_active_tariff_plan`, in Active Tariff → Configure, or with the
 **Set active plan** action (`utility_tariff_assistant.set_active_plan`, by plan entry or device), e.g. from an

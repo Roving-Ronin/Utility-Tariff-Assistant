@@ -255,8 +255,28 @@ async def test_active_tariff_settings(hass, sydney, entry, hub):
     await hass.async_block_till_done()
     assert hub.options[CONF_BILLING_DAY] == 3
     assert hub.options["export_sensor"] is None
+    assert hub.options["forecast_days"] == 3  # the default, stored as a number of days
     # The plan entry was reloaded with the new sensors: export no longer counted
     assert "export" not in entry.runtime_data.ledgers
+
+
+async def test_active_options_forecast_days(hass, sydney, entry, hub):
+    """A drop-down of 1-7 days (maintainer 2026-12-24); the choice is stored as a number."""
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    result = await hass.config_entries.options.async_init(hub.entry_id)
+    if result["type"] is FlowResultType.MENU:
+        result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "active"})
+    field = next(k for k in result["data_schema"].schema if k == "forecast_days")
+    assert field.default() == "3"
+    result = await hass.config_entries.options.async_configure(
+        result["flow_id"], {CONF_ACTIVE_ENTRY: entry.entry_id, CONF_IMPORT_SENSOR: IMPORT, CONF_BILLING_DAY: 15,
+                            "forecast_days": "5"}
+    )
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    await hass.async_block_till_done()
+    assert hub.options["forecast_days"] == 5
+    assert len(hass.states.get("sensor.uta_grid_import_price").attributes["forecasts"]) == 240
 
 
 async def test_plan_options_menu(hass, sydney, entry, hub):

@@ -296,6 +296,12 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
   `{start_time, end_time, per_kwh}` (HAEO's Amber reader, which it tries first; EMHASS templates). Both unrecorded.
   Never add `detailedForecast` (Nimbus would read it as Amber Express). Price sensors have no device class
   (monetary allows only `total`); totals are `monetary` + `total`.
+  **Forecast length** (maintainer 2026-12-24): the plan in use's price sensors (and the grid sensors, which show its
+  copy) go Active tariff's `forecast_days` ahead (`CONF_FORECAST_DAYS`, a drop-down of 1-7 days in its options, stored
+  as a number; absent = `FORECAST_DAYS` = 3, no migration), every other plan `FORECAST_DAYS_OTHER` = 1 day (only the
+  plan in use feeds the optimisers; a day keeps a what-if run working). `TariffRuntime.forecast_days()` reads it at
+  each rebuild; `ActiveRuntime.async_follow` (every switch and options change) calls each plan's
+  `async_check_horizon`, so neither a switch nor the option reloads the plan entries.
 - Version 1 entries (own sensors, meters) migrate to 2 (`async_migrate_entry`): kind + slug; Active tariff, when
   created, takes their energy sensors.
 
@@ -319,7 +325,8 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   and Water devices link to them ("connected via", by device id: `via_device_id`; UBA's `sources.uta_device`, looked up
   among UTA's entries' own devices) when they're there.
 - **Actions**: none (UTA has no bill or reading actions since v2.0.0b11).
-- **Attributes**: the price sensors' `forecast` (`{time, value}`).
+- **Attributes**: none (checked 2026-12-24: UBA prices past use from the price sensors' statistics, never their
+  `forecast` / `forecasts`).
 - **Config entries**: `data.kind` (`plan` / `active`), plan entries' titles, `data.slug` (UBA's per-plan entity IDs,
   stage 4) and their **pinned plan** (`options.plan`: every electricity and gas plan priced in UBA for the comparison,
   UBA v0.1.0b11) with its `fuel` (`options.plan.fuel`: gas (UTA v1.4.0) and water (v1.5.0) plan entries share

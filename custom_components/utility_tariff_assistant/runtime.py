@@ -34,13 +34,17 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 
 from .const import (
+    CONF_ACTIVE_ENTRY,
+    CONF_KIND,
     DOMAIN,
     ENERGY_UNIT_FACTORS,
-    FORECAST_DAYS,
+    FORECAST_DAYS_OTHER,
+    KIND_ACTIVE,
     SAVE_DELAY,
     STORAGE_VERSION,
     STREAM_EXPORT,
     STREAM_IMPORT,
+    forecast_days_of,
     signal_update,
 )
 from .engine import (
@@ -100,6 +104,7 @@ class TariffRuntime:
         self._unsub_tick: Callable[[], None] | None = None
         self._forecasts: dict[str, list[dict[str, Any]]] = {}
         self._intervals: dict[str, list[dict[str, Any]]] = {}
+        self._horizon: int | None = None  # the forecast length (days) the cached forecasts were built for
         self._year = dt_util.now().year
 
     # ----- plan helpers -------------------------------------------------
@@ -150,15 +155,40 @@ class TariffRuntime:
             self._refresh_forecast(stream)
         return self._intervals[stream]
 
+    def forecast_days(self) -> int:
+        """How far ahead this plan's prices go: Active tariff's choice for the plan in use, a day for the others
+        (maintainer 2026-12-24: only the plan in use feeds the optimisers)."""
+        hub = next((e for e in self.hass.config_entries.async_entries(DOMAIN)
+                    if e.data.get(CONF_KIND) == KIND_ACTIVE), None)
+        if hub is None or hub.options.get(CONF_ACTIVE_ENTRY) != self.entry.entry_id:
+            return FORECAST_DAYS_OTHER
+        return forecast_days_of(hub.options)
+
+    @callback
+    def async_check_horizon(self) -> None:
+        """Rebuild the forecasts if their length should change (this plan put in or out of use, or Active
+        tariff's forecast length changed); called by Active tariff when it follows a plan."""
+        if self._horizon is not None and self._horizon != self.forecast_days():
+            self._forecasts.clear()
+            self._intervals.clear()
+            self._horizon = None
+            async_dispatcher_send(self.hass, self.signal)
+
     def _refresh_forecast(self, stream: str) -> None:
         ledger = self.ledgers.get(stream)
         now = dt_util.utcnow()
         used = ledger.used_for_tiers(now) if ledger else None
+        days = self.forecast_days()
+        if self._horizon != days:
+            # Every stream's forecasts are the same length
+            self._forecasts.clear()
+            self._intervals.clear()
+            self._horizon = days
         self._forecasts[stream] = build_forecast(
-            self.resolver, stream, now, horizon_days=FORECAST_DAYS, used_kwh=used
+            self.resolver, stream, now, horizon_days=days, used_kwh=used
         )
         self._intervals[stream] = build_intervals(
-            self.resolver, stream, now, horizon_days=FORECAST_DAYS, used_kwh=used
+            self.resolver, stream, now, horizon_days=days, used_kwh=used
         )
 
     def period_window(self, stream: str) -> tuple[datetime | None, datetime | None]:

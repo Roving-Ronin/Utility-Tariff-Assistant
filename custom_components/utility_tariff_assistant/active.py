@@ -151,6 +151,12 @@ class ActiveRuntime:
                 self.hass, signal_update(entry_id), self._async_plan_changed
             )
         self._update_issue()
+        # Forecast lengths follow the plan in use and the forecast_days option: the plan put out of use goes back
+        # to a day, the plan in use to the option's length
+        for plan in plan_entries(self.hass):
+            runtime = getattr(plan, "runtime_data", None)
+            if hasattr(runtime, "async_check_horizon"):
+                runtime.async_check_horizon()
         self._async_plan_changed()
 
     @callback

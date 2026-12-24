@@ -788,6 +788,7 @@
         "description": "Choose the plan you're on, the grid energy sensors every plan counts toward its capped rates (\"first 50 kWh free\", \"first 10 kWh at 15c\") and Active Tariff costs toward its totals, and when your bill periods start (caps that reset each bill, and demand charges, follow them).",
         "data": {
           "active_entry": "Active plan",
+          "forecast_days": "Price forecast",
           "import_sensor": "Grid import energy sensor",
           "export_sensor": "Grid export energy sensor",
           "billing_day": "Billing day",
@@ -803,6 +804,7 @@
         },
         "data_description": {
           "active_entry": "`sensor.uta_grid_import_price` and `sensor.uta_grid_export_price` follow this plan. You can also change it with `select.uta_grid_active_tariff_plan` or the Set active plan action.",
+          "forecast_days": "How far ahead the plan in use's price sensors and `sensor.uta_grid_import_price` / `_export_price` forecast prices, for HAEO, EMHASS and Nimbus. 3 days unless you choose otherwise; your other plans' price sensors forecast a day ahead.",
           "import_sensor": "A total or total-increasing energy sensor for energy bought from the grid. Without it, capped rates last their whole window and the import cost total isn't available.",
           "export_sensor": "A total or total-increasing energy sensor for energy fed into the grid. Without it, capped feed-in rates last their whole window and the export compensation total isn't available.",
           "billing_day": "Monthly: the day of the month a bill period starts (1-28).",
@@ -1028,6 +1030,17 @@
         "demand": "Demand (includes)",
         "controlled_load": "Controlled Load (includes)",
         "ev_plan": "EV Plan"
+      }
+    },
+    "forecast_days": {
+      "options": {
+        "1": "1 day (24 hours)",
+        "2": "2 days (48 hours)",
+        "3": "3 days (72 hours)",
+        "4": "4 days (96 hours)",
+        "5": "5 days (120 hours)",
+        "6": "6 days (144 hours)",
+        "7": "7 days (168 hours)"
       }
     }
   },
