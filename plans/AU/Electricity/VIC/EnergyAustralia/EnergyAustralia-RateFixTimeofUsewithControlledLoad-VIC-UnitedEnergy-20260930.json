@@ -3,17 +3,17 @@
   "version": 1,
   "country": "AU",
   "region": "VIC",
-  "dnsp": "AusNet Services",
-  "retailer": "AGL",
-  "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load)",
-  "plan_id": "AGD802392MR",
+  "dnsp": "United Energy",
+  "retailer": "EnergyAustralia",
+  "plan": "Rate Fix - Time of Use with Controlled Load",
+  "plan_id": "TRU796279MR",
   "customer_type": "residential",
   "effective_from": "2026-09-30",
   "effective_to": null,
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
-    "checked": "2026-12-11"
+    "checked": "2026-12-24"
   },
   "currency": "AUD",
   "timezone": "Australia/Melbourne",
@@ -21,7 +21,7 @@
     "treat_as": "none"
   },
   "supply_charge": {
-    "rate": 1.154142,
+    "rate": 1.19119,
     "unit": "per_day"
   },
   "import": {
@@ -29,19 +29,31 @@
       {
         "id": "tariff_1",
         "name": "Tariff 1",
-        "rate": 0.426195,
+        "rate": 0.4032,
         "windows": [
           {
             "days": "all",
-            "start": "15:00",
+            "start": "16:00",
             "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_3",
+        "name": "Tariff 3",
+        "rate": 0.1726,
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "16:00"
           }
         ]
       },
       {
         "id": "tariff_2",
         "name": "Tariff 2",
-        "rate": 0.219582,
+        "rate": 0.221399,
         "default": true
       }
     ]
@@ -51,7 +63,7 @@
       {
         "id": "feed_in",
         "name": "Feed-in",
-        "rate": 0.005,
+        "rate": 0.015,
         "default": true
       }
     ]
@@ -59,8 +71,8 @@
   "demand": [],
   "controlled_load": [
     {
-      "id": "applicable_to_customers_that_have_controlled_load",
-      "name": "Applicable to customers that have controlled load",
+      "id": "controlled_load",
+      "name": "Controlled load",
       "supply_charge": {
         "rate": 0.0,
         "unit": "per_day"
@@ -68,13 +80,13 @@
       "periods": [
         {
           "id": "anytime",
-          "name": "Applicable to customers that have controlled load",
-          "rate": 0.19899,
+          "name": "Controlled load",
+          "rate": 0.1726,
           "default": true
         }
       ]
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan AGD802392MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION, OTHER, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan TRU796279MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Guaranteed Discount (guaranteed, percentOfBill 0.07). Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, DISCONNECTION, RECONNECTION, OTHER, OTHER, OTHER."
 }

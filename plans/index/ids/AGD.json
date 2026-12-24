@@ -32,11 +32,30 @@
         "plan_id": "AGD802388MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-24",
         "plan_types": [
           "Time of Use"
         ],
         "source_checked": "2026-12-11"
+      }
+    ],
+    "AGD802389MR": [
+      {
+        "file": "plans/AU/Electricity/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-AGD802389MR-VIC-Powercor-20260930.json",
+        "country": "AU",
+        "region": "VIC",
+        "dnsp": "Powercor",
+        "retailer": "AGL",
+        "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load)",
+        "plan_id": "AGD802389MR",
+        "customer_type": "residential",
+        "effective_from": "2026-09-30",
+        "effective_to": null,
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-24"
       }
     ],
     "AGD802390MR": [
@@ -79,12 +98,12 @@
     ],
     "AGD802392MR": [
       {
-        "file": "plans/AU/Electricity/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-VIC-AusNetServices-20260930.json",
+        "file": "plans/AU/Electricity/VIC/AGL/AGL-ResidentialSmartSaver-AGD802392MR-VIC-AusNetServices-20260930.json",
         "country": "AU",
         "region": "VIC",
         "dnsp": "AusNet Services",
         "retailer": "AGL",
-        "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load)",
+        "plan": "AGL Residential Smart Saver",
         "plan_id": "AGD802392MR",
         "customer_type": "residential",
         "effective_from": "2026-09-30",
@@ -93,7 +112,7 @@
           "Time of Use",
           "Controlled Load"
         ],
-        "source_checked": "2026-12-11"
+        "source_checked": "2026-12-24"
       }
     ],
     "AGD802393MR": [

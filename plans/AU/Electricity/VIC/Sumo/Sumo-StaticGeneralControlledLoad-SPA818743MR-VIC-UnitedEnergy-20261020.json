@@ -1,0 +1,81 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "United Energy",
+  "retailer": "Sumo",
+  "plan": "Sumo Static (General Controlled Load)",
+  "plan_id": "SPA818743MR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-20",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.13168,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.25982,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "tiers": [
+          {
+            "up_to_kwh": 9.0,
+            "rate": 0.033
+          },
+          {
+            "rate": 0.0
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "general_controlled_load",
+      "name": "General Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "General Controlled Load",
+          "rate": 0.16401,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA818743MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. Fees: CONNECTION. One plan for SPA818743MR, SPA818804MR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "SPA818743MR",
+    "SPA818804MR"
+  ]
+}

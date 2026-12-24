@@ -1,0 +1,55 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "CitiPower",
+  "retailer": "Sumo",
+  "plan": "Sumo Standing Offer",
+  "plan_id": "SPA818726SR",
+  "customer_type": "residential",
+  "effective_from": "2026-10-20",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.2111,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.2596,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA818726SR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. One plan for SPA818726SR, SPA818787SR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "SPA818726SR",
+    "SPA818787SR"
+  ]
+}

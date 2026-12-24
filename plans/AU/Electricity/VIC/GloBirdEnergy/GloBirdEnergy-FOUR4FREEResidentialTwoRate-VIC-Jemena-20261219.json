@@ -1,0 +1,102 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Jemena",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird FOUR4FREE Residential (Two Rate) Jemena",
+  "plan_id": "GLO820232MR",
+  "customer_type": "residential",
+  "effective_from": "2026-12-19",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.375,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "time_of_use_2",
+        "name": "Time of Use",
+        "tiers": [
+          {
+            "up_to_kwh": 30.0,
+            "rate": 1e-06
+          },
+          {
+            "rate": 0.099
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "time_of_use",
+        "name": "Time of Use",
+        "tiers": [
+          {
+            "up_to_kwh": 15.0,
+            "rate": 0.3795
+          },
+          {
+            "rate": 0.3905
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "export_rate_1",
+        "name": "Export Rate 1",
+        "tiers": [
+          {
+            "up_to_kwh": 30.0,
+            "rate": 0.05
+          },
+          {
+            "rate": 0.03
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_2",
+        "name": "Export Rate 2",
+        "rate": 1e-06,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO820232MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Four-hour free usage every day. Incentive: Peak solar feed-in. Incentive: Local call center and no credit card processing fees. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER."
+}

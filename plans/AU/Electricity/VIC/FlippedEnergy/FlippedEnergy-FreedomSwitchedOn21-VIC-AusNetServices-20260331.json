@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "AusNet Services",
+  "retailer": "Flipped Energy",
+  "plan": "Freedom Switched On 2.1!",
+  "plan_id": "FLI820013MR",
+  "customer_type": "residential",
+  "effective_from": "2026-03-31",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.866382,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.590315,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "day",
+        "name": "Day",
+        "rate": 0.182365,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.178871,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI820013MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 30.00)."
+}

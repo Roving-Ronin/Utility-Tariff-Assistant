@@ -9,7 +9,7 @@
   "plan_id": "GLO812615MR",
   "customer_type": "residential",
   "effective_from": "2026-10-31",
-  "effective_to": null,
+  "effective_to": "2026-12-18",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -98,5 +98,6 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO812615MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.05). Incentive: Four-hour free usage every day. Incentive: Peak solar feed-in. Incentive: Local call center and no credit card processing fees. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO812615MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.05). Incentive: Four-hour free usage every day. Incentive: Peak solar feed-in. Incentive: Local call center and no credit card processing fees. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER.",
+  "replaced_by": "plans/AU/Electricity/VIC/GloBirdEnergy/GloBirdEnergy-ComboFOUR4FREEResidentialTwoRateelectric-VIC-AusNetServices-20261219.json"
 }

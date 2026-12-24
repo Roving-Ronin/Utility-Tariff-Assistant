@@ -1,7 +1,7 @@
 {
   "format": "uta_retired_plans",
   "version": 1,
-  "updated_at": "2026-12-23T09:55:02Z",
+  "updated_at": "2026-12-24T21:17:36Z",
   "plans": {
     "plans/AU/Electricity/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoice-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-10",
@@ -6262,6 +6262,10 @@
     "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BatteryEarner-SA-SAPowerNetworks-20261027.json": {
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-BatteryEarnerControlledLoad-SA-SAPowerNetworks-20261027.json"
+    },
+    "plans/AU/Electricity/VIC/AGL/AGL-ResidentialSmartSaverApplicabletocustome-VIC-AusNetServices-20260930.json": {
+      "renamed": "2026-12-24",
+      "replaced_by": "plans/AU/Electricity/VIC/AGL/AGL-ResidentialSmartSaver-AGD802392MR-VIC-AusNetServices-20260930.json"
     },
     "plans/AU/Electricity/VIC/AGL/AGL-ResidentialStandingOffer-VIC-Jemena-20261123.json": {
       "renamed": "2026-12-10",

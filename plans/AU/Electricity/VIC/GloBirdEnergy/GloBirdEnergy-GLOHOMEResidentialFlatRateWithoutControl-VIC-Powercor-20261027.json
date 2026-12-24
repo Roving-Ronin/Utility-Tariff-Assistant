@@ -9,7 +9,7 @@
   "plan_id": "GLO811959MR",
   "customer_type": "residential",
   "effective_from": "2026-10-27",
-  "effective_to": null,
+  "effective_to": "2026-12-18",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -80,5 +80,6 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO811959MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO811959MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER.",
+  "replaced_by": "plans/AU/Electricity/VIC/GloBirdEnergy/GloBirdEnergy-GLOHOMEResidentialFlatRateWithoutControl-VIC-Powercor-20261219.json"
 }
