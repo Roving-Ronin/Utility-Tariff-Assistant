@@ -633,7 +633,8 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   year ("2027-28") and sites that stopped answering; a site seen first is only recorded; fetched addresses go in the
   issue as plain text only. Early July (`--yearly`): an issue listing utilities still on last year's prices, plus the
   Water Postcodes rerun. It never reads or changes prices. `retailer` is the utility, `dnsp` the supply area (unique names:
-  "GWW Central"). Water index `plans/index/water/`. **Water postcodes** (by-hand workflow **Water Postcodes (ABS)**,
+  "GWW Central"). Water index `plans/index/water/`. **Water postcodes** (by-hand workflow **Water Postcodes (ABS)**, committing straight to main and rebuilding the plan
+  browser, maintainer 2026-12-24: a bot-opened PR waits for approval; it stops if `plans/AU/Water/` changed during the run;
   `scripts/build_water_postcodes.py`): the ABS Mesh Block allocation files (MB -> postal area 2021, LGA 2025, category,
   GCCSA; **CC BY 4.0: keep the attribution**) joined with the areas: `postcodes.json` (an area holding at least
   `SHARE_MIN` = 10% of a postcode's residential Mesh Blocks) and `councils.json` (postcode -> council areas and shares,

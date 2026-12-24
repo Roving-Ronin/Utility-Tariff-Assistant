@@ -2,22 +2,28 @@ name: Water Postcodes (ABS)
 
 # By hand, when plans/AU/Water/utilities.json's supply areas change or the ABS publishes new allocation files: downloads
 # the ABS Mesh Block allocation files (postal areas, councils, Mesh Blocks), writes plans/AU/Water/postcodes.json
-# (postcode -> water supply areas) and opens a pull request. Data: ABS ASGS allocation files, CC BY 4.0.
+# (postcode -> water supply areas), checks it and commits it straight to the default branch (maintainer 2026-12-24: a
+# pull request the bot opens waits for "Approve and run workflows"), then rebuilds the plan browser. Generated data,
+# as Retailer coverage and Gas Heating Values commit theirs. Data: ABS ASGS allocation files, CC BY 4.0.
 on:
   workflow_dispatch:
 
 permissions: {}
+
+concurrency:
+  group: water-postcodes
+  cancel-in-progress: false
 
 jobs:
   build:
     name: Build the water postcode table
     runs-on: ubuntu-latest
     permissions:
-      contents: write  # push the branch
-      pull-requests: write  # open the pull request
+      contents: write  # commit plans/AU/Water/postcodes.json
+      actions: write  # rebuild the plan browser
     steps:
       - name: Check out the default branch
-        # zizmor: ignore[artipacked] this job pushes the table branch, so it keeps the token
+        # zizmor: ignore[artipacked] this job pushes the table back, so it keeps the token
         uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
@@ -34,14 +40,13 @@ jobs:
       - name: Check
         run: python -m pytest -q tests/test_water_plans.py
 
-      - name: Open a pull request
+      - name: Commit if it changed
         env:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           RUN_ID: ${{ github.run_id }}
-          RUN_ATTEMPT: ${{ github.run_attempt }}
         run: |
-          same=$(python -c 'import json, subprocess, sys
+          same=$(python -c 'import json, subprocess
           new = json.load(open("plans/AU/Water/postcodes.json"))["postcodes"]
           old = json.loads(subprocess.run(["git", "show", "HEAD:plans/AU/Water/postcodes.json"], capture_output=True, text=True).stdout or "{}").get("postcodes")
           print("yes" if new == old else "no")')
@@ -49,13 +54,20 @@ jobs:
             echo "The water postcode table is current."
             exit 0
           fi
-          branch="water-postcodes/abs-$RUN_ID-$RUN_ATTEMPT"  # a re-run gets its own branch
-          git switch -q -c "$branch"
+          built_from=$(git rev-parse HEAD)
           git add plans/AU/Water/postcodes.json
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -q -m "Water postcode table from the ABS allocation files"
-          git push -q origin "$branch"
-          gh pr create --base "$DEFAULT_BRANCH" --head "$branch" \
-            --title "Water postcode table from the ABS allocation files" \
-            --body "Built by the Water Postcodes (ABS) workflow (run $RUN_ID). Based on Australian Bureau of Statistics data (ASGS allocation files), CC BY 4.0."
+              commit -q -m "Water postcode table from the ABS allocation files (run $RUN_ID)"
+          if ! git push -q origin "HEAD:$DEFAULT_BRANCH"; then
+            # The branch moved while the table was built. Only carry on if no water data changed meanwhile: a table
+            # built from older supply areas would leave the new ones out.
+            git fetch -q origin "$DEFAULT_BRANCH"
+            if [ -n "$(git diff --name-only "$built_from" FETCH_HEAD -- plans/AU/Water/)" ]; then
+              echo "::error::plans/AU/Water/ changed on $DEFAULT_BRANCH during the run: run Water Postcodes (ABS) again."
+              exit 1
+            fi
+            git rebase -q FETCH_HEAD
+            git push -q origin "HEAD:$DEFAULT_BRANCH"
+          fi
+          gh workflow run pages.yaml --ref "$DEFAULT_BRANCH"
