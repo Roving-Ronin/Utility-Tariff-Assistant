@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Mapping
+from typing import Any
+
 DOMAIN = "utility_tariff_assistant"
 
 CONF_PLAN = "plan"
@@ -106,7 +109,22 @@ POSTCODE_POINTS_FILE = "data/postcodes.json"
 STREAM_IMPORT = "import"
 STREAM_EXPORT = "export"
 
-FORECAST_DAYS = 2
+# How far ahead the price sensors' forecasts go (maintainer 2026-12-24): the plan in use as Active tariff's
+# `forecast_days` option says (1-7 days, default 3); the other plans a day, enough for a what-if optimiser run
+CONF_FORECAST_DAYS = "forecast_days"
+FORECAST_DAYS = 3
+FORECAST_DAYS_CHOICES = tuple(range(1, 8))
+FORECAST_DAYS_OTHER = 1
+
+
+def forecast_days_of(options: Mapping[str, Any]) -> int:
+    """Active tariff's forecast length for the plan in use, in days (absent or unreadable: the default)."""
+    try:
+        days = int(options.get(CONF_FORECAST_DAYS) or FORECAST_DAYS)
+    except (TypeError, ValueError):
+        return FORECAST_DAYS
+    return min(max(days, FORECAST_DAYS_CHOICES[0]), FORECAST_DAYS_CHOICES[-1])
+
 STORAGE_VERSION = 1
 SAVE_DELAY = 30
 

@@ -111,7 +111,7 @@ async def test_plan_price_sensors(hass, sydney, entry, hub, freezer):
     assert attributes["end_time"] == syd("2026-11-04 21:00").isoformat()
     assert attributes["interpolation_mode"] == "previous"  # HAEO reads steps, not ramps
     assert attributes["forecast"][0] == {"time": syd("2026-11-04 16:00").isoformat(), "value": pytest.approx(0.45331)}
-    assert len(attributes["forecasts"]) == 96  # Amber layout, 30-min slots, 48 h
+    assert len(attributes["forecasts"]) == 144  # Amber layout, 30-min slots, 72 h
     assert attributes["forecasts"][0]["start_time"] == syd("2026-11-04 16:00").isoformat()
     assert attributes["plan_id"] == "COV1117612MRE3"
     assert attributes["friendly_name"] == "CovaU - SolarMax TOU Import Price"  # Title Case names
@@ -170,6 +170,44 @@ async def test_grid_sensors_follow_the_active_plan(hass, sydney, entry, hub, fla
     await hass.async_block_till_done()
     assert hass.states.get("select.uta_grid_active_tariff_plan").state == "CovaU - SolarMax TOU"
     assert num(hass, "sensor.uta_grid_import_price") == pytest.approx(0.45331)
+
+
+def slots(hass, entity_id: str) -> int:
+    return len(hass.states.get(entity_id).attributes["forecasts"])
+
+
+async def test_forecast_length_follows_the_plan_in_use(hass, sydney, entry, flat_entry, hub, freezer):
+    """The plan in use forecasts as far ahead as Active tariff's forecast_days (default 3 days), the other plans a
+    day; switching plans or changing the option rebuilds them without a reload (maintainer 2026-12-24)."""
+    await _setup(hass, freezer, "2026-11-04 16:00", entry, flat_entry, hub)
+    assert slots(hass, f"sensor.{SLUG}_import_price") == 144  # in use: 72 hours
+    assert slots(hass, "sensor.uta_grid_import_price") == 144
+    assert slots(hass, "sensor.uta_flatco_flat_import_price") == 48  # not in use: 24 hours
+    assert slots(hass, "sensor.uta_flatco_flat_export_price") == 48
+    last = hass.states.get(f"sensor.{SLUG}_import_price").attributes["forecast"][-1]["time"]
+    assert last == syd("2026-11-07 16:00").isoformat()
+
+    hass.config_entries.async_update_entry(hub, options={**hub.options, "forecast_days": 7})
+    await hass.async_block_till_done()
+    assert entry.state is ConfigEntryState.LOADED
+    assert slots(hass, f"sensor.{SLUG}_import_price") == 336
+    assert slots(hass, f"sensor.{SLUG}_export_price") == 336
+    assert slots(hass, "sensor.uta_grid_export_price") == 336
+    assert slots(hass, "sensor.uta_flatco_flat_import_price") == 48
+
+    await hass.services.async_call(DOMAIN, "set_active_plan", {"config_entry": flat_entry.entry_id}, blocking=True)
+    await hass.async_block_till_done()
+    assert slots(hass, "sensor.uta_flatco_flat_import_price") == 336
+    assert slots(hass, "sensor.uta_grid_import_price") == 336
+    assert slots(hass, f"sensor.{SLUG}_import_price") == 48
+
+    hass.config_entries.async_update_entry(hub, options={**hub.options, "forecast_days": 1})
+    await hass.async_block_till_done()
+    assert slots(hass, "sensor.uta_grid_import_price") == 48
+    # A tick keeps the length
+    await _at(hass, freezer, "2026-11-04 16:30")
+    assert slots(hass, "sensor.uta_grid_import_price") == 48
+    assert slots(hass, f"sensor.{SLUG}_import_price") == 48
 
 
 async def test_free_cap_moves_price_and_used_sensor(hass, sydney, entry, hub, freezer):

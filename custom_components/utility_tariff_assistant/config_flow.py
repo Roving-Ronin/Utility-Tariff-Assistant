@@ -22,6 +22,9 @@ from homeassistant.util import dt as dt_util
 from . import active_entry
 from .active import plan_entries
 from .const import (
+    CONF_FORECAST_DAYS,
+    FORECAST_DAYS_CHOICES,
+    forecast_days_of,
     CONF_GAS_HEATING_ZONE,
     FUEL_ELECTRICITY,
     FUEL_GAS,
@@ -1293,7 +1296,7 @@ class ActiveTariffOptionsFlow(OptionsFlow):
             if not errors:
                 return self.async_create_entry(
                     data={**options, CONF_ACTIVE_ENTRY: user_input[CONF_ACTIVE_ENTRY], **meters,
-                          CONF_POSTCODE: postcode, **switch}
+                          CONF_FORECAST_DAYS: forecast_days_of(user_input), CONF_POSTCODE: postcode, **switch}
                 )
         choices = [selector.SelectOptionDict(value=e.entry_id, label=e.title) for e in plans]
         current = options.get(CONF_ACTIVE_ENTRY)
@@ -1304,6 +1307,8 @@ class ActiveTariffOptionsFlow(OptionsFlow):
                 ): selector.SelectSelector(
                     selector.SelectSelectorConfig(options=choices, mode=selector.SelectSelectorMode.DROPDOWN)
                 ),
+                vol.Required(CONF_FORECAST_DAYS, default=str(forecast_days_of(options))): _select(
+                    [str(days) for days in FORECAST_DAYS_CHOICES], CONF_FORECAST_DAYS),
             }
         ).extend(meters_schema(options).schema).extend(postcode_field(options.get(CONF_POSTCODE)))
         schema = schema.extend(self._switch_fields(plans, options))

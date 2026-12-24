@@ -4,6 +4,28 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0b17 (2026-12-24)
+
+A pre-release: it installs from HACS with "Show beta versions" on. Utility Tariff Engine stays at 0.6.0; Utility Bill
+Assistant needs no update.
+
+### TL;DR
+- Price forecasts now go **3 days ahead** by default (they were 2), for HAEO, EMHASS and Nimbus
+- **Price forecast** in Active Tariff's settings: 1 to 7 days
+- Plans not in use forecast a day ahead
+
+### Added
+- **Price forecast** (Active Tariff → Configure): how far ahead the plan in use's price sensors and
+  `sensor.uta_grid_import_price` / `_export_price` forecast, from 1 day (24 hours) to 7 days (168 hours). Changing it,
+  or switching plans, rebuilds the forecasts at once without reloading the plans. Longer forecasts make the
+  `forecast` / `forecasts` attributes bigger (about 25-30 KB each at 7 days); they're never recorded.
+
+### Changed
+- The default forecast is 3 days (72 hours, 144 half-hour slots in `forecasts`), up from 48 hours. EMHASS templates
+  that slice `[:48]` still take the next 24 hours.
+- Plans that aren't in use forecast 24 hours ahead instead of 48: only the plan in use feeds the optimisers, and a day
+  is enough to point one at another plan for a what-if run.
+
 ## v2.0.0b16 (2026-12-23)
 
 A pre-release: it installs from HACS with "Show beta versions" on. Needs Utility Tariff Engine 0.6.0 (installed with
