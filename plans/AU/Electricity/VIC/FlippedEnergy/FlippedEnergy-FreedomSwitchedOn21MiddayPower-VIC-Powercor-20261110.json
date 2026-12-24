@@ -1,0 +1,101 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "Flipped Energy",
+  "plan": "Freedom Switched On 2.1! Midday Power",
+  "plan_id": "FLI820014MR",
+  "customer_type": "residential",
+  "effective_from": "2026-11-10",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.884316,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.536297,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_soak_day",
+        "name": "Solar Soak / Day",
+        "rate": 0.212309,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:00",
+            "end": "11:00"
+          },
+          {
+            "days": "all",
+            "start": "14:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_soak",
+        "name": "Solar Soak",
+        "tiers": [
+          {
+            "up_to_kwh": 24.0,
+            "rate": 0.0
+          },
+          {
+            "rate": 0.212309
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.184883,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI820014MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 30.00)."
+}

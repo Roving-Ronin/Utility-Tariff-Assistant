@@ -1,0 +1,80 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "AGL",
+  "plan": "AGL Residential Smart Saver (Applicable to customers that have controlled load)",
+  "plan_id": "AGD802389MR",
+  "customer_type": "residential",
+  "effective_from": "2026-09-30",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.18723,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "tariff_1",
+        "name": "Tariff 1",
+        "rate": 0.33968,
+        "windows": [
+          {
+            "days": "all",
+            "start": "15:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "tariff_2",
+        "name": "Tariff 2",
+        "rate": 0.19459,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.005,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "applicable_to_customers_that_have_controlled_load",
+      "name": "Applicable to customers that have controlled load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Applicable to customers that have controlled load",
+          "rate": 0.14839,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan AGD802389MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Fees: RECONNECTION, DISCONNECTION, OTHER, OTHER."
+}

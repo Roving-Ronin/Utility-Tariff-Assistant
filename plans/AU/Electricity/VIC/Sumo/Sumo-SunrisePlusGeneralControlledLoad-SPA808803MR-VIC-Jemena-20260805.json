@@ -9,7 +9,7 @@
   "plan_id": "SPA808803MR",
   "customer_type": "residential",
   "effective_from": "2026-08-05",
-  "effective_to": null,
+  "effective_to": "2026-12-24",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -73,5 +73,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan SPA808803MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. Energy Made Easy gives the feed-in 'Feed-in' limit as 3,650 kWh a day, a yearly figure (365 x 10): taken as 10 kWh a day; check it against the BPID."
+  "notes": "Converted from Energy Made Easy (CDR) plan SPA808803MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Export Rate 1' on Energy Made Easy. Energy Made Easy gives the feed-in 'Feed-in' limit as 3,650 kWh a day, a yearly figure (365 x 10): taken as 10 kWh a day; check it against the BPID. Not on Energy Made Easy any more (checked 2026-12-24)."
 }

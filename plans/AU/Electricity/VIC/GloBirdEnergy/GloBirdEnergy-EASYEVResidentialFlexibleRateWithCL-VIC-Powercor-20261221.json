@@ -1,0 +1,134 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird EASYEV Residential (Flexible Rate With CL) Powercor",
+  "plan_id": "GLO820259MR",
+  "customer_type": "residential",
+  "effective_from": "2026-12-21",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.54,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "flexible",
+        "name": "Flexible",
+        "rate": 0.627,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "flexible_3",
+        "name": "Flexible",
+        "tiers": [
+          {
+            "up_to_kwh": 30.0,
+            "rate": 0.08
+          },
+          {
+            "rate": 0.198
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "11:00",
+            "end": "15:00"
+          },
+          {
+            "days": "all",
+            "start": "01:00",
+            "end": "05:00"
+          }
+        ]
+      },
+      {
+        "id": "flexible_2",
+        "name": "Flexible",
+        "rate": 0.352,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "export_rate_2",
+        "name": "Export Rate 2",
+        "rate": 0.03,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_3",
+        "name": "Export Rate 3",
+        "rate": 1e-06,
+        "windows": [
+          {
+            "days": "all",
+            "start": "23:00",
+            "end": "24:00"
+          }
+        ]
+      },
+      {
+        "id": "export_rate_1",
+        "name": "Export Rate 1",
+        "rate": 1e-06,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.275,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO820259MR@VEC; charges include GST (CDR ex GST x1.1). Incentive: Eight-hour low EV rate. Incentive: Peak solar feed-in. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER. One plan for GLO820259MR, GLO820269MR: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "GLO820259MR",
+    "GLO820269MR"
+  ]
+}

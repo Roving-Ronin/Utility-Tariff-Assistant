@@ -9,7 +9,7 @@
   "plan_id": "RED816980MR",
   "customer_type": "residential",
   "effective_from": "2026-12-14",
-  "effective_to": null,
+  "effective_to": "2026-12-24",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -71,5 +71,5 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED816980MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: Qantas Points."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED816980MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: Qantas Points. Not on Energy Made Easy any more (checked 2026-12-24)."
 }
