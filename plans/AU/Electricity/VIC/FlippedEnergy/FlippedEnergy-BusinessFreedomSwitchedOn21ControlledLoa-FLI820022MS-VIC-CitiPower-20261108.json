@@ -1,0 +1,92 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "CitiPower",
+  "retailer": "Flipped Energy",
+  "plan": "Business Freedom Switched On 2.1! Controlled Load",
+  "plan_id": "FLI820022MS",
+  "customer_type": "business",
+  "effective_from": "2026-11-08",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.494107,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.492699,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "day",
+        "name": "Day",
+        "rate": 0.150168,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.190774,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.184509,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI820022MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 30.00)."
+}

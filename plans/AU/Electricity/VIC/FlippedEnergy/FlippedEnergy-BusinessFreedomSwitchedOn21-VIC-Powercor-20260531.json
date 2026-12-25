@@ -1,0 +1,75 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Powercor",
+  "retailer": "Flipped Energy",
+  "plan": "Business Freedom Switched On 2.1!",
+  "plan_id": "FLI820052MS",
+  "customer_type": "business",
+  "effective_from": "2026-05-31",
+  "effective_to": "2027-06-29",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-24"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.244168,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "evening",
+        "name": "Evening",
+        "rate": 0.529603,
+        "windows": [
+          {
+            "days": "all",
+            "start": "17:00",
+            "end": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "day",
+        "name": "Day",
+        "rate": 0.167019,
+        "windows": [
+          {
+            "days": "all",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ]
+      },
+      {
+        "id": "overnight",
+        "name": "Overnight",
+        "rate": 0.196705,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan FLI820052MS@VEC; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Discount: Refer a friend discount (conditional, fixedAmount 30.00)."
+}

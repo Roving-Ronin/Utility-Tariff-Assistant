@@ -12516,6 +12516,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-AusNetServices-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On!",
+      "plan_id": "FLI819995MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-AusNetServices-20260928.json",
       "country": "AU",
       "region": "VIC",
@@ -12530,6 +12546,22 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-CitiPower-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On!",
+      "plan_id": "FLI819991MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-CitiPower-20260928.json",
@@ -12548,6 +12580,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Jemena-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On!",
+      "plan_id": "FLI820003MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Jemena-20260928.json",
       "country": "AU",
       "region": "VIC",
@@ -12562,6 +12610,22 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Powercor-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On!",
+      "plan_id": "FLI819978MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-Powercor-20260928.json",
@@ -12580,6 +12644,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-UnitedEnergy-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On!",
+      "plan_id": "FLI819977MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOn-VIC-UnitedEnergy-20260928.json",
       "country": "AU",
       "region": "VIC",
@@ -12594,6 +12674,23 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-AusNetServices-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On! Controlled Load",
+      "plan_id": "FLI819989MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-AusNetServices-20260928.json",
@@ -12613,6 +12710,23 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-CitiPower-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On! Controlled Load",
+      "plan_id": "FLI819992MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-CitiPower-20260928.json",
       "country": "AU",
       "region": "VIC",
@@ -12628,6 +12742,23 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Jemena-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On! Controlled Load",
+      "plan_id": "FLI819993MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Jemena-20260928.json",
@@ -12647,6 +12778,23 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Powercor-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On! Controlled Load",
+      "plan_id": "FLI820006MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-Powercor-20260928.json",
       "country": "AU",
       "region": "VIC",
@@ -12662,6 +12810,23 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-UnitedEnergy-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Flipped Energy",
+      "plan": "Business Anytime Switched On! Controlled Load",
+      "plan_id": "FLI819999MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessAnytimeSwitchedOnControlledLoad-VIC-UnitedEnergy-20260928.json",
@@ -12846,6 +13011,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-AusNetServices-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1!",
+      "plan_id": "FLI820042MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-AusNetServices-20261108.json",
       "country": "AU",
       "region": "VIC",
@@ -12860,6 +13041,22 @@
         "Time of Use"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-CitiPower-20260531.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1!",
+      "plan_id": "FLI820025MS",
+      "customer_type": "business",
+      "effective_from": "2026-05-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-CitiPower-20261108.json",
@@ -12878,6 +13075,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-FLI820054MS-VIC-Jemena-20261108.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1!",
+      "plan_id": "FLI820054MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-08",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-Jemena-20261108.json",
       "country": "AU",
       "region": "VIC",
@@ -12892,6 +13105,22 @@
         "Time of Use"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-Powercor-20260531.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1!",
+      "plan_id": "FLI820052MS",
+      "customer_type": "business",
+      "effective_from": "2026-05-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-Powercor-20261108.json",
@@ -12910,6 +13139,22 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-UnitedEnergy-20260531.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1!",
+      "plan_id": "FLI820020MS",
+      "customer_type": "business",
+      "effective_from": "2026-05-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21-VIC-UnitedEnergy-20261108.json",
       "country": "AU",
       "region": "VIC",
@@ -12924,6 +13169,23 @@
         "Time of Use"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-FLI820051MS-VIC-AusNetServices-20260331.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1! Controlled Load",
+      "plan_id": "FLI820051MS",
+      "customer_type": "business",
+      "effective_from": "2026-03-31",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-AusNetServices-20260331.json",
@@ -12943,6 +13205,23 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-FLI820022MS-VIC-CitiPower-20261108.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1! Controlled Load",
+      "plan_id": "FLI820022MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-08",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-CitiPower-20261108.json",
       "country": "AU",
       "region": "VIC",
@@ -12958,6 +13237,23 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-FLI820030MS-VIC-Jemena-20261108.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1! Controlled Load",
+      "plan_id": "FLI820030MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-08",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-Jemena-20261108.json",
@@ -12977,6 +13273,23 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-FLI820021MS-VIC-Powercor-20261108.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1! Controlled Load",
+      "plan_id": "FLI820021MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-08",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-Powercor-20261108.json",
       "country": "AU",
       "region": "VIC",
@@ -12992,6 +13305,23 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-FLI820023MS-VIC-UnitedEnergy-20261108.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Flipped Energy",
+      "plan": "Business Freedom Switched On 2.1! Controlled Load",
+      "plan_id": "FLI820023MS",
+      "customer_type": "business",
+      "effective_from": "2026-11-08",
+      "effective_to": "2027-06-29",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/FlippedEnergy/FlippedEnergy-BusinessFreedomSwitchedOn21ControlledLoa-VIC-UnitedEnergy-20261108.json",
@@ -13020,7 +13350,7 @@
       "plan_id": "GLO764550MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -13037,7 +13367,7 @@
       "plan_id": "GLO764552MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -13054,7 +13384,7 @@
       "plan_id": "GLO764554MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -13071,7 +13401,7 @@
       "plan_id": "GLO764556MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -13088,7 +13418,7 @@
       "plan_id": "GLO764558MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -13105,7 +13435,7 @@
       "plan_id": "GLO764551MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -13121,7 +13451,7 @@
       "plan_id": "GLO764553MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -13137,7 +13467,7 @@
       "plan_id": "GLO764555MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -13153,7 +13483,7 @@
       "plan_id": "GLO764557MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -13169,7 +13499,7 @@
       "plan_id": "GLO764559MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -13185,7 +13515,7 @@
       "plan_id": "GLO764561MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -13201,7 +13531,7 @@
       "plan_id": "GLO764563MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -13217,7 +13547,7 @@
       "plan_id": "GLO764565MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -13233,7 +13563,7 @@
       "plan_id": "GLO764567MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -13249,7 +13579,7 @@
       "plan_id": "GLO764569MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -13265,7 +13595,7 @@
       "plan_id": "GLO764560MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -13282,7 +13612,7 @@
       "plan_id": "GLO764562MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -13299,7 +13629,7 @@
       "plan_id": "GLO764564MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -13316,7 +13646,7 @@
       "plan_id": "GLO764566MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -13333,7 +13663,7 @@
       "plan_id": "GLO764568MS",
       "customer_type": "business",
       "effective_from": "2026-06-30",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -22313,7 +22643,7 @@
       "plan_id": "RED816930MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22329,7 +22659,7 @@
       "plan_id": "RED817004MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22345,7 +22675,7 @@
       "plan_id": "RED816906MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22361,7 +22691,7 @@
       "plan_id": "RED817006MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22377,7 +22707,7 @@
       "plan_id": "RED816933MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22393,7 +22723,7 @@
       "plan_id": "RED817008MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22409,7 +22739,7 @@
       "plan_id": "RED816942MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22425,7 +22755,7 @@
       "plan_id": "RED817010MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22441,7 +22771,7 @@
       "plan_id": "RED816948MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22457,7 +22787,7 @@
       "plan_id": "RED817012MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22473,7 +22803,7 @@
       "plan_id": "RED816951MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22489,7 +22819,7 @@
       "plan_id": "RED817005MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22506,7 +22836,7 @@
       "plan_id": "RED817007MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22523,7 +22853,7 @@
       "plan_id": "RED817009MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22540,7 +22870,7 @@
       "plan_id": "RED817011MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22557,7 +22887,7 @@
       "plan_id": "RED817013MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22574,7 +22904,7 @@
       "plan_id": "RED817014MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22591,7 +22921,7 @@
       "plan_id": "RED817046MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22608,7 +22938,7 @@
       "plan_id": "RED816927MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -22625,7 +22955,7 @@
       "plan_id": "RED817015MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22642,7 +22972,7 @@
       "plan_id": "RED816924MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -22659,7 +22989,7 @@
       "plan_id": "RED817016MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22676,7 +23006,7 @@
       "plan_id": "RED816945MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -22693,7 +23023,7 @@
       "plan_id": "RED817049MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22710,7 +23040,7 @@
       "plan_id": "RED817017MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -22727,7 +23057,7 @@
       "plan_id": "RED816932MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22743,7 +23073,7 @@
       "plan_id": "RED817032MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22759,7 +23089,7 @@
       "plan_id": "RED816913MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22775,7 +23105,7 @@
       "plan_id": "RED817034MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22791,7 +23121,7 @@
       "plan_id": "RED816935MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22807,7 +23137,7 @@
       "plan_id": "RED817036MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22823,7 +23153,7 @@
       "plan_id": "RED816944MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22839,7 +23169,7 @@
       "plan_id": "RED817038MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22855,7 +23185,7 @@
       "plan_id": "RED816950MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22871,7 +23201,7 @@
       "plan_id": "RED817040MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -22887,7 +23217,7 @@
       "plan_id": "RED816953MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -22903,7 +23233,7 @@
       "plan_id": "RED817033MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22920,7 +23250,7 @@
       "plan_id": "RED817035MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22937,7 +23267,7 @@
       "plan_id": "RED817037MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22954,7 +23284,7 @@
       "plan_id": "RED817039MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22971,7 +23301,7 @@
       "plan_id": "RED817041MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -22988,7 +23318,7 @@
       "plan_id": "RED817029MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23005,7 +23335,7 @@
       "plan_id": "RED817048MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23022,7 +23352,7 @@
       "plan_id": "RED816929MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23039,7 +23369,7 @@
       "plan_id": "RED817031MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23056,7 +23386,7 @@
       "plan_id": "RED816926MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23073,7 +23403,7 @@
       "plan_id": "RED817043MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23090,7 +23420,7 @@
       "plan_id": "RED816947MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23107,7 +23437,7 @@
       "plan_id": "RED817051MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23124,7 +23454,7 @@
       "plan_id": "RED817045MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23141,7 +23471,7 @@
       "plan_id": "RED816931MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23157,7 +23487,7 @@
       "plan_id": "RED817018MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -23173,7 +23503,7 @@
       "plan_id": "RED816912MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23189,7 +23519,7 @@
       "plan_id": "RED817020MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -23205,7 +23535,7 @@
       "plan_id": "RED816934MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23221,7 +23551,7 @@
       "plan_id": "RED817022MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -23237,7 +23567,7 @@
       "plan_id": "RED816943MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23253,7 +23583,7 @@
       "plan_id": "RED817024MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -23269,7 +23599,7 @@
       "plan_id": "RED816949MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23285,7 +23615,7 @@
       "plan_id": "RED817026MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate"
       ],
@@ -23301,7 +23631,7 @@
       "plan_id": "RED816952MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use"
       ],
@@ -23317,7 +23647,7 @@
       "plan_id": "RED817019MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -23334,7 +23664,7 @@
       "plan_id": "RED817021MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -23351,7 +23681,7 @@
       "plan_id": "RED817023MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -23368,7 +23698,7 @@
       "plan_id": "RED817025MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -23385,7 +23715,7 @@
       "plan_id": "RED817027MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -23402,7 +23732,7 @@
       "plan_id": "RED817028MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23419,7 +23749,7 @@
       "plan_id": "RED817047MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23436,7 +23766,7 @@
       "plan_id": "RED816928MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23453,7 +23783,7 @@
       "plan_id": "RED817030MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23470,7 +23800,7 @@
       "plan_id": "RED816925MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23487,7 +23817,7 @@
       "plan_id": "RED817042MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23504,7 +23834,7 @@
       "plan_id": "RED816946MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -23521,7 +23851,7 @@
       "plan_id": "RED817050MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23538,7 +23868,7 @@
       "plan_id": "RED817044MS",
       "customer_type": "business",
       "effective_from": "2026-12-14",
-      "effective_to": null,
+      "effective_to": "2026-12-24",
       "plan_types": [
         "Single Rate",
         "Demand"
@@ -23692,6 +24022,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA818683MS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818683MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818683MS",
+        "SPA818744MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818571MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818571MS",
+        "SPA818627MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA808780MS-VIC-CitiPower-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -23722,6 +24092,46 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA818686MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818686MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818686MS",
+        "SPA818747MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818572MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818572MS",
+        "SPA818628MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA808782MS-VIC-Jemena-20260731.json",
@@ -23756,6 +24166,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA818689MS-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818689MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818689MS",
+        "SPA818750MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818574MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818574MS",
+        "SPA818630MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA808784MS-VIC-Powercor-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -23786,6 +24236,46 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA818691MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818691MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818691MS",
+        "SPA818752MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818575MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818575MS",
+        "SPA818631MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA808786MS-VIC-UnitedEnergy-20260731.json",
@@ -23820,6 +24310,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-SPA818695MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818695MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818695MS",
+        "SPA818756MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forge-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge",
+      "plan_id": "SPA818577MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818577MS",
+        "SPA818633MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-AusNetServices-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -23835,6 +24365,27 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818684MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818684MS",
+        "SPA818745MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808781MS-VIC-CitiPower-20260731.json",
@@ -23869,6 +24420,48 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA818688MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818688MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818688MS",
+        "SPA818749MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818573MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818573MS",
+        "SPA818629MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808783MS-VIC-Jemena-20260731.json",
@@ -23939,6 +24532,48 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA818692MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818692MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818692MS",
+        "SPA818753MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818576MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818576MS",
+        "SPA818632MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA808787MS-VIC-UnitedEnergy-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -23971,6 +24606,48 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-SPA818693MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818693MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818693MS",
+        "SPA818754MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoad-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (General Controlled Load)",
+      "plan_id": "SPA818578MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818578MS",
+        "SPA818634MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-ForgeGeneralControlledLoaddemand-SPA808762MS-VIC-CitiPower-20260731.json",
@@ -24097,6 +24774,27 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (demand)",
+      "plan_id": "SPA818685MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818685MS",
+        "SPA818746MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Demand"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-SPA808763MS-VIC-CitiPower-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -24129,6 +24827,27 @@
         "Demand"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (demand)",
+      "plan_id": "SPA818687MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818687MS",
+        "SPA818748MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Demand"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-SPA808771MS-VIC-Powercor-20260731.json",
@@ -24165,6 +24884,27 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (demand)",
+      "plan_id": "SPA818690MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818690MS",
+        "SPA818751MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Demand"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-VIC-UnitedEnergy-20260731.json",
       "country": "AU",
       "region": "VIC",
@@ -24180,6 +24920,27 @@
         "Demand"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Forgedemand-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Forge (demand)",
+      "plan_id": "SPA818694MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818694MS",
+        "SPA818755MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Demand"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA808721SS-VIC-AusNetServices-20260630.json",
@@ -24214,6 +24975,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818579SS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818579SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818579SS",
+        "SPA818635SS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818696SS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818696SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818696SS",
+        "SPA818757SS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA808723SS-VIC-CitiPower-20260630.json",
       "country": "AU",
       "region": "VIC",
@@ -24244,6 +25045,46 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818580SS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818580SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818580SS",
+        "SPA818636SS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818698SS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818698SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818698SS",
+        "SPA818759SS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA808725SS-VIC-Jemena-20260630.json",
@@ -24278,6 +25119,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818582SS-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818582SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818582SS",
+        "SPA818638SS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818700SS-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818700SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818700SS",
+        "SPA818761SS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA808727SS-VIC-Powercor-20260630.json",
       "country": "AU",
       "region": "VIC",
@@ -24310,6 +25191,46 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818583SS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818583SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818583SS",
+        "SPA818639SS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818701SS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818701SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818701SS",
+        "SPA818762SS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA808729SS-VIC-UnitedEnergy-20260630.json",
       "country": "AU",
       "region": "VIC",
@@ -24340,6 +25261,46 @@
         "Single Rate"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818585SS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818585SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818585SS",
+        "SPA818641SS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOffer-SPA818703SS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer",
+      "plan_id": "SPA818703SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818703SS",
+        "SPA818764SS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808722SS-VIC-AusNetServices-20260630.json",
@@ -24376,6 +25337,23 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818758SS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818758SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808724SS-VIC-CitiPower-20260630.json",
       "country": "AU",
       "region": "VIC",
@@ -24408,6 +25386,40 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818637SS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818637SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818760SS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818760SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808726SS-VIC-Jemena-20260630.json",
@@ -24478,6 +25490,40 @@
       "source_checked": "2026-12-03"
     },
     {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818640SS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818640SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818763SS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818763SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA808730SS-VIC-UnitedEnergy-20260630.json",
       "country": "AU",
       "region": "VIC",
@@ -24510,6 +25556,387 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-03"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818642SS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818642SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StandingOfferGeneralControlledLoad-SPA818765SS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Standing Offer (General Controlled Load)",
+      "plan_id": "SPA818765SS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818587MS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818587MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818587MS",
+        "SPA818643MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818705MS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818705MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818705MS",
+        "SPA818766MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818588MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818588MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818588MS",
+        "SPA818644MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818707MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818707MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818707MS",
+        "SPA818768MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818590MS-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818590MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818590MS",
+        "SPA818646MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818709MS-VIC-Jemena-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818709MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818709MS",
+        "SPA818770MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818591MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818591MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818591MS",
+        "SPA818647MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818710MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818710MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818710MS",
+        "SPA818771MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818593MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818593MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818593MS",
+        "SPA818649MS"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-Static-SPA818712MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Static",
+      "plan_id": "SPA818712MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818712MS",
+        "SPA818773MS"
+      ],
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818706MS-VIC-AusNetServices-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818706MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818706MS",
+        "SPA818767MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818589MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818589MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818589MS",
+        "SPA818645MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818708MS-VIC-CitiPower-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818708MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818708MS",
+        "SPA818769MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818592MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818592MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818592MS",
+        "SPA818648MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818711MS-VIC-Powercor-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818711MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818711MS",
+        "SPA818772MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818594MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818594MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818594MS",
+        "SPA818650MS"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/Sumo/Sumo-StaticGeneralControlledLoad-SPA818713MS-VIC-UnitedEnergy-20261020.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "Sumo",
+      "plan": "Sumo Static (General Controlled Load)",
+      "plan_id": "SPA818713MS",
+      "customer_type": "business",
+      "effective_from": "2026-10-20",
+      "effective_to": null,
+      "plan_ids": [
+        "SPA818713MS",
+        "SPA818774MS"
+      ],
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-24"
     },
     {
       "file": "plans/AU/Electricity/VIC/TangoEnergy/TangoEnergy-BusinessSelect-TAN803117MS-VIC-AusNetServices-20260930.json",
