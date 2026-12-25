@@ -1,0 +1,79 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "EnergyAustralia",
+  "plan": "Flexi Plan",
+  "plan_id": "ENE379811MRE27",
+  "customer_type": "residential",
+  "effective_from": "2026-12-22",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE379811MRE27",
+    "checked": "2026-12-25"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.800502,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.325505,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder",
+        "name": "Shoulder",
+        "rate": 0.170431,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.562218,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.03,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE379811MRE27@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Shoulder Usage' has time-of-use rates: left out for now. Controlled load 'Controlled Load Off Peak Usage' has time-of-use rates: left out for now. Feed-in is called 'Retailer Feed-in-Tariff' on Energy Made Easy. Discount: Guaranteed discount (guaranteed, percentOfBill 0.15). Incentive: PowerResponse program rebate. Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT, PAPER_BILL. One plan for ENE379811MRE27, ENE379838MRE26: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "plan_ids": [
+    "ENE379811MRE27",
+    "ENE379838MRE26"
+  ]
+}

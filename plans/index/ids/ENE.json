@@ -3336,7 +3336,7 @@
         "plan_id": "ENE379811MRE26",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_ids": [
           "ENE379811MRE26",
           "ENE379838MRE25"
@@ -3345,6 +3345,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE379811MRE27": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379811MRE27",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE379811MRE27",
+          "ENE379838MRE26"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE379830MRE28": [
@@ -3377,12 +3399,31 @@
         "plan_id": "ENE379831MRE25",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE379831MRE26": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-FlexiPlanControlledLoad-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan (Controlled Load)",
+        "plan_id": "ENE379831MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE379834MRE28": [
@@ -3414,7 +3455,7 @@
         "plan_id": "ENE379811MRE26",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_ids": [
           "ENE379811MRE26",
           "ENE379838MRE25"
@@ -3423,6 +3464,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE379838MRE26": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379811MRE27",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE379811MRE27",
+          "ENE379838MRE26"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE379840MRE28": [
@@ -3492,11 +3555,29 @@
         "plan_id": "ENE379843MRE25",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE379843MRE26": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-FlexiPlan-ENE379843MRE26-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379843MRE26",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE477667MRE16": [
@@ -3828,11 +3909,29 @@
         "plan_id": "ENE681802MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_types": [
           "Single Rate"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE681802MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-RateFix-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681802MRE15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE681809MRE14": [
@@ -3846,12 +3945,31 @@
         "plan_id": "ENE681809MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE681809MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-RateFixControlledLoad-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix (Controlled Load)",
+        "plan_id": "ENE681809MRE15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE681810MRE14": [
@@ -3883,7 +4001,7 @@
         "plan_id": "ENE681811MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_ids": [
           "ENE681811MRE14",
           "ENE681819MRE14"
@@ -3892,6 +4010,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE681811MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-RateFix-ENE681811MRE15-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681811MRE15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE681811MRE15",
+          "ENE681819MRE15"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE681814MRE14": [
@@ -3961,7 +4101,7 @@
         "plan_id": "ENE681811MRE14",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "plan_ids": [
           "ENE681811MRE14",
           "ENE681819MRE14"
@@ -3970,6 +4110,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ENE681819MRE15": [
+      {
+        "file": "plans/AU/Electricity/SA/EnergyAustralia/EnergyAustralia-RateFix-ENE681811MRE15-SA-SAPowerNetworks-20261222.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681811MRE15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "plan_ids": [
+          "ENE681811MRE15",
+          "ENE681819MRE15"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-25"
       }
     ],
     "ENE682971MRE13": [
