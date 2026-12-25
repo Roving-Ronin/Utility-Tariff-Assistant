@@ -1,0 +1,51 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Lumo Energy (SA)",
+  "plan": "Lumo Basic (TOUCL)",
+  "plan_id": "LUM203107MRE24",
+  "customer_type": "residential",
+  "effective_from": "2026-09-08",
+  "effective_to": "2026-12-15",
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=LUM203107MRE24",
+    "checked": "2026-12-25"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.21,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "anytime",
+        "name": "Anytime",
+        "rate": 0.39347,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.01,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan LUM203107MRE24@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Controlled load 'Controlled Load TOU' has time-of-use rates: left out for now. Feed-in is called 'Solar feed-in tariffs (FIT)' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION."
+}

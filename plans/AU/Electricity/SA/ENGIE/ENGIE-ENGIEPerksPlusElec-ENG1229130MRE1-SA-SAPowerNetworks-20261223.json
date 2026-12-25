@@ -1,0 +1,82 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "ENGIE",
+  "plan": "SA -ENGIE-Perks Plus Elec",
+  "plan_id": "ENG1229130MRE1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229130MRE1",
+    "checked": "2026-12-25"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.80048,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "off_peak",
+        "name": "Off-Peak",
+        "rate": 0.32549,
+        "windows": [
+          {
+            "days": "all",
+            "start": "00:00",
+            "end": "06:00"
+          }
+        ]
+      },
+      {
+        "id": "solar_sponge",
+        "name": "Solar Sponge",
+        "rate": 0.17039,
+        "windows": [
+          {
+            "days": "all",
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.56221,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.01,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229130MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 15% Guaranteed Discount (guaranteed, percentOfBill 0.15). Incentive: My NRMA Membership. Incentive: Once Off First Bill $135. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but SA Power Networks's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. One plan for ENG1229130MRE1, ENG1229131MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "excluded_postcodes": [
+    "5960"
+  ],
+  "plan_ids": [
+    "ENG1229130MRE1",
+    "ENG1229131MRE1"
+  ]
+}

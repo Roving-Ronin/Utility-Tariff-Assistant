@@ -9,7 +9,7 @@
   "plan_id": "ENG1220965MRE1",
   "customer_type": "residential",
   "effective_from": "2026-12-01",
-  "effective_to": null,
+  "effective_to": "2026-12-25",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1220965MRE1",
@@ -71,7 +71,7 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220965MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 14% Guaranteed Discount (guaranteed, percentOfBill 0.14). Incentive: My NRMA membership. Incentive: Once Off First Bill $150. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but SA Power Networks's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. One plan for ENG1220965MRE1, ENG1220966MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220965MRE1@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 14% Guaranteed Discount (guaranteed, percentOfBill 0.14). Incentive: My NRMA membership. Incentive: Once Off First Bill $150. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but SA Power Networks's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. One plan for ENG1220965MRE1, ENG1220966MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-25).",
   "excluded_postcodes": [
     "5960"
   ],

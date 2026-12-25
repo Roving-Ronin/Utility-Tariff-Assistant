@@ -9,7 +9,7 @@
   "plan_id": "ENG1230061MRE1",
   "customer_type": "residential",
   "effective_from": "2026-12-16",
-  "effective_to": null,
+  "effective_to": "2026-12-25",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1230061MRE1",
@@ -71,7 +71,7 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1230061MRE1@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but SA Power Networks's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. One plan for ENG1230061MRE1, ENG1230062MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1230061MRE1@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. The plan gives its times in AEST all year (an hour later on the clock in summer), but SA Power Networks's time-of-use periods follow local time, following daylight saving. The plan's own time zone was used: check against the plan's fact sheet. One plan for ENG1230061MRE1, ENG1230062MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-25).",
   "excluded_postcodes": [
     "5960"
   ],

@@ -1659,6 +1659,23 @@
     ],
     "GLO1176090MRE2": [
       {
+        "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTLSAPN-GLO1176090MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible CTL)-SAPN",
+        "plan_id": "GLO1176090MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of Use",
+          "Controlled Load"
+        ],
+        "source_checked": "2026-12-25"
+      },
+      {
         "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTLSAPN-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
         "region": "SA",
@@ -1687,7 +1704,7 @@
         "plan_id": "GLO1176090MRE3",
         "customer_type": "residential",
         "effective_from": "2026-12-15",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-25",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1696,6 +1713,22 @@
       }
     ],
     "GLO1176091MRE2": [
+      {
+        "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateSAPN-GLO1176091MRE2-SA-SAPowerNetworks-20261001.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Globird Energy",
+        "plan": "FREELUNCH Resi (Flexible Rate)-SAPN",
+        "plan_id": "GLO1176091MRE2",
+        "customer_type": "residential",
+        "effective_from": "2026-10-01",
+        "effective_to": "2027-06-30",
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2026-12-25"
+      },
       {
         "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateSAPN-SA-SAPowerNetworks-20261001.json",
         "country": "AU",
@@ -1724,7 +1757,7 @@
         "plan_id": "GLO1176091MRE3",
         "customer_type": "residential",
         "effective_from": "2026-12-15",
-        "effective_to": "2027-06-30",
+        "effective_to": "2026-12-25",
         "plan_types": [
           "Time of Use"
         ],
