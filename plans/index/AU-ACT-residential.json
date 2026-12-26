@@ -2622,7 +2622,7 @@
       "plan_id": "ORI1165418MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate"
       ],
@@ -2670,7 +2670,7 @@
       "plan_id": "ORI1165453MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -3116,6 +3116,23 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ACT-Evoenergy-20261005.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+      "plan_id": "ORI1165400MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-05",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-26"
+    },
+    {
       "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165483MRE1-ACT-Evoenergy-20261005.json",
       "country": "AU",
       "region": "ACT",
@@ -3125,7 +3142,7 @@
       "plan_id": "ORI1165483MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate"
       ],
@@ -3180,23 +3197,6 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ACT-Evoenergy-20261005.json",
-      "country": "AU",
-      "region": "ACT",
-      "dnsp": "Evoenergy",
-      "retailer": "Origin Energy",
-      "plan": "Origin Affinity Variable Ongoing - Electricity Monster (CL1 + CL2)",
-      "plan_id": "ORI1165400MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-05",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
       "file": "plans/AU/Electricity/ACT/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-ORI1165484MRE1-ACT-Evoenergy-20261005.json",
       "country": "AU",
       "region": "ACT",
@@ -3206,7 +3206,7 @@
       "plan_id": "ORI1165484MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -3257,7 +3257,7 @@
       "plan_id": "ORI1165469MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -3325,7 +3325,7 @@
       "plan_id": "ORI1165403MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -3342,7 +3342,7 @@
       "plan_id": "ORI1165479MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -3359,7 +3359,7 @@
       "plan_id": "ORI1165481MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-26",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
