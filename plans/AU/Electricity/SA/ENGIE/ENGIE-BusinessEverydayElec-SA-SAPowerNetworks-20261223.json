@@ -1,0 +1,63 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "ENGIE",
+  "plan": "SA -ENGIE - Business Everyday Elec",
+  "plan_id": "ENG1229045MBE1",
+  "customer_type": "business",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229045MBE1",
+    "checked": "2026-12-25"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.85581,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "tiers": [
+          {
+            "up_to_kwh": 42.0,
+            "rate": 0.44836
+          },
+          {
+            "rate": 0.44836
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "feed_in",
+        "name": "Feed-in",
+        "rate": 0.011,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229045MBE1@EME; charges include GST (CDR ex GST x1.1). Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 22% Guaranteed Discount (guaranteed, percentOfBill 0.22). Fees: RECONNECTION, PAPER_BILL, PAYMENT_PROCESSING, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "5960"
+  ]
+}
