@@ -8697,11 +8697,11 @@
         "plan_id": "BLU1176751MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": "2026-12-18",
+        "effective_to": null,
         "plan_types": [
           "Time of Use"
         ],
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-25"
       }
     ],
     "BLU1176752MBE1": [
@@ -8715,11 +8715,11 @@
         "plan_id": "BLU1176752MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": "2026-12-18",
+        "effective_to": null,
         "plan_types": [
           "Time of Use"
         ],
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-25"
       }
     ],
     "BLU1176753MBE1": [
@@ -8733,11 +8733,11 @@
         "plan_id": "BLU1176753MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": "2026-12-18",
+        "effective_to": null,
         "plan_types": [
           "Single Rate"
         ],
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-25"
       }
     ],
     "BLU1176754MBE1": [
@@ -10396,11 +10396,11 @@
         "plan_id": "BLU1176836MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": "2026-12-18",
+        "effective_to": null,
         "plan_types": [
           "Time of Use"
         ],
-        "source_checked": "2026-12-02"
+        "source_checked": "2026-12-25"
       }
     ],
     "BLU1176837MBE1": [
@@ -10651,7 +10651,7 @@
         "plan_id": "BLU1199076MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-25",
         "plan_types": [
           "Single Rate"
         ],
@@ -11016,7 +11016,7 @@
         "plan_id": "BLU1199094MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-25",
         "plan_types": [
           "Time of Use"
         ],
@@ -11278,7 +11278,7 @@
         "plan_id": "BLU1199107MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-25",
         "plan_types": [
           "Time of Use"
         ],
