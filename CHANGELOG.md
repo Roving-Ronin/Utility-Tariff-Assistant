@@ -4,6 +4,38 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.0 (2026-12-28)
+
+The first stable release of Utility Tariff Assistant: it installs from HACS or the Marketplace without "Show beta
+versions". Coming from v2.0.0b17 there's nothing to do. Utility Tariff Engine stays at 0.6.0; Utility Bill Assistant
+needs no update.
+
+### TL;DR
+- **Ready to install:** the "under development" warning is gone from the README
+- **Using the price sensors**, a new README section: which sensor to give the Energy dashboard, EMHASS, HAEO and
+  Nimbus for electricity, gas and water, and why switching plans needs nothing re-pointed
+- **A plan form per fuel** on GitHub: electricity, gas and water, each with its network to pick from a list
+
+### What it does
+- Australian electricity, gas and water tariff plans from the shared plan library (Energy Made Easy, updated weekly;
+  Synergy and Horizon Power in WA; water from councils' and utilities' own price lists), found from your postcode, or
+  built from your bill
+- Price sensors with forecasts (3 days by default, 1 to 7) for the plan in use, which keep their names when you switch
+  plans: `sensor.uta_grid_import_price` / `_export_price`, `sensor.uta_gas_import_price_m3` / `_mj`,
+  `sensor.uta_water_import_price`, and the daily charges
+- Capped rates, gas blocks and water steps tracked against your meters, controlled loads, scheduled plan switches and
+  library updates
+
+### Changed
+- **README:** the "under development" warning and the old "v0.1 test builds" status are gone; the opening says what
+  the integration covers today (gas and water included, no costs or totals since v2.0.0b11), and **Using the price
+  sensors** sets out each sensor's use, including the Energy dashboard's *Use an entity with current price* for grid
+  consumption, return to grid, gas and water.
+- **GitHub issue forms** (no change in Home Assistant): **Electricity plan**, **Gas plan** (new) and **Water prices**
+  forms, each taking corrections, and **Confirm a plan** for all three. The electricity and gas forms' network is a
+  drop-down kept up to date with the library each week. The water form opens again: a `: ` in one of its descriptions
+  stopped GitHub reading it.
+
 ## v2.0.0b17 (2026-12-24)
 
 A pre-release: it installs from HACS with "Show beta versions" on. Utility Tariff Engine stays at 0.6.0; Utility Bill

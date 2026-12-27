@@ -42,8 +42,7 @@ v2.0.0b1 is installed and working.
 ### Before telling people to install it
 **Status (2026-12-10):** stable releases are out (v1.0.0, v1.1.0, v1.2.0, the last published from #170). Still left
 from the old "first stable release" list:
-- The README still opens with "Under development: please don't install this yet." Remove it when the maintainer is
-  happy for others to install.
+- ~~The README's "Under development" warning~~: removed for v2.0.0 (maintainer 2026-12-28).
 - The Google Drive backup workflow is still **disabled** (maintainer 2026-12-02: it would back up on every push). Add
   its three secrets and enable it when development settles.
 - v1.0.0 and v1.1.0 were published with GitHub's generated notes, so CHANGELOG.md jumps from v0.2.0b3 to v1.2.0.

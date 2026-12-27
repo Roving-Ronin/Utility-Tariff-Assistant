@@ -19,8 +19,8 @@ markers moved too (`uta_postcodes`, `uta_retailers`, `uta_retired_plans`, `uta_k
 `uta_postcode_points`, `uta_councils`, `uta_eme_checks`; maintainer 2026-12-16); the integration's readers
 (`plan_source`, `engine.postcodes.OLD_FORMATS`) still accept the `eta_` names, for a file a scheduled job wrote with the
 old code around the switch: drop them once every library file says `uta_`. `ha_tariff_plan` (the plan format) is
-unchanged. Releases restart at **v2.0.0b1** (pre-releases until launch; ETA's v1.x were set to
-pre-releases, its CHANGELOG sections kept under "Earlier releases"); versions in these notes before v2 are ETA's.
+unchanged. Releases restart at **v2.0.0b1** (pre-releases until launch, **v2.0.0** the first stable, 2026-12-28; ETA's v1.x
+were set to pre-releases, its CHANGELOG sections kept under "Earlier releases"); versions in these notes before v2 are ETA's.
 Imported plans become price sensors with forecasts (Energy dashboard,
 HAEO, EMHASS, Nimbus), "Active tariff" points stable grid sensors at the plan in use, with capped-rate tracking
 and running cost, compensation and supply charge totals. Plans are JSON files (`"format": "ha_tariff_plan"`, v1) from the
