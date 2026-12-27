@@ -15,29 +15,27 @@
 
 ___
 
-> [!WARNING]
-> **Under development: please don't install this yet.** Utility Tariff Assistant is being built and tested.
-> Entities, settings and stored meter totals may change or be reset between versions without a migration.
-> Watch or star the repository to hear when the first stable release is out.
+A Home Assistant custom integration for Australian **electricity, gas and water** tariff plans (formerly Energy
+Tariff Assistant). Pick the plans you're on (or considering) from the shared plan library, updated every week from
+Energy Made Easy, where every retailer publishes its plans: your Home zone finds your postcode, and from it your
+electricity distributor, gas network and water provider, so you're only offered the plans sold where you live. Or
+build a plan from your bill, or paste one. Choose the one you're on and get **price sensors with forecasts** that the
+Energy dashboard, EMHASS, HAEO, Nimbus and any other energy manager read directly:
 
-A Home Assistant custom integration for Australian electricity, gas and water tariff plans (formerly Energy Tariff
-Assistant). Import the plans you're on (or
-considering) from the shared library, a file or pasted JSON, choose the one you're on, and get **price sensors
-with forecasts** that the Energy dashboard, HAEO, EMHASS and Nimbus read directly:
-
-- `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price`: the price now and the next 3 days (1 to 7, your
-  choice), for the plan you're on. Switch plans and these keep their names and history.
-- **Capped rates** ("first 50 kWh free", "first 10 kWh at 15c") tracked against your grid energy sensors, so
-  the price changes when the cap is used.
-- Running **totals** for import cost, export compensation, the daily supply charge and demand charges, kept across
-  plan switches.
+- `sensor.uta_grid_import_price` and `sensor.uta_grid_export_price`: the electricity price now and for the next 3 days
+  (1 to 7, your choice), for the plan you're on. **Switch plans and these keep their names and history**, so nothing
+  that reads them needs changing.
+- Gas and water price sensors the same way, with the daily supply and fixed charges, and the block or step your bill
+  has reached.
+- **Capped rates** ("first 50 kWh free", "first 10 kWh at 15c"), gas blocks and water steps tracked against your
+  meters, so the price changes when the cap is used. Controlled loads have their own prices; demand charges are in
+  the plans, for Utility Bill Assistant to apply to your usage.
 - Each imported plan's own price sensors, and **library updates** under Settings → Updates.
 
 It replaces the usual pile of `input_number` rates, time helpers, a template price sensor with a hand-written
-forecast, and the automations that switch them at every period boundary.
-
-> **Status: v0.1 (test builds).** Time-of-use import, feed-in (flat, time-of-use or capped), daily supply charge
-> and public holidays are working and tested; demand charges are measured; control loads (up to two, each on its own meter) are priced and costed.
+forecast, and the automations that switch them at every period boundary. It provides the tariffs, nothing more:
+what you've used, spent and saved, and which plan would be cheapest, is
+[Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s, which reads these plans.
 
 <p align="center">
   <a href="https://roving-ronin.github.io/Utility-Tariff-Assistant/"><img src="https://img.shields.io/badge/Browse%20the%20plans-Plan%20browser-0b7285?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Browse the plans in the plan browser"></a>
@@ -125,24 +123,40 @@ Needs Home Assistant 2026.11 or newer.
 3. **Add more plans** the same way (a plan you're switching to, or comparing). They're added alongside; the plan
    in use only changes when you choose another.
 
-## What you get
+## Using the price sensors
 
-> **Which sensors to use elsewhere.** Point the Energy dashboard, EMHASS, HAEO, Nimbus and anything else that needs
-> prices at Active Tariff's sensors, never at a single plan's:
->
-> | For | Electricity | Gas | Water |
-> | --- | --- | --- | --- |
-> | Price now (with forecasts) | `sensor.uta_grid_import_price`, `sensor.uta_grid_export_price` | `sensor.uta_gas_import_price_m3` (or `_mj` for an MJ meter) | `sensor.uta_water_import_price` |
->
-> These follow the plan in use. Switch plans with the **Plan** select (`select.uta_grid_active_tariff_plan`, and
-> the gas and water ones), or schedule a switch, and every tool reading them gets the new prices with nothing to
-> change. Each imported plan also has its own price sensors (`sensor.<plan>_import_price`...): they keep pricing
-> that plan whether or not you're on it, which is what lets you keep several plans side by side. Use those for
-> comparing, not for the Energy dashboard or a battery optimiser, or you'll keep pricing a plan after you've left it.
->
-> **Costs, bills and comparisons** (what you've spent, bills entered, which plan is cheapest on your usage, solar
-> and battery savings) are [Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s: it
-> reads these plans and prices them the same way, with the same engine. Utility Tariff Assistant provides the tariffs.
+**Point everything at Active Tariff's sensors, never at a single plan's.** They follow the plan you're on: when you
+change plan (a new retailer, a seasonal plan, a new contract), choose it in the **Plan** select and the Energy
+dashboard, EMHASS, HAEO and everything else carry on with the new prices. There's no re-pointing sensors, and the
+history carries on under the same names.
+
+| | Electricity | Gas | Water |
+| --- | --- | --- | --- |
+| Buying (import) | `sensor.uta_grid_import_price` ($/kWh) | `sensor.uta_gas_import_price_m3` ($/m³), or `sensor.uta_gas_import_price_mj` ($/MJ) | `sensor.uta_water_import_price` ($/m³ = $/kL) |
+| Selling (feed-in) | `sensor.uta_grid_export_price` ($/kWh) | | |
+| Daily charges | `sensor.uta_grid_supply_charge_rate` ($/day) | `sensor.uta_gas_supply_charge_rate` ($/day) | `sensor.uta_water_fixed_charges_rate` ($/day) |
+| Plan in use | `select.uta_grid_active_tariff_plan` | `select.uta_gas_active_tariff_plan` | `select.uta_water_active_tariff_plan` |
+
+**Energy dashboard** (Settings → Dashboards → Energy), for each source choose **Use an entity with current price**:
+
+- **Grid consumption:** `sensor.uta_grid_import_price`
+- **Return to grid:** `sensor.uta_grid_export_price`
+- **Gas consumption:** `sensor.uta_gas_import_price_m3` for a gas meter in m³, `sensor.uta_gas_import_price_mj` for
+  one in MJ
+- **Water consumption:** `sensor.uta_water_import_price`
+
+**EMHASS, HAEO, Nimbus and other energy managers:** the electricity price sensors carry a price forecast for the
+next 3 days (1 to 7: Active Tariff → Configure → **Price forecast**), laid out as Amber Express publishes it, so
+tools built for Amber read it as is. See *Price sensor attributes* below for the layout and an EMHASS example.
+
+**More than one plan?** Add every plan you want side by side (the one you're on, one you're thinking of moving to,
+the plan you'd be on without solar and a battery): only the one chosen in the **Plan** select is in use. Each
+imported plan also has its own price sensors (`sensor.<plan>_import_price`...), which keep pricing that plan
+whether or not you're on it. Use those for comparing, not for the Energy dashboard or a battery optimiser, or
+you'll keep pricing a plan after you've left it. Which of them would be cheapest on your own usage is
+[Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s to work out.
+
+## What you get
 
 ### Active Tariff: the plan you're on
 
