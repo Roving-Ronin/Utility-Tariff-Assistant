@@ -1,4 +1,4 @@
-"""Build a pre-filled GitHub "Plan submission" link for a plan.
+"""Build a pre-filled GitHub plan submission link for a plan (the electricity or gas plan form).
 
 Nothing is sent from Home Assistant: the user opens the link, checks the
 form on GitHub and submits it from their own account. Only the plan goes in
@@ -17,7 +17,8 @@ from .const import CONF_LIBRARY_FILE, CONF_SOURCE, SOURCE_LIBRARY
 from .engine.library_paths import current_path
 
 ISSUE_FORM_URL = "https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new"
-TEMPLATE = "plan_submission.yml"
+TEMPLATE = "plan_submission.yml"  # electricity's (its name kept: released versions link to it)
+GAS_TEMPLATE = "gas_plan.yml"  # the same field ids (maintainer 2026-12-27: a form per fuel)
 # GitHub refuses (414) or truncates very long URLs; stay well under ~8 KB.
 MAX_URL_LENGTH = 7500
 STATES = ("NSW", "ACT", "VIC", "QLD", "SA", "TAS", "WA", "NT")
@@ -40,7 +41,8 @@ class ShareLink:
 
 def plan_title(plan: dict[str, Any]) -> str:
     dnsp = f", {plan['dnsp']}" if plan.get("dnsp") else ""
-    return f"[Plan] {plan.get('retailer', '?')} {plan.get('plan', '?')} ({plan.get('region', '?')}{dnsp})"
+    prefix = "[Gas]" if plan.get("fuel") == "gas" else "[Plan]"
+    return f"{prefix} {plan.get('retailer', '?')} {plan.get('plan', '?')} ({plan.get('region', '?')}{dnsp})"
 
 
 def build_share_link(
@@ -57,7 +59,7 @@ def build_share_link(
 
     plan_id = plan.get("plan_id") or "unknown"
     fields: dict[str, str] = {
-        "template": TEMPLATE,
+        "template": GAS_TEMPLATE if plan.get("fuel") == "gas" else TEMPLATE,
         "title": plan_title(plan),
         "kind": KIND_CORRECTION if from_library else KIND_NEW,
         "retailer-plan": f"{plan.get('retailer', '')} {plan.get('plan', '')}".strip(),
@@ -82,7 +84,7 @@ CONFIRM_TEMPLATE = "plan_confirmation.yml"
 
 
 def confirm_title(plan: dict[str, Any]) -> str:
-    return "[Confirm]" + plan_title(plan)[len("[Plan]"):]
+    return "[Confirm]" + plan_title(plan).split("]", 1)[1]
 
 
 def build_confirm_link(plan: dict[str, Any], source: dict[str, Any] | None) -> str | None:

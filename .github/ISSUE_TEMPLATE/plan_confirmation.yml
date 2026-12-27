@@ -1,5 +1,5 @@
-name: Confirm a plan
-description: "I'm on this library plan and it matches my bill (opened from Confirm this plan in the plan browser or Home Assistant)"
+name: "Confirm a plan (electricity, gas or water)"
+description: "I'm on this library plan and it matches my bill or water notice. Open it from Confirm this plan in the plan browser or Home Assistant: it's filled in for you."
 title: "[Confirm] <Retailer> <Plan> (<State>, <DNSP>)"
 labels: ['plan']
 body:
@@ -8,7 +8,7 @@ body:
       value: |
         Thanks! Just press **Submit new issue**: the plan is filled in. It's then recorded automatically and the plan shows as **Confirmed** in the plan browser.
 
-        If something on the plan *doesn't* match your bill, use **Report a problem** on the plan's page instead.
+        If something on the plan *doesn't* match your bill or water notice, use **Report a problem** on the plan's page instead.
   - type: input
     id: plan-file
     attributes:

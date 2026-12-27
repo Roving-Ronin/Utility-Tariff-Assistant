@@ -113,7 +113,8 @@ MAX_IDS = 20
 def _library() -> dict[Path, dict]:
     import _common
 
-    return {path: json.loads(path.read_text(encoding="utf-8")) for path in _common.plan_files()}
+    # Every fuel: gas plans come from Energy Made Easy too
+    return {path: json.loads(path.read_text(encoding="utf-8")) for path in _common.every_plan_file()}
 
 
 def withdrawn(files: list[Path], ids: list[str], issue: int, today: date, fetch=None,

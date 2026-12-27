@@ -3,9 +3,10 @@ name: Plan feedback
 # Records feedback from the plan browser on a library plan:
 # - "[Confirm] ..." issues (Confirm this plan): the plan gets the person in `confirmations` and shows as
 #   Confirmed once 2 people have (CONFIRMATIONS_NEEDED); the issue is closed with thanks.
-# - "Report a problem" corrections (plan submission, "Correction to a library plan", whose Source names the
-#   library file): the plan goes back to Needs review until it's fixed; the issue stays open.
-# - "No longer available on Energy Made Easy" (plan submission): each named plan (the library file in Source, or
+# - "Report a problem" corrections ("Correction to a library plan" on the electricity or gas plan form, whose Source
+#   names the library file, or the water prices form, whose Library plan does): the plan goes back to Needs review
+#   until it's fixed; the issue stays open.
+# - "No longer available on Energy Made Easy" (electricity or gas plan form): each named plan (the library file in Source, or
 #   the plan IDs) is looked up on Energy Made Easy's data feed. Plans it no longer lists are ended today; the issue
 #   is closed either way (maintainer 2026-12-04), and left open only when the feed couldn't be read.
 # Issue text is attacker-controlled: it's read only in github-script, and only a plan path matching the
@@ -47,7 +48,9 @@ jobs:
               action = 'confirm';
               file = field('Plan file');
             } else if (field('New or correction\\?') === 'Correction to a library plan') {
-              const m = field('Source').match(/library file (plans\/\S+?\.json)/);
+              // The electricity and gas forms name the file in Source, the water form in Library plan
+              const m = field('Source').match(/library file (plans\/\S+?\.json)/)
+                || field('Library plan').match(/^(plans\/\S+?\.json)$/);
               if (m) { action = 'problem'; file = m[1]; }
             } else if (field('New or correction\\?') === 'No longer available on Energy Made Easy') {
               action = 'withdrawn';

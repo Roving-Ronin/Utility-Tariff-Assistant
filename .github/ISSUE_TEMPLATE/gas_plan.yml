@@ -1,0 +1,92 @@
+name: "Gas plan: add or correct"
+description: "A gas plan for the library, a correction or new rates, or a plan gone from Energy Made Easy. For electricity or water, use their own forms."
+title: "[Gas] <Retailer> <Plan> (<State>, <Gas network>)"
+labels: ['plan']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping build the plan library! This form is for **gas** plans: electricity and water have their own forms. Rates must **include GST**, in dollars: the usage rate per MJ (e.g. `0.045891`, not `4.5891c`) and the supply charge per day.
+
+        The best source is a link to where the rates are published: the plan's **Basic Plan Information Document (BPID)**, the plan on [Energy Made Easy](https://www.energymadeeasy.gov.au/), or the retailer's gas price list. With a link, the rates can be read and checked from it.
+
+        The plan library is shared under [CC BY 4.0](https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/plans/LICENSE.md): by submitting, you agree that what you add may be shared under that licence.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: New or correction?
+      options:
+        - New plan
+        - Correction to a library plan
+        - New rates for a library plan (price change)
+        - No longer available on Energy Made Easy
+    validations:
+      required: true
+  - type: input
+    id: retailer-plan
+    attributes:
+      label: Retailer and plan
+      placeholder: 1st Energy Gas Choice
+    validations:
+      required: true
+  - type: dropdown
+    id: customer-type
+    attributes:
+      label: Customer type
+      options:
+        - Residential
+        - Business
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: State / territory
+      options: [NSW, ACT, VIC, QLD, SA, TAS, WA, NT]
+    validations:
+      required: true
+  - type: input
+    id: dnsp
+    attributes:
+      label: Gas network or pricing zone
+      description: As the plan or Energy Made Easy names it.
+      placeholder: Jemena Coastal Network, Jemena - Capital Region, Evoenergy, AusNet Services, Multinet...
+    validations:
+      required: true
+  - type: input
+    id: plan-id
+    attributes:
+      label: Plan ID and effective date
+      description: The Energy Made Easy / BPID plan ID if shown, and the date these rates start. For a plan no longer available, its plan ID (several are fine, separated by spaces or commas).
+      placeholder: LCL1116828MRG4, from 2026-10-01
+    validations:
+      required: true
+  - type: textarea
+    id: rates
+    attributes:
+      label: Gas rates
+      description: |
+        The supply charge per day, then each usage step's rate per MJ and how much it covers, and whether that's per day, per month, per two months or per bill. Add the months for any seasonal (winter) rates. Not needed if the Source link shows them, or for a plan no longer available.
+      placeholder: |
+        Supply: $0.81326/day
+        Step 1: 4.5891c/MJ for the first 20.71 MJ a day
+        Step 2: 3.5952c/MJ for the next 20.39 MJ a day (to 41.1)
+        Step 3: 3.3516c/MJ after that
+    validations:
+      required: false
+  - type: textarea
+    id: plan-json
+    attributes:
+      label: Plan JSON
+      description: |
+        If you have the plan as a file (`ha_tariff_plan` format), paste it here. **Share this plan** in Utility Tariff Assistant (Settings → Devices & services → Utility Tariff Assistant → Configure) fills this in for you.
+      render: json
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to where the rates are published (the BPID, the Energy Made Easy page or the retailer's gas price list), or "my bill" (please don't attach bills with your name or address).
+    validations:
+      required: true
