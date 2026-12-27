@@ -1,0 +1,18 @@
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas for Utility Tariff Assistant: the tariffs, the price sensors, the plan library and the plan browser. Costs, bills, savings and which plan is cheapest are [Utility Bill Assistant](https://github.com/Roving-Ronin/Utility-Bill-Assistant)'s.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like, and what it would let you do.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Your setup
+      description: Optional. Retailer and plan type, network, and the tools reading the prices (Energy dashboard, EMHASS, HAEO, Nimbus...).
