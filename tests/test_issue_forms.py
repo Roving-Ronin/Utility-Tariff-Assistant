@@ -110,3 +110,24 @@ def test_with_options_replaces_only_the_generated_items():
     new = bif.with_options(text, ["AGN Albury", "Jemena - Capital Region"])
     assert new == (f"      options:\n        {bif.MARKER}\n        - \"AGN Albury\"\n"
                    f"        - \"Jemena - Capital Region\"\n        - \"Not listed\"\n    validations:\n")
+
+
+DISCUSSION_FORMS = ROOT / ".github" / "DISCUSSION_TEMPLATE"
+
+
+@pytest.mark.parametrize("name", sorted(p.name for p in DISCUSSION_FORMS.glob("*.yml")))
+def test_every_discussion_form_parses(name):
+    data = yaml.safe_load((DISCUSSION_FORMS / name).read_text(encoding="utf-8"))
+    assert data["body"] and any(b["type"] != "markdown" for b in data["body"])
+
+
+def test_discussion_q_and_a_forms_list_the_networks():
+    """Each fuel's Q&A form (named after its category's slug) has its networks to pick from (maintainer 2026-12-28)."""
+    import build_issue_forms as bif
+
+    for name in bif.DISCUSSION_SOURCES:
+        text = (DISCUSSION_FORMS / name).read_text(encoding="utf-8")
+        network = next(b for b in yaml.safe_load(text)["body"] if b.get("id") == "network")
+        names = network["attributes"]["options"]
+        assert names[-1] == bif.NOT_LISTED and len(names) > 5
+        assert bif.with_options(text, names[:-1]) == text
