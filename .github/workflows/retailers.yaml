@@ -39,7 +39,7 @@ jobs:
         run: python scripts/fetch_eme_retailers.py | tee fetch.log
 
       - name: Update the issue forms' network lists
-        # The electricity and gas forms' drop-downs follow the postcode tables (maintainer 2026-12-28)
+        # The issue and discussion forms' drop-downs follow the postcode tables (maintainer 2026-12-28)
         run: python scripts/build_issue_forms.py
 
       - name: Warn about unmapped distributors and failed brands
@@ -69,7 +69,7 @@ jobs:
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          FILES="plans/AU/retailers.json plans/AU/postcodes.json plans/AU/Gas/retailers.json plans/AU/Gas/postcodes.json .github/ISSUE_TEMPLATE/plan_submission.yml .github/ISSUE_TEMPLATE/gas_plan.yml"
+          FILES="plans/AU/retailers.json plans/AU/postcodes.json plans/AU/Gas/retailers.json plans/AU/Gas/postcodes.json .github/ISSUE_TEMPLATE/plan_submission.yml .github/ISSUE_TEMPLATE/gas_plan.yml .github/DISCUSSION_TEMPLATE/electricity-q-a.yml .github/DISCUSSION_TEMPLATE/gas-q-a.yml .github/DISCUSSION_TEMPLATE/water-q-a.yml"
           # shellcheck disable=SC2086
           if [ -z "$(git status --porcelain -- $FILES)" ]; then
             echo "Retailer coverage and postcode tables unchanged"

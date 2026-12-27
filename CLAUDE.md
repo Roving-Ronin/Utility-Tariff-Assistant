@@ -547,6 +547,13 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   the name exactly as plans carry it, so a link's `dnsp=` still selects it. The weekly Retailer coverage run writes
   them with the tables (and commits the forms); the Plans workflow's `--check` only warns, since an import can add a
   network to the index between those runs. Never edit the generated lines by hand.
+  **Discussions** (maintainer 2026-12-28): sections Electricity / Gas / Water with a Q&A and an open category each,
+  plus Announcements, General, Ideas, Plan library and plan browser, Show and tell. Forms in
+  `.github/DISCUSSION_TEMPLATE/` are named after the category's **slug** (GitHub's, from the name when created:
+  `electricity-q-a`, `gas-q-a`, `water-q-a`, `ideas`, `show-and-tell`; an emoji in a category's name puts a dash
+  first, so emoji go in its emoji setting); a renamed category whose slug changes needs its form renamed too. The three Q&A forms' network drop-downs come from the same
+  script (water's from `plans/AU/Water/utilities.json`), written with the issue forms each week. Networks aren't
+  categories: GitHub allows 25 categories and one level of sections.
 
 ### UI text
 - Wording goes in `strings.json`; copy it to `translations/en.json` (the Pull Requests workflow checks they
