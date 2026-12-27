@@ -1,0 +1,12 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show how you use the price sensors: Energy dashboard setups, EMHASS or HAEO templates, automations that switch plans, dashboards. Please leave out bills, addresses and account numbers.
+  - type: textarea
+    id: setup
+    attributes:
+      label: What you've built
+      description: What it does, and the YAML or screenshots that help others do the same.
+    validations:
+      required: true
