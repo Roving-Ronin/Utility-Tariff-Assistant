@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import re
+import sys
 
 import pytest
 
@@ -15,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FORMS = ROOT / ".github" / "ISSUE_TEMPLATE"
 VALIDATOR = ROOT / ".github" / "workflows" / "issue_validator.yaml"
 FEEDBACK = ROOT / ".github" / "workflows" / "plan-feedback.yaml"
+sys.path.insert(0, str(ROOT / "scripts"))
 
 
 def form(name: str) -> dict:
@@ -85,3 +87,26 @@ def test_plan_feedback_reads_the_forms_labels():
     text = FEEDBACK.read_text(encoding="utf-8")
     for label in ("New or correction", "Source", "Library plan", "Plan ID and effective date", "Plan file"):
         assert f"field('{label}" in text, label
+
+
+def test_network_lists_are_drop_downs_written_by_the_script():
+    """Pick a network rather than type it (maintainer 2026-12-28); scripts/build_issue_forms.py keeps the lists."""
+    import build_issue_forms as bif
+
+    for name in bif.SOURCES:
+        network = next(b for b in fields(name) if b["id"] == "dnsp")
+        assert network["type"] == "dropdown"
+        names = network["attributes"]["options"]
+        assert names[-1] == bif.NOT_LISTED and len(names) > 5
+        assert names[:-1] == sorted(names[:-1], key=str.casefold)
+        text = (FORMS / name).read_text(encoding="utf-8")
+        assert bif.with_options(text, names[:-1]) == text  # writing the same list changes nothing
+
+
+def test_with_options_replaces_only_the_generated_items():
+    import build_issue_forms as bif
+
+    text = f"      options:\n        {bif.MARKER}\n        - \"Old\"\n        - \"Gone\"\n    validations:\n"
+    new = bif.with_options(text, ["AGN Albury", "Jemena - Capital Region"])
+    assert new == (f"      options:\n        {bif.MARKER}\n        - \"AGN Albury\"\n"
+                   f"        - \"Jemena - Capital Region\"\n        - \"Not listed\"\n    validations:\n")

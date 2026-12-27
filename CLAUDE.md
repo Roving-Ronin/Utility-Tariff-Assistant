@@ -541,6 +541,12 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   the validator's `TEMPLATES` (three copies, kept identical) has each form's headings, and those labels.
   Descriptions with ": " in them must be quoted or folded (`>-`): GitHub refuses the form otherwise (water's did,
   2026-12-27).
+  **Networks are drop-downs** (maintainer 2026-12-28): the electricity and gas forms' `dnsp` options are written by
+  `scripts/build_issue_forms.py` below its marker line: every network in the postcode tables (Energy Made Easy's, now)
+  and in the index manifests (the library's: Western Power, Horizon Power), alphabetically, then "Not listed". Each is
+  the name exactly as plans carry it, so a link's `dnsp=` still selects it. The weekly Retailer coverage run writes
+  them with the tables (and commits the forms); the Plans workflow's `--check` only warns, since an import can add a
+  network to the index between those runs. Never edit the generated lines by hand.
 
 ### UI text
 - Wording goes in `strings.json`; copy it to `translations/en.json` (the Pull Requests workflow checks they
