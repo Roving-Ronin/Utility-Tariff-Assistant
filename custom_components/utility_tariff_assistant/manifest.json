@@ -5,6 +5,10 @@
     "energy",
     "recorder"
   ],
+  "categories": [
+    "energy",
+    "water"
+  ],
   "codeowners": [
     "@Roving-Ronin"
   ],
