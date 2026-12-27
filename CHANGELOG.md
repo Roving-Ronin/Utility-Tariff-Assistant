@@ -4,6 +4,21 @@ Every release opens with a **TL;DR**: a handful of short bullets, rewritten as a
 whenever an entry is added. Entries are direct: symptom, cause, fix, with the issue link and
 credit where there is one.
 
+## v2.0.1 (2026-12-28)
+
+Home Assistant - Marketplace submission: a release made after the HACS and hassfest validation actions passed, as
+the Marketplace asks. Nothing changes in how the integration works; coming from v2.0.0 there's nothing to do. Utility
+Tariff Engine stays at 0.6.0; Utility Bill Assistant needs no update.
+
+### TL;DR
+- **Home Assistant - Marketplace submission:** released after the validation actions passed
+- **Integration categories:** the manifest lists Energy and Water, so the Marketplace files it under both
+
+### Changed
+- **Manifest categories** (#283): `manifest.json` gains `"categories": ["energy", "water"]` (energy covers electricity
+  and gas). The HACS validation warned that the manifest had none
+  (https://contributors.home-assistant.io/core/integrations/categories/); its checks pass without warnings now.
+
 ## v2.0.0 (2026-12-28)
 
 The first stable release of Utility Tariff Assistant: it installs from HACS or the Marketplace without "Show beta
