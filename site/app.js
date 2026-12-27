@@ -701,8 +701,11 @@ async function renderList(params) {
     view.append(h("div", { class: "card" },
       h("p", {}, "No library plans match these filters yet."),
       filters.confirmed ? h("p", {}, "Plans show as Confirmed once 2 people on them have pressed Confirm this plan. Untick Confirmed plans only to see the rest.") : null,
-      h("p", {}, "You can build your plan step by step in Home Assistant and share it, or ",
-        h("a", { href: `${ISSUE_FORM}?template=plan_submission.yml` }, "submit it here"), ".")));
+      fuel === "water"
+        ? h("p", {}, "To add your area's water prices, ",
+          h("a", { href: `${ISSUE_FORM}?template=water_rates.yml` }, "send a link to them here"), ".")
+        : h("p", {}, "You can build your plan step by step in Home Assistant and share it, or ",
+          h("a", { href: `${ISSUE_FORM}?template=${fuel === "gas" ? "gas_plan.yml" : "plan_submission.yml"}` }, "submit it here"), ".")));
   } else {
     const head = h("tr", {}, LIST_COLUMNS(fuel).map(([key, label]) => {
       if (!key) return h("th", {}, label);
@@ -769,11 +772,36 @@ function streamCard(plan, label, periods, extra, scale = "buy") {
     ratesTable(periods, plan.seasons));
 }
 
+// Each fuel has its own issue form (maintainer 2026-12-27): electricity's plan_submission.yml (its name kept: released
+// Home Assistant versions link to it), gas_plan.yml (the same field ids), water_rates.yml
+const PLAN_FORMS = { electricity: ["plan_submission.yml", "[Plan]"], gas: ["gas_plan.yml", "[Gas]"] };
+const planFuel = (plan) => (plan.fuel === "gas" || plan.fuel === "water" ? plan.fuel : "electricity");
+const planForm = (plan) => PLAN_FORMS[planFuel(plan)] || PLAN_FORMS.electricity;
+const planTitle = (plan, prefix) => `${prefix} ${plan.retailer} ${plan.plan} (${plan.region}${plan.dnsp ? `, ${plan.dnsp}` : ""})`;
+
+// Water: the water prices form, with the library file in Library plan (the postcode is typed by the person)
+function waterReportLink(plan, entry) {
+  const fields = {
+    template: "water_rates.yml",
+    title: `[Water] ${plan.retailer} (${plan.dnsp || plan.region}): correction`,
+    kind: "Correction to a library plan",
+    "library-plan": entry.file,
+    provider: plan.retailer,
+    notes: "What's wrong, and what it should be:\n\n",
+  };
+  if (STATES.includes(plan.region)) fields.state = plan.region;
+  const url = (plan.source || {}).url;
+  if (url && /^https:\/\//.test(url)) fields["price-list"] = url;
+  return `${ISSUE_FORM}?${new URLSearchParams(fields)}`;
+}
+
 function reportLink(plan, entry) {
+  if (planFuel(plan) === "water") return waterReportLink(plan, entry);
+  const [template, prefix] = planForm(plan);
   const planText = JSON.stringify(plan, null, 2);
   const fields = {
-    template: "plan_submission.yml",
-    title: `[Plan] ${plan.retailer} ${plan.plan} (${plan.region}${plan.dnsp ? `, ${plan.dnsp}` : ""})`,
+    template,
+    title: planTitle(plan, prefix),
     kind: "Correction to a library plan",
     "retailer-plan": `${plan.retailer} ${plan.plan}`,
     dnsp: plan.dnsp || "",
@@ -789,9 +817,10 @@ function reportLink(plan, entry) {
 
 // Plan feedback checks Energy Made Easy's data and ends the plan if it's gone (maintainer 2026-12-04)
 function withdrawnLink(plan, entry) {
+  const [template, prefix] = planForm(plan);
   const fields = {
-    template: "plan_submission.yml",
-    title: `[Plan] ${plan.retailer} ${plan.plan} (${plan.region}${plan.dnsp ? `, ${plan.dnsp}` : ""}): no longer available`,
+    template,
+    title: `${planTitle(plan, prefix)}: no longer available`,
     kind: "No longer available on Energy Made Easy",
     "retailer-plan": `${plan.retailer} ${plan.plan}`,
     dnsp: plan.dnsp || "",

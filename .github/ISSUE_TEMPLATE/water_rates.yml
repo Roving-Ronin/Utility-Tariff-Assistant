@@ -1,14 +1,32 @@
-name: Water prices for my area
-description: "Your area's water provider or prices are missing or out of date (from the plan browser, Home Assistant, or by hand)"
+name: "Water prices: add or correct"
+description: "Your area's water provider or prices are missing, out of date or wrong (council or water utility). For electricity or gas plans, use their own forms."
 title: "[Water] <postcode> <town>"
 labels: ['plan']
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks! This adds your area's water prices to the library. **Please don't attach your bill**: files attached here are public straight away, with your name and address on them. Copy the figures into the boxes below instead, or link the council's or utility's own public price list.
+        Thanks! This adds your area's water prices to the library, or corrects them. **The most useful thing is a link** to the council's or water utility's own published prices: its fees and charges document, revenue policy, rates and charges page or price list. The prices are read from it and checked, so the price boxes below are optional when you give a link.
+
+        **Please don't attach your bill**: files attached here are public straight away, with your name and address on them. Copy the figures into the boxes below instead.
 
         From Home Assistant, the boxes are already filled in from your bill (read on your own Home Assistant: nothing personal is in them). Check them, then press **Submit new issue**.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: New or correction?
+      options:
+        - Prices for my area (missing from the library)
+        - Correction to a library plan
+        - New prices for a library plan (e.g. next year's)
+    validations:
+      required: true
+  - type: input
+    id: library-plan
+    attributes:
+      label: Library plan
+      description: For a correction or new prices, the plan's file. Filled in by Report a problem in the plan browser.
+      placeholder: plans/AU/Water/NSW/GoulburnMulwareeCouncil/GoulburnMulwareeCouncil-Residential-NSW-Goulburn-20260701.json
   - type: input
     id: postcode
     attributes:
@@ -40,7 +58,7 @@ body:
     id: price-list
     attributes:
       label: Price list
-      description: A link to the provider's public fees and charges, revenue policy or prices page (https).
+      description: "The best help: a link (https) to the provider's published prices: fees and charges, revenue policy, rates and charges or price list. A PDF is fine."
       placeholder: https://...
   - type: dropdown
     id: meter-size
@@ -68,7 +86,10 @@ body:
     id: fixed
     attributes:
       label: Fixed charges
-      description: Each fixed charge, its amount, how often (a day, a quarter, a year) and the water notice's only (e.g. "Water access $221 a year; Sewer access $... a year"). Charges on the council's rates notice aren't needed: the library covers the water bill.
+      description: >-
+        Each fixed charge, its amount and how often (a day, a quarter, a year), the water notice's only
+        (e.g. "Water access $221 a year; Sewer access $... a year"). Charges on the council's rates notice aren't
+        needed: the library covers the water bill.
   - type: textarea
     id: data
     attributes:
@@ -79,4 +100,4 @@ body:
     id: notes
     attributes:
       label: Anything else
-      description: Towns with different prices, recycled water, anything the price list says that the boxes don't cover.
+      description: For a correction, what's wrong and what it should be. Otherwise towns with different prices, recycled water, anything the price list says that the boxes don't cover.

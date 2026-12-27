@@ -348,14 +348,17 @@ doesn't (tick **Differs from EME** to list them). Its **Coverage** page shows wh
 plans yet.
 
 **From Home Assistant:** Settings → Devices & services → Utility Tariff Assistant → **Configure** → **Share this
-plan with the plan library**. It opens the [plan submission form][plan-form] on GitHub with the plan filled in
+plan with the plan library**. It opens the plan form for its fuel ([electricity][plan-form] or [gas][gas-form]) on
+GitHub with the plan filled in
 (rates, times, retailer and region only; nothing about your home, meters or usage). Nothing is sent from Home
 Assistant: you check the form and submit it from your own GitHub account. A plan too long for a link is shown
 for you to copy and paste into the form. For a plan you took from the library, **Confirm this plan matches your
 bill** in the same menu opens the filled-in confirmation (just press Submit), as the plan browser's does.
 
-Don't want to write JSON? Use the [plan submission form][plan-form] with your plan's details (the BPID or
-Energy Made Easy page is the easiest source).
+Don't want to write JSON? Each fuel has its own form: [electricity][plan-form] and [gas][gas-form] (your plan's
+details, with a link to its BPID, Energy Made Easy page or the retailer's price list), and [water][water-form] (a link
+to your council's or water utility's published fees and charges is all that's needed). Each takes corrections too,
+which the plan browser's **Report a problem** fills in.
 
 Or, as a pull request:
 
@@ -501,5 +504,7 @@ Data from others:
 [tests-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/actions/workflows/tests.yaml
 [license-url]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/blob/main/LICENSE
 [plan-form]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=plan_submission.yml
+[gas-form]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=gas_plan.yml
+[water-form]: https://github.com/Roving-Ronin/Utility-Tariff-Assistant/issues/new?template=water_rates.yml
 [plan-browser]: https://roving-ronin.github.io/Utility-Tariff-Assistant/
 [bmac-url]: https://www.buymeacoffee.com/rovingronin

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from homeassistant.data_entry_flow import FlowResultType
@@ -50,6 +51,28 @@ def test_library_plan_is_a_correction(plan_data):
     q = _query(build_share_link(plan_data, source, "0.1.0").url)
     assert q["kind"] == KIND_CORRECTION
     assert "plans/AU/NSW/x.json" in q["source"]
+
+
+def test_gas_plan_opens_the_gas_form(plan_data):
+    """A form per fuel (maintainer 2026-12-27): a gas plan's link opens gas_plan.yml, with the same field ids."""
+    gas = {**plan_data, "fuel": "gas", "retailer": "1st Energy", "plan": "Gas Choice", "dnsp": "Jemena Coastal Network"}
+    q = _query(build_share_link(gas, {CONF_SOURCE: SOURCE_PASTE}, "2.0.0").url)
+    assert q["template"] == "gas_plan.yml"
+    assert q["title"] == "[Gas] 1st Energy Gas Choice (NSW, Jemena Coastal Network)"
+    assert q["dnsp"] == "Jemena Coastal Network"
+    confirm = build_confirm_link(gas, {CONF_SOURCE: SOURCE_LIBRARY, CONF_LIBRARY_FILE: "plans/AU/Gas/NSW/x/y.json"})
+    assert _query(confirm)["title"] == "[Confirm] 1st Energy Gas Choice (NSW, Jemena Coastal Network)"
+
+
+def test_link_fields_are_on_the_forms(plan_data):
+    """Every key the links carry is a field of the form they open (GitHub drops unknown keys silently)."""
+    import yaml
+
+    forms = Path(__file__).resolve().parents[1] / ".github" / "ISSUE_TEMPLATE"
+    for plan, form in ((plan_data, "plan_submission.yml"), ({**plan_data, "fuel": "gas"}, "gas_plan.yml")):
+        field_ids = {b["id"] for b in yaml.safe_load((forms / form).read_text())["body"] if "id" in b}
+        q = _query(build_share_link(plan, {CONF_SOURCE: SOURCE_PASTE}, "2.0.0").url)
+        assert set(q) - {"template", "title"} <= field_ids, form
 
 
 def test_long_plan_leaves_json_out_of_the_link(plan_data):

@@ -110,7 +110,7 @@ the HA plugin only if it's installed). Time-dependent tests use `freezer` and `A
 | `SCHEMA_PATH` (Utility Tariff Engine) | The plan format's JSON Schema, in the package (`engine.SCHEMA_PATH`), for editors and CI; `validate.py` adds the cross-field rules |
 | `plan_source.py` | Library fetch (index manifest and parts, plans, postcode table), file read, paste parse; `check_plan` (validate + build resolver + prewarm holidays) |
 | `wizard.py` | Build-a-plan answers → plan dict (`assemble_plan`), file names, review summary; library filtering (country → state → DNSP → retailer → plan, newest first). Pure |
-| `share.py` | Pre-filled GitHub plan submission link (plan only, never meter data). Pure apart from `const` |
+| `share.py` | Pre-filled GitHub plan submission link (plan only, never meter data; the electricity or gas form). Pure apart from `const` |
 | `runtime.py` | Per plan entry: prices, forecasts, period window, capped periods; counts Active tariff's grid sensors in its ledgers (caps), timers, `.storage` |
 | `active.py` | Active tariff: the plan in use, scheduled switches, bill periods (`billing`). No totals (stage 5), no files |
 | `sensor.py` | Entities only: plan price sensors and capped-rate `_used` sensors; Active tariff's grid prices and supply charge rates (`_remove_unmade` drops what an entry no longer makes) |
@@ -530,6 +530,17 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
 - Only the plan goes in the link. Never add meter totals, sensor or entity IDs, entry IDs or anything else
   install-specific. The form's field ids (`plan_submission.yml`) and the link's query keys must match; the issue
   validator's `TEMPLATES` lists the form's headings.
+- **A form per fuel** (maintainer 2026-12-27): `plan_submission.yml` is electricity's ("Electricity plan: add or
+  correct"; its file name kept, as released versions and links name it), `gas_plan.yml` gas's (the same field ids,
+  `[Gas]` titles; `dnsp` labelled "Gas network or pricing zone", `rates` "Gas rates"), `water_rates.yml` water's
+  ("Water prices: add or correct", with `kind` and `library-plan` for corrections and its **Price list** link the
+  main ask), `plan_confirmation.yml` all three. `share.py` and the plan browser's `reportLink` / `withdrawnLink` pick
+  the form by the plan's `fuel` (water's Report a problem: `waterReportLink`). Plan feedback reads a correction's file
+  from Source (electricity, gas) or Library plan (water), and its labels ("New or correction?", "Source", "Plan ID and
+  effective date", the kind options) must stay on the forms. `tests/test_issue_forms.py` checks every form parses,
+  the validator's `TEMPLATES` (three copies, kept identical) has each form's headings, and those labels.
+  Descriptions with ": " in them must be quoted or folded (`>-`): GitHub refuses the form otherwise (water's did,
+  2026-12-27).
 
 ### UI text
 - Wording goes in `strings.json`; copy it to `translations/en.json` (the Pull Requests workflow checks they
