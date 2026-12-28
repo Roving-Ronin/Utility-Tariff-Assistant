@@ -1,15 +1,15 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-28T08:30:03Z",
+  "updated_at": "2026-12-28T14:37:39Z",
   "parts": [
     {
       "country": "AU",
       "region": "ACT",
       "customer_type": "business",
       "file": "plans/index/gas/AU-ACT-business.json",
-      "plans": 14,
-      "ongoing": 8,
+      "plans": 18,
+      "ongoing": 12,
       "last_end": "2027-07-01",
       "dnsps": [
         "Evoenergy ACT"
@@ -32,8 +32,8 @@
       "region": "NSW",
       "customer_type": "business",
       "file": "plans/index/gas/AU-NSW-business.json",
-      "plans": 158,
-      "ongoing": 120,
+      "plans": 219,
+      "ongoing": 169,
       "last_end": "2027-07-01",
       "dnsps": [
         "AGN Adelong, Gundagai and Tumut",
@@ -82,8 +82,8 @@
       "region": "QLD",
       "customer_type": "business",
       "file": "plans/index/gas/AU-QLD-business.json",
-      "plans": 43,
-      "ongoing": 37,
+      "plans": 53,
+      "ongoing": 47,
       "last_end": "2026-12-15",
       "dnsps": [
         "AGN - Brisbane and Riverview",
@@ -112,8 +112,8 @@
       "region": "SA",
       "customer_type": "business",
       "file": "plans/index/gas/AU-SA-business.json",
-      "plans": 41,
-      "ongoing": 36,
+      "plans": 71,
+      "ongoing": 66,
       "last_end": "2026-12-15",
       "dnsps": [
         "AGN Metro/Barossa/Peterborough",
@@ -144,8 +144,8 @@
       "region": "VIC",
       "customer_type": "business",
       "file": "plans/index/gas/AU-VIC-business.json",
-      "plans": 216,
-      "ongoing": 199,
+      "plans": 231,
+      "ongoing": 214,
       "last_end": "2027-06-29",
       "dnsps": [
         "AusNet Services",

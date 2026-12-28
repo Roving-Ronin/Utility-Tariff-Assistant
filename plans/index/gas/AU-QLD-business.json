@@ -463,6 +463,62 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNBrisbaneandRiverview-20261224.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227495MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNNorthern-20261224.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227496MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNWideBayUnregulated-20261224.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227497MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AllgasEnergyQLD-20261224.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227498MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/QLD/PerpetualEnergy/PerpetualEnergy-SmallBusinessStandingOfferAGNNetworks-QLD-AGNBrisbaneandRiverview-20250707.json",
       "country": "AU",
       "region": "QLD",
@@ -620,6 +676,48 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-Business-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552159MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-Business-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552160MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-BusinessSaver-QLD-AGNBrisbaneandRiverview-20261014.json",
       "country": "AU",
       "region": "QLD",
@@ -660,6 +758,90 @@
         "4718"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasBusinessPlus-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552452MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasBusinessPlus-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552460MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasHomeBusiness-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552559MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasHomeBusiness-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552562MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
     }
   ]
 }

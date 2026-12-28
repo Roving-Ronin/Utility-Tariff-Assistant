@@ -13,7 +13,7 @@
         "plan_id": "ENG1207788MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2580",
           "2582",
@@ -32,7 +32,7 @@
         "plan_id": "ENG1207788MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2319",
           "2571"
@@ -49,7 +49,7 @@
         "plan_id": "ENG1207788MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2571",
           "2572",
@@ -286,7 +286,7 @@
         "plan_id": "ENG1207791MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2580",
           "2582",
@@ -305,7 +305,7 @@
         "plan_id": "ENG1207791MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2319",
           "2571"
@@ -322,7 +322,7 @@
         "plan_id": "ENG1207791MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2571",
           "2572",
@@ -1378,7 +1378,7 @@
         "plan_id": "ENG1207810MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2580",
           "2582",
@@ -1397,7 +1397,7 @@
         "plan_id": "ENG1207810MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2319",
           "2571"
@@ -1414,7 +1414,7 @@
         "plan_id": "ENG1207810MBG2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "excluded_postcodes": [
           "2571",
           "2572",
@@ -1919,6 +1919,97 @@
         "source_checked": "2026-12-28"
       }
     ],
+    "ENG1228483MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-Businessgas-NSW-JemenaCapitalRegion-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Business gas",
+        "plan_id": "ENG1228483MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-Businessgas-NSW-JemenaCoastalNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Business gas",
+        "plan_id": "ENG1228483MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2319",
+          "2571"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-Businessgas-NSW-JemenaCountryNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW ENGIE -Business gas",
+        "plan_id": "ENG1228483MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2571",
+          "2572",
+          "2573",
+          "2574",
+          "2575",
+          "2576",
+          "2577",
+          "2578",
+          "2579",
+          "2580",
+          "2582",
+          "2586",
+          "2590",
+          "2594",
+          "2663",
+          "2671",
+          "2680",
+          "2681",
+          "2700",
+          "2701",
+          "2702",
+          "2703",
+          "2705",
+          "2706",
+          "2787",
+          "2790",
+          "2794",
+          "2795",
+          "2798",
+          "2799",
+          "2800",
+          "2820",
+          "2821",
+          "2830",
+          "2831",
+          "2845",
+          "2870",
+          "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ENG1228539MRG1": [
       {
         "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-HomeBusinessFlyerGas-NSW-JemenaCapitalRegion-20261223.json",
@@ -1965,6 +2056,188 @@
         "plan": "NSW-ENGIE Home Business Flyer Gas",
         "plan_id": "ENG1228539MRG1",
         "customer_type": "residential",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2571",
+          "2572",
+          "2573",
+          "2574",
+          "2575",
+          "2576",
+          "2577",
+          "2578",
+          "2579",
+          "2580",
+          "2582",
+          "2586",
+          "2590",
+          "2594",
+          "2663",
+          "2671",
+          "2680",
+          "2681",
+          "2700",
+          "2701",
+          "2702",
+          "2703",
+          "2705",
+          "2706",
+          "2787",
+          "2790",
+          "2794",
+          "2795",
+          "2798",
+          "2799",
+          "2800",
+          "2820",
+          "2821",
+          "2830",
+          "2831",
+          "2845",
+          "2870",
+          "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1228582MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEBusinessNRMAGas-NSW-JemenaCapitalRegion-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW_ -ENGIE - Business NRMA Gas",
+        "plan_id": "ENG1228582MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEBusinessNRMAGas-NSW-JemenaCoastalNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW_ -ENGIE - Business NRMA Gas",
+        "plan_id": "ENG1228582MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2319",
+          "2571"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEBusinessNRMAGas-NSW-JemenaCountryNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW_ -ENGIE - Business NRMA Gas",
+        "plan_id": "ENG1228582MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2571",
+          "2572",
+          "2573",
+          "2574",
+          "2575",
+          "2576",
+          "2577",
+          "2578",
+          "2579",
+          "2580",
+          "2582",
+          "2586",
+          "2590",
+          "2594",
+          "2663",
+          "2671",
+          "2680",
+          "2681",
+          "2700",
+          "2701",
+          "2702",
+          "2703",
+          "2705",
+          "2706",
+          "2787",
+          "2790",
+          "2794",
+          "2795",
+          "2798",
+          "2799",
+          "2800",
+          "2820",
+          "2821",
+          "2830",
+          "2831",
+          "2845",
+          "2870",
+          "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1228729MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessFlyerGas-NSW-JemenaCapitalRegion-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Flyer Gas",
+        "plan_id": "ENG1228729MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessFlyerGas-NSW-JemenaCoastalNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Flyer Gas",
+        "plan_id": "ENG1228729MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2319",
+          "2571"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessFlyerGas-NSW-JemenaCountryNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Flyer Gas",
+        "plan_id": "ENG1228729MBG1",
+        "customer_type": "business",
         "effective_from": "2026-12-23",
         "effective_to": null,
         "excluded_postcodes": [
@@ -2097,6 +2370,194 @@
           "2845",
           "2870",
           "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1229031MBG1": [
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "ENGIE",
+        "plan": "SA _ -ENGIE Business Movers Gas",
+        "plan_id": "ENG1229031MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5120",
+          "5157",
+          "5291",
+          "5344",
+          "5352",
+          "5353",
+          "5372",
+          "5400",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMountGambier-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Mount Gambier",
+        "retailer": "ENGIE",
+        "plan": "SA _ -ENGIE Business Movers Gas",
+        "plan_id": "ENG1229031MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNPortPirie-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Port Pirie",
+        "retailer": "ENGIE",
+        "plan": "SA _ -ENGIE Business Movers Gas",
+        "plan_id": "ENG1229031MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Riverland/Murray Bridge",
+        "retailer": "ENGIE",
+        "plan": "SA _ -ENGIE Business Movers Gas",
+        "plan_id": "ENG1229031MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNWhyalla-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Whyalla",
+        "retailer": "ENGIE",
+        "plan": "SA _ -ENGIE Business Movers Gas",
+        "plan_id": "ENG1229031MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1229049MBG1": [
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "ENGIE",
+        "plan": "SA -ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229049MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5120",
+          "5157",
+          "5291",
+          "5344",
+          "5352",
+          "5353",
+          "5372",
+          "5400",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNMountGambier-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Mount Gambier",
+        "retailer": "ENGIE",
+        "plan": "SA -ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229049MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNPortPirie-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Port Pirie",
+        "retailer": "ENGIE",
+        "plan": "SA -ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229049MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Riverland/Murray Bridge",
+        "retailer": "ENGIE",
+        "plan": "SA -ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229049MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNWhyalla-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Whyalla",
+        "retailer": "ENGIE",
+        "plan": "SA -ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229049MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
         ],
         "source_checked": "2026-12-28"
       }
@@ -3135,6 +3596,100 @@
         "source_checked": "2026-12-28"
       }
     ],
+    "ENG1229138MBG1": [
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "ENGIE",
+        "plan": "SA-ENGIE Business- Flyer Gas",
+        "plan_id": "ENG1229138MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5120",
+          "5157",
+          "5291",
+          "5344",
+          "5352",
+          "5353",
+          "5372",
+          "5400",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNMountGambier-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Mount Gambier",
+        "retailer": "ENGIE",
+        "plan": "SA-ENGIE Business- Flyer Gas",
+        "plan_id": "ENG1229138MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNPortPirie-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Port Pirie",
+        "retailer": "ENGIE",
+        "plan": "SA-ENGIE Business- Flyer Gas",
+        "plan_id": "ENG1229138MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Riverland/Murray Bridge",
+        "retailer": "ENGIE",
+        "plan": "SA-ENGIE Business- Flyer Gas",
+        "plan_id": "ENG1229138MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNWhyalla-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Whyalla",
+        "retailer": "ENGIE",
+        "plan": "SA-ENGIE Business- Flyer Gas",
+        "plan_id": "ENG1229138MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ENG1229149MRG1": [
       {
         "file": "plans/AU/Gas/SA/ENGIE/ENGIE-HomeBusinessFlyerGas-SA-AGNMetroBarossaPeterborough-20261223.json",
@@ -3275,6 +3830,282 @@
         "plan": "NSW_ENGIE_Gas",
         "plan_id": "ENG1229189MRG1",
         "customer_type": "residential",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2571",
+          "2572",
+          "2573",
+          "2574",
+          "2575",
+          "2576",
+          "2577",
+          "2578",
+          "2579",
+          "2580",
+          "2582",
+          "2586",
+          "2590",
+          "2594",
+          "2663",
+          "2671",
+          "2680",
+          "2681",
+          "2700",
+          "2701",
+          "2702",
+          "2703",
+          "2705",
+          "2706",
+          "2787",
+          "2790",
+          "2794",
+          "2795",
+          "2798",
+          "2799",
+          "2800",
+          "2820",
+          "2821",
+          "2830",
+          "2831",
+          "2845",
+          "2870",
+          "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1229237MBG1": [
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMetroBarossaPeterborough-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Business_gas",
+        "plan_id": "ENG1229237MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5120",
+          "5157",
+          "5291",
+          "5344",
+          "5352",
+          "5353",
+          "5372",
+          "5400",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMountGambier-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Mount Gambier",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Business_gas",
+        "plan_id": "ENG1229237MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNPortPirie-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Port Pirie",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Business_gas",
+        "plan_id": "ENG1229237MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNRiverlandMurrayBridge-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Riverland/Murray Bridge",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Business_gas",
+        "plan_id": "ENG1229237MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNWhyalla-20261223.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Whyalla",
+        "retailer": "ENGIE",
+        "plan": "SA ENGIE-Business_gas",
+        "plan_id": "ENG1229237MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5344",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1229402MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessMoversGas-NSW-JemenaCapitalRegion-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Movers Gas",
+        "plan_id": "ENG1229402MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessMoversGas-NSW-JemenaCoastalNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Movers Gas",
+        "plan_id": "ENG1229402MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2319",
+          "2571"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessMoversGas-NSW-JemenaCountryNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE Business Movers Gas",
+        "plan_id": "ENG1229402MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2571",
+          "2572",
+          "2573",
+          "2574",
+          "2575",
+          "2576",
+          "2577",
+          "2578",
+          "2579",
+          "2580",
+          "2582",
+          "2586",
+          "2590",
+          "2594",
+          "2663",
+          "2671",
+          "2680",
+          "2681",
+          "2700",
+          "2701",
+          "2702",
+          "2703",
+          "2705",
+          "2706",
+          "2787",
+          "2790",
+          "2794",
+          "2795",
+          "2798",
+          "2799",
+          "2800",
+          "2820",
+          "2821",
+          "2830",
+          "2831",
+          "2845",
+          "2870",
+          "2871"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ENG1229445MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessEverydayGas-NSW-JemenaCapitalRegion-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229445MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2580",
+          "2582",
+          "2586",
+          "2594"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessEverydayGas-NSW-JemenaCoastalNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229445MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-23",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2319",
+          "2571"
+        ],
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/ENGIE/ENGIE-BusinessEverydayGas-NSW-JemenaCountryNetwork-20261223.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "ENGIE",
+        "plan": "NSW-ENGIE - Business Everyday Gas",
+        "plan_id": "ENG1229445MBG1",
+        "customer_type": "business",
         "effective_from": "2026-12-23",
         "effective_to": null,
         "excluded_postcodes": [

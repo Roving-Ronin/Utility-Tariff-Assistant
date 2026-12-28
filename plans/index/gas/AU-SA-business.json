@@ -282,6 +282,374 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "ENGIE",
+      "plan": "SA -ENGIE - Business Everyday Gas",
+      "plan_id": "ENG1229049MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNMountGambier-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "ENGIE",
+      "plan": "SA -ENGIE - Business Everyday Gas",
+      "plan_id": "ENG1229049MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNPortPirie-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "ENGIE",
+      "plan": "SA -ENGIE - Business Everyday Gas",
+      "plan_id": "ENG1229049MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "ENGIE",
+      "plan": "SA -ENGIE - Business Everyday Gas",
+      "plan_id": "ENG1229049MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessEverydayGas-SA-AGNWhyalla-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "ENGIE",
+      "plan": "SA -ENGIE - Business Everyday Gas",
+      "plan_id": "ENG1229049MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMetroBarossaPeterborough-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "ENGIE",
+      "plan": "SA ENGIE-Business_gas",
+      "plan_id": "ENG1229237MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMountGambier-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "ENGIE",
+      "plan": "SA ENGIE-Business_gas",
+      "plan_id": "ENG1229237MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNPortPirie-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "ENGIE",
+      "plan": "SA ENGIE-Business_gas",
+      "plan_id": "ENG1229237MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNRiverlandMurrayBridge-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "ENGIE",
+      "plan": "SA ENGIE-Business_gas",
+      "plan_id": "ENG1229237MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNWhyalla-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "ENGIE",
+      "plan": "SA ENGIE-Business_gas",
+      "plan_id": "ENG1229237MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "ENGIE",
+      "plan": "SA _ -ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMountGambier-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "ENGIE",
+      "plan": "SA _ -ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNPortPirie-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "ENGIE",
+      "plan": "SA _ -ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "ENGIE",
+      "plan": "SA _ -ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNWhyalla-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "ENGIE",
+      "plan": "SA _ -ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "ENGIE",
+      "plan": "SA-ENGIE Business- Flyer Gas",
+      "plan_id": "ENG1229138MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNMountGambier-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "ENGIE",
+      "plan": "SA-ENGIE Business- Flyer Gas",
+      "plan_id": "ENG1229138MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNPortPirie-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "ENGIE",
+      "plan": "SA-ENGIE Business- Flyer Gas",
+      "plan_id": "ENG1229138MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "ENGIE",
+      "plan": "SA-ENGIE Business- Flyer Gas",
+      "plan_id": "ENG1229138MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessFlyerGas-SA-AGNWhyalla-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "ENGIE",
+      "plan": "SA-ENGIE Business- Flyer Gas",
+      "plan_id": "ENG1229138MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/SA/EnergyAustralia/EnergyAustralia-BusinessBalancePlan12-SA-AGNMetroBarossaPeterborough-20261001.json",
       "country": "AU",
       "region": "SA",
@@ -385,6 +753,40 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-Basic-LUM538764MBG22-SA-AGNMetroBarossaPeterborough-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Lumo Basic",
+      "plan_id": "LUM538764MBG22",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM19142SBG14-SA-AGNMetroBarossaPeterborough-20260901.json",
       "country": "AU",
       "region": "SA",
@@ -417,6 +819,40 @@
         "5609"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/SA/LumoEnergySA/LumoEnergySA-StandingOffer-LUM19142SBG15-SA-AGNMetroBarossaPeterborough-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Lumo Energy (SA)",
+      "plan": "Standing Offer",
+      "plan_id": "LUM19142SBG15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessAffinityVariableOngoing3POnly-SA-AGNMetroBarossaPeterborough-20261201.json",
@@ -614,6 +1050,71 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNMetroBarossaPeterborough-20261224.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227500MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNMountGambier-20261224.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227500MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNPortPirie-20261224.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227500MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNRiverlandMurrayBridge-20261224.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227500MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNWhyalla-20261224.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227500MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/SA/PerpetualEnergy/PerpetualEnergy-SmallBusinessStandingOfferAGNAdelaideNet-SA-AGNMetroBarossaPeterborough-20250707.json",
       "country": "AU",
       "region": "SA",
@@ -728,6 +1229,40 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-Business-SA-AGNMetroBarossaPeterborough-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552157MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-BusinessSaver-SA-AGNMetroBarossaPeterborough-20261014.json",
       "country": "AU",
       "region": "SA",
@@ -760,6 +1295,74 @@
         "5609"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasBusinessPlus-SA-AGNMetroBarossaPeterborough-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552459MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasHomeBusiness-SA-AGNMetroBarossaPeterborough-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552563MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5005",
+        "5110",
+        "5120",
+        "5253",
+        "5290",
+        "5291",
+        "5343",
+        "5344",
+        "5352",
+        "5353",
+        "5355",
+        "5372",
+        "5400",
+        "5422",
+        "5501",
+        "5540",
+        "5600",
+        "5608",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
     }
   ]
 }
