@@ -330,6 +330,151 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "ORI1133177MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133177MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133179MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133179MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133180MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133180MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133183MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133183MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133184MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133184MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133187MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133187MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133189MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133189MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133192MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133192MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133194MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133194MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ORI1133195MRG3": [
       {
         "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-JemenaCapitalRegion-20261001.json",
@@ -341,7 +486,7 @@
         "plan_id": "ORI1133195MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -354,7 +499,7 @@
         "plan_id": "ORI1133195MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -367,8 +512,94 @@
         "plan_id": "ORI1133195MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133195MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133195MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133195MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133195MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133200MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133200MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133203MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133203MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133206MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Comparable",
+        "plan_id": "ORI1133206MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133236MRG2": [
@@ -397,8 +628,23 @@
         "plan_id": "ORI1133237MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133237MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133237MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133247MRG3": [
@@ -479,11 +725,29 @@
         "plan_id": "ORI1133250MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2661"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133250MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133250MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133253MRG3": [
@@ -497,7 +761,7 @@
         "plan_id": "ORI1133253MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -510,7 +774,7 @@
         "plan_id": "ORI1133253MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -523,8 +787,49 @@
         "plan_id": "ORI1133253MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133253MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133253MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133253MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133253MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133255MRG3": [
@@ -538,12 +843,31 @@
         "plan_id": "ORI1133255MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "4052",
           "4344"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133255MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133255MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133258MRG3": [
@@ -557,8 +881,23 @@
         "plan_id": "ORI1133258MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133258MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133258MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133261MRG3": [
@@ -572,8 +911,23 @@
         "plan_id": "ORI1133261MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133261MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133261MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133266MRG3": [
@@ -587,8 +941,23 @@
         "plan_id": "ORI1133266MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133266MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133266MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133267MRG2": [
@@ -617,8 +986,56 @@
         "plan_id": "ORI1133268MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133268MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133268MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133271MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133271MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133272MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133272MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133273MRG3": [
@@ -632,8 +1049,102 @@
         "plan_id": "ORI1133273MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133273MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133273MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133274MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133274MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133276MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare Club",
+        "plan_id": "ORI1133276MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133297MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133297MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133301MRG6": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133301MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133303MRG6": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133303MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133307MRG3": [
@@ -647,8 +1158,38 @@
         "plan_id": "ORI1133307MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133307MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133307MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133308MRG6": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133308MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133309MRG3": [
@@ -729,8 +1270,23 @@
         "plan_id": "ORI1133311MRG5",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133311MRG6": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133311MRG6",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133312MRG3": [
@@ -744,7 +1300,7 @@
         "plan_id": "ORI1133312MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -757,7 +1313,7 @@
         "plan_id": "ORI1133312MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -770,8 +1326,49 @@
         "plan_id": "ORI1133312MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133312MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133312MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133312MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133312MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133315MRG3": [
@@ -785,11 +1382,107 @@
         "plan_id": "ORI1133315MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133315MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133315MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133317MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133317MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133318MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133318MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133319MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133319MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133320MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133320MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133321MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+        "plan_id": "ORI1133321MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133414MRG3": [
@@ -803,11 +1496,29 @@
         "plan_id": "ORI1133414MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2661"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133414MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133414MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133415MRG3": [
@@ -821,12 +1532,31 @@
         "plan_id": "ORI1133415MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "4052",
           "4344"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133415MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133415MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133416MRG3": [
@@ -840,8 +1570,23 @@
         "plan_id": "ORI1133416MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133416MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133416MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133417MRG3": [
@@ -855,11 +1600,29 @@
         "plan_id": "ORI1133417MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1133417MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133417MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133419MRG3": [
@@ -873,8 +1636,23 @@
         "plan_id": "ORI1133419MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133419MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133419MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133421MRG3": [
@@ -888,8 +1666,23 @@
         "plan_id": "ORI1133421MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133421MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133421MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133426MRG3": [
@@ -903,8 +1696,23 @@
         "plan_id": "ORI1133426MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133426MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133426MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133427MRG2": [
@@ -922,6 +1730,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ORI1133428MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133428MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ORI1133431MRG3": [
       {
         "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNBombalaandCooma-20261001.json",
@@ -933,8 +1756,23 @@
         "plan_id": "ORI1133431MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133431MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133431MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133433MRG3": [
@@ -948,8 +1786,23 @@
         "plan_id": "ORI1133433MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133433MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133433MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133434MRG3": [
@@ -1030,8 +1883,23 @@
         "plan_id": "ORI1133436MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133436MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133436MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133437MRG3": [
@@ -1045,7 +1913,7 @@
         "plan_id": "ORI1133437MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1058,7 +1926,7 @@
         "plan_id": "ORI1133437MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1071,8 +1939,49 @@
         "plan_id": "ORI1133437MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133437MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133437MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133437MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133437MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1133439MRG3": [
@@ -1086,8 +1995,131 @@
         "plan_id": "ORI1133439MRG3",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1133439MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Go Switch",
+        "plan_id": "ORI1133439MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133626MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133626MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133628MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133628MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133630MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133630MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133636MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133636MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133638MRG4": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133638MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133641MRG5": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133641MRG5",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1133644MRG4": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI1133644MRG4",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165369MRG1": [
@@ -1101,8 +2133,23 @@
         "plan_id": "ORI1165369MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165369MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165369MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165378MRG1": [
@@ -1116,8 +2163,23 @@
         "plan_id": "ORI1165378MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165378MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165378MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165379MRG1": [
@@ -1131,8 +2193,23 @@
         "plan_id": "ORI1165379MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165379MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165379MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165381MRG1": [
@@ -1146,11 +2223,29 @@
         "plan_id": "ORI1165381MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1165381MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165381MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165388MRG1": [
@@ -1164,8 +2259,23 @@
         "plan_id": "ORI1165388MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165388MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNNorthern-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165388MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165390MRG1": [
@@ -1261,8 +2371,23 @@
         "plan_id": "ORI1165398MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165398MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165398MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165407MRG1": [
@@ -1276,8 +2401,23 @@
         "plan_id": "ORI1165407MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165407MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNWideBayUnregulated-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165407MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165410MRG1": [
@@ -1291,8 +2431,23 @@
         "plan_id": "ORI1165410MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165410MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165410MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165411MRG1": [
@@ -1306,8 +2461,23 @@
         "plan_id": "ORI1165411MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165411MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AllgasEnergyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165411MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165413MRG1": [
@@ -1321,8 +2491,23 @@
         "plan_id": "ORI1165413MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165413MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165413MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165422MRG1": [
@@ -1336,8 +2521,23 @@
         "plan_id": "ORI1165422MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165422MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165422MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165424MRG1": [
@@ -1351,11 +2551,29 @@
         "plan_id": "ORI1165424MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1165424MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNMurrayValleyNSW-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165424MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165444MRG1": [
@@ -1369,11 +2587,29 @@
         "plan_id": "ORI1165444MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2661"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1165444MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165444MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165448MRG1": [
@@ -1387,8 +2623,23 @@
         "plan_id": "ORI1165448MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165448MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AllgasEnergyQLD-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165448MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165452MRG1": [
@@ -1402,7 +2653,7 @@
         "plan_id": "ORI1165452MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1415,7 +2666,7 @@
         "plan_id": "ORI1165452MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1428,8 +2679,49 @@
         "plan_id": "ORI1165452MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165452MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165452MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165452MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1165452MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165475MRG1": [
@@ -1443,7 +2735,7 @@
         "plan_id": "ORI1165475MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1456,7 +2748,7 @@
         "plan_id": "ORI1165475MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -1469,8 +2761,49 @@
         "plan_id": "ORI1165475MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165475MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165475MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165475MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165475MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165478MRG1": [
@@ -1484,11 +2817,29 @@
         "plan_id": "ORI1165478MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2661"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1165478MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165478MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1165482MRG1": [
@@ -1517,8 +2868,23 @@
         "plan_id": "ORI1165495MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1165495MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1165495MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202304MRG1": [
@@ -1532,8 +2898,23 @@
         "plan_id": "ORI1202304MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202304MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202304MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202339MRG1": [
@@ -1547,12 +2928,31 @@
         "plan_id": "ORI1202339MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "4052",
           "4344"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1202339MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202339MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202344MRG1": [
@@ -1566,8 +2966,23 @@
         "plan_id": "ORI1202344MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202344MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNAlbury-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202344MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202346MRG1": [
@@ -1581,8 +2996,23 @@
         "plan_id": "ORI1202346MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202346MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNBombalaandCooma-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202346MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202348MRG1": [
@@ -1611,8 +3041,23 @@
         "plan_id": "ORI1202353MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202353MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+        "plan_id": "ORI1202353MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202354MRG1": [
@@ -1693,8 +3138,23 @@
         "plan_id": "ORI1202360MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202360MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1202360MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202369MRG1": [
@@ -1708,12 +3168,31 @@
         "plan_id": "ORI1202369MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "4052",
           "4344"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI1202369MRG2": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1202369MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202370MRG1": [
@@ -1727,8 +3206,23 @@
         "plan_id": "ORI1202370MRG1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI1202370MRG2": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+        "plan_id": "ORI1202370MRG2",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI1202426MRG1": [
@@ -2413,6 +3907,24 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ORI909060MRG10": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909060MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ORI909060MRG9": [
       {
         "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261001.json",
@@ -2424,11 +3936,26 @@
         "plan_id": "ORI909060MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "2661"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI909061MRG10": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNWaggaWagga-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909061MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI909061MRG9": [
@@ -2442,8 +3969,23 @@
         "plan_id": "ORI909061MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI909062MRG10": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-CentralRangesPipelineTamworth-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909062MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI909063MRG7": [
@@ -2457,12 +3999,72 @@
         "plan_id": "ORI909063MRG7",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "excluded_postcodes": [
           "4052",
           "4344"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ORI909063MRG8": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNBrisbaneandRiverview-20261217.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909063MRG8",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI909069MRG10": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-JemenaCapitalRegion-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909069MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-JemenaCoastalNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909069MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-JemenaCountryNetwork-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909069MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI909069MRG9": [
@@ -2476,7 +4078,7 @@
         "plan_id": "ORI909069MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -2489,7 +4091,7 @@
         "plan_id": "ORI909069MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       },
       {
@@ -2502,8 +4104,23 @@
         "plan_id": "ORI909069MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ORI909070MRG10": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-NSW-AGNAdelongGundagaiandTumut-20261217.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+        "plan_id": "ORI909070MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-17",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ORI909070MRG9": [
@@ -2517,7 +4134,7 @@
         "plan_id": "ORI909070MRG9",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-16",
         "source_checked": "2026-12-10"
       }
     ],

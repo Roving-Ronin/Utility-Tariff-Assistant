@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Brisbane and Riverview",
+  "retailer": "Red Energy",
+  "plan": "Red Rotary D9815",
+  "plan_id": "RED899441MRG10",
+  "customer_type": "residential",
+  "effective_from": "2026-12-15",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=RED899441MRG10",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.86075,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 8.2,
+            "rate": 0.07359
+          },
+          {
+            "up_to_mj": 27.4,
+            "rate": 0.05269
+          },
+          {
+            "rate": 0.04081
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan RED899441MRG10@EME; charges include GST (CDR ex GST x1.1). Incentive: Contributions to Rotary D9815. Fees: CONNECTION, DISCONNECTION.",
+  "excluded_postcodes": [
+    "4029",
+    "4052",
+    "4072",
+    "4344",
+    "4347",
+    "4551"
+  ]
+}

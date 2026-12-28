@@ -1,0 +1,54 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "NSW",
+  "dnsp": "Jemena - Capital Region",
+  "retailer": "EnergyAustralia",
+  "plan": "Rate Fix",
+  "plan_id": "ENE681355MRG14",
+  "customer_type": "residential",
+  "effective_from": "2026-12-22",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENE681355MRG14",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.9823,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 20.712,
+            "rate": 0.0638
+          },
+          {
+            "up_to_mj": 41.096,
+            "rate": 0.0451
+          },
+          {
+            "rate": 0.0418
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENE681355MRG14@EME; charges include GST (CDR ex GST x1.1). Discount: Guaranteed discount (guaranteed, percentOfBill 0.18). Fees: DISCONNECTION, RECONNECTION, CONNECTION, LATE_PAYMENT."
+}

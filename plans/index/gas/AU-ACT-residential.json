@@ -301,6 +301,91 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-BCNA-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red BCNA",
+      "plan_id": "RED552701MRG17",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-LivingEnergy-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Living Energy",
+      "plan_id": "RED552127MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasPlan-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan",
+      "plan_id": "RED552288MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasPlanBundled-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan Bundled",
+      "plan_id": "RED552375MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-RotaryD9815-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815",
+      "plan_id": "RED899414MRG10",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-RotaryD9815Saver-ACT-EvoenergyACT-20261014.json",
       "country": "AU",
       "region": "ACT",

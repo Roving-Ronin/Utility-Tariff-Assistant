@@ -69,6 +69,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552114MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNBombalaandCooma-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552114MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552115MBG13": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BusinessSaver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261014.json",
@@ -97,6 +112,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552116MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552116MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552117MBG13": [
@@ -132,6 +162,24 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552118MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552118MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552119MRG14": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261014.json",
@@ -147,6 +195,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552119MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552119MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552120MRG14": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-AGNAdelongGundagaiandTumut-20261014.json",
@@ -160,6 +223,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552120MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552120MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552121MBG13": [
@@ -222,6 +300,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552124MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552124MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552125MBG13": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BusinessSaver-NSW-CentralRangesPipelineTamworth-20261014.json",
@@ -252,6 +345,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552126MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNAlbury-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552126MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552127MRG15": [
       {
         "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-LivingEnergySaver-ACT-EvoenergyACT-20261014.json",
@@ -269,6 +377,25 @@
           "2620"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED552127MRG16": [
+      {
+        "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-LivingEnergy-ACT-EvoenergyACT-20261215.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552127MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552128MBG13": [
@@ -301,6 +428,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552129MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552129MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552150MBG13": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BusinessSaver-NSW-EvoenergyQueanbeyan-20261014.json",
@@ -329,6 +471,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552151MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552151MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552152MRG15": [
@@ -367,6 +524,42 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552152MRG16": [
+      {
+        "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-LivingEnergy-SA-AGNMetroBarossaPeterborough-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552152MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552153MRG14": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-JemenaCountryNetwork-20261014.json",
@@ -380,6 +573,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552153MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552153MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552154MBG13": [
@@ -420,6 +628,29 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552155MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergy-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552155MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552156MRG14": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergySaver-NSW-EvoenergyQueanbeyan-20261014.json",
@@ -433,6 +664,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552156MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-LivingEnergy-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552156MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552157MBG14": [
@@ -492,6 +738,29 @@
           "4551"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED552158MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergy-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Living Energy",
+        "plan_id": "RED552158MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552159MBG14": [
@@ -555,6 +824,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552284MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552284MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552285MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-JemenaCoastalNetwork-20261014.json",
@@ -568,6 +852,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552285MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552285MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552286MRG15": [
@@ -585,6 +884,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552286MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552286MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552287MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-AGNBombalaandCooma-20261014.json",
@@ -598,6 +912,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552287MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNBombalaandCooma-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552287MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552288MRG16": [
@@ -619,6 +948,25 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552288MRG18": [
+      {
+        "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasPlan-ACT-EvoenergyACT-20261215.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552288MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552289MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-AGNWaggaWagga-20261014.json",
@@ -637,6 +985,24 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552289MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552289MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552290MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-AGNAlbury-20261014.json",
@@ -650,6 +1016,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552290MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNAlbury-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552290MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552291MRG15": [
@@ -667,6 +1048,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552291MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552291MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552301MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-AllgasEnergyNSW-20261014.json",
@@ -682,6 +1078,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552301MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552301MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552302MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-JemenaCountryNetwork-20261014.json",
@@ -695,6 +1106,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552302MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552302MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552303MRG16": [
@@ -718,6 +1144,29 @@
           "4551"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED552303MRG18": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlan-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552303MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552304MRG18": [
@@ -756,6 +1205,42 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552304MRG20": [
+      {
+        "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasPlan-SA-AGNMetroBarossaPeterborough-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552304MRG20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552305MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-CentralRangesPipelineTamworth-20261014.json",
@@ -771,6 +1256,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552305MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552305MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552306MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaver-NSW-EvoenergyQueanbeyan-20261014.json",
@@ -784,6 +1284,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552306MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlan-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552306MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552307MRG16": [
@@ -809,6 +1324,29 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552307MRG18": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlan-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan",
+        "plan_id": "RED552307MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552367MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-JemenaCoastalNetwork-20261014.json",
@@ -822,6 +1360,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552367MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552367MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552368MRG15": [
@@ -839,6 +1392,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552368MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552368MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552369MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-AGNBombalaandCooma-20261014.json",
@@ -852,6 +1420,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552369MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNBombalaandCooma-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552369MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552370MRG15": [
@@ -869,6 +1452,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552370MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552370MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552371MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-AGNAlbury-20261014.json",
@@ -884,6 +1482,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552371MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNAlbury-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552371MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552372MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-AGNAdelongGundagaiandTumut-20261014.json",
@@ -897,6 +1510,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552372MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552372MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552373MRG15": [
@@ -917,6 +1545,24 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552373MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552373MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552374MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-AllgasEnergyNSW-20261014.json",
@@ -930,6 +1576,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552374MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552374MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552375MRG16": [
@@ -949,6 +1610,25 @@
           "2620"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED552375MRG18": [
+      {
+        "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasPlanBundled-ACT-EvoenergyACT-20261215.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552375MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552385MRG18": [
@@ -987,6 +1667,42 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552385MRG20": [
+      {
+        "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-QantasPlanBundled-SA-AGNMetroBarossaPeterborough-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552385MRG20",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552386MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-CentralRangesPipelineTamworth-20261014.json",
@@ -1000,6 +1716,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552386MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552386MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552387MRG15": [
@@ -1017,6 +1748,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED552387MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552387MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552388MRG15": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasRedSaverBundled-NSW-EvoenergyQueanbeyan-20261014.json",
@@ -1030,6 +1776,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED552388MRG17": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-QantasPlanBundled-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552388MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552389MRG16": [
@@ -1055,6 +1816,29 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552389MRG18": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlanBundled-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552389MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED552390MRG16": [
       {
         "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSaverBundled-QLD-AllgasEnergyQLD-20261014.json",
@@ -1076,6 +1860,29 @@
           "4718"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED552390MRG18": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlanBundled-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Plan Bundled",
+        "plan_id": "RED552390MRG18",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED552450MBG15": [
@@ -1616,6 +2423,428 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED552698MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNAlbury-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552698MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552699MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552699MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552700MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552700MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552701MRG17": [
+      {
+        "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-BCNA-ACT-EvoenergyACT-20261215.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552701MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552702MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNBombalaandCooma-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552702MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552703MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552703MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552704MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552704MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552705MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552705MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552706MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552706MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552707MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552707MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552718MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552718MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552719MRG17": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-BCNA-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552719MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552720MRG16": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-BCNA-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552720MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552721MRG17": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-BCNA-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552721MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552722MRG17": [
+      {
+        "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-BCNA-SA-AGNMetroBarossaPeterborough-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Red Energy",
+        "plan": "Red BCNA",
+        "plan_id": "RED552722MRG17",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552781MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552781MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552782MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AGNBombalaandCooma-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552782MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552783MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552783MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552784MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552784MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552786MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552786MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552787MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552787MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552788MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552788MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552789MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552789MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552790MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552790MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED552791MRG15": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-TarongaFlex-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red Taronga Flex",
+        "plan_id": "RED552791MRG15",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED636154MRG15": [
       {
         "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySolarSaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -1685,6 +2914,29 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED689571MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolar-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Solar",
+        "plan_id": "RED689571MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED689586MRG14": [
       {
         "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaverBundled-QLD-AllgasEnergyQLD-20261014.json",
@@ -1706,6 +2958,29 @@
           "4718"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED689586MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolarBundled-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Solar Bundled",
+        "plan_id": "RED689586MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED689592MRG14": [
@@ -1731,6 +3006,29 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED689592MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolarBundled-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Solar Bundled",
+        "plan_id": "RED689592MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED689615MRG14": [
       {
         "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasRedSolarSaver-QLD-AllgasEnergyQLD-20261014.json",
@@ -1752,6 +3050,29 @@
           "4718"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED689615MRG16": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolar-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Qantas Solar",
+        "plan_id": "RED689615MRG16",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": "2027-01-13",
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899372MRG8": [
@@ -1784,6 +3105,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED899374MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AGNAdelongGundagaiandTumut-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899374MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED899383MRG8": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261014.json",
@@ -1797,6 +3133,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED899383MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899383MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899390MRG8": [
@@ -1814,6 +3165,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED899390MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-EvoenergyQueanbeyan-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899390MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED899395MRG8": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-JemenaCountryNetwork-20261014.json",
@@ -1827,6 +3193,44 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED899395MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899395MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED899403MRG10": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815-QLD-AllgasEnergyQLD-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899403MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4334",
+          "4350",
+          "4352",
+          "4356",
+          "4401",
+          "4718"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899403MRG9": [
@@ -1867,6 +3271,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED899404MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AGNMurrayValleyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899404MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED899409MRG8": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-AllgasEnergyNSW-20261014.json",
@@ -1880,6 +3299,40 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED899409MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AllgasEnergyNSW-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899409MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED899414MRG10": [
+      {
+        "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-RotaryD9815-ACT-EvoenergyACT-20261215.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899414MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2616",
+          "2620"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899414MRG9": [
@@ -1914,6 +3367,44 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED899425MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899425MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED899441MRG10": [
+      {
+        "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815-QLD-AGNBrisbaneandRiverview-20261215.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899441MRG10",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4029",
+          "4052",
+          "4072",
+          "4344",
+          "4347",
+          "4551"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899441MRG9": [
@@ -1957,6 +3448,24 @@
         "source_checked": "2026-12-14"
       }
     ],
+    "RED899444MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AGNWaggaWagga-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899444MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED899452MRG8": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-JemenaCoastalNetwork-20261014.json",
@@ -1972,6 +3481,21 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "RED899452MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-JemenaCoastalNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899452MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "RED899461MRG8": [
       {
         "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815Saver-NSW-AGNAlbury-20261014.json",
@@ -1985,6 +3509,21 @@
         "effective_from": "2026-10-14",
         "effective_to": "2026-12-15",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "RED899461MRG9": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-RotaryD9815-NSW-AGNAlbury-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899461MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "RED899464MRG8": [
@@ -2021,6 +3560,72 @@
           "5609"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "RED899464MRG9": [
+      {
+        "file": "plans/AU/Gas/SA/RedEnergy/RedEnergy-RotaryD9815-SA-AGNMetroBarossaPeterborough-20261215.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Red Energy",
+        "plan": "Red Rotary D9815",
+        "plan_id": "RED899464MRG9",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "5005",
+          "5110",
+          "5120",
+          "5253",
+          "5290",
+          "5291",
+          "5343",
+          "5344",
+          "5352",
+          "5353",
+          "5355",
+          "5372",
+          "5400",
+          "5422",
+          "5501",
+          "5540",
+          "5600",
+          "5608",
+          "5609"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED95253SRG13": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-StandingOffer-NSW-JemenaCountryNetwork-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED95253SRG13",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "RED95261SRG12": [
+      {
+        "file": "plans/AU/Gas/NSW/RedEnergy/RedEnergy-StandingOffer-NSW-CentralRangesPipelineTamworth-20261215.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Red Energy",
+        "plan": "Standing Offer",
+        "plan_id": "RED95261SRG12",
+        "customer_type": "residential",
+        "effective_from": "2026-12-15",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ]
   }
