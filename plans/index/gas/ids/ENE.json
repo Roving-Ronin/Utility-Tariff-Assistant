@@ -803,8 +803,23 @@
         "plan_id": "ENE379600MRG28",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE379600MRG29": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-EvoenergyQueanbeyan-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379600MRG29",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379605MRG28": [
@@ -818,7 +833,7 @@
         "plan_id": "ENE379605MRG28",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
       },
       {
@@ -831,8 +846,36 @@
         "plan_id": "ENE379605MRG28",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE379605MRG29": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-JemenaCapitalRegion-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379605MRG29",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-JemenaCountryNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379605MRG29",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379611MRG29": [
@@ -846,11 +889,29 @@
         "plan_id": "ENE379611MRG29",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ENE379611MRG30": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-AGNMurrayValleyNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379611MRG30",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379614MRG28": [
@@ -864,8 +925,23 @@
         "plan_id": "ENE379614MRG28",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE379614MRG29": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-JemenaCoastalNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379614MRG29",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379615MRG29": [
@@ -879,8 +955,23 @@
         "plan_id": "ENE379615MRG29",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE379615MRG30": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-AGNAlbury-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379615MRG30",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379634MRG29": [
@@ -894,8 +985,23 @@
         "plan_id": "ENE379634MRG29",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE379634MRG30": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-FlexiPlan-NSW-AGNNorthNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN North (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "Flexi Plan",
+        "plan_id": "ENE379634MRG30",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE379832MRG26": [
@@ -1226,7 +1332,7 @@
         "plan_id": "ENE681355MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
       },
       {
@@ -1239,8 +1345,36 @@
         "plan_id": "ENE681355MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681355MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-JemenaCapitalRegion-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681355MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-JemenaCountryNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681355MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681362MRG13": [
@@ -1254,11 +1388,29 @@
         "plan_id": "ENE681362MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ENE681362MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-AGNMurrayValleyNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681362MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681363MRG13": [
@@ -1272,8 +1424,23 @@
         "plan_id": "ENE681363MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681363MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-AGNNorthNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN North (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681363MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681366MRG13": [
@@ -1287,8 +1454,23 @@
         "plan_id": "ENE681366MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681366MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-JemenaCoastalNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681366MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681368MRG13": [
@@ -1302,8 +1484,23 @@
         "plan_id": "ENE681368MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681368MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-EvoenergyQueanbeyan-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681368MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681373MRG13": [
@@ -1317,8 +1514,23 @@
         "plan_id": "ENE681373MRG13",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE681373MRG14": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-RateFix-NSW-AGNAlbury-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "EnergyAustralia",
+        "plan": "Rate Fix",
+        "plan_id": "ENE681373MRG14",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE681815MRG10": [
@@ -1387,11 +1599,29 @@
         "plan_id": "ENE831698MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "excluded_postcodes": [
           "2644"
         ],
         "source_checked": "2026-12-14"
+      }
+    ],
+    "ENE831698MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-AGNMurrayValleyNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831698MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE831699MRG10": [
@@ -1405,8 +1635,23 @@
         "plan_id": "ENE831699MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE831699MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-AGNNorthNSW-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN North (NSW)",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831699MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE831712MRG10": [
@@ -1420,8 +1665,23 @@
         "plan_id": "ENE831712MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE831712MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-JemenaCoastalNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831712MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE831720MRG10": [
@@ -1435,8 +1695,23 @@
         "plan_id": "ENE831720MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE831720MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-AGNAlbury-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831720MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE831727MRG10": [
@@ -1450,8 +1725,23 @@
         "plan_id": "ENE831727MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE831727MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-EvoenergyQueanbeyan-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831727MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE831732MRG10": [
@@ -1465,7 +1755,7 @@
         "plan_id": "ENE831732MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
       },
       {
@@ -1478,8 +1768,36 @@
         "plan_id": "ENE831732MRG10",
         "customer_type": "residential",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-21",
         "source_checked": "2026-12-10"
+      }
+    ],
+    "ENE831732MRG11": [
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-JemenaCapitalRegion-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831732MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/EnergyAustralia/EnergyAustralia-SeniorsOffer-NSW-JemenaCountryNetwork-20261222.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "EnergyAustralia",
+        "plan": "NSW Seniors Offer",
+        "plan_id": "ENE831732MRG11",
+        "customer_type": "residential",
+        "effective_from": "2026-12-22",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
       }
     ],
     "ENE996121MRG5": [

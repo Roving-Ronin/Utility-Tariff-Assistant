@@ -592,12 +592,29 @@
       "plan_id": "ORI1202339MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "excluded_postcodes": [
         "4052",
         "4344"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+      "plan_id": "ORI1202339MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNNorthern-20261005.json",
@@ -609,8 +626,21 @@
       "plan_id": "ORI1165388MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+      "plan_id": "ORI1165388MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNWideBayUnregulated-20261005.json",
@@ -622,8 +652,21 @@
       "plan_id": "ORI1165398MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+      "plan_id": "ORI1165398MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AllgasEnergyQLD-20261005.json",
@@ -635,8 +678,77 @@
       "plan_id": "ORI1165448MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Cheap Bills",
+      "plan_id": "ORI1165448MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Comparable",
+      "plan_id": "ORI1133183MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Comparable",
+      "plan_id": "ORI1133180MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Comparable",
+      "plan_id": "ORI1133206MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparable-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Comparable",
+      "plan_id": "ORI1133194MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNBrisbaneandRiverview-20261001.json",
@@ -648,12 +760,29 @@
       "plan_id": "ORI1133255MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "excluded_postcodes": [
         "4052",
         "4344"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare Club",
+      "plan_id": "ORI1133255MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNNorthern-20261001.json",
@@ -665,8 +794,21 @@
       "plan_id": "ORI1133268MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare Club",
+      "plan_id": "ORI1133268MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNWideBayUnregulated-20261001.json",
@@ -678,8 +820,21 @@
       "plan_id": "ORI1133261MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare Club",
+      "plan_id": "ORI1133261MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AllgasEnergyQLD-20261001.json",
@@ -691,8 +846,64 @@
       "plan_id": "ORI1133273MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingCompareClub-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare Club",
+      "plan_id": "ORI1133273MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+      "plan_id": "ORI1133301MRG6",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+      "plan_id": "ORI1133303MRG6",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+      "plan_id": "ORI1133308MRG6",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AllgasEnergyQLD-20261001.json",
@@ -704,8 +915,21 @@
       "plan_id": "ORI1133311MRG5",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingComparetheMarket-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+      "plan_id": "ORI1133311MRG6",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNBrisbaneandRiverview-20261005.json",
@@ -717,12 +941,29 @@
       "plan_id": "ORI1202369MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "excluded_postcodes": [
         "4052",
         "4344"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+      "plan_id": "ORI1202369MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNNorthern-20261005.json",
@@ -734,8 +975,21 @@
       "plan_id": "ORI1165379MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+      "plan_id": "ORI1165379MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNWideBayUnregulated-20261005.json",
@@ -747,8 +1001,21 @@
       "plan_id": "ORI1165407MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+      "plan_id": "ORI1165407MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AllgasEnergyQLD-20261005.json",
@@ -760,8 +1027,21 @@
       "plan_id": "ORI1165378MRG1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingElectricityMonste-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+      "plan_id": "ORI1165378MRG2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNBrisbaneandRiverview-20261001.json",
@@ -773,12 +1053,29 @@
       "plan_id": "ORI1133415MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "excluded_postcodes": [
         "4052",
         "4344"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Go Switch",
+      "plan_id": "ORI1133415MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNNorthern-20261001.json",
@@ -790,8 +1087,34 @@
       "plan_id": "ORI1133439MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Go Switch",
+      "plan_id": "ORI1133439MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Go Switch",
+      "plan_id": "ORI1133428MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AllgasEnergyQLD-20261001.json",
@@ -803,8 +1126,21 @@
       "plan_id": "ORI1133421MRG3",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "source_checked": "2026-12-10"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingGoSwitch-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - Go Switch",
+      "plan_id": "ORI1133421MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingMyConnect-QLD-AGNBrisbaneandRiverview-20261015.json",
@@ -872,12 +1208,68 @@
       "plan_id": "ORI909063MRG7",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": null,
+      "effective_to": "2026-12-16",
       "excluded_postcodes": [
         "4052",
         "4344"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNBrisbaneandRiverview-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+      "plan_id": "ORI909063MRG8",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4052",
+        "4344"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNNorthern-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Northern",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+      "plan_id": "ORI1133626MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AGNWideBayUnregulated-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Wide Bay (Unregulated)",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+      "plan_id": "ORI1133638MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-AffinityVariableOngoingOneClickSwitch-QLD-AllgasEnergyQLD-20261217.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Origin Energy",
+      "plan": "Origin Affinity Variable Ongoing - One Click Switch",
+      "plan_id": "ORI1133628MRG4",
+      "customer_type": "residential",
+      "effective_from": "2026-12-17",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergySaver-QLD-AGNBrisbaneandRiverview-20261014.json",
@@ -1130,6 +1522,300 @@
         "4718"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-BCNA-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red BCNA",
+      "plan_id": "RED552719MRG17",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-BCNA-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red BCNA",
+      "plan_id": "RED552721MRG17",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergy-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Living Energy",
+      "plan_id": "RED552158MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-LivingEnergy-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Living Energy",
+      "plan_id": "RED552155MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlan-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan",
+      "plan_id": "RED552303MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlan-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan",
+      "plan_id": "RED552307MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlanBundled-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan Bundled",
+      "plan_id": "RED552389MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasPlanBundled-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Plan Bundled",
+      "plan_id": "RED552390MRG18",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolar-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Solar",
+      "plan_id": "RED689571MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolar-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Solar",
+      "plan_id": "RED689615MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolarBundled-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Solar Bundled",
+      "plan_id": "RED689592MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-QantasSolarBundled-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Solar Bundled",
+      "plan_id": "RED689586MRG16",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-01-13",
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815-QLD-AGNBrisbaneandRiverview-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "AGN - Brisbane and Riverview",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815",
+      "plan_id": "RED899441MRG10",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4029",
+        "4052",
+        "4072",
+        "4344",
+        "4347",
+        "4551"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815-QLD-AllgasEnergyQLD-20261215.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Allgas Energy QLD",
+      "retailer": "Red Energy",
+      "plan": "Red Rotary D9815",
+      "plan_id": "RED899403MRG10",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "4334",
+        "4350",
+        "4352",
+        "4356",
+        "4401",
+        "4718"
+      ],
+      "source_checked": "2026-12-28"
     },
     {
       "file": "plans/AU/Gas/QLD/RedEnergy/RedEnergy-RotaryD9815Saver-QLD-AGNBrisbaneandRiverview-20261014.json",

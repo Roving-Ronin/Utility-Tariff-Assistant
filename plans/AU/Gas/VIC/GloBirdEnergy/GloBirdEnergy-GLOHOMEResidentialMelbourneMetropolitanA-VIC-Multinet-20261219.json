@@ -1,0 +1,80 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "VIC",
+  "dnsp": "Multinet",
+  "retailer": "GloBird Energy",
+  "plan": "GloBird GLOHOME Residential(Melbourne Metropolitan Area)-Multinet",
+  "plan_id": "GLO820155MR",
+  "customer_type": "residential",
+  "effective_from": "2026-12-19",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Melbourne",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "seasons": {
+    "gas_usage_winter": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "gas_usage_summer": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "supply_charge": {
+    "rate": 0.858,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 100.0,
+            "rate": 0.03971
+          },
+          {
+            "rate": 0.03091
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO820155MR@VEC; charges include GST (CDR ex GST x1.1). Discount: Prompt Payment Discounts (conditional, percentOfBill 0.03). Incentive: Local call center and no credit card processing fees. Fees: CONNECTION, OTHER, DISCONNECTION, OTHER.",
+  "excluded_postcodes": [
+    "3139",
+    "3775",
+    "3797",
+    "3799",
+    "3950",
+    "3953",
+    "3984",
+    "3995",
+    "3996",
+    "8008"
+  ]
+}

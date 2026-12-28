@@ -1,0 +1,50 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "Allgas Energy QLD",
+  "retailer": "Origin Energy",
+  "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+  "plan_id": "ORI1165378MRG2",
+  "customer_type": "residential",
+  "effective_from": "2026-12-17",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1165378MRG2",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.277617,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 25.5124,
+            "rate": 0.043516
+          },
+          {
+            "rate": 0.040744
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1165378MRG2@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL."
+}
