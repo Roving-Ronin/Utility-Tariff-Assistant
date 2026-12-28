@@ -120,6 +120,19 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/ACT/OriginEnergy/OriginEnergy-BusinessSteady-ACT-EvoenergyACT-20261224.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Origin Energy",
+      "plan": "Origin Business Steady",
+      "plan_id": "ORI1227485MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-24",
+      "effective_to": null,
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/ACT/PerpetualEnergy/PerpetualEnergy-SmallBusinessStandingOfferNetwork-ACT-EvoenergyACT-20250707.json",
       "country": "AU",
       "region": "ACT",
@@ -180,6 +193,23 @@
       "source_checked": "2026-12-14"
     },
     {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-Business-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Business",
+      "plan_id": "RED552111MBG15",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-BusinessSaver-ACT-EvoenergyACT-20261014.json",
       "country": "AU",
       "region": "ACT",
@@ -195,6 +225,40 @@
         "2620"
       ],
       "source_checked": "2026-12-14"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasBusinessPlus-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Business Plus",
+      "plan_id": "RED552450MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/ACT/RedEnergy/RedEnergy-QantasHomeBusiness-ACT-EvoenergyACT-20261215.json",
+      "country": "AU",
+      "region": "ACT",
+      "dnsp": "Evoenergy ACT",
+      "retailer": "Red Energy",
+      "plan": "Red Qantas Home Business",
+      "plan_id": "RED552540MBG17",
+      "customer_type": "business",
+      "effective_from": "2026-12-15",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "2616",
+        "2620"
+      ],
+      "source_checked": "2026-12-28"
     }
   ]
 }

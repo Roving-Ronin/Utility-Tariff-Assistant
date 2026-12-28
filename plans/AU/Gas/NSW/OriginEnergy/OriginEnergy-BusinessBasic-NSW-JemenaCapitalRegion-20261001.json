@@ -11,7 +11,7 @@
   "plan_id": "ORI491175MBG11",
   "customer_type": "business",
   "effective_from": "2026-10-01",
-  "effective_to": null,
+  "effective_to": "2026-12-28",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ORI491175MBG11",
@@ -50,5 +50,5 @@
     ]
   },
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ORI491175MBG11@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING."
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI491175MBG11@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING. Not on Energy Made Easy any more (checked 2026-12-28)."
 }

@@ -1,0 +1,45 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "QLD",
+  "dnsp": "AGN - Brisbane and Riverview",
+  "retailer": "Origin Energy",
+  "plan": "Origin Business Steady",
+  "plan_id": "ORI1227495MBG1",
+  "customer_type": "business",
+  "effective_from": "2026-12-24",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1227495MBG1",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.09571,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "rate": 0.055121,
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1227495MBG1@EME; charges include GST (CDR ex GST x1.1). Fees: RECONNECTION, DISCONNECTION, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL.",
+  "excluded_postcodes": [
+    "4052",
+    "4344"
+  ]
+}

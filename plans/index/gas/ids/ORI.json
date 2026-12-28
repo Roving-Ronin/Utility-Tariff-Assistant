@@ -3240,6 +3240,334 @@
         "source_checked": "2026-12-10"
       }
     ],
+    "ORI1227485MBG1": [
+      {
+        "file": "plans/AU/Gas/ACT/OriginEnergy/OriginEnergy-BusinessSteady-ACT-EvoenergyACT-20261224.json",
+        "country": "AU",
+        "region": "ACT",
+        "dnsp": "Evoenergy ACT",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227485MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227486MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-EvoenergyQueanbeyan-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Evoenergy Queanbeyan",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227486MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227487MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNAlbury-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Albury",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227487MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227488MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNBombalaandCooma-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Bombala and Cooma",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227488MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227489MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNMurrayValleyNSW-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Murray Valley (NSW)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227489MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2644"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227490MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNTemoraCulcairnHolbrookHentyandWallaWalla-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Temora, Culcairn, Holbrook, Henty and Walla Walla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227490MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "2661"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227491MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNAdelongGundagaiandTumut-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Adelong, Gundagai and Tumut",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227491MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227492MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AGNWaggaWagga-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "AGN Wagga Wagga",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227492MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227493MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-CentralRangesPipelineTamworth-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Central Ranges Pipeline Tamworth",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227493MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227494MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-JemenaCapitalRegion-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena - Capital Region",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227494MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-JemenaCoastalNetwork-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Coastal Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227494MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-JemenaCountryNetwork-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Jemena Country Network",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227494MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227495MBG1": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNBrisbaneandRiverview-20261224.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Brisbane and Riverview",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227495MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "excluded_postcodes": [
+          "4052",
+          "4344"
+        ],
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227496MBG1": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNNorthern-20261224.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Northern",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227496MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227497MBG1": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AGNWideBayUnregulated-20261224.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "AGN - Wide Bay (Unregulated)",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227497MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227498MBG1": [
+      {
+        "file": "plans/AU/Gas/QLD/OriginEnergy/OriginEnergy-BusinessSteady-QLD-AllgasEnergyQLD-20261224.json",
+        "country": "AU",
+        "region": "QLD",
+        "dnsp": "Allgas Energy QLD",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227498MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227499MBG1": [
+      {
+        "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessSteady-NSW-AllgasEnergyNSW-20261224.json",
+        "country": "AU",
+        "region": "NSW",
+        "dnsp": "Allgas Energy NSW",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227499MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
+    "ORI1227500MBG1": [
+      {
+        "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNMetroBarossaPeterborough-20261224.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Metro/Barossa/Peterborough",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227500MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNMountGambier-20261224.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Mount Gambier",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227500MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNPortPirie-20261224.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Port Pirie",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227500MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNRiverlandMurrayBridge-20261224.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Riverland/Murray Bridge",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227500MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      },
+      {
+        "file": "plans/AU/Gas/SA/OriginEnergy/OriginEnergy-BusinessSteady-SA-AGNWhyalla-20261224.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "AGN Whyalla",
+        "retailer": "Origin Energy",
+        "plan": "Origin Business Steady",
+        "plan_id": "ORI1227500MBG1",
+        "customer_type": "business",
+        "effective_from": "2026-12-24",
+        "effective_to": null,
+        "source_checked": "2026-12-28"
+      }
+    ],
     "ORI430598MBG15": [
       {
         "file": "plans/AU/Gas/NSW/OriginEnergy/OriginEnergy-BusinessGoVariableOngoing-NSW-AGNMurrayValleyNSW-20261020.json",
@@ -3564,7 +3892,7 @@
         "plan_id": "ORI491175MBG11",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "source_checked": "2026-12-14"
       },
       {
@@ -3577,7 +3905,7 @@
         "plan_id": "ORI491175MBG11",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "source_checked": "2026-12-14"
       },
       {
@@ -3590,7 +3918,7 @@
         "plan_id": "ORI491175MBG11",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-28",
         "source_checked": "2026-12-14"
       }
     ],
