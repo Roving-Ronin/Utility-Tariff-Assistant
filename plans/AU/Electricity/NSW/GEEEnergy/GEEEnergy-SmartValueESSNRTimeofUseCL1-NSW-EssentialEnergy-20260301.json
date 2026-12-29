@@ -9,7 +9,7 @@
   "plan_id": "GEE1037110MRE1",
   "customer_type": "residential",
   "effective_from": "2026-03-01",
-  "effective_to": null,
+  "effective_to": "2026-12-29",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=GEE1037110MRE1",
@@ -93,7 +93,7 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GEE1037110MRE1@EME; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Energy Made Easy gives the Controlled Load 1 rate as 2274.8c/kWh, taken as 22.748c/kWh (cents entered as dollars); check it against the BPID. One plan for GEE1037110MRE1, GEE1037113MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan GEE1037110MRE1@EME; charges include GST (CDR ex GST x1.1). No retailer feed-in tariff in the plan data: feed-in set to 0. Energy Made Easy gives the Controlled Load 1 rate as 2274.8c/kWh, taken as 22.748c/kWh (cents entered as dollars); check it against the BPID. One plan for GEE1037110MRE1, GEE1037113MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-29).",
   "excluded_postcodes": [
     "2311",
     "2312",
