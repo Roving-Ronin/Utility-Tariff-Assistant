@@ -9,11 +9,11 @@
   "plan_id": "ORI1165472MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-05",
-  "effective_to": "2026-12-16",
+  "effective_to": null,
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1165472MRE1",
-    "checked": "2026-12-02"
+    "checked": "2026-12-29"
   },
   "currency": "AUD",
   "timezone": "Australia/Sydney",

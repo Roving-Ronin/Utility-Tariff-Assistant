@@ -940,7 +940,7 @@
         "plan_id": "ENG1207425MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -985,7 +985,7 @@
         "plan_id": "ENG1207426MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1030,7 +1030,7 @@
         "plan_id": "ENG1207427MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1074,7 +1074,7 @@
         "plan_id": "ENG1207428MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1096,7 +1096,7 @@
         "plan_id": "ENG1207429MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1119,7 +1119,7 @@
         "plan_id": "ENG1207430MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1142,7 +1142,7 @@
         "plan_id": "ENG1207431MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1164,7 +1164,7 @@
         "plan_id": "ENG1207432MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1187,7 +1187,7 @@
         "plan_id": "ENG1207433MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1232,7 +1232,7 @@
         "plan_id": "ENG1207434MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1255,7 +1255,7 @@
         "plan_id": "ENG1207435MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1300,7 +1300,7 @@
         "plan_id": "ENG1207436MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1344,7 +1344,7 @@
         "plan_id": "ENG1207437MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -1366,7 +1366,7 @@
         "plan_id": "ENG1207438MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -1389,7 +1389,7 @@
         "plan_id": "ENG1207439MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -1434,7 +1434,7 @@
         "plan_id": "ENG1207440MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -1457,7 +1457,7 @@
         "plan_id": "ENG1207441MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -1502,7 +1502,7 @@
         "plan_id": "ENG1207442MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -1546,7 +1546,7 @@
         "plan_id": "ENG1207443MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -1569,7 +1569,7 @@
         "plan_id": "ENG1207444MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -1593,7 +1593,7 @@
         "plan_id": "ENG1207445MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -1617,7 +1617,7 @@
         "plan_id": "ENG1207446MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -1640,7 +1640,7 @@
         "plan_id": "ENG1207447MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -1664,7 +1664,7 @@
         "plan_id": "ENG1207448MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -1688,7 +1688,7 @@
         "plan_id": "ENG1207449MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1733,7 +1733,7 @@
         "plan_id": "ENG1207450MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1778,7 +1778,7 @@
         "plan_id": "ENG1207451MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1822,7 +1822,7 @@
         "plan_id": "ENG1207452MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1867,7 +1867,7 @@
         "plan_id": "ENG1207453MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -1912,7 +1912,7 @@
         "plan_id": "ENG1207454MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1956,7 +1956,7 @@
         "plan_id": "ENG1207455MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -1978,7 +1978,7 @@
         "plan_id": "ENG1207456MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2001,7 +2001,7 @@
         "plan_id": "ENG1207457MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2024,7 +2024,7 @@
         "plan_id": "ENG1207458MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2046,7 +2046,7 @@
         "plan_id": "ENG1207459MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2069,7 +2069,7 @@
         "plan_id": "ENG1207460MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2114,7 +2114,7 @@
         "plan_id": "ENG1207461MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2137,7 +2137,7 @@
         "plan_id": "ENG1207462MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2182,7 +2182,7 @@
         "plan_id": "ENG1207463MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2226,7 +2226,7 @@
         "plan_id": "ENG1207491MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -2248,7 +2248,7 @@
         "plan_id": "ENG1207492MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -2271,7 +2271,7 @@
         "plan_id": "ENG1207493MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -2316,7 +2316,7 @@
         "plan_id": "ENG1207494MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -2339,7 +2339,7 @@
         "plan_id": "ENG1207495MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -2384,7 +2384,7 @@
         "plan_id": "ENG1207496MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -2428,7 +2428,7 @@
         "plan_id": "ENG1207497MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -2451,7 +2451,7 @@
         "plan_id": "ENG1207498MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -2475,7 +2475,7 @@
         "plan_id": "ENG1207499MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -2499,7 +2499,7 @@
         "plan_id": "ENG1207500MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -2522,7 +2522,7 @@
         "plan_id": "ENG1207501MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -2546,7 +2546,7 @@
         "plan_id": "ENG1207502MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -2570,7 +2570,7 @@
         "plan_id": "ENG1207503MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2615,7 +2615,7 @@
         "plan_id": "ENG1207504MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2660,7 +2660,7 @@
         "plan_id": "ENG1207505MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2704,7 +2704,7 @@
         "plan_id": "ENG1207506MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2749,7 +2749,7 @@
         "plan_id": "ENG1207507MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2794,7 +2794,7 @@
         "plan_id": "ENG1207508MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2838,7 +2838,7 @@
         "plan_id": "ENG1207509MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2860,7 +2860,7 @@
         "plan_id": "ENG1207510MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2883,7 +2883,7 @@
         "plan_id": "ENG1207511MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2906,7 +2906,7 @@
         "plan_id": "ENG1207512MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -2928,7 +2928,7 @@
         "plan_id": "ENG1207513MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2951,7 +2951,7 @@
         "plan_id": "ENG1207514MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -2996,7 +2996,7 @@
         "plan_id": "ENG1207515MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3019,7 +3019,7 @@
         "plan_id": "ENG1207516MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3064,7 +3064,7 @@
         "plan_id": "ENG1207517MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3108,7 +3108,7 @@
         "plan_id": "ENG1207518MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -3130,7 +3130,7 @@
         "plan_id": "ENG1207519MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3153,7 +3153,7 @@
         "plan_id": "ENG1207520MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3198,7 +3198,7 @@
         "plan_id": "ENG1207521MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3221,7 +3221,7 @@
         "plan_id": "ENG1207522MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3266,7 +3266,7 @@
         "plan_id": "ENG1207523MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -3310,7 +3310,7 @@
         "plan_id": "ENG1207524MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3333,7 +3333,7 @@
         "plan_id": "ENG1207525MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -3357,7 +3357,7 @@
         "plan_id": "ENG1207526MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -3381,7 +3381,7 @@
         "plan_id": "ENG1207527MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3404,7 +3404,7 @@
         "plan_id": "ENG1207528MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -3428,7 +3428,7 @@
         "plan_id": "ENG1207529MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -3452,7 +3452,7 @@
         "plan_id": "ENG1207530MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3497,7 +3497,7 @@
         "plan_id": "ENG1207531MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3542,7 +3542,7 @@
         "plan_id": "ENG1207532MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3586,7 +3586,7 @@
         "plan_id": "ENG1207533MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3631,7 +3631,7 @@
         "plan_id": "ENG1207534MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3676,7 +3676,7 @@
         "plan_id": "ENG1207535MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3720,7 +3720,7 @@
         "plan_id": "ENG1207536MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3742,7 +3742,7 @@
         "plan_id": "ENG1207537MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3765,7 +3765,7 @@
         "plan_id": "ENG1207538MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3788,7 +3788,7 @@
         "plan_id": "ENG1207539MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3810,7 +3810,7 @@
         "plan_id": "ENG1207540MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3833,7 +3833,7 @@
         "plan_id": "ENG1207541MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3878,7 +3878,7 @@
         "plan_id": "ENG1207542MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3901,7 +3901,7 @@
         "plan_id": "ENG1207543MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -3946,7 +3946,7 @@
         "plan_id": "ENG1207544MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -3990,7 +3990,7 @@
         "plan_id": "ENG1207545MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -4012,7 +4012,7 @@
         "plan_id": "ENG1207546MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4035,7 +4035,7 @@
         "plan_id": "ENG1207547MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4080,7 +4080,7 @@
         "plan_id": "ENG1207548MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4103,7 +4103,7 @@
         "plan_id": "ENG1207549MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4148,7 +4148,7 @@
         "plan_id": "ENG1207550MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -4192,7 +4192,7 @@
         "plan_id": "ENG1207551MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -4215,7 +4215,7 @@
         "plan_id": "ENG1207552MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -4239,7 +4239,7 @@
         "plan_id": "ENG1207553MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -4263,7 +4263,7 @@
         "plan_id": "ENG1207554MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -4286,7 +4286,7 @@
         "plan_id": "ENG1207555MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -4310,7 +4310,7 @@
         "plan_id": "ENG1207556MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -4334,7 +4334,7 @@
         "plan_id": "ENG1207557MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4379,7 +4379,7 @@
         "plan_id": "ENG1207558MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4424,7 +4424,7 @@
         "plan_id": "ENG1207559MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -4468,7 +4468,7 @@
         "plan_id": "ENG1207560MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4513,7 +4513,7 @@
         "plan_id": "ENG1207561MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4558,7 +4558,7 @@
         "plan_id": "ENG1207562MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -4602,7 +4602,7 @@
         "plan_id": "ENG1207563MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -4624,7 +4624,7 @@
         "plan_id": "ENG1207564MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4647,7 +4647,7 @@
         "plan_id": "ENG1207565MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4670,7 +4670,7 @@
         "plan_id": "ENG1207566MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -4692,7 +4692,7 @@
         "plan_id": "ENG1207567MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4715,7 +4715,7 @@
         "plan_id": "ENG1207568MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4760,7 +4760,7 @@
         "plan_id": "ENG1207569MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4783,7 +4783,7 @@
         "plan_id": "ENG1207570MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -4828,7 +4828,7 @@
         "plan_id": "ENG1207571MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -4872,7 +4872,7 @@
         "plan_id": "ENG1207599MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -4894,7 +4894,7 @@
         "plan_id": "ENG1207600MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4917,7 +4917,7 @@
         "plan_id": "ENG1207601MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4962,7 +4962,7 @@
         "plan_id": "ENG1207602MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -4985,7 +4985,7 @@
         "plan_id": "ENG1207603MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -5030,7 +5030,7 @@
         "plan_id": "ENG1207604MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -5074,7 +5074,7 @@
         "plan_id": "ENG1207605MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -5097,7 +5097,7 @@
         "plan_id": "ENG1207606MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -5121,7 +5121,7 @@
         "plan_id": "ENG1207607MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -5145,7 +5145,7 @@
         "plan_id": "ENG1207608MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -5168,7 +5168,7 @@
         "plan_id": "ENG1207609MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -5192,7 +5192,7 @@
         "plan_id": "ENG1207610MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -5216,7 +5216,7 @@
         "plan_id": "ENG1207611MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5261,7 +5261,7 @@
         "plan_id": "ENG1207612MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5306,7 +5306,7 @@
         "plan_id": "ENG1207613MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -5350,7 +5350,7 @@
         "plan_id": "ENG1207614MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5395,7 +5395,7 @@
         "plan_id": "ENG1207615MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5440,7 +5440,7 @@
         "plan_id": "ENG1207616MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -5484,7 +5484,7 @@
         "plan_id": "ENG1207617MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -5506,7 +5506,7 @@
         "plan_id": "ENG1207618MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5529,7 +5529,7 @@
         "plan_id": "ENG1207619MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5552,7 +5552,7 @@
         "plan_id": "ENG1207620MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -5574,7 +5574,7 @@
         "plan_id": "ENG1207621MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5597,7 +5597,7 @@
         "plan_id": "ENG1207622MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5642,7 +5642,7 @@
         "plan_id": "ENG1207623MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5665,7 +5665,7 @@
         "plan_id": "ENG1207624MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -5710,7 +5710,7 @@
         "plan_id": "ENG1207625MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -5754,7 +5754,7 @@
         "plan_id": "ENG1207626MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -5776,7 +5776,7 @@
         "plan_id": "ENG1207627MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -5799,7 +5799,7 @@
         "plan_id": "ENG1207628MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -5844,7 +5844,7 @@
         "plan_id": "ENG1207629MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -5867,7 +5867,7 @@
         "plan_id": "ENG1207630MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -5912,7 +5912,7 @@
         "plan_id": "ENG1207631MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -5956,7 +5956,7 @@
         "plan_id": "ENG1207632MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -5979,7 +5979,7 @@
         "plan_id": "ENG1207633MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6003,7 +6003,7 @@
         "plan_id": "ENG1207634MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6027,7 +6027,7 @@
         "plan_id": "ENG1207635MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -6050,7 +6050,7 @@
         "plan_id": "ENG1207636MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6074,7 +6074,7 @@
         "plan_id": "ENG1207637MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6098,7 +6098,7 @@
         "plan_id": "ENG1207638MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6143,7 +6143,7 @@
         "plan_id": "ENG1207639MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6188,7 +6188,7 @@
         "plan_id": "ENG1207640MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -6232,7 +6232,7 @@
         "plan_id": "ENG1207641MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6277,7 +6277,7 @@
         "plan_id": "ENG1207642MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6322,7 +6322,7 @@
         "plan_id": "ENG1207643MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -6366,7 +6366,7 @@
         "plan_id": "ENG1207644MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -6388,7 +6388,7 @@
         "plan_id": "ENG1207645MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6411,7 +6411,7 @@
         "plan_id": "ENG1207646MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6434,7 +6434,7 @@
         "plan_id": "ENG1207647MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -6456,7 +6456,7 @@
         "plan_id": "ENG1207648MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6479,7 +6479,7 @@
         "plan_id": "ENG1207649MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6524,7 +6524,7 @@
         "plan_id": "ENG1207650MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6547,7 +6547,7 @@
         "plan_id": "ENG1207651MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -6592,7 +6592,7 @@
         "plan_id": "ENG1207652MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -6636,7 +6636,7 @@
         "plan_id": "ENG1207653MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -6658,7 +6658,7 @@
         "plan_id": "ENG1207654MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -6681,7 +6681,7 @@
         "plan_id": "ENG1207655MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -6726,7 +6726,7 @@
         "plan_id": "ENG1207656MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -6749,7 +6749,7 @@
         "plan_id": "ENG1207657MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -6794,7 +6794,7 @@
         "plan_id": "ENG1207658MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -6838,7 +6838,7 @@
         "plan_id": "ENG1207659MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -6861,7 +6861,7 @@
         "plan_id": "ENG1207660MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6885,7 +6885,7 @@
         "plan_id": "ENG1207661MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6909,7 +6909,7 @@
         "plan_id": "ENG1207662MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -6932,7 +6932,7 @@
         "plan_id": "ENG1207663MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6956,7 +6956,7 @@
         "plan_id": "ENG1207664MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -6980,7 +6980,7 @@
         "plan_id": "ENG1207665MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7025,7 +7025,7 @@
         "plan_id": "ENG1207666MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7070,7 +7070,7 @@
         "plan_id": "ENG1207667MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -7114,7 +7114,7 @@
         "plan_id": "ENG1207668MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7159,7 +7159,7 @@
         "plan_id": "ENG1207669MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7204,7 +7204,7 @@
         "plan_id": "ENG1207670MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -7248,7 +7248,7 @@
         "plan_id": "ENG1207671MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -7270,7 +7270,7 @@
         "plan_id": "ENG1207672MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7293,7 +7293,7 @@
         "plan_id": "ENG1207673MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7316,7 +7316,7 @@
         "plan_id": "ENG1207674MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -7338,7 +7338,7 @@
         "plan_id": "ENG1207675MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7361,7 +7361,7 @@
         "plan_id": "ENG1207676MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7406,7 +7406,7 @@
         "plan_id": "ENG1207677MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7429,7 +7429,7 @@
         "plan_id": "ENG1207678MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7474,7 +7474,7 @@
         "plan_id": "ENG1207679MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -10430,7 +10430,7 @@
         "plan_id": "ENG1208296MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -10475,7 +10475,7 @@
         "plan_id": "ENG1208297MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -10564,7 +10564,7 @@
         "plan_id": "ENG1208299MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -10656,7 +10656,7 @@
         "plan_id": "ENG1208301MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -10701,7 +10701,7 @@
         "plan_id": "ENG1208302MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10746,7 +10746,7 @@
         "plan_id": "ENG1208303MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10791,7 +10791,7 @@
         "plan_id": "ENG1208304MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -10835,7 +10835,7 @@
         "plan_id": "ENG1208305MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10880,7 +10880,7 @@
         "plan_id": "ENG1208306MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10925,7 +10925,7 @@
         "plan_id": "ENG1208307MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -11645,7 +11645,7 @@
         "plan_id": "ENG1208359MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -11690,7 +11690,7 @@
         "plan_id": "ENG1208360MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -11735,7 +11735,7 @@
         "plan_id": "ENG1208361MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -11779,7 +11779,7 @@
         "plan_id": "ENG1208362MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -11825,7 +11825,7 @@
         "plan_id": "ENG1208363MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -11871,7 +11871,7 @@
         "plan_id": "ENG1208364MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -11916,7 +11916,7 @@
         "plan_id": "ENG1208365MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -11961,7 +11961,7 @@
         "plan_id": "ENG1208366MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12006,7 +12006,7 @@
         "plan_id": "ENG1208367MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -12050,7 +12050,7 @@
         "plan_id": "ENG1208368MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12095,7 +12095,7 @@
         "plan_id": "ENG1208369MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12140,7 +12140,7 @@
         "plan_id": "ENG1208370MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -12184,7 +12184,7 @@
         "plan_id": "ENG1208371MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -12229,7 +12229,7 @@
         "plan_id": "ENG1208372MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -12274,7 +12274,7 @@
         "plan_id": "ENG1208373MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -12318,7 +12318,7 @@
         "plan_id": "ENG1208374MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -12364,7 +12364,7 @@
         "plan_id": "ENG1208375MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -12410,7 +12410,7 @@
         "plan_id": "ENG1208376MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -12455,7 +12455,7 @@
         "plan_id": "ENG1208377MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12500,7 +12500,7 @@
         "plan_id": "ENG1208378MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12545,7 +12545,7 @@
         "plan_id": "ENG1208379MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -12589,7 +12589,7 @@
         "plan_id": "ENG1208380MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12634,7 +12634,7 @@
         "plan_id": "ENG1208381MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -12679,7 +12679,7 @@
         "plan_id": "ENG1208382MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -12723,7 +12723,7 @@
         "plan_id": "ENG1208443MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -12768,7 +12768,7 @@
         "plan_id": "ENG1208444MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -12813,7 +12813,7 @@
         "plan_id": "ENG1208445MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -12857,7 +12857,7 @@
         "plan_id": "ENG1208446MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -12903,7 +12903,7 @@
         "plan_id": "ENG1208447MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -12949,7 +12949,7 @@
         "plan_id": "ENG1208448MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -12994,7 +12994,7 @@
         "plan_id": "ENG1208449MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13039,7 +13039,7 @@
         "plan_id": "ENG1208450MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13084,7 +13084,7 @@
         "plan_id": "ENG1208451MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -13128,7 +13128,7 @@
         "plan_id": "ENG1208452MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13173,7 +13173,7 @@
         "plan_id": "ENG1208453MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13218,7 +13218,7 @@
         "plan_id": "ENG1208454MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -13262,7 +13262,7 @@
         "plan_id": "ENG1208455MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -13307,7 +13307,7 @@
         "plan_id": "ENG1208456MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -13352,7 +13352,7 @@
         "plan_id": "ENG1208457MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -13396,7 +13396,7 @@
         "plan_id": "ENG1208458MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -13442,7 +13442,7 @@
         "plan_id": "ENG1208459MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -13488,7 +13488,7 @@
         "plan_id": "ENG1208460MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -13533,7 +13533,7 @@
         "plan_id": "ENG1208461MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13578,7 +13578,7 @@
         "plan_id": "ENG1208462MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13623,7 +13623,7 @@
         "plan_id": "ENG1208463MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -13667,7 +13667,7 @@
         "plan_id": "ENG1208464MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13712,7 +13712,7 @@
         "plan_id": "ENG1208465MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -13757,7 +13757,7 @@
         "plan_id": "ENG1208466MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -13801,7 +13801,7 @@
         "plan_id": "ENG1208479MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -13846,7 +13846,7 @@
         "plan_id": "ENG1208480MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -13891,7 +13891,7 @@
         "plan_id": "ENG1208481MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -13935,7 +13935,7 @@
         "plan_id": "ENG1208482MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -13981,7 +13981,7 @@
         "plan_id": "ENG1208483MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -14027,7 +14027,7 @@
         "plan_id": "ENG1208484MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -14072,7 +14072,7 @@
         "plan_id": "ENG1208485MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14117,7 +14117,7 @@
         "plan_id": "ENG1208486MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14162,7 +14162,7 @@
         "plan_id": "ENG1208487MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -14206,7 +14206,7 @@
         "plan_id": "ENG1208488MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14251,7 +14251,7 @@
         "plan_id": "ENG1208489MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14296,7 +14296,7 @@
         "plan_id": "ENG1208490MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -14340,7 +14340,7 @@
         "plan_id": "ENG1208491MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -14385,7 +14385,7 @@
         "plan_id": "ENG1208492MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -14430,7 +14430,7 @@
         "plan_id": "ENG1208493MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -14474,7 +14474,7 @@
         "plan_id": "ENG1208494MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -14520,7 +14520,7 @@
         "plan_id": "ENG1208495MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -14566,7 +14566,7 @@
         "plan_id": "ENG1208496MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -14611,7 +14611,7 @@
         "plan_id": "ENG1208497MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14656,7 +14656,7 @@
         "plan_id": "ENG1208498MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14701,7 +14701,7 @@
         "plan_id": "ENG1208499MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -14745,7 +14745,7 @@
         "plan_id": "ENG1208500MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14790,7 +14790,7 @@
         "plan_id": "ENG1208501MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -14835,7 +14835,7 @@
         "plan_id": "ENG1208502MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -14879,7 +14879,7 @@
         "plan_id": "ENG1208503MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -14924,7 +14924,7 @@
         "plan_id": "ENG1208504MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -14969,7 +14969,7 @@
         "plan_id": "ENG1208505MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -15013,7 +15013,7 @@
         "plan_id": "ENG1208506MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -15059,7 +15059,7 @@
         "plan_id": "ENG1208507MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -15105,7 +15105,7 @@
         "plan_id": "ENG1208508MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -15150,7 +15150,7 @@
         "plan_id": "ENG1208509MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15195,7 +15195,7 @@
         "plan_id": "ENG1208510MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15240,7 +15240,7 @@
         "plan_id": "ENG1208511MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -15284,7 +15284,7 @@
         "plan_id": "ENG1208512MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15329,7 +15329,7 @@
         "plan_id": "ENG1208513MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15374,7 +15374,7 @@
         "plan_id": "ENG1208514MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -15418,7 +15418,7 @@
         "plan_id": "ENG1208527MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -15463,7 +15463,7 @@
         "plan_id": "ENG1208528MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -15508,7 +15508,7 @@
         "plan_id": "ENG1208529MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -15552,7 +15552,7 @@
         "plan_id": "ENG1208530MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -15598,7 +15598,7 @@
         "plan_id": "ENG1208531MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -15644,7 +15644,7 @@
         "plan_id": "ENG1208532MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -15689,7 +15689,7 @@
         "plan_id": "ENG1208533MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15734,7 +15734,7 @@
         "plan_id": "ENG1208534MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15779,7 +15779,7 @@
         "plan_id": "ENG1208535MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -15823,7 +15823,7 @@
         "plan_id": "ENG1208536MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15868,7 +15868,7 @@
         "plan_id": "ENG1208537MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -15913,7 +15913,7 @@
         "plan_id": "ENG1208538MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -15957,7 +15957,7 @@
         "plan_id": "ENG1208539MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -16002,7 +16002,7 @@
         "plan_id": "ENG1208540MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -16047,7 +16047,7 @@
         "plan_id": "ENG1208541MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -16091,7 +16091,7 @@
         "plan_id": "ENG1208542MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -16137,7 +16137,7 @@
         "plan_id": "ENG1208543MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -16183,7 +16183,7 @@
         "plan_id": "ENG1208544MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -16228,7 +16228,7 @@
         "plan_id": "ENG1208545MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16273,7 +16273,7 @@
         "plan_id": "ENG1208546MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16318,7 +16318,7 @@
         "plan_id": "ENG1208547MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -16362,7 +16362,7 @@
         "plan_id": "ENG1208548MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16407,7 +16407,7 @@
         "plan_id": "ENG1208549MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16452,7 +16452,7 @@
         "plan_id": "ENG1208550MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -16496,7 +16496,7 @@
         "plan_id": "ENG1208551MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -16541,7 +16541,7 @@
         "plan_id": "ENG1208552MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -16586,7 +16586,7 @@
         "plan_id": "ENG1208553MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -16630,7 +16630,7 @@
         "plan_id": "ENG1208554MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -16676,7 +16676,7 @@
         "plan_id": "ENG1208555MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -16722,7 +16722,7 @@
         "plan_id": "ENG1208556MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -16767,7 +16767,7 @@
         "plan_id": "ENG1208557MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16812,7 +16812,7 @@
         "plan_id": "ENG1208558MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16857,7 +16857,7 @@
         "plan_id": "ENG1208559MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -16901,7 +16901,7 @@
         "plan_id": "ENG1208560MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16946,7 +16946,7 @@
         "plan_id": "ENG1208561MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -16991,7 +16991,7 @@
         "plan_id": "ENG1208562MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -19272,7 +19272,7 @@
         "plan_id": "ENG1208727MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -19294,7 +19294,7 @@
         "plan_id": "ENG1208728MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19317,7 +19317,7 @@
         "plan_id": "ENG1208729MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19362,7 +19362,7 @@
         "plan_id": "ENG1208730MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19407,7 +19407,7 @@
         "plan_id": "ENG1208731MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19430,7 +19430,7 @@
         "plan_id": "ENG1208732MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19475,7 +19475,7 @@
         "plan_id": "ENG1208733MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -19520,7 +19520,7 @@
         "plan_id": "ENG1208734MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -19564,7 +19564,7 @@
         "plan_id": "ENG1208735MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -19608,7 +19608,7 @@
         "plan_id": "ENG1208736MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -19631,7 +19631,7 @@
         "plan_id": "ENG1208737MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19655,7 +19655,7 @@
         "plan_id": "ENG1208738MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19701,7 +19701,7 @@
         "plan_id": "ENG1208739MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19725,7 +19725,7 @@
         "plan_id": "ENG1208740MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19771,7 +19771,7 @@
         "plan_id": "ENG1208741MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -19816,7 +19816,7 @@
         "plan_id": "ENG1208742MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -19839,7 +19839,7 @@
         "plan_id": "ENG1208743MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19863,7 +19863,7 @@
         "plan_id": "ENG1208744MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -19887,7 +19887,7 @@
         "plan_id": "ENG1208745MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -19932,7 +19932,7 @@
         "plan_id": "ENG1208746MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -19977,7 +19977,7 @@
         "plan_id": "ENG1208747MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20021,7 +20021,7 @@
         "plan_id": "ENG1208748MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20066,7 +20066,7 @@
         "plan_id": "ENG1208749MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20111,7 +20111,7 @@
         "plan_id": "ENG1208750MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20156,7 +20156,7 @@
         "plan_id": "ENG1208751MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20201,7 +20201,7 @@
         "plan_id": "ENG1208752MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20245,7 +20245,7 @@
         "plan_id": "ENG1208753MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20289,7 +20289,7 @@
         "plan_id": "ENG1208754MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20311,7 +20311,7 @@
         "plan_id": "ENG1208755MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20334,7 +20334,7 @@
         "plan_id": "ENG1208756MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20357,7 +20357,7 @@
         "plan_id": "ENG1208757MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20379,7 +20379,7 @@
         "plan_id": "ENG1208758MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20402,7 +20402,7 @@
         "plan_id": "ENG1208759MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20447,7 +20447,7 @@
         "plan_id": "ENG1208760MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20492,7 +20492,7 @@
         "plan_id": "ENG1208761MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20515,7 +20515,7 @@
         "plan_id": "ENG1208762MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20560,7 +20560,7 @@
         "plan_id": "ENG1208763MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -20605,7 +20605,7 @@
         "plan_id": "ENG1208764MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20649,7 +20649,7 @@
         "plan_id": "ENG1208765MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -20693,7 +20693,7 @@
         "plan_id": "ENG1208766MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -20715,7 +20715,7 @@
         "plan_id": "ENG1208767MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20738,7 +20738,7 @@
         "plan_id": "ENG1208768MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20783,7 +20783,7 @@
         "plan_id": "ENG1208769MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20828,7 +20828,7 @@
         "plan_id": "ENG1208770MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20851,7 +20851,7 @@
         "plan_id": "ENG1208771MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20896,7 +20896,7 @@
         "plan_id": "ENG1208772MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -20941,7 +20941,7 @@
         "plan_id": "ENG1208773MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -20985,7 +20985,7 @@
         "plan_id": "ENG1208774MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -21029,7 +21029,7 @@
         "plan_id": "ENG1208775MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -21052,7 +21052,7 @@
         "plan_id": "ENG1208776MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21076,7 +21076,7 @@
         "plan_id": "ENG1208777MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21122,7 +21122,7 @@
         "plan_id": "ENG1208778MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21146,7 +21146,7 @@
         "plan_id": "ENG1208779MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21192,7 +21192,7 @@
         "plan_id": "ENG1208780MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -21237,7 +21237,7 @@
         "plan_id": "ENG1208781MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -21260,7 +21260,7 @@
         "plan_id": "ENG1208782MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21284,7 +21284,7 @@
         "plan_id": "ENG1208783MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -21308,7 +21308,7 @@
         "plan_id": "ENG1208784MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21353,7 +21353,7 @@
         "plan_id": "ENG1208785MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21398,7 +21398,7 @@
         "plan_id": "ENG1208786MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -21442,7 +21442,7 @@
         "plan_id": "ENG1208787MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21487,7 +21487,7 @@
         "plan_id": "ENG1208788MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21532,7 +21532,7 @@
         "plan_id": "ENG1208789MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21577,7 +21577,7 @@
         "plan_id": "ENG1208790MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21622,7 +21622,7 @@
         "plan_id": "ENG1208791MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -21666,7 +21666,7 @@
         "plan_id": "ENG1208792MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -21710,7 +21710,7 @@
         "plan_id": "ENG1208793MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -21732,7 +21732,7 @@
         "plan_id": "ENG1208794MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21755,7 +21755,7 @@
         "plan_id": "ENG1208795MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21778,7 +21778,7 @@
         "plan_id": "ENG1208796MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -21800,7 +21800,7 @@
         "plan_id": "ENG1208797MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21823,7 +21823,7 @@
         "plan_id": "ENG1208798MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21868,7 +21868,7 @@
         "plan_id": "ENG1208799MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21913,7 +21913,7 @@
         "plan_id": "ENG1208800MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21936,7 +21936,7 @@
         "plan_id": "ENG1208801MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -21981,7 +21981,7 @@
         "plan_id": "ENG1208802MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22026,7 +22026,7 @@
         "plan_id": "ENG1208803MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -22070,7 +22070,7 @@
         "plan_id": "ENG1208804MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -22114,7 +22114,7 @@
         "plan_id": "ENG1208805MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -22136,7 +22136,7 @@
         "plan_id": "ENG1208806MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22159,7 +22159,7 @@
         "plan_id": "ENG1208807MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22204,7 +22204,7 @@
         "plan_id": "ENG1208808MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22249,7 +22249,7 @@
         "plan_id": "ENG1208809MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22272,7 +22272,7 @@
         "plan_id": "ENG1208810MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22317,7 +22317,7 @@
         "plan_id": "ENG1208811MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -22362,7 +22362,7 @@
         "plan_id": "ENG1208812MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -22406,7 +22406,7 @@
         "plan_id": "ENG1208813MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -22450,7 +22450,7 @@
         "plan_id": "ENG1208814MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -22473,7 +22473,7 @@
         "plan_id": "ENG1208815MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22497,7 +22497,7 @@
         "plan_id": "ENG1208816MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22543,7 +22543,7 @@
         "plan_id": "ENG1208817MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22567,7 +22567,7 @@
         "plan_id": "ENG1208818MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22613,7 +22613,7 @@
         "plan_id": "ENG1208819MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -22658,7 +22658,7 @@
         "plan_id": "ENG1208820MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -22681,7 +22681,7 @@
         "plan_id": "ENG1208821MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22705,7 +22705,7 @@
         "plan_id": "ENG1208822MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -22729,7 +22729,7 @@
         "plan_id": "ENG1208823MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22774,7 +22774,7 @@
         "plan_id": "ENG1208824MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22819,7 +22819,7 @@
         "plan_id": "ENG1208825MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -22863,7 +22863,7 @@
         "plan_id": "ENG1208826MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22908,7 +22908,7 @@
         "plan_id": "ENG1208827MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22953,7 +22953,7 @@
         "plan_id": "ENG1208828MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -22998,7 +22998,7 @@
         "plan_id": "ENG1208829MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23043,7 +23043,7 @@
         "plan_id": "ENG1208830MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -23087,7 +23087,7 @@
         "plan_id": "ENG1208831MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -23131,7 +23131,7 @@
         "plan_id": "ENG1208832MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -23153,7 +23153,7 @@
         "plan_id": "ENG1208833MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23176,7 +23176,7 @@
         "plan_id": "ENG1208834MRE4",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -23198,7 +23198,7 @@
         "plan_id": "ENG1208835MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23221,7 +23221,7 @@
         "plan_id": "ENG1208836MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23266,7 +23266,7 @@
         "plan_id": "ENG1208837MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23311,7 +23311,7 @@
         "plan_id": "ENG1208838MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23334,7 +23334,7 @@
         "plan_id": "ENG1208839MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23379,7 +23379,7 @@
         "plan_id": "ENG1208840MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -23424,7 +23424,7 @@
         "plan_id": "ENG1208841MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -23468,7 +23468,7 @@
         "plan_id": "ENG1208842MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -24088,7 +24088,7 @@
         "plan_id": "ENG1209060MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -24113,7 +24113,7 @@
         "plan_id": "ENG1209061MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -24138,7 +24138,7 @@
         "plan_id": "ENG1209062MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24184,7 +24184,7 @@
         "plan_id": "ENG1209063MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24230,7 +24230,7 @@
         "plan_id": "ENG1209064MRE3",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24275,7 +24275,7 @@
         "plan_id": "ENG1209065MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24321,7 +24321,7 @@
         "plan_id": "ENG1209066MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24367,7 +24367,7 @@
         "plan_id": "ENG1209067MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24413,7 +24413,7 @@
         "plan_id": "ENG1209068MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24459,7 +24459,7 @@
         "plan_id": "ENG1209069MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24504,7 +24504,7 @@
         "plan_id": "ENG1209070MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24549,7 +24549,7 @@
         "plan_id": "ENG1209071MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24572,7 +24572,7 @@
         "plan_id": "ENG1209072MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24596,7 +24596,7 @@
         "plan_id": "ENG1209073MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24620,7 +24620,7 @@
         "plan_id": "ENG1209074MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24643,7 +24643,7 @@
         "plan_id": "ENG1209075MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24667,7 +24667,7 @@
         "plan_id": "ENG1209076MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24713,7 +24713,7 @@
         "plan_id": "ENG1209077MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24759,7 +24759,7 @@
         "plan_id": "ENG1209078MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24783,7 +24783,7 @@
         "plan_id": "ENG1209079MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24829,7 +24829,7 @@
         "plan_id": "ENG1209080MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load",
@@ -24875,7 +24875,7 @@
         "plan_id": "ENG1209081MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -24920,7 +24920,7 @@
         "plan_id": "ENG1209082MRE2",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "EV Plan"
@@ -26526,7 +26526,7 @@
         "plan_id": "ENG1213480MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -26549,7 +26549,7 @@
         "plan_id": "ENG1213481MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -26572,7 +26572,7 @@
         "plan_id": "ENG1213482MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -26617,7 +26617,7 @@
         "plan_id": "ENG1213483MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -26662,7 +26662,7 @@
         "plan_id": "ENG1213484MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "EV Plan"
@@ -26685,7 +26685,7 @@
         "plan_id": "ENG1213485MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "EV Plan"
@@ -28485,7 +28485,7 @@
         "plan_id": "ENG1220923MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -28507,7 +28507,7 @@
         "plan_id": "ENG1220924MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28530,7 +28530,7 @@
         "plan_id": "ENG1220925MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28575,7 +28575,7 @@
         "plan_id": "ENG1220926MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28620,7 +28620,7 @@
         "plan_id": "ENG1220927MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28643,7 +28643,7 @@
         "plan_id": "ENG1220928MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28688,7 +28688,7 @@
         "plan_id": "ENG1220929MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -28733,7 +28733,7 @@
         "plan_id": "ENG1220930MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -28777,7 +28777,7 @@
         "plan_id": "ENG1220931MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -28821,7 +28821,7 @@
         "plan_id": "ENG1220932MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -28844,7 +28844,7 @@
         "plan_id": "ENG1220933MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -28868,7 +28868,7 @@
         "plan_id": "ENG1220934MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -28914,7 +28914,7 @@
         "plan_id": "ENG1220935MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -28938,7 +28938,7 @@
         "plan_id": "ENG1220936MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -28984,7 +28984,7 @@
         "plan_id": "ENG1220937MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -29029,7 +29029,7 @@
         "plan_id": "ENG1220938MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -29052,7 +29052,7 @@
         "plan_id": "ENG1220939MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -29076,7 +29076,7 @@
         "plan_id": "ENG1220940MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -29100,7 +29100,7 @@
         "plan_id": "ENG1220941MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29145,7 +29145,7 @@
         "plan_id": "ENG1220942MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29190,7 +29190,7 @@
         "plan_id": "ENG1220943MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29234,7 +29234,7 @@
         "plan_id": "ENG1220944MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29279,7 +29279,7 @@
         "plan_id": "ENG1220945MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29324,7 +29324,7 @@
         "plan_id": "ENG1220946MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29369,7 +29369,7 @@
         "plan_id": "ENG1220947MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29414,7 +29414,7 @@
         "plan_id": "ENG1220948MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29458,7 +29458,7 @@
         "plan_id": "ENG1220949MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29502,7 +29502,7 @@
         "plan_id": "ENG1220950MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29524,7 +29524,7 @@
         "plan_id": "ENG1220951MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29547,7 +29547,7 @@
         "plan_id": "ENG1220952MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29570,7 +29570,7 @@
         "plan_id": "ENG1220953MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29592,7 +29592,7 @@
         "plan_id": "ENG1220954MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29615,7 +29615,7 @@
         "plan_id": "ENG1220955MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29660,7 +29660,7 @@
         "plan_id": "ENG1220956MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29705,7 +29705,7 @@
         "plan_id": "ENG1220957MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29728,7 +29728,7 @@
         "plan_id": "ENG1220958MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29773,7 +29773,7 @@
         "plan_id": "ENG1220959MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -29818,7 +29818,7 @@
         "plan_id": "ENG1220960MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29862,7 +29862,7 @@
         "plan_id": "ENG1220961MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-01",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -29999,7 +29999,7 @@
         "plan_id": "ENG1225576MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -30043,7 +30043,7 @@
         "plan_id": "ENG1225577MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225577MRE1",
           "ENG1225584MRE1"
@@ -30092,7 +30092,7 @@
         "plan_id": "ENG1225578MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -30136,7 +30136,7 @@
         "plan_id": "ENG1225579MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225579MRE1",
           "ENG1225583MRE1"
@@ -30185,7 +30185,7 @@
         "plan_id": "ENG1225580MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -30229,7 +30229,7 @@
         "plan_id": "ENG1225581MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225581MRE1",
           "ENG1225582MRE1"
@@ -30278,7 +30278,7 @@
         "plan_id": "ENG1225581MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225581MRE1",
           "ENG1225582MRE1"
@@ -30327,7 +30327,7 @@
         "plan_id": "ENG1225579MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225579MRE1",
           "ENG1225583MRE1"
@@ -30376,7 +30376,7 @@
         "plan_id": "ENG1225577MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225577MRE1",
           "ENG1225584MRE1"
@@ -30425,7 +30425,7 @@
         "plan_id": "ENG1225585MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225585MRE1",
           "ENG1225587MRE1"
@@ -30474,7 +30474,7 @@
         "plan_id": "ENG1225586MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225586MRE1",
           "ENG1225592MRE1"
@@ -30523,7 +30523,7 @@
         "plan_id": "ENG1225585MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225585MRE1",
           "ENG1225587MRE1"
@@ -30572,7 +30572,7 @@
         "plan_id": "ENG1225588MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225588MRE1",
           "ENG1225589MRE1"
@@ -30621,7 +30621,7 @@
         "plan_id": "ENG1225588MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225588MRE1",
           "ENG1225589MRE1"
@@ -30670,7 +30670,7 @@
         "plan_id": "ENG1225590MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225590MRE1",
           "ENG1225593MRE1"
@@ -30719,7 +30719,7 @@
         "plan_id": "ENG1225591MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -30763,7 +30763,7 @@
         "plan_id": "ENG1225586MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225586MRE1",
           "ENG1225592MRE1"
@@ -30812,7 +30812,7 @@
         "plan_id": "ENG1225590MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225590MRE1",
           "ENG1225593MRE1"
@@ -30861,7 +30861,7 @@
         "plan_id": "ENG1225594MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -30905,7 +30905,7 @@
         "plan_id": "ENG1225595MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Single Rate"
         ],
@@ -30949,7 +30949,7 @@
         "plan_id": "ENG1225596MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_types": [
           "Time of Use"
         ],
@@ -30993,7 +30993,7 @@
         "plan_id": "ENG1225597MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225597MRE1",
           "ENG1225601MRE1"
@@ -31020,7 +31020,7 @@
         "plan_id": "ENG1225598MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225598MRE1",
           "ENG1225599MRE1",
@@ -31049,7 +31049,7 @@
         "plan_id": "ENG1225598MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225598MRE1",
           "ENG1225599MRE1",
@@ -31078,7 +31078,7 @@
         "plan_id": "ENG1225598MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225598MRE1",
           "ENG1225599MRE1",
@@ -31107,7 +31107,7 @@
         "plan_id": "ENG1225597MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225597MRE1",
           "ENG1225601MRE1"
@@ -31134,7 +31134,7 @@
         "plan_id": "ENG1225598MRE1",
         "customer_type": "residential",
         "effective_from": "2026-12-08",
-        "effective_to": null,
+        "effective_to": "2026-12-29",
         "plan_ids": [
           "ENG1225598MRE1",
           "ENG1225599MRE1",
