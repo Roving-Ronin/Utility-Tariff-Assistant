@@ -10,7 +10,7 @@
   "customer_type": "business",
   "feed_in_option": "A",
   "effective_from": "2026-11-17",
-  "effective_to": null,
+  "effective_to": "2026-12-30",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=RED552174MBE18",
@@ -150,5 +150,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan RED552174MBE18@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Red Energy FIT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option A."
+  "notes": "Converted from Energy Made Easy (CDR) plan RED552174MBE18@EME; charges include GST (CDR ex GST x1.1). Demand charge 'High Season Demand': times read from its description. Demand charge 'High Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'High Season Demand' mentions public holidays; check how they're counted. Demand charge 'Low Season Demand': times read from its description. Demand charge 'Low Season Demand': its peak resets each bill period (set Active tariff's billing day to your bill's). Demand charge 'Low Season Demand' mentions public holidays; check how they're counted. Feed-in includes GST, as paid to GST-registered businesses; if you aren't registered for GST, your feed-in is the published rate (divide by 1.1). Feed-in is called 'Red Energy FIT' on Energy Made Easy. Fees: CONNECTION, DISCONNECTION. Energy Made Easy offers a choice of feed-in (options A, B): this is option A. Not on Energy Made Easy any more (checked 2026-12-30)."
 }

@@ -81,7 +81,7 @@
         "plan_id": "GEE1037013MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -194,7 +194,7 @@
         "plan_id": "GEE1037019MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -1141,7 +1141,7 @@
         "plan_id": "GEE1037025MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -2343,7 +2343,7 @@
         "plan_id": "GEE1037029MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -3035,7 +3035,7 @@
         "plan_id": "GEE1037049MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -3053,7 +3053,7 @@
         "plan_id": "GEE1037050MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3072,7 +3072,7 @@
         "plan_id": "GEE1037051MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3091,7 +3091,7 @@
         "plan_id": "GEE1037052MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -3110,7 +3110,7 @@
         "plan_id": "GEE1037053MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -3185,7 +3185,7 @@
         "plan_id": "GEE1037057MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate"
         ],
@@ -3203,7 +3203,7 @@
         "plan_id": "GEE1037058MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3222,7 +3222,7 @@
         "plan_id": "GEE1037059MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -3241,7 +3241,7 @@
         "plan_id": "GEE1037060MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -3260,7 +3260,7 @@
         "plan_id": "GEE1037061MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -3347,7 +3347,7 @@
         "plan_id": "GEE1037066MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -3369,7 +3369,7 @@
         "plan_id": "GEE1037067MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3392,7 +3392,7 @@
         "plan_id": "GEE1037068MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3483,7 +3483,7 @@
         "plan_id": "GEE1037072MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -3505,7 +3505,7 @@
         "plan_id": "GEE1037073MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3528,7 +3528,7 @@
         "plan_id": "GEE1037074MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -3607,7 +3607,7 @@
         "plan_id": "GEE1037078MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -3681,7 +3681,7 @@
         "plan_id": "GEE1037082MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -6164,7 +6164,7 @@
         "plan_id": "GEE1037106MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_ids": [
           "GEE1037106MBE1",
           "GEE1037107MBE1"
@@ -6468,7 +6468,7 @@
         "plan_id": "GEE1037106MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_ids": [
           "GEE1037106MBE1",
           "GEE1037107MBE1"
@@ -6772,7 +6772,7 @@
         "plan_id": "GEE1037108MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"
@@ -9202,7 +9202,7 @@
         "plan_id": "GEE1037116MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_ids": [
           "GEE1037116MBE1",
           "GEE1037117MBE1"
@@ -9506,7 +9506,7 @@
         "plan_id": "GEE1037116MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_ids": [
           "GEE1037116MBE1",
           "GEE1037117MBE1"
@@ -9810,7 +9810,7 @@
         "plan_id": "GEE1037118MBE1",
         "customer_type": "business",
         "effective_from": "2026-03-01",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand"

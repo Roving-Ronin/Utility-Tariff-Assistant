@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-29T22:58:38Z",
+  "updated_at": "2026-12-30T01:14:09Z",
   "parts": [
     {
       "country": "AU",
@@ -33,7 +33,7 @@
       "customer_type": "business",
       "file": "plans/index/AU-NSW-business.json",
       "plans": 2885,
-      "ongoing": 2471,
+      "ongoing": 1990,
       "last_end": "2028-06-30",
       "dnsps": [
         "Ausgrid",
