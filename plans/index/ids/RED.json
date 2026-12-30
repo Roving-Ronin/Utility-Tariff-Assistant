@@ -8210,7 +8210,7 @@
         "plan_id": "RED552172MBE14",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Demand",
@@ -8234,7 +8234,7 @@
         "plan_id": "RED552173MBE17",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "feed_in_option": "A",
         "plan_types": [
           "Time of Use",
@@ -8252,7 +8252,7 @@
         "plan_id": "RED552173MBE17",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "feed_in_option": "B",
         "plan_types": [
           "Time of Use",
@@ -8272,7 +8272,7 @@
         "plan_id": "RED552174MBE18",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "feed_in_option": "A",
         "plan_types": [
           "Time of Use",
@@ -8291,7 +8291,7 @@
         "plan_id": "RED552174MBE18",
         "customer_type": "business",
         "effective_from": "2026-11-17",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "feed_in_option": "B",
         "plan_types": [
           "Time of Use",
@@ -8687,7 +8687,7 @@
         "plan_id": "RED552183MBE15",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -36192,7 +36192,7 @@
         "plan_id": "RED758469MBE10",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -36210,7 +36210,7 @@
         "plan_id": "RED758470MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -36229,7 +36229,7 @@
         "plan_id": "RED758471MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -36248,7 +36248,7 @@
         "plan_id": "RED758472MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -36267,7 +36267,7 @@
         "plan_id": "RED758473MBE10",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use"
         ],
@@ -36285,7 +36285,7 @@
         "plan_id": "RED758474MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -36304,7 +36304,7 @@
         "plan_id": "RED758475MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -36323,7 +36323,7 @@
         "plan_id": "RED758476MBE12",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-30",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
