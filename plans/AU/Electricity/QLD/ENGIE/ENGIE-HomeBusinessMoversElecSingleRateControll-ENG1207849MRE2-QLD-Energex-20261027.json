@@ -9,7 +9,7 @@
   "plan_id": "ENG1207849MRE2",
   "customer_type": "residential",
   "effective_from": "2026-10-27",
-  "effective_to": null,
+  "effective_to": "2026-12-30",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1207849MRE2",
@@ -104,5 +104,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207849MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 5% Guaranteed Discount (guaranteed, percentOfBill 0.05). Incentive: ENGIE Easy Move Guarantee. Incentive: Once Off Join and Stay - $100. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT."
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207849MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 5% Guaranteed Discount (guaranteed, percentOfBill 0.05). Incentive: ENGIE Easy Move Guarantee. Incentive: Once Off Join and Stay - $100. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. Not on Energy Made Easy any more (checked 2026-12-30)."
 }

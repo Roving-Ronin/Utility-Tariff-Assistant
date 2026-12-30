@@ -9,7 +9,7 @@
   "plan_id": "ENG1207917MRE2",
   "customer_type": "residential",
   "effective_from": "2026-10-27",
-  "effective_to": null,
+  "effective_to": "2026-12-30",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1207917MRE2",
@@ -116,7 +116,7 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207917MRE2@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in 'Single Stepped Rate Solar FiT': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'Single Stepped Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. One plan for ENG1207917MRE2, ENG1207921MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1207917MRE2@EME; charges include GST (CDR ex GST x1.1). Demand charge 'Demand Charge  All kW': times read from its description. Demand charge 'Demand Charge  All kW': its peak resets each bill period (set Active tariff's billing day to your bill's). Feed-in 'Single Stepped Rate Solar FiT': the data gives its 8 kWh limit per P1Y, but its text says per day: per day was used. Feed-in is called 'Single Stepped Rate Solar FiT' on Energy Made Easy. Fees: DISCONNECTION, DISCONNECTION, PAPER_BILL, LATE_PAYMENT. One plan for ENG1207917MRE2, ENG1207921MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2026-12-30).",
   "plan_ids": [
     "ENG1207917MRE2",
     "ENG1207921MRE2"
