@@ -9,7 +9,7 @@
   "plan_id": "GLO764994MR",
   "customer_type": "residential",
   "effective_from": "2026-06-30",
-  "effective_to": null,
+  "effective_to": "2026-12-31",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/",
@@ -97,5 +97,5 @@
     }
   ],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan GLO764994MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: Perfect if you love free stuff. Incentive: ZEROHERO Credit. Incentive: Super Export Credit. Incentive: Critical Peak-Export Credit. Incentive: Critical Peak-Import Credit. Incentive: Peak solar feed-in. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER."
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO764994MR@VEC; charges include GST (CDR ex GST x1.1). Feed-in is called 'Current FIT policy' on Energy Made Easy. Incentive: Perfect if you love free stuff. Incentive: ZEROHERO Credit. Incentive: Super Export Credit. Incentive: Critical Peak-Export Credit. Incentive: Critical Peak-Import Credit. Incentive: Peak solar feed-in. Fees: OTHER, CONNECTION, DISCONNECTION, OTHER. Not on Energy Made Easy any more (checked 2026-12-31)."
 }

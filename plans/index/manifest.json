@@ -1,7 +1,7 @@
 {
   "format": "ha_tariff_index_manifest",
   "version": 1,
-  "updated_at": "2026-12-31T00:52:36Z",
+  "updated_at": "2026-12-31T22:10:37Z",
   "parts": [
     {
       "country": "AU",
@@ -151,7 +151,7 @@
       "customer_type": "residential",
       "file": "plans/index/AU-VIC-residential.json",
       "plans": 2448,
-      "ongoing": 1697,
+      "ongoing": 1687,
       "last_end": "2027-07-30",
       "dnsps": [
         "AusNet Services",
