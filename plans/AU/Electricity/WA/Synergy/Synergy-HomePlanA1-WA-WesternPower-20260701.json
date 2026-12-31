@@ -59,5 +59,12 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
+  "confirmations": [
+    {
+      "date": "2026-12-31",
+      "by": "CloudedGenie",
+      "issue": 294
+    }
+  ],
   "notes": "From Synergy's price table at https://www.synergy.net.au/Your-home/Energy-plans/Home-Plan-A1 (prices include GST). Feed-in is the Distributed Energy Buyback Scheme (DEBS), from Synergy's DEBS pricing schedule (correct as at 2026-07-01)."
 }
