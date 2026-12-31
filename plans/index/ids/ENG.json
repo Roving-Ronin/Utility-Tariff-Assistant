@@ -9881,7 +9881,7 @@
         "plan_id": "ENG1208007MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208007MBE2",
           "ENG1208011MBE2"
@@ -9905,7 +9905,7 @@
         "plan_id": "ENG1208008MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208008MBE2",
           "ENG1208012MBE2"
@@ -9929,7 +9929,7 @@
         "plan_id": "ENG1208009MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208009MBE2",
           "ENG1208013MBE2"
@@ -9953,7 +9953,7 @@
         "plan_id": "ENG1208010MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208010MBE2",
           "ENG1208014MBE2"
@@ -9976,7 +9976,7 @@
         "plan_id": "ENG1208007MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208007MBE2",
           "ENG1208011MBE2"
@@ -10000,7 +10000,7 @@
         "plan_id": "ENG1208008MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208008MBE2",
           "ENG1208012MBE2"
@@ -10024,7 +10024,7 @@
         "plan_id": "ENG1208009MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208009MBE2",
           "ENG1208013MBE2"
@@ -10048,7 +10048,7 @@
         "plan_id": "ENG1208010MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "ENG1208010MBE2",
           "ENG1208014MBE2"
@@ -10071,7 +10071,7 @@
         "plan_id": "ENG1208015MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -10090,7 +10090,7 @@
         "plan_id": "ENG1208016MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -10109,7 +10109,7 @@
         "plan_id": "ENG1208017MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -10128,7 +10128,7 @@
         "plan_id": "ENG1208018MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -10146,7 +10146,7 @@
         "plan_id": "ENG1208019MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10165,7 +10165,7 @@
         "plan_id": "ENG1208020MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10184,7 +10184,7 @@
         "plan_id": "ENG1208021MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -10203,7 +10203,7 @@
         "plan_id": "ENG1208022MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-27",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],

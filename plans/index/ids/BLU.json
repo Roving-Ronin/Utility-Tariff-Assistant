@@ -1323,7 +1323,7 @@
         "plan_id": "BLU1171974MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -1342,7 +1342,7 @@
         "plan_id": "BLU1171975MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -1360,7 +1360,7 @@
         "plan_id": "BLU1171976MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -1378,7 +1378,7 @@
         "plan_id": "BLU1171977MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171977MBE1",
           "BLU1171978MBE1"
@@ -1402,7 +1402,7 @@
         "plan_id": "BLU1171977MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171977MBE1",
           "BLU1171978MBE1"
@@ -1426,7 +1426,7 @@
         "plan_id": "BLU1171979MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171979MBE1",
           "BLU1171980MBE1"
@@ -1449,7 +1449,7 @@
         "plan_id": "BLU1171979MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171979MBE1",
           "BLU1171980MBE1"
@@ -1472,7 +1472,7 @@
         "plan_id": "BLU1171981MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171981MBE1",
           "BLU1171982MBE1"
@@ -1495,7 +1495,7 @@
         "plan_id": "BLU1171981MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1171981MBE1",
           "BLU1171982MBE1"
@@ -2165,7 +2165,7 @@
         "plan_id": "BLU1172019MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -2184,7 +2184,7 @@
         "plan_id": "BLU1172020MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -2202,7 +2202,7 @@
         "plan_id": "BLU1172021MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -2220,7 +2220,7 @@
         "plan_id": "BLU1172022MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172022MBE1",
           "BLU1172023MBE1"
@@ -2244,7 +2244,7 @@
         "plan_id": "BLU1172022MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172022MBE1",
           "BLU1172023MBE1"
@@ -2268,7 +2268,7 @@
         "plan_id": "BLU1172024MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172024MBE1",
           "BLU1172025MBE1"
@@ -2291,7 +2291,7 @@
         "plan_id": "BLU1172024MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172024MBE1",
           "BLU1172025MBE1"
@@ -2314,7 +2314,7 @@
         "plan_id": "BLU1172026MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172026MBE1",
           "BLU1172027MBE1"
@@ -2337,7 +2337,7 @@
         "plan_id": "BLU1172026MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172026MBE1",
           "BLU1172027MBE1"
@@ -3019,7 +3019,7 @@
         "plan_id": "BLU1172061MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -3038,7 +3038,7 @@
         "plan_id": "BLU1172062MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -3056,7 +3056,7 @@
         "plan_id": "BLU1172063MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -3074,7 +3074,7 @@
         "plan_id": "BLU1172064MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172064MBE1",
           "BLU1172065MBE1"
@@ -3098,7 +3098,7 @@
         "plan_id": "BLU1172064MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172064MBE1",
           "BLU1172065MBE1"
@@ -3122,7 +3122,7 @@
         "plan_id": "BLU1172066MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172066MBE1",
           "BLU1172067MBE1"
@@ -3145,7 +3145,7 @@
         "plan_id": "BLU1172066MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172066MBE1",
           "BLU1172067MBE1"
@@ -3168,7 +3168,7 @@
         "plan_id": "BLU1172068MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172068MBE1",
           "BLU1172069MBE1"
@@ -3191,7 +3191,7 @@
         "plan_id": "BLU1172068MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172068MBE1",
           "BLU1172069MBE1"
@@ -4839,7 +4839,7 @@
         "plan_id": "BLU1172151MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -4858,7 +4858,7 @@
         "plan_id": "BLU1172152MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -4876,7 +4876,7 @@
         "plan_id": "BLU1172153MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -4894,7 +4894,7 @@
         "plan_id": "BLU1172154MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172154MBE1",
           "BLU1172155MBE1"
@@ -4918,7 +4918,7 @@
         "plan_id": "BLU1172154MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172154MBE1",
           "BLU1172155MBE1"
@@ -4942,7 +4942,7 @@
         "plan_id": "BLU1172156MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172156MBE1",
           "BLU1172157MBE1"
@@ -4965,7 +4965,7 @@
         "plan_id": "BLU1172156MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172156MBE1",
           "BLU1172157MBE1"
@@ -4988,7 +4988,7 @@
         "plan_id": "BLU1172158MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172158MBE1",
           "BLU1172159MBE1"
@@ -5011,7 +5011,7 @@
         "plan_id": "BLU1172158MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-21",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1172158MBE1",
           "BLU1172159MBE1"
@@ -5252,7 +5252,7 @@
         "plan_id": "BLU1176514MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -5289,7 +5289,7 @@
         "plan_id": "BLU1176516MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176516MBE1",
           "BLU1176534MBE1"
@@ -5368,7 +5368,7 @@
         "plan_id": "BLU1176520MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176520MBE1",
           "BLU1176533MBE1"
@@ -5486,7 +5486,7 @@
         "plan_id": "BLU1176526MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176526MBE1",
           "BLU1176536MBE1"
@@ -5613,7 +5613,7 @@
         "plan_id": "BLU1176532MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -5631,7 +5631,7 @@
         "plan_id": "BLU1176520MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176520MBE1",
           "BLU1176533MBE1"
@@ -5654,7 +5654,7 @@
         "plan_id": "BLU1176516MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176516MBE1",
           "BLU1176534MBE1"
@@ -5677,7 +5677,7 @@
         "plan_id": "BLU1176535MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -5695,7 +5695,7 @@
         "plan_id": "BLU1176526MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176526MBE1",
           "BLU1176536MBE1"
@@ -8566,7 +8566,7 @@
         "plan_id": "BLU1176744MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -8584,7 +8584,7 @@
         "plan_id": "BLU1176745MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176745MBE1",
           "BLU1176746MBE1"
@@ -8608,7 +8608,7 @@
         "plan_id": "BLU1176745MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176745MBE1",
           "BLU1176746MBE1"
@@ -9375,7 +9375,7 @@
         "plan_id": "BLU1176785MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -9393,7 +9393,7 @@
         "plan_id": "BLU1176786MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -10332,7 +10332,7 @@
         "plan_id": "BLU1176833MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176833MBE1",
           "BLU1176834MBE1"
@@ -10355,7 +10355,7 @@
         "plan_id": "BLU1176833MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-28",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1176833MBE1",
           "BLU1176834MBE1"
@@ -10432,7 +10432,7 @@
         "plan_id": "BLU1199065MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use"
         ],
@@ -10529,7 +10529,7 @@
         "plan_id": "BLU1199070MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199070MBE1",
           "BLU1199102MBE1"
@@ -10592,7 +10592,7 @@
         "plan_id": "BLU1199073MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -10628,7 +10628,7 @@
         "plan_id": "BLU1199075MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199075MBE1",
           "BLU1199084MBE1"
@@ -10815,7 +10815,7 @@
         "plan_id": "BLU1199075MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199075MBE1",
           "BLU1199084MBE1"
@@ -11174,7 +11174,7 @@
         "plan_id": "BLU1199070MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199070MBE1",
           "BLU1199102MBE1"
@@ -11259,7 +11259,7 @@
         "plan_id": "BLU1199106MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand"
@@ -11296,7 +11296,7 @@
         "plan_id": "BLU1199108MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199108MBE1",
           "BLU1199109MBE1"
@@ -11319,7 +11319,7 @@
         "plan_id": "BLU1199108MBE1",
         "customer_type": "business",
         "effective_from": "2026-09-30",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_ids": [
           "BLU1199108MBE1",
           "BLU1199109MBE1"

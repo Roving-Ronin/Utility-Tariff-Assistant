@@ -7253,7 +7253,7 @@
         "plan_id": "ORI1157639MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7329,7 +7329,7 @@
         "plan_id": "ORI1157645MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Time of Use",
           "Controlled Load"
@@ -7386,7 +7386,7 @@
         "plan_id": "ORI1157653MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -7560,7 +7560,7 @@
         "plan_id": "ORI1157673MBE2",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -15142,7 +15142,7 @@
         "plan_id": "ORI886078MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -15344,7 +15344,7 @@
         "plan_id": "ORI886107MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -15364,7 +15364,7 @@
         "plan_id": "ORI886108MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -15466,7 +15466,7 @@
         "plan_id": "ORI886122MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -15668,7 +15668,7 @@
         "plan_id": "ORI886151MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -15688,7 +15688,7 @@
         "plan_id": "ORI886152MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -15809,7 +15809,7 @@
         "plan_id": "ORI886166MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -15849,7 +15849,7 @@
         "plan_id": "ORI904282MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -16134,7 +16134,7 @@
         "plan_id": "ORI904312MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Demand",
@@ -16214,7 +16214,7 @@
         "plan_id": "ORI904324MBE13",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate"
         ],
@@ -16232,7 +16232,7 @@
         "plan_id": "ORI907286MBE5",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -16251,7 +16251,7 @@
         "plan_id": "ORI907291MBE5",
         "customer_type": "business",
         "effective_from": "2026-10-01",
-        "effective_to": null,
+        "effective_to": "2026-12-31",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
