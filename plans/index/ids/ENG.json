@@ -42982,6 +42982,10 @@
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
+        "plan_ids": [
+          "ENG1229055MRE2",
+          "ENG1229093MRE2"
+        ],
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -42989,7 +42993,7 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229056MRE2": [
@@ -43004,13 +43008,17 @@
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
+        "plan_ids": [
+          "ENG1229056MRE2",
+          "ENG1229094MRE2"
+        ],
         "plan_types": [
           "Single Rate"
         ],
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229057MRE2": [
@@ -43027,7 +43035,9 @@
         "effective_to": null,
         "plan_ids": [
           "ENG1229057MRE2",
-          "ENG1229058MRE2"
+          "ENG1229058MRE2",
+          "ENG1229095MRE2",
+          "ENG1229096MRE2"
         ],
         "plan_types": [
           "Time of Use"
@@ -43035,7 +43045,7 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229058MRE2": [
@@ -43052,7 +43062,9 @@
         "effective_to": null,
         "plan_ids": [
           "ENG1229057MRE2",
-          "ENG1229058MRE2"
+          "ENG1229058MRE2",
+          "ENG1229095MRE2",
+          "ENG1229096MRE2"
         ],
         "plan_types": [
           "Time of Use"
@@ -43060,7 +43072,7 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229059MRE1": [
@@ -43623,16 +43635,20 @@
     ],
     "ENG1229093MRE2": [
       {
-        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-SA-SAPowerNetworks-20261223.json",
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1229055MRE2-SA-SAPowerNetworks-20261223.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
         "retailer": "ENGIE",
         "plan": "SA - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
-        "plan_id": "ENG1229093MRE2",
+        "plan_id": "ENG1229055MRE2",
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
+        "plan_ids": [
+          "ENG1229055MRE2",
+          "ENG1229093MRE2"
+        ],
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -43640,43 +43656,49 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229094MRE2": [
       {
-        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-SA-SAPowerNetworks-20261223.json",
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229056MRE2-SA-SAPowerNetworks-20261223.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
         "retailer": "ENGIE",
         "plan": "SA - ENGIE - GreenPower Elec",
-        "plan_id": "ENG1229094MRE2",
+        "plan_id": "ENG1229056MRE2",
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
+        "plan_ids": [
+          "ENG1229056MRE2",
+          "ENG1229094MRE2"
+        ],
         "plan_types": [
           "Single Rate"
         ],
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229095MRE2": [
       {
-        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229095MRE2-SA-SAPowerNetworks-20261223.json",
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229057MRE2-SA-SAPowerNetworks-20261223.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
         "retailer": "ENGIE",
         "plan": "SA - ENGIE - GreenPower Elec",
-        "plan_id": "ENG1229095MRE2",
+        "plan_id": "ENG1229057MRE2",
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
         "plan_ids": [
+          "ENG1229057MRE2",
+          "ENG1229058MRE2",
           "ENG1229095MRE2",
           "ENG1229096MRE2"
         ],
@@ -43686,22 +43708,24 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229096MRE2": [
       {
-        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229095MRE2-SA-SAPowerNetworks-20261223.json",
+        "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229057MRE2-SA-SAPowerNetworks-20261223.json",
         "country": "AU",
         "region": "SA",
         "dnsp": "SA Power Networks",
         "retailer": "ENGIE",
         "plan": "SA - ENGIE - GreenPower Elec",
-        "plan_id": "ENG1229095MRE2",
+        "plan_id": "ENG1229057MRE2",
         "customer_type": "residential",
         "effective_from": "2026-12-23",
         "effective_to": null,
         "plan_ids": [
+          "ENG1229057MRE2",
+          "ENG1229058MRE2",
           "ENG1229095MRE2",
           "ENG1229096MRE2"
         ],
@@ -43711,7 +43735,7 @@
         "excluded_postcodes": [
           "5960"
         ],
-        "source_checked": "2026-12-25"
+        "source_checked": "2027-01-01"
       }
     ],
     "ENG1229103MRE1": [

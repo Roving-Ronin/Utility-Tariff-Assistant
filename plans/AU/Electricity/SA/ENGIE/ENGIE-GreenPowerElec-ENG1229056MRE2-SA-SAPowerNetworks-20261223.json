@@ -13,7 +13,7 @@
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229056MRE2",
-    "checked": "2026-12-25"
+    "checked": "2027-01-01"
   },
   "currency": "AUD",
   "timezone": "Australia/Adelaide",
@@ -56,8 +56,12 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229056MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 16% Guaranteed Discount (guaranteed, percentOfBill 0.16). Incentive: ENGIE 100% GreenPower. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT.",
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229056MRE2@EME; charges include GST (CDR ex GST x1.1). Feed-in is called 'Single Rate Solar FiT' on Energy Made Easy. Discount: 16% Guaranteed Discount (guaranteed, percentOfBill 0.16). Incentive: ENGIE 100% GreenPower. Fees: RECONNECTION, PAPER_BILL, LATE_PAYMENT. One plan for ENG1229056MRE2, ENG1229094MRE2: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
   "excluded_postcodes": [
     "5960"
+  ],
+  "plan_ids": [
+    "ENG1229056MRE2",
+    "ENG1229094MRE2"
   ]
 }
