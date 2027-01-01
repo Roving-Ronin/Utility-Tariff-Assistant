@@ -731,7 +731,14 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   builds the DOM with text nodes only (`h()`), never `innerHTML`, and links only `http(s)` source URLs. Its
   timeline mirrors `Window.segments`/`covers` and `Resolver._period` (first non-default match wins): change them
   together. Its **Report a problem** link uses the same form field ids as `share.py`. The list leaves out a Retailer, State, Distributor or Customer column whose value is the same on every row
-  shown (`SAME_HIDDEN`; maintainer 2027-01-01: the filters already say it). The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of Use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (the same `plan_types`: see "Plan types"; a plan can be several). Ticked types must all be there, except Single Rate + Time of Use, which means either (unticked EV Plan, Demand and Controlled Load still list there). It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
+  shown (`SAME_HIDDEN`; maintainer 2027-01-01: the filters already say it). **Rate columns** (maintainer 2027-01-01, as
+  Energy Manager's list): once the rows are one state and one network or one retailer (gas: one state), the list adds
+  Peak / Shoulder / Off-peak / Free / Other / Feed-in paid / Best feed-in / Supply /day (gas: Step 1, Supply /day), in
+  cents, sortable, a column no row has left out; Checked goes and Ends moves under Effective so the row fits 1,664px.
+  Effective (and Ends) come after Plan ID and the rates, beside Status (maintainer 2027-01-01).
+  `scripts/rate_summary.py` works them out at build time into each entry's `rates` (by period name: off-peak /
+  overnight, shoulder, peak, else Other, never guessed; a single rate under Peak, `single`; Free = import periods at
+  $0; seasons as [lowest, highest]; first steps); the page does no pricing. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of Use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (the same `plan_types`: see "Plan types"; a plan can be several). Ticked types must all be there, except Single Rate + Time of Use, which means either (unticked EV Plan, Demand and Controlled Load still list there). It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
   (two per row). Rates show in dollars under "Rate ($/kWh)"; the period id is a hover title only; seasons show as month ranges ("Nov – Mar") from
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on

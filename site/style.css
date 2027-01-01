@@ -105,6 +105,11 @@ th.sorted-asc::after { content: " ↑"; opacity: 1; }
 th.sorted-desc::after { content: " ↓"; opacity: 1; }
 tbody tr:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
+th.num { text-align: right; }
+/* Rate columns: narrow, so the list's rates fit beside the plan (maintainer 2027-01-01) */
+th.num, td.num { padding-left: 6px; padding-right: 6px; }
+td.plan-name { min-width: 200px; }
+td.badges-wrap { min-width: 150px; }
 /* Dates and plan IDs stay on one line; so do column headings and their sort arrows */
 td.nowrap, th { white-space: nowrap; }
 td .more { font-size: 12px; color: var(--muted); }
