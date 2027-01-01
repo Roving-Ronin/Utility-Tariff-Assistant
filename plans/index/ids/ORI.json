@@ -5618,6 +5618,24 @@
         "source_checked": "2026-12-02"
       }
     ],
+    "ORI1145464MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnly-ORI1145464MRE3-SA-SAPowerNetworks-20270101.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
+        "plan_id": "ORI1145464MRE3",
+        "customer_type": "residential",
+        "effective_from": "2027-01-01",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate"
+        ],
+        "source_checked": "2027-01-01"
+      }
+    ],
     "ORI1145470MRE2": [
       {
         "file": "plans/AU/Electricity/NSW/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnlyCL1C-NSW-EssentialEnergy-20261001.json",
@@ -5656,6 +5674,25 @@
           "4498"
         ],
         "source_checked": "2026-12-02"
+      }
+    ],
+    "ORI1145472MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnlyCont-SA-SAPowerNetworks-20270101.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only (Controlled Load)",
+        "plan_id": "ORI1145472MRE3",
+        "customer_type": "residential",
+        "effective_from": "2027-01-01",
+        "effective_to": null,
+        "plan_types": [
+          "Single Rate",
+          "Controlled Load"
+        ],
+        "source_checked": "2027-01-01"
       }
     ],
     "ORI1145479MRE2": [
@@ -5734,6 +5771,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-04"
+      }
+    ],
+    "ORI1145482MRE3": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnly-SA-SAPowerNetworks-20270101.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
+        "plan_id": "ORI1145482MRE3",
+        "customer_type": "residential",
+        "effective_from": "2027-01-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ORI1145482MRE3",
+          "ORI1226853MRE1"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2027-01-01"
       }
     ],
     "ORI1145483MRE2": [
@@ -9150,7 +9209,7 @@
         "plan_id": "ORI1165454MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2027-01-01",
         "plan_types": [
           "Single Rate",
           "Controlled Load"
@@ -9313,7 +9372,7 @@
         "plan_id": "ORI1165464MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2027-01-01",
         "plan_types": [
           "Time of Use"
         ],
@@ -9371,7 +9430,7 @@
         "plan_id": "ORI1165466MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2027-01-01",
         "plan_ids": [
           "ORI1165466MRE1",
           "ORI1202310MRE1"
@@ -10630,7 +10689,7 @@
         "plan_id": "ORI1165466MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2027-01-01",
         "plan_ids": [
           "ORI1165466MRE1",
           "ORI1202310MRE1"
@@ -10690,7 +10749,7 @@
         "plan_id": "ORI1202312MRE1",
         "customer_type": "residential",
         "effective_from": "2026-10-05",
-        "effective_to": null,
+        "effective_to": "2027-01-01",
         "plan_types": [
           "Single Rate"
         ],
@@ -13230,6 +13289,28 @@
           "Time of Use"
         ],
         "source_checked": "2026-12-13"
+      }
+    ],
+    "ORI1226853MRE1": [
+      {
+        "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnly-SA-SAPowerNetworks-20270101.json",
+        "country": "AU",
+        "region": "SA",
+        "dnsp": "SA Power Networks",
+        "retailer": "Origin Energy",
+        "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
+        "plan_id": "ORI1145482MRE3",
+        "customer_type": "residential",
+        "effective_from": "2027-01-01",
+        "effective_to": null,
+        "plan_ids": [
+          "ORI1145482MRE3",
+          "ORI1226853MRE1"
+        ],
+        "plan_types": [
+          "Time of Use"
+        ],
+        "source_checked": "2027-01-01"
       }
     ],
     "ORI1227501MBE1": [

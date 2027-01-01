@@ -1,0 +1,113 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 1,
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "SA Power Networks",
+  "retailer": "Globird Energy",
+  "plan": "ZEROHERO VPP Residential (Flexible Rate CTL)-SAPN",
+  "plan_id": "GLO1231517MRE1",
+  "customer_type": "residential",
+  "effective_from": "2027-01-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=GLO1231517MRE1",
+    "checked": "2027-01-01"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 2.31,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "peak_usage",
+        "name": "Peak Usage",
+        "rate": 0.682,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak_usage",
+        "name": "Off Peak Usage",
+        "tiers": [
+          {
+            "up_to_kwh": 30.0,
+            "rate": 0.0
+          },
+          {
+            "rate": 0.11
+          }
+        ],
+        "tier_reset": "day",
+        "windows": [
+          {
+            "days": "all",
+            "start": "12:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      {
+        "id": "shoulder_usage",
+        "name": "Shoulder Usage",
+        "rate": 0.55,
+        "default": true
+      }
+    ]
+  },
+  "export": {
+    "periods": [
+      {
+        "id": "peak",
+        "name": "Peak",
+        "rate": 0.01,
+        "windows": [
+          {
+            "days": "all",
+            "start": "16:00",
+            "end": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "off_peak",
+        "name": "Off-peak",
+        "rate": 0.0,
+        "default": true
+      }
+    ]
+  },
+  "demand": [],
+  "controlled_load": [
+    {
+      "id": "controlled_load",
+      "name": "Controlled Load",
+      "supply_charge": {
+        "rate": 0.0,
+        "unit": "per_day"
+      },
+      "periods": [
+        {
+          "id": "anytime",
+          "name": "Controlled Load",
+          "rate": 0.253,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan GLO1231517MRE1@EME; charges include GST (CDR ex GST x1.1). Discount: ZEROHERO (conditional, fixedAmount 365.00). Incentive: Perfect if you love free stuff. Incentive: ZEROHERO Credit. Incentive: Super Export Credit. Incentive: Critical Peak-Export Credit. Incentive: Critical Peak-Import Credit. Fees: DISCONNECTION, CONNECTION."
+}

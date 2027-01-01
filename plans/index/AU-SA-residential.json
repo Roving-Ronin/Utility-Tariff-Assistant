@@ -2375,13 +2375,17 @@
       "customer_type": "residential",
       "effective_from": "2026-12-23",
       "effective_to": null,
+      "plan_ids": [
+        "ENG1229056MRE2",
+        "ENG1229094MRE2"
+      ],
       "plan_types": [
         "Single Rate"
       ],
       "excluded_postcodes": [
         "5960"
       ],
-      "source_checked": "2026-12-25"
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229057MRE2-SA-SAPowerNetworks-20261223.json",
@@ -2396,28 +2400,7 @@
       "effective_to": null,
       "plan_ids": [
         "ENG1229057MRE2",
-        "ENG1229058MRE2"
-      ],
-      "plan_types": [
-        "Time of Use"
-      ],
-      "excluded_postcodes": [
-        "5960"
-      ],
-      "source_checked": "2026-12-25"
-    },
-    {
-      "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229095MRE2-SA-SAPowerNetworks-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "SA Power Networks",
-      "retailer": "ENGIE",
-      "plan": "SA - ENGIE - GreenPower Elec",
-      "plan_id": "ENG1229095MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
+        "ENG1229058MRE2",
         "ENG1229095MRE2",
         "ENG1229096MRE2"
       ],
@@ -2427,26 +2410,7 @@
       "excluded_postcodes": [
         "5960"
       ],
-      "source_checked": "2026-12-25"
-    },
-    {
-      "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-SA-SAPowerNetworks-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "SA Power Networks",
-      "retailer": "ENGIE",
-      "plan": "SA - ENGIE - GreenPower Elec",
-      "plan_id": "ENG1229094MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "excluded_postcodes": [
-        "5960"
-      ],
-      "source_checked": "2026-12-25"
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1229055MRE2-SA-SAPowerNetworks-20261223.json",
@@ -2459,6 +2423,10 @@
       "customer_type": "residential",
       "effective_from": "2026-12-23",
       "effective_to": null,
+      "plan_ids": [
+        "ENG1229055MRE2",
+        "ENG1229093MRE2"
+      ],
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -2466,27 +2434,7 @@
       "excluded_postcodes": [
         "5960"
       ],
-      "source_checked": "2026-12-25"
-    },
-    {
-      "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-SA-SAPowerNetworks-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "SA Power Networks",
-      "retailer": "ENGIE",
-      "plan": "SA - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1229093MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "excluded_postcodes": [
-        "5960"
-      ],
-      "source_checked": "2026-12-25"
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/ENGIE/ENGIE-HomeBusinessGreenPowerElec-ENG1229066MRE2-SA-SAPowerNetworks-20261223.json",
@@ -4358,7 +4306,7 @@
       "plan_id": "GLO1176090MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2027-06-30",
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
@@ -4381,6 +4329,23 @@
         "Controlled Load"
       ],
       "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTLSAPN-GLO1176090MRE3-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Globird Energy",
+      "plan": "FREELUNCH Resi (Flexible CTL)-SAPN",
+      "plan_id": "GLO1176090MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-06-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleCTLSAPN-SA-SAPowerNetworks-20261215.json",
@@ -4409,7 +4374,7 @@
       "plan_id": "GLO1176091MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
-      "effective_to": "2027-06-30",
+      "effective_to": "2026-12-14",
       "plan_types": [
         "Time of Use"
       ],
@@ -4430,6 +4395,22 @@
         "Time of Use"
       ],
       "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateSAPN-GLO1176091MRE3-SA-SAPowerNetworks-20261215.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Globird Energy",
+      "plan": "FREELUNCH Resi (Flexible Rate)-SAPN",
+      "plan_id": "GLO1176091MRE3",
+      "customer_type": "residential",
+      "effective_from": "2026-12-15",
+      "effective_to": "2027-06-30",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-FREELUNCHResiFlexibleRateSAPN-SA-SAPowerNetworks-20261215.json",
@@ -4787,12 +4768,29 @@
       "plan_id": "GLO1127667MRE2",
       "customer_type": "residential",
       "effective_from": "2026-07-03",
-      "effective_to": null,
+      "effective_to": "2026-12-31",
       "plan_types": [
         "Time of Use",
         "Controlled Load"
       ],
       "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRateCTLSAP-SA-SAPowerNetworks-20270101.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Globird Energy",
+      "plan": "ZEROHERO VPP Residential (Flexible Rate CTL)-SAPN",
+      "plan_id": "GLO1231517MRE1",
+      "customer_type": "residential",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20260703.json",
@@ -4804,11 +4802,27 @@
       "plan_id": "GLO1127666MRE2",
       "customer_type": "residential",
       "effective_from": "2026-07-03",
-      "effective_to": null,
+      "effective_to": "2026-12-31",
       "plan_types": [
         "Time of Use"
       ],
       "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/GlobirdEnergy/GlobirdEnergy-ZEROHEROVPPResidentialFlexibleRateSAPN-SA-SAPowerNetworks-20270101.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Globird Energy",
+      "plan": "ZEROHERO VPP Residential (Flexible Rate)-SAPN",
+      "plan_id": "GLO1231516MRE1",
+      "customer_type": "residential",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2027-01-01"
     },
     {
       "file": "plans/AU/Electricity/SA/KoganEnergy/KoganEnergy-Basic-SA-SAPowerNetworks-20261001.json",
@@ -6348,6 +6362,59 @@
       "source_checked": "2026-12-04"
     },
     {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnly-ORI1145464MRE3-SA-SAPowerNetworks-20270101.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
+      "plan_id": "ORI1145464MRE3",
+      "customer_type": "residential",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2027-01-01"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnly-SA-SAPowerNetworks-20270101.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
+      "plan_id": "ORI1145482MRE3",
+      "customer_type": "residential",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "plan_ids": [
+        "ORI1145482MRE3",
+        "ORI1226853MRE1"
+      ],
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2027-01-01"
+    },
+    {
+      "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffVarePlusOngoingOBSNewMoveCustOnlyCont-SA-SAPowerNetworks-20270101.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "SA Power Networks",
+      "retailer": "Origin Energy",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only (Controlled Load)",
+      "plan_id": "ORI1145472MRE3",
+      "customer_type": "residential",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2027-01-01"
+    },
+    {
       "file": "plans/AU/Electricity/SA/OriginEnergy/OriginEnergy-AffinityVariableOngoingCheapBills-ORI1202312MRE1-SA-SAPowerNetworks-20261005.json",
       "country": "AU",
       "region": "SA",
@@ -6357,7 +6424,7 @@
       "plan_id": "ORI1202312MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2027-01-01",
       "plan_types": [
         "Single Rate"
       ],
@@ -6373,7 +6440,7 @@
       "plan_id": "ORI1165466MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2027-01-01",
       "plan_ids": [
         "ORI1165466MRE1",
         "ORI1202310MRE1"
@@ -6393,7 +6460,7 @@
       "plan_id": "ORI1165454MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2027-01-01",
       "plan_types": [
         "Single Rate",
         "Controlled Load"
@@ -6557,7 +6624,7 @@
       "plan_id": "ORI1165464MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-05",
-      "effective_to": null,
+      "effective_to": "2027-01-01",
       "plan_types": [
         "Time of Use"
       ],

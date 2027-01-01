@@ -9,7 +9,7 @@
   "plan_id": "ORI1165466MRE1",
   "customer_type": "residential",
   "effective_from": "2026-10-05",
-  "effective_to": null,
+  "effective_to": "2027-01-01",
   "source": {
     "type": "EME",
     "url": "https://www.energymadeeasy.gov.au/plan?id=ORI1165466MRE1",
@@ -71,7 +71,7 @@
   "demand": [],
   "controlled_load": [],
   "needs_review": true,
-  "notes": "Converted from Energy Made Easy (CDR) plan ORI1165466MRE1@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Solar FIT' on Energy Made Easy. Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, DISCONNECT_NON_PAY, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL, OTHER. One plan for ORI1165466MRE1, ORI1202310MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices.",
+  "notes": "Converted from Energy Made Easy (CDR) plan ORI1165466MRE1@EME; charges include GST (CDR ex GST x1.1). Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Controlled load 'Controlled Load' has time-of-use rates: left out for now. Feed-in is called 'Solar FIT' on Energy Made Easy. Incentive: Account Credit. Fees: RECONNECTION, DISCONNECTION, DISCONNECT_NON_PAY, LATE_PAYMENT, PAYMENT_PROCESSING, PAPER_BILL, OTHER. One plan for ORI1165466MRE1, ORI1202310MRE1: Energy Made Easy lists them separately (one per network tariff) with the same prices. Not on Energy Made Easy any more (checked 2027-01-01).",
   "plan_ids": [
     "ORI1165466MRE1",
     "ORI1202310MRE1"
