@@ -21,6 +21,10 @@ updates:
       # Lift with requirements_test.txt's cap once Home Assistant allows python-dateutil 4
       - dependency-name: 'holidays'
         versions: ['>=0.110']
+      # habluetooth 10 dropped recover_adapter, which the test plugin's Home Assistant (2026.10.4) patches at every
+      # test's start (2026-12-21). Lift with requirements_test.txt's cap once the plugin pins a Home Assistant made for it
+      - dependency-name: 'habluetooth'
+        versions: ['>=10']
     # Wait a week before taking a new release, so a broken or compromised one is usually caught first
     cooldown:
       default-days: 7
