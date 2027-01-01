@@ -534,8 +534,9 @@ function setNav(name) {
 
 const LIST_COLUMNS = (fuel) => [
   ["retailer", FUEL[fuel].retailer || "Retailer"], ["plan", "Plan"], ["region", "State"], ["dnsp", FUEL[fuel].network],
-  ["customer_type", "Customer"], ["effective_from", "Effective"], ["effective_to", "Ends"],
-  ["plan_id", "Plan ID"],
+  ["customer_type", "Customer"], ["plan_id", "Plan ID"],
+  // Effective after the rates, next to Status (maintainer 2027-01-01)
+  ["effective_from", "Effective"], ["effective_to", "Ends"],
   ["source_checked", "Checked"], [null, "Status"],
 ].filter(([key]) => !(fuel === "water" && key === "plan_id"));  // water plans have no plan IDs
 const SAME_HIDDEN = ["retailer", "region", "dnsp", "customer_type", "effective_to", "source_checked"];
@@ -756,7 +757,7 @@ async function renderList(params) {
       if (shown.delete(key)) columns.splice(columns.findIndex(([k]) => k === key), 1);
     }
     const endsBelow = rateColumns.length > 0;
-    const at = columns.findIndex(([key]) => key === null);
+    const at = columns.findIndex(([key]) => key === "effective_from");
     const heads = [...columns.slice(0, at), ...rateColumns.map(([key, label]) => [`rate_${key}`, label, "num"]),
       ...columns.slice(at)];
     const head = h("tr", {}, heads.map(([key, label, cls0]) => {
@@ -775,11 +776,11 @@ async function renderList(params) {
       shown.has("region") ? h("td", {}, entry.region) : null,
       shown.has("dnsp") ? h("td", { class: "nowrap" }, entry.dnsp || "—") : null,
       shown.has("customer_type") ? h("td", { class: "nowrap" }, title(entry.customer_type)) : null,
+      fuel === "water" ? null : planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
+      rateCells(entry),
       h("td", { class: "nowrap" }, entry.effective_from,
         endsBelow && entry.effective_to ? h("div", { class: "more" }, `to ${entry.effective_to}`) : null),
       shown.has("effective_to") ? h("td", { class: "nowrap" }, entry.effective_to || "—") : null,
-      fuel === "water" ? null : planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
-      rateCells(entry),
       shown.has("source_checked") ? h("td", { class: "nowrap" }, entry.source_checked || "—") : null,
       h("td", { class: rateColumns.length ? "badges-wrap" : "nowrap" }, badges(entry)),
     ));
