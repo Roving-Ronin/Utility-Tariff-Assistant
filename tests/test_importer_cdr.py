@@ -986,6 +986,9 @@ def test_plan_names(solarmax_cdr, text, name):
     ("SA -ENGIE-Perks Plus Elec", "SA - ENGIE - Perks Plus Elec"),  # a dash at the retailer's name separates
     ("NSW-ENGIE Business- Flyer Elec", "NSW - ENGIE Business - Flyer Elec"),  # ...and at a state
     ("ENGIE Move-In Elec", "ENGIE Move-In Elec"),  # other hyphens stay
+    ("NSW - ENGIE_GreenPower_Elec", "NSW - ENGIE GreenPower Elec"),  # an underscore between letters: a space
+    ("NSW_ - ENGIE - Business GreenPower_elec", "NSW - ENGIE - Business GreenPower elec"),  # ...else a dash
+    ("NSW _ ENGIE - Business Everyday Elec", "NSW - ENGIE - Business Everyday Elec"),
 ])
 def test_plan_names_dashes_at_the_retailer_and_state(solarmax_cdr, text, name):
     solarmax_cdr["data"]["displayName"] = text

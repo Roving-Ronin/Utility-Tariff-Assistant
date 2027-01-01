@@ -466,12 +466,104 @@
       "source_checked": "2026-12-28"
     },
     {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessMoversGas-SA-AGNMetroBarossaPeterborough-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Metro/Barossa/Peterborough",
+      "retailer": "ENGIE",
+      "plan": "SA - ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5120",
+        "5157",
+        "5291",
+        "5344",
+        "5352",
+        "5353",
+        "5372",
+        "5400",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessMoversGas-SA-AGNMountGambier-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Mount Gambier",
+      "retailer": "ENGIE",
+      "plan": "SA - ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessMoversGas-SA-AGNPortPirie-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Port Pirie",
+      "retailer": "ENGIE",
+      "plan": "SA - ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessMoversGas-SA-AGNRiverlandMurrayBridge-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Riverland/Murray Bridge",
+      "retailer": "ENGIE",
+      "plan": "SA - ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
+      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-BusinessMoversGas-SA-AGNWhyalla-20261223.json",
+      "country": "AU",
+      "region": "SA",
+      "dnsp": "AGN Whyalla",
+      "retailer": "ENGIE",
+      "plan": "SA - ENGIE Business Movers Gas",
+      "plan_id": "ENG1229031MBG1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "excluded_postcodes": [
+        "5344",
+        "5609"
+      ],
+      "source_checked": "2026-12-28"
+    },
+    {
       "file": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNMetroBarossaPeterborough-20261223.json",
       "country": "AU",
       "region": "SA",
       "dnsp": "AGN Metro/Barossa/Peterborough",
       "retailer": "ENGIE",
-      "plan": "SA ENGIE - Business_gas",
+      "plan": "SA ENGIE - Business gas",
       "plan_id": "ENG1229237MBG1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -495,7 +587,7 @@
       "region": "SA",
       "dnsp": "AGN Mount Gambier",
       "retailer": "ENGIE",
-      "plan": "SA ENGIE - Business_gas",
+      "plan": "SA ENGIE - Business gas",
       "plan_id": "ENG1229237MBG1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -512,7 +604,7 @@
       "region": "SA",
       "dnsp": "AGN Port Pirie",
       "retailer": "ENGIE",
-      "plan": "SA ENGIE - Business_gas",
+      "plan": "SA ENGIE - Business gas",
       "plan_id": "ENG1229237MBG1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -529,7 +621,7 @@
       "region": "SA",
       "dnsp": "AGN Riverland/Murray Bridge",
       "retailer": "ENGIE",
-      "plan": "SA ENGIE - Business_gas",
+      "plan": "SA ENGIE - Business gas",
       "plan_id": "ENG1229237MBG1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -546,100 +638,8 @@
       "region": "SA",
       "dnsp": "AGN Whyalla",
       "retailer": "ENGIE",
-      "plan": "SA ENGIE - Business_gas",
+      "plan": "SA ENGIE - Business gas",
       "plan_id": "ENG1229237MBG1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "5344",
-        "5609"
-      ],
-      "source_checked": "2026-12-28"
-    },
-    {
-      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMetroBarossaPeterborough-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "AGN Metro/Barossa/Peterborough",
-      "retailer": "ENGIE",
-      "plan": "SA _ - ENGIE Business Movers Gas",
-      "plan_id": "ENG1229031MBG1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "5120",
-        "5157",
-        "5291",
-        "5344",
-        "5352",
-        "5353",
-        "5372",
-        "5400",
-        "5609"
-      ],
-      "source_checked": "2026-12-28"
-    },
-    {
-      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNMountGambier-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "AGN Mount Gambier",
-      "retailer": "ENGIE",
-      "plan": "SA _ - ENGIE Business Movers Gas",
-      "plan_id": "ENG1229031MBG1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "5344",
-        "5609"
-      ],
-      "source_checked": "2026-12-28"
-    },
-    {
-      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNPortPirie-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "AGN Port Pirie",
-      "retailer": "ENGIE",
-      "plan": "SA _ - ENGIE Business Movers Gas",
-      "plan_id": "ENG1229031MBG1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "5344",
-        "5609"
-      ],
-      "source_checked": "2026-12-28"
-    },
-    {
-      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNRiverlandMurrayBridge-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "AGN Riverland/Murray Bridge",
-      "retailer": "ENGIE",
-      "plan": "SA _ - ENGIE Business Movers Gas",
-      "plan_id": "ENG1229031MBG1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "excluded_postcodes": [
-        "5344",
-        "5609"
-      ],
-      "source_checked": "2026-12-28"
-    },
-    {
-      "file": "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessMoversGas-SA-AGNWhyalla-20261223.json",
-      "country": "AU",
-      "region": "SA",
-      "dnsp": "AGN Whyalla",
-      "retailer": "ENGIE",
-      "plan": "SA _ - ENGIE Business Movers Gas",
-      "plan_id": "ENG1229031MBG1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
       "effective_to": null,

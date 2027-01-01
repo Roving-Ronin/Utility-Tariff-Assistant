@@ -158,7 +158,10 @@ _NAME_STATES = ("NSW", "QLD", "VIC", "SA", "ACT", "TAS", "WA", "NT")
 
 def space_dashes(text: str, retailer: str = "") -> str:
     """Separating dashes as one spaced " - ". A dash between letters is a hyphen, except one joining a state or the
-    retailer's own name to the next word ("NSW-ENGIE", "ENGIE-Perks Plus Elec": maintainer 2027-01-01)."""
+    retailer's own name to the next word ("NSW-ENGIE", "ENGIE-Perks Plus Elec": maintainer 2027-01-01). An underscore
+    between letters is a space, any other a dash."""
+    # ENGIE also writes underscores: between letters for a space ("ENGIE_GreenPower_Elec"), else for a dash ("NSW_ ENGIE")
+    text = re.sub(r"(?<=[A-Za-z0-9])_(?=[A-Za-z0-9])", " ", text).replace("_", "-")
     words = [*_NAME_STATES, *([retailer.split()[0]] if retailer.split() else [])]
     names = "|".join(re.escape(w) for w in words)
     text = re.sub(rf"(?<![A-Za-z0-9])({names})-(?=[A-Za-z0-9])", r"\1 - ", text, flags=re.IGNORECASE)

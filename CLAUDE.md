@@ -446,8 +446,9 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   brackets but stay ("Qantas Red Saver (Bundled)(Demand)" → "Qantas Red Saver Bundled Demand", so it still differs
   from "Qantas Red Saver Demand"), and separating dashes are spaced, one at a time (maintainer 2027-01-01: ENGIE's
   "NSW- -ENGIE - Perks Elec" -> "NSW - ENGIE - Perks Elec"; `space_dashes`: a dash between letters is a hyphen and
-  stays, unless it joins a state or the retailer's own name, "SA-ENGIE-Perks" -> "SA - ENGIE - Perks"; the library's
-  names fixed in place, 158 files renamed as `short_plan_name` now drops the state and retailer before them).
+  stays, unless it joins a state or the retailer's own name, "SA-ENGIE-Perks" -> "SA - ENGIE - Perks"; ENGIE's
+  underscores are spaces between letters, "ENGIE_GreenPower_Elec", else dashes, "NSW_ ENGIE"; the library's names fixed
+  in place, 523 files renamed as `short_plan_name` now drops the state and retailer before them).
   The importer updates a plan in place when only its name changed.
 
 - **Gas plans** (maintainer 2026-12-10; `convert(..., fuel="gas")`, `import_eme_plans.py --fuel gas`, workflow **Import
