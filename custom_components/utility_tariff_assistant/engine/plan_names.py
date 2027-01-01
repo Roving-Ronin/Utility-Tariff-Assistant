@@ -28,7 +28,7 @@ def short_plan_name(plan: dict[str, Any], keep_customer_type: bool = False) -> s
     words = "|".join(re.escape(w) for w in _known_words(not keep_customer_type))
     name = re.sub(rf"(?<![A-Za-z0-9])(?:{words})(?![A-Za-z0-9])", " ", name, flags=re.IGNORECASE)
     name = re.sub(r"(?<=\s)-(?=[A-Za-z])", "", " " + name).strip()  # "ENGIE -Home" -> "ENGIE Home"
-    name = re.sub(r"\s+", " ", name)
+    name = re.sub(r"^[\s\-–·,:]+", "", re.sub(r"\s+", " ", name))  # "NSW - ENGIE - Perks" -> "ENGIE - Perks"
     retailer = str(plan.get("retailer") or "").strip()
     for prefix in [p for p in (retailer, retailer.split(" ")[0]) if p]:  # full name first; "GEE" of GEE Energy
         if name.lower().startswith(prefix.lower() + " "):

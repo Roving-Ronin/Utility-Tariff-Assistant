@@ -143,9 +143,35 @@ _LEADING = re.compile(
 _BRACKETED_WORDS = re.compile(r"\s*\((bundled|demand)\)", re.IGNORECASE)
 
 
-def plan_name(text: str) -> str:
-    """The plan's name as Energy Made Easy gives it, with bracketed plan-type words unbracketed."""
-    return re.sub(r"\s+", " ", _BRACKETED_WORDS.sub(lambda m: f" {m.group(1)}", text)).strip()
+# ENGIE's names space their separating dashes every which way: "NSW- -ENGIE - Perks Elec", "QLD ENGIE- Perks Plus
+# Elec" (maintainer 2027-01-01). A dash with a space on either side, or a run of them, separates: one " - ". A dash
+# between letters is a hyphen and stays ("e-Plus", Origin's "-OBS-").
+_SEPARATOR = re.compile(r"\s*-(?:\s*-)*\s*")
+
+
+def _separator(match: re.Match[str]) -> str:
+    return " - " if re.search(r"\s", match.group(0)) else match.group(0)
+
+
+_NAME_STATES = ("NSW", "QLD", "VIC", "SA", "ACT", "TAS", "WA", "NT")
+
+
+def space_dashes(text: str, retailer: str = "") -> str:
+    """Separating dashes as one spaced " - ". A dash between letters is a hyphen, except one joining a state or the
+    retailer's own name to the next word ("NSW-ENGIE", "ENGIE-Perks Plus Elec": maintainer 2027-01-01). An underscore
+    between letters is a space, any other a dash."""
+    # ENGIE also writes underscores: between letters for a space ("ENGIE_GreenPower_Elec"), else for a dash ("NSW_ ENGIE")
+    text = re.sub(r"(?<=[A-Za-z0-9])_(?=[A-Za-z0-9])", " ", text).replace("_", "-")
+    words = [*_NAME_STATES, *([retailer.split()[0]] if retailer.split() else [])]
+    names = "|".join(re.escape(w) for w in words)
+    text = re.sub(rf"(?<![A-Za-z0-9])({names})-(?=[A-Za-z0-9])", r"\1 - ", text, flags=re.IGNORECASE)
+    text = re.sub(rf"(?<=[A-Za-z0-9])-({names})(?![A-Za-z0-9])", r" - \1", text, flags=re.IGNORECASE)
+    return _SEPARATOR.sub(_separator, re.sub(r"\s+", " ", text).strip()).strip()
+
+
+def plan_name(text: str, retailer: str = "") -> str:
+    """The plan's name as Energy Made Easy gives it, with bracketed plan-type words unbracketed and dashes spaced."""
+    return space_dashes(_BRACKETED_WORDS.sub(lambda m: f" {m.group(1)}", text), retailer)
 
 
 def rate_name(text: str | None, fallback: str) -> str:
@@ -1541,7 +1567,7 @@ def _build(
         **({"fuel": "gas", "unit": "MJ"} if gas else {}),
         "country": "AU",
         "retailer": retailer_name(data.get("brandName") or data.get("brand")),
-        "plan": plan_name(data.get("displayName") or data["planId"]),
+        "plan": plan_name(data.get("displayName") or data["planId"], retailer_name(data.get("brandName") or "")),
         "plan_id": data["planId"],
         "effective_from": effective_from,
         "effective_to": effective_to if effective_to and effective_to >= effective_from else None,

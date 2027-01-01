@@ -970,9 +970,29 @@ def test_feed_in_options_partly_labelled_are_skipped(solarmax_cdr):
     ("Qantas Red Saver (Demand)", "Qantas Red Saver Demand"),
     ("GEE Smart Value  ESSNR  Time of Use + CL2", "GEE Smart Value ESSNR Time of Use + CL2"),
     ("Home Plan (Smart)", "Home Plan (Smart)"),  # only plan-type words lose their brackets
+    ("NSW- -ENGIE - Perks Elec", "NSW - ENGIE - Perks Elec"),  # separating dashes: one, spaced
+    ("NSW- ENGIE - NRMA Elec", "NSW - ENGIE - NRMA Elec"),
+    ("QLD ENGIE- Perks Plus Elec", "QLD ENGIE - Perks Plus Elec"),
+    ("SA- -ENGIE - GreenPower Elec", "SA - ENGIE - GreenPower Elec"),
+    ("Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only", "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only"),
+    ("Move-In Saver", "Move-In Saver"),  # a hyphen stays
 ])
 def test_plan_names(solarmax_cdr, text, name):
     solarmax_cdr["data"]["displayName"] = text
+    assert convert(solarmax_cdr, TODAY).plans[0]["plan"] == name
+
+
+@pytest.mark.parametrize(("text", "name"), [
+    ("SA -ENGIE-Perks Plus Elec", "SA - ENGIE - Perks Plus Elec"),  # a dash at the retailer's name separates
+    ("NSW-ENGIE Business- Flyer Elec", "NSW - ENGIE Business - Flyer Elec"),  # ...and at a state
+    ("ENGIE Move-In Elec", "ENGIE Move-In Elec"),  # other hyphens stay
+    ("NSW - ENGIE_GreenPower_Elec", "NSW - ENGIE GreenPower Elec"),  # an underscore between letters: a space
+    ("NSW_ - ENGIE - Business GreenPower_elec", "NSW - ENGIE - Business GreenPower elec"),  # ...else a dash
+    ("NSW _ ENGIE - Business Everyday Elec", "NSW - ENGIE - Business Everyday Elec"),
+])
+def test_plan_names_dashes_at_the_retailer_and_state(solarmax_cdr, text, name):
+    solarmax_cdr["data"]["displayName"] = text
+    solarmax_cdr["data"]["brandName"] = "ENGIE"
     assert convert(solarmax_cdr, TODAY).plans[0]["plan"] == name
 
 

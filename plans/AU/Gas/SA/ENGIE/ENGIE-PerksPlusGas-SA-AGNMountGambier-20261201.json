@@ -1,0 +1,58 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Mount Gambier",
+  "retailer": "ENGIE",
+  "plan": "SA ENGIE - Perks Plus Gas",
+  "plan_id": "ENG1220967MRG1",
+  "customer_type": "residential",
+  "effective_from": "2026-12-01",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1220967MRG1",
+    "checked": "2026-12-14"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Adelaide",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 0.81576,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 27.0,
+            "rate": 0.09592
+          },
+          {
+            "up_to_mj": 49.0,
+            "rate": 0.0594
+          },
+          {
+            "rate": 0.03707
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1220967MRG1@EME; charges include GST (CDR ex GST x1.1). Discount: 10% Guaranteed Discount (guaranteed, percentOfBill 0.1). Incentive: My NRMA membership. Incentive: Once Off First Bill $260. Fees: DISCONNECTION, PAPER_BILL, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "5344",
+    "5609"
+  ]
+}

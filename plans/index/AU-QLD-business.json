@@ -4875,7 +4875,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec",
+      "plan": "QLD - ENGIE - Business Everyday Elec",
       "plan_id": "ENG1228646MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4891,7 +4891,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec",
+      "plan": "QLD - ENGIE - Business Everyday Elec",
       "plan_id": "ENG1228642MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4907,7 +4907,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228641MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4924,7 +4924,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228645MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4941,7 +4941,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228633MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4963,7 +4963,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228639MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4980,7 +4980,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228640MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -4997,7 +4997,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228643MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -5014,7 +5014,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228644MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -5031,7 +5031,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228632MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -5053,7 +5053,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228631MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -5075,7 +5075,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Business Everyday Elec (demand)",
+      "plan": "QLD - ENGIE - Business Everyday Elec (demand)",
       "plan_id": "ENG1228634MBE1",
       "customer_type": "business",
       "effective_from": "2026-12-23",
@@ -5083,6 +5083,448 @@
       "plan_ids": [
         "ENG1228634MBE1",
         "ENG1228638MBE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElec-ENG1228598MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec",
+      "plan_id": "ENG1228598MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec",
+      "plan_id": "ENG1228594MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228593MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228593MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228597MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228597MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228585MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228585MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228585MBE2",
+        "ENG1228589MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228591MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228591MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228592MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228592MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228595MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228595MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228596MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228596MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228584MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228584MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228584MBE2",
+        "ENG1228588MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228583MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228583MBE2",
+        "ENG1228587MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business GreenPower Elec (demand)",
+      "plan_id": "ENG1228586MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228586MBE2",
+        "ENG1228590MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElec-ENG1228499MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec",
+      "plan_id": "ENG1228499MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec",
+      "plan_id": "ENG1228495MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228494MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228494MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228498MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228498MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228486MBE3-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228486MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228486MBE3",
+        "ENG1228490MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228492MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228492MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228496MBE3-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228496MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228497MBE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228497MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1230828MBE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1230828MBE1",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228485MBE3-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228485MBE3",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228485MBE3",
+        "ENG1228489MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228484MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228484MBE2",
+        "ENG1228488MBE2"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE Business Movers Elec (demand)",
+      "plan_id": "ENG1228487MBE2",
+      "customer_type": "business",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228487MBE2",
+        "ENG1228491MBE3"
       ],
       "plan_types": [
         "Time of Use",
@@ -5310,448 +5752,6 @@
         "Demand"
       ],
       "source_checked": "2026-12-03"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElec-ENG1228598MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec",
-      "plan_id": "ENG1228598MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec",
-      "plan_id": "ENG1228594MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228593MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228593MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228597MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228597MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228585MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228585MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228585MBE2",
-        "ENG1228589MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228591MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228591MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228592MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228592MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228595MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228595MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228596MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228596MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-ENG1228584MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228584MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228584MBE2",
-        "ENG1228588MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecSingleRateControll-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228583MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228583MBE2",
-        "ENG1228587MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessGreenPowerElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business GreenPower Elec (demand)",
-      "plan_id": "ENG1228586MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228586MBE2",
-        "ENG1228590MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElec-ENG1228499MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec",
-      "plan_id": "ENG1228499MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec",
-      "plan_id": "ENG1228495MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228494MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228494MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228498MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228498MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228486MBE3-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228486MBE3",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228486MBE3",
-        "ENG1228490MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228492MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228492MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228496MBE3-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228496MBE3",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228497MBE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228497MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1230828MBE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1230828MBE1",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-ENG1228485MBE3-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228485MBE3",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228485MBE3",
-        "ENG1228489MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecSingleRateControlledLo-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228484MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228484MBE2",
-        "ENG1228488MBE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-BusinessMoversElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD-ENGIE Business Movers Elec (demand)",
-      "plan_id": "ENG1228487MBE2",
-      "customer_type": "business",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228487MBE2",
-        "ENG1228491MBE3"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
     },
     {
       "file": "plans/AU/Electricity/QLD/EnergyLocalsUrban/EnergyLocalsUrban-StandingOffer-ELU1021359SBE7-QLD-Energex-20261001.json",
