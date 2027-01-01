@@ -24,6 +24,7 @@ from plan_feedback import CONFIRMATIONS_NEEDED, current_confirmations
 from _common import INTEGRATION_DIR, PLANS_DIR, REPO_ROOT, dump_json, load_json, plan_files
 from engine.library_paths import FUEL_FOLDERS
 from engine.plan_types import plan_types  # the Plan type filter (Home Assistant reads the same from the index)
+from rate_summary import summary  # the list's rate columns
 from validate_plans import check_files
 
 SITE_DIR = REPO_ROOT / "site"
@@ -55,6 +56,7 @@ def library(results) -> dict:
             source_checked=(plan.get("source") or {}).get("checked"),
             needs_review=bool(plan.get("needs_review")),
             plan_types=plan_types(plan) if plan else [],
+            rates=summary(plan) if plan else {},
             confirmations=len(current_confirmations(plan)),
             errors=result.errors,
             warnings=result.warnings,

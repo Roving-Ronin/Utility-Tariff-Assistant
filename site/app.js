@@ -538,7 +538,32 @@ const LIST_COLUMNS = (fuel) => [
   ["plan_id", "Plan ID"],
   ["source_checked", "Checked"], [null, "Status"],
 ].filter(([key]) => !(fuel === "water" && key === "plan_id"));  // water plans have no plan IDs
-const SAME_HIDDEN = ["retailer", "region", "dnsp", "customer_type"];
+const SAME_HIDDEN = ["retailer", "region", "dnsp", "customer_type", "effective_to", "source_checked"];
+
+// Headline rates (maintainer 2027-01-01), worked out by build_site (scripts/rate_summary.py) into each entry's
+// `rates`: shown once the list is narrowed to one network, or one retailer, in one state (where there's room). Cents in the list; the plan page keeps
+// dollars. A rate column is one number or [lowest, highest].
+const RATE_COLUMNS = {
+  electricity: [["peak", "Peak"], ["shoulder", "Shoulder"], ["offpeak", "Off-peak"], ["free", "Free"],
+    ["other", "Other"], ["fit_paid", "Feed-in paid"], ["fit_best", "Best feed-in"], ["supply", "Supply /day"]],
+  gas: [["step1", "Step 1"], ["supply", "Supply /day"]],
+};
+const lowest = (v) => (Array.isArray(v) ? v[0] : v);
+const cents = (v, places) => `${(v * 100).toFixed(places)}c`;
+function rateText(fuel, key, v) {
+  if (v === undefined || v === null) return "—";
+  if (key === "free") return v.join(", ");
+  if (key === "fit_paid") return v;
+  if (key === "supply") return `$${v.toFixed(4)}`;
+  const places = fuel === "gas" ? 3 : 2;
+  return Array.isArray(v) ? `${(v[0] * 100).toFixed(places)}–${cents(v[1], places)}` : cents(v, places);
+}
+// What a rate column sorts by: the lowest rate, or the text; a plan without one sorts last either way
+function rateSortValue(entry, key) {
+  const v = (entry.rates || {})[key];
+  if (v === undefined || v === null) return null;
+  return key === "free" ? v.join(", ") : key === "fit_paid" ? v : lowest(v);
+}
 
 // Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
 // A search with no state or postcode chosen looks in every state (a plan ID from Home Assistant, say).
@@ -623,7 +648,13 @@ async function renderList(params) {
 
   const rows = plans.filter((e) => matches(e));
   const [desc, sortKey] = sort.startsWith("-") ? [true, sort.slice(1)] : [false, sort];
+  const rateKey = sortKey.startsWith("rate_") ? sortKey.slice(5) : null;
   rows.sort((a, b) => {
+    if (rateKey) {  // plans without the rate last, whichever way
+      const x = rateSortValue(a, rateKey); const y = rateSortValue(b, rateKey);
+      if (x === null || y === null) return (x === null) - (y === null);
+      return (x < y ? -1 : x > y ? 1 : 0) * (desc ? -1 : 1);
+    }
     const x = a[sortKey] || ""; const y = b[sortKey] || "";
     return (x < y ? -1 : x > y ? 1 : 0) * (desc ? -1 : 1);
   });
@@ -713,22 +744,44 @@ async function renderList(params) {
     const same = (key) => rows.length > 1 && rows.every((e) => (e[key] || "") === (rows[0][key] || ""));
     const columns = LIST_COLUMNS(fuel).filter(([key]) => !(SAME_HIDDEN.includes(key) && same(key)));
     const shown = new Set(columns.map(([key]) => key));
-    const head = h("tr", {}, columns.map(([key, label]) => {
+    // Rates once every row is on one network; a column no row has a value for is left out
+    // (or one retailer in one state; gas's two columns fit whenever it's one state)
+    const one = (key) => new Set(rows.map((e) => e[key] || "")).size === 1;
+    const narrowed = one("region") && (one("dnsp") || one("retailer") || fuel === "gas");
+    const rateColumns = !narrowed ? [] : (RATE_COLUMNS[fuel] || [])
+      .filter(([key]) => rows.some((e) => rateSortValue(e, key) !== null));
+    // The rates take Checked's place (the plan page still shows it) and the badges wrap, so the row fits 1,664px;
+    // Ends goes under Effective ("to 2028-06-30")
+    for (const key of rateColumns.length ? ["source_checked", "effective_to"] : []) {
+      if (shown.delete(key)) columns.splice(columns.findIndex(([k]) => k === key), 1);
+    }
+    const endsBelow = rateColumns.length > 0;
+    const at = columns.findIndex(([key]) => key === null);
+    const heads = [...columns.slice(0, at), ...rateColumns.map(([key, label]) => [`rate_${key}`, label, "num"]),
+      ...columns.slice(at)];
+    const head = h("tr", {}, heads.map(([key, label, cls0]) => {
       if (!key) return h("th", {}, label);
-      const cls = sortKey === key ? (desc ? "sortable sorted-desc" : "sortable sorted-asc") : "sortable";
+      const cls = (sortKey === key ? (desc ? "sortable sorted-desc" : "sortable sorted-asc") : "sortable") + (cls0 ? ` ${cls0}` : "");
       return h("th", { class: cls, onclick: () => update("sort", sortKey === key && !desc ? `-${key}` : key) }, label);
     }));
+    const rateCells = (entry) => rateColumns.map(([key]) => {
+      const rates = entry.rates || {};
+      return h("td", { class: "nowrap num", title: key === "peak" && rates.single ? "Single rate" : null },
+        rateText(fuel, key, rates[key]));
+    });
     const body = rows.map((entry) => h("tr", {},
       shown.has("retailer") ? h("td", {}, entry.retailer) : null,
-      h("td", {}, h("a", { href: `#/plan/${encodeURIComponent(entry.file)}` }, entry.plan)),
+      h("td", { class: "plan-name" }, h("a", { href: `#/plan/${encodeURIComponent(entry.file)}` }, entry.plan)),
       shown.has("region") ? h("td", {}, entry.region) : null,
       shown.has("dnsp") ? h("td", { class: "nowrap" }, entry.dnsp || "—") : null,
       shown.has("customer_type") ? h("td", { class: "nowrap" }, title(entry.customer_type)) : null,
-      h("td", { class: "nowrap" }, entry.effective_from),
-      h("td", { class: "nowrap" }, entry.effective_to || "—"),
+      h("td", { class: "nowrap" }, entry.effective_from,
+        endsBelow && entry.effective_to ? h("div", { class: "more" }, `to ${entry.effective_to}`) : null),
+      shown.has("effective_to") ? h("td", { class: "nowrap" }, entry.effective_to || "—") : null,
       fuel === "water" ? null : planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),
-      h("td", { class: "nowrap" }, entry.source_checked || "—"),
-      h("td", { class: "nowrap" }, badges(entry)),
+      rateCells(entry),
+      shown.has("source_checked") ? h("td", { class: "nowrap" }, entry.source_checked || "—") : null,
+      h("td", { class: rateColumns.length ? "badges-wrap" : "nowrap" }, badges(entry)),
     ));
     view.append(h("div", { class: "table-wrap card", style: "padding:0" }, h("table", {}, h("thead", {}, head), h("tbody", {}, body))));
   }
