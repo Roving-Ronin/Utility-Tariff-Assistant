@@ -256,6 +256,8 @@ def test_plan_labels_use_the_short_name():
      "uta_indigopower_retailcommunityenergyhub"),
     ("ENGIE", "NSW ENGIE -Home Business GreenPower Elec", "ENGIE - Home GreenPower Elec",
      "uta_engie_homegreenpowerelec"),
+    ("ENGIE", "NSW - ENGIE - Perks Elec (Single Rate Controlled Load)",
+     "ENGIE - Perks Elec (Single Rate Controlled Load)", "uta_engie_perkselecsingleratecontrolledloa"),  # slugs are cut short
     ("Horizon Power", "A2 Residential (Onslow)", "Horizon Power - A2 (Onslow)", "uta_horizonpower_a2onslow"),
     ("GloBird", "Residential", "GloBird - Residential", "uta_globird_residential"),  # nothing left: keep it
 ])

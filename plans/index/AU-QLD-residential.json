@@ -3553,7 +3553,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec",
+      "plan": "QLD - ENGIE - Everyday Elec",
       "plan_id": "ENG1228662MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3569,7 +3569,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec",
+      "plan": "QLD - ENGIE - Everyday Elec",
       "plan_id": "ENG1228658MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3585,7 +3585,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228657MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3602,7 +3602,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228661MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3619,7 +3619,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228648MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3641,7 +3641,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228656MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3658,7 +3658,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228659MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3675,7 +3675,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228660MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3692,7 +3692,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228655MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3709,7 +3709,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228650MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3731,7 +3731,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Everyday Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228649MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3753,7 +3753,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Everyday Elec (demand)",
+      "plan": "QLD - ENGIE - Everyday Elec (demand)",
       "plan_id": "ENG1228647MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -3769,848 +3769,12 @@
       "source_checked": "2026-12-23"
     },
     {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElec-ENG1228674MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec",
-      "plan_id": "ENG1228674MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec",
-      "plan_id": "ENG1228670MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228669MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228669MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228673MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228673MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228664MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228667MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228667MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228668MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228668MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228671MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228671MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228672MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228672MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228665MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228665MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228666MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228666MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Everyday Elec (demand)",
-      "plan_id": "ENG1228663MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElec-ENG1228686MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec",
-      "plan_id": "ENG1228686MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec",
-      "plan_id": "ENG1228682MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228681MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228681MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228685MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228685MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228676MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228679MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228679MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228680MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228680MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228683MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228683MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228684MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228684MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228677MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228677MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228678MRE2-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228678MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business GreenPower Elec (demand)",
-      "plan_id": "ENG1228675MRE2",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElec-ENG1228741MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec",
-      "plan_id": "ENG1228741MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec",
-      "plan_id": "ENG1228737MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228736MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228736MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228740MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228740MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228731MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228734MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228734MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228735MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228735MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228738MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228738MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228739MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228739MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228732MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228732MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228733MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228733MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Home Business Movers Elec (demand)",
-      "plan_id": "ENG1228730MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElec-ENG1228757MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec",
-      "plan_id": "ENG1228757MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElec-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec",
-      "plan_id": "ENG1228753MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-ENG1228752MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228752MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-ENG1228756MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1228756MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228743MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228743MRE1",
-        "ENG1228747MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228751MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228751MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228754MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228754MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228755MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228755MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1228750MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadde-ENG1228745MRE1-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228745MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228745MRE1",
-        "ENG1228749MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadde-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1228744MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228744MRE1",
-        "ENG1228748MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecdemand-QLD-Energex-20261223.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD -ENGIE - Movie Perks Elec (demand)",
-      "plan_id": "ENG1228742MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-23",
-      "effective_to": null,
-      "plan_ids": [
-        "ENG1228742MRE1",
-        "ENG1228746MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-23"
-    },
-    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElec-ENG1228789MRE2-QLD-Energex-20261223.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec",
+      "plan": "QLD - ENGIE - GreenPower Elec",
       "plan_id": "ENG1228789MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4626,7 +3790,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec",
+      "plan": "QLD - ENGIE - GreenPower Elec",
       "plan_id": "ENG1228785MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4642,7 +3806,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228784MRE3",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4659,7 +3823,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228788MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4676,7 +3840,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228775MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4698,7 +3862,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228783MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4715,7 +3879,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228786MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4732,7 +3896,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228787MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4749,7 +3913,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228782MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4766,7 +3930,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228777MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4788,7 +3952,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - GreenPower Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228776MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4810,7 +3974,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -GreenPower Elec (demand)",
+      "plan": "QLD - ENGIE - GreenPower Elec (demand)",
       "plan_id": "ENG1228774MRE2",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4826,12 +3990,627 @@
       "source_checked": "2026-12-23"
     },
     {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElec-ENG1228674MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec",
+      "plan_id": "ENG1228674MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec",
+      "plan_id": "ENG1228670MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228669MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228669MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228673MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228673MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228664MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228667MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228667MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228668MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228668MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228671MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228671MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228672MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228672MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228665MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228665MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecSingleRateContro-ENG1228666MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228666MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessEverydayElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Everyday Elec (demand)",
+      "plan_id": "ENG1228663MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElec-ENG1228686MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec",
+      "plan_id": "ENG1228686MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec",
+      "plan_id": "ENG1228682MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228681MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228681MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228685MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228685MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228676MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228679MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228679MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228680MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228680MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228683MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228683MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228684MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228684MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228677MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228677MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecSingleRateCont-ENG1228678MRE2-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228678MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessGreenPowerElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business GreenPower Elec (demand)",
+      "plan_id": "ENG1228675MRE2",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElec-ENG1228741MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec",
+      "plan_id": "ENG1228741MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec",
+      "plan_id": "ENG1228737MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228736MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228736MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228740MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228740MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228731MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228734MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228734MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228735MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228735MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228738MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228738MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228739MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228739MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228732MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228732MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecSingleRateControll-ENG1228733MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228733MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-HomeBusinessMoversElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Home Business Movers Elec (demand)",
+      "plan_id": "ENG1228730MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElec-ENG1228861MRE1-QLD-Energex-20261223.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec",
+      "plan": "QLD - ENGIE - Movers Elec",
       "plan_id": "ENG1228861MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4847,7 +4626,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec",
+      "plan": "QLD - ENGIE - Movers Elec",
       "plan_id": "ENG1228857MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4863,7 +4642,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228856MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4880,7 +4659,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228860MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4897,7 +4676,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228847MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4919,7 +4698,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228855MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4936,7 +4715,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228858MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4953,7 +4732,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228859MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4970,7 +4749,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228854MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -4987,7 +4766,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228849MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5009,7 +4788,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Movers Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228848MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5031,7 +4810,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Movers Elec (demand)",
+      "plan": "QLD - ENGIE - Movers Elec (demand)",
       "plan_id": "ENG1228846MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5047,12 +4826,233 @@
       "source_checked": "2026-12-23"
     },
     {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElec-ENG1228757MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec",
+      "plan_id": "ENG1228757MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElec-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec",
+      "plan_id": "ENG1228753MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-ENG1228752MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228752MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-ENG1228756MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1228756MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadSi-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228743MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228743MRE1",
+        "ENG1228747MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228751MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228751MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228754MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228754MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-ENG1228755MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228755MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoad-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1228750MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadde-ENG1228745MRE1-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228745MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228745MRE1",
+        "ENG1228749MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecSingleRateControlledLoadde-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1228744MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228744MRE1",
+        "ENG1228748MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElecdemand-QLD-Energex-20261223.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD - ENGIE - Movie Perks Elec (demand)",
+      "plan_id": "ENG1228742MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-23",
+      "effective_to": null,
+      "plan_ids": [
+        "ENG1228742MRE1",
+        "ENG1228746MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-23"
+    },
+    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksElec-ENG1228877MRE1-QLD-Energex-20261223.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec",
+      "plan": "QLD - ENGIE - Perks Elec",
       "plan_id": "ENG1228877MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5068,7 +5068,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec",
+      "plan": "QLD - ENGIE - Perks Elec",
       "plan_id": "ENG1228873MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5084,7 +5084,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228872MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5101,7 +5101,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1228876MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5118,7 +5118,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228863MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5140,7 +5140,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228871MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5157,7 +5157,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228874MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5174,7 +5174,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228875MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5191,7 +5191,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1228870MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5208,7 +5208,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228865MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5230,7 +5230,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD - ENGIE - Perks Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1228864MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5252,7 +5252,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD -ENGIE -Perks Elec (demand)",
+      "plan": "QLD - ENGIE - Perks Elec (demand)",
       "plan_id": "ENG1228862MRE1",
       "customer_type": "residential",
       "effective_from": "2026-12-23",
@@ -5511,6 +5511,227 @@
       "customer_type": "residential",
       "effective_from": "2026-10-27",
       "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElec-ENG1214673MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec",
+      "plan_id": "ENG1214673MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElec-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec",
+      "plan_id": "ENG1214623MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-ENG1214659MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1214659MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1214638MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-ENG1214647MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214647MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214647MRE1",
+        "ENG1214651MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214675MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214675MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214677MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214677MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214687MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214687MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214641MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadde-ENG1214629MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214629MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214629MRE1",
+        "ENG1214650MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadde-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214622MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214622MRE1",
+        "ENG1214640MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecdemand-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - GreenPower Elec (demand)",
+      "plan_id": "ENG1214643MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214643MRE1",
+        "ENG1214670MRE1"
+      ],
       "plan_types": [
         "Time of Use",
         "Demand"
@@ -6133,6 +6354,227 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElec-ENG1214682MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec",
+      "plan_id": "ENG1214682MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElec-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec",
+      "plan_id": "ENG1214624MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-ENG1214663MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1214663MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-ENG1214667MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1214667MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214652MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214652MRE1",
+        "ENG1214668MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214644MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214644MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214678MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214678MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214686MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214686MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1214637MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1214649MRE1-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214649MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214649MRE1",
+        "ENG1214657MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1214625MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214625MRE1",
+        "ENG1214634MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecdemand-QLD-Energex-20261027.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Movers Elec (demand)",
+      "plan_id": "ENG1214662MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-10-27",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1214662MRE1",
+        "ENG1214684MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoviePerksElec-ENG1207898MRE2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
@@ -6354,454 +6796,12 @@
       "source_checked": "2026-12-02"
     },
     {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElec-ENG1214673MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec",
-      "plan_id": "ENG1214673MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElec-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec",
-      "plan_id": "ENG1214623MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-ENG1214659MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1214659MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1214638MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadSi-ENG1214647MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214647MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214647MRE1",
-        "ENG1214651MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214675MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214675MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214677MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214677MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1214687MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214687MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214641MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadde-ENG1214629MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214629MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214629MRE1",
-        "ENG1214650MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoadde-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214622MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214622MRE1",
-        "ENG1214640MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-GreenPowerElecdemand-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -GreenPower Elec (demand)",
-      "plan_id": "ENG1214643MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214643MRE1",
-        "ENG1214670MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElec-ENG1214682MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec",
-      "plan_id": "ENG1214682MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElec-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec",
-      "plan_id": "ENG1214624MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-ENG1214663MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1214663MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-ENG1214667MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1214667MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoadSingle-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214652MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214652MRE1",
-        "ENG1214668MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214644MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214644MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214678MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214678MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1214686MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214686MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1214637MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1214649MRE1-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214649MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214649MRE1",
-        "ENG1214657MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1214625MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214625MRE1",
-        "ENG1214634MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-MoversElecdemand-QLD-Energex-20261027.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Movers Elec (demand)",
-      "plan_id": "ENG1214662MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-10-27",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1214662MRE1",
-        "ENG1214684MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksElec-ENG1207914MRE2-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec",
+      "plan": "QLD ENGIE - Perks Elec",
       "plan_id": "ENG1207914MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6817,7 +6817,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec",
+      "plan": "QLD ENGIE - Perks Elec",
       "plan_id": "ENG1207910MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6833,7 +6833,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1207909MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6850,7 +6850,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1207913MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6867,7 +6867,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207900MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6889,7 +6889,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207908MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6906,7 +6906,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207911MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6923,7 +6923,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207912MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6940,7 +6940,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207907MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6957,7 +6957,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207902MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -6979,7 +6979,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Perks Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207901MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7001,7 +7001,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Perks Elec (demand)",
+      "plan": "QLD ENGIE - Perks Elec (demand)",
       "plan_id": "ENG1207899MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7017,12 +7017,233 @@
       "source_checked": "2026-12-02"
     },
     {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec",
+      "plan_id": "ENG1220922MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec",
+      "plan_id": "ENG1220918MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-ENG1220917MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1220917MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-ENG1220921MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan_id": "ENG1220921MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1220908MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1220908MRE1",
+        "ENG1220912MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220916MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1220916MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220919MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1220919MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220920MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1220920MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load)",
+      "plan_id": "ENG1220915MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-ENG1220910MRE1-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1220910MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1220910MRE1",
+        "ENG1220914MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (Single Rate Controlled Load, demand)",
+      "plan_id": "ENG1220909MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1220909MRE1",
+        "ENG1220913MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecdemand-QLD-Energex-20261201.json",
+      "country": "AU",
+      "region": "QLD",
+      "dnsp": "Energex",
+      "retailer": "ENGIE",
+      "plan": "QLD ENGIE - Perks Plus Elec (demand)",
+      "plan_id": "ENG1220907MRE1",
+      "customer_type": "residential",
+      "effective_from": "2026-12-01",
+      "effective_to": "2026-12-30",
+      "plan_ids": [
+        "ENG1220907MRE1",
+        "ENG1220911MRE1"
+      ],
+      "plan_types": [
+        "Time of Use",
+        "Demand"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
       "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-SeniorsElec-ENG1214654MRE1-QLD-Energex-20261027.json",
       "country": "AU",
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec",
+      "plan": "QLD ENGIE - Seniors Elec",
       "plan_id": "ENG1214654MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7038,7 +7259,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec",
+      "plan": "QLD ENGIE - Seniors Elec",
       "plan_id": "ENG1214635MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7054,7 +7275,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1214632MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7071,7 +7292,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1214636MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7088,7 +7309,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1208024MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7110,7 +7331,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1214631MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7127,7 +7348,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1214648MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7144,7 +7365,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1214660MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7161,7 +7382,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1214630MRE1",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7178,7 +7399,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1208026MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7200,7 +7421,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Seniors Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1208025MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7222,7 +7443,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Seniors Elec (demand)",
+      "plan": "QLD ENGIE - Seniors Elec (demand)",
       "plan_id": "ENG1208023MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7243,7 +7464,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec",
+      "plan": "QLD ENGIE - Solar Elec",
       "plan_id": "ENG1207930MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7259,7 +7480,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec",
+      "plan": "QLD ENGIE - Solar Elec",
       "plan_id": "ENG1207926MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7275,7 +7496,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1207925MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7292,7 +7513,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
       "plan_id": "ENG1207929MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7309,7 +7530,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207916MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7331,7 +7552,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207924MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7348,7 +7569,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207927MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7365,7 +7586,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207928MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7382,7 +7603,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load)",
       "plan_id": "ENG1207923MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7399,7 +7620,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207918MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7421,7 +7642,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (Single Rate Controlled Load, demand)",
+      "plan": "QLD ENGIE - Solar Elec (Single Rate Controlled Load, demand)",
       "plan_id": "ENG1207917MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7443,7 +7664,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "ENGIE",
-      "plan": "QLD ENGIE -Solar Elec (demand)",
+      "plan": "QLD ENGIE - Solar Elec (demand)",
       "plan_id": "ENG1207915MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -7451,227 +7672,6 @@
       "plan_ids": [
         "ENG1207915MRE2",
         "ENG1207919MRE2"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec",
-      "plan_id": "ENG1220922MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec",
-      "plan_id": "ENG1220918MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220917MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1220917MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220921MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load)",
-      "plan_id": "ENG1220921MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load + Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1220908MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1220908MRE1",
-        "ENG1220912MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220915MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1220915MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220916MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1220916MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220919MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1220919MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220920MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load)",
-      "plan_id": "ENG1220920MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220909MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1220909MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1220909MRE1",
-        "ENG1220913MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (Single Rate Controlled Load, demand)",
-      "plan_id": "ENG1220910MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1220910MRE1",
-        "ENG1220914MRE1"
-      ],
-      "plan_types": [
-        "Time of Use",
-        "Demand",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecdemand-QLD-Energex-20261201.json",
-      "country": "AU",
-      "region": "QLD",
-      "dnsp": "Energex",
-      "retailer": "ENGIE",
-      "plan": "QLD ENGIE- Perks Plus Elec (demand)",
-      "plan_id": "ENG1220907MRE1",
-      "customer_type": "residential",
-      "effective_from": "2026-12-01",
-      "effective_to": "2026-12-30",
-      "plan_ids": [
-        "ENG1220907MRE1",
-        "ENG1220911MRE1"
       ],
       "plan_types": [
         "Time of Use",
@@ -12316,7 +12316,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "Origin Energy",
-      "plan": "Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only",
       "plan_id": "ORI1145480MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
@@ -12332,7 +12332,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "Origin Energy",
-      "plan": "Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only (CL1)",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only (CL1)",
       "plan_id": "ORI1145483MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",
@@ -12349,7 +12349,7 @@
       "region": "QLD",
       "dnsp": "Energex",
       "retailer": "Origin Energy",
-      "plan": "Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only (CL1)",
+      "plan": "Origin Aff Var ePlus Ongoing - OBS - New & Move Cust Only (CL1)",
       "plan_id": "ORI1145479MRE2",
       "customer_type": "residential",
       "effective_from": "2026-10-01",

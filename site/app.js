@@ -538,6 +538,7 @@ const LIST_COLUMNS = (fuel) => [
   ["plan_id", "Plan ID"],
   ["source_checked", "Checked"], [null, "Status"],
 ].filter(([key]) => !(fuel === "water" && key === "plan_id"));  // water plans have no plan IDs
+const SAME_HIDDEN = ["retailer", "region", "dnsp", "customer_type"];
 
 // Which states the list needs: a postcode's networks (perhaps two states), its state, the chosen state, or all.
 // A search with no state or postcode chosen looks in every state (a plan ID from Home Assistant, say).
@@ -707,17 +708,22 @@ async function renderList(params) {
         : h("p", {}, "You can build your plan step by step in Home Assistant and share it, or ",
           h("a", { href: `${ISSUE_FORM}?template=${fuel === "gas" ? "gas_plan.yml" : "plan_submission.yml"}` }, "submit it here"), ".")));
   } else {
-    const head = h("tr", {}, LIST_COLUMNS(fuel).map(([key, label]) => {
+    // A column every row shows the same value in (the filters' state, customer type, network or retailer) says
+    // nothing: left out (maintainer 2027-01-01). With one row, nothing's left out.
+    const same = (key) => rows.length > 1 && rows.every((e) => (e[key] || "") === (rows[0][key] || ""));
+    const columns = LIST_COLUMNS(fuel).filter(([key]) => !(SAME_HIDDEN.includes(key) && same(key)));
+    const shown = new Set(columns.map(([key]) => key));
+    const head = h("tr", {}, columns.map(([key, label]) => {
       if (!key) return h("th", {}, label);
       const cls = sortKey === key ? (desc ? "sortable sorted-desc" : "sortable sorted-asc") : "sortable";
       return h("th", { class: cls, onclick: () => update("sort", sortKey === key && !desc ? `-${key}` : key) }, label);
     }));
     const body = rows.map((entry) => h("tr", {},
-      h("td", {}, entry.retailer),
+      shown.has("retailer") ? h("td", {}, entry.retailer) : null,
       h("td", {}, h("a", { href: `#/plan/${encodeURIComponent(entry.file)}` }, entry.plan)),
-      h("td", {}, entry.region),
-      h("td", { class: "nowrap" }, entry.dnsp || "—"),
-      h("td", { class: "nowrap" }, title(entry.customer_type)),
+      shown.has("region") ? h("td", {}, entry.region) : null,
+      shown.has("dnsp") ? h("td", { class: "nowrap" }, entry.dnsp || "—") : null,
+      shown.has("customer_type") ? h("td", { class: "nowrap" }, title(entry.customer_type)) : null,
       h("td", { class: "nowrap" }, entry.effective_from),
       h("td", { class: "nowrap" }, entry.effective_to || "—"),
       fuel === "water" ? null : planIdCell((entry.plan_ids || [entry.plan_id]).filter(Boolean)),

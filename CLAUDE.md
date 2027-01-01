@@ -444,7 +444,11 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   1st Energy, Energy Locals' new name; Energy Locals Urban is still its own brand). Plan names
   (`plan_name`, maintainer 2026-11-22): runs of spaces collapse, and Red Energy's bracketed plan-type words lose their
   brackets but stay ("Qantas Red Saver (Bundled)(Demand)" → "Qantas Red Saver Bundled Demand", so it still differs
-  from "Qantas Red Saver Demand"). The importer updates a plan in place when only its name changed.
+  from "Qantas Red Saver Demand"), and separating dashes are spaced, one at a time (maintainer 2027-01-01: ENGIE's
+  "NSW- -ENGIE - Perks Elec" -> "NSW - ENGIE - Perks Elec"; `space_dashes`: a dash between letters is a hyphen and
+  stays, unless it joins a state or the retailer's own name, "SA-ENGIE-Perks" -> "SA - ENGIE - Perks"; the library's
+  names fixed in place, 158 files renamed as `short_plan_name` now drops the state and retailer before them).
+  The importer updates a plan in place when only its name changed.
 
 - **Gas plans** (maintainer 2026-12-10; `convert(..., fuel="gas")`, `import_eme_plans.py --fuel gas`, workflow **Import
   Gas Plans**: `--state` takes every gas network in a state, `ALL` every one; **weekly** (maintainer 2026-12-11),
@@ -725,7 +729,8 @@ the same list; keep them matching. Since the rename (2026-12-15) UBA reads the d
   postcode, while a new postcode clears the state (maintainer 2026-12-11). Plan files are contributor text: the page
   builds the DOM with text nodes only (`h()`), never `innerHTML`, and links only `http(s)` source URLs. Its
   timeline mirrors `Window.segments`/`covers` and `Resolver._period` (first non-default match wins): change them
-  together. Its **Report a problem** link uses the same form field ids as `share.py`. The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of Use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (the same `plan_types`: see "Plan types"; a plan can be several). Ticked types must all be there, except Single Rate + Time of Use, which means either (unticked EV Plan, Demand and Controlled Load still list there). It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
+  together. Its **Report a problem** link uses the same form field ids as `share.py`. The list leaves out a Retailer, State, Distributor or Customer column whose value is the same on every row
+  shown (`SAME_HIDDEN`; maintainer 2027-01-01: the filters already say it). The list's **Confirmed plans only** box shows plans with `needs_review: false`; its **Plan type** filter (between Retailer and Search; a drop-down of tick boxes, `type=Time of Use,Demand` in the URL) uses `plan_types` that `build_site.plan_types` derives into `data/library.json` (the same `plan_types`: see "Plan types"; a plan can be several). Ticked types must all be there, except Single Rate + Time of Use, which means either (unticked EV Plan, Demand and Controlled Load still list there). It's a `div`, not a `label` (a click on the summary would tick the first box). Import and Export (selling) share a row, controlled loads the next
   (two per row). Rates show in dollars under "Rate ($/kWh)"; the period id is a hover title only; seasons show as month ranges ("Nov – Mar") from
   `seasons`. The library's same-plan check (`validate_plans`) treats different plan IDs as different plans
   (EME gives a retailer's variants one name). Only the library goes on

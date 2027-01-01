@@ -1,7 +1,7 @@
 {
   "format": "uta_retired_plans",
   "version": 1,
-  "updated_at": "2026-12-24T21:17:36Z",
+  "updated_at": "2027-01-01T04:04:08Z",
   "plans": {
     "plans/AU/Electricity/ACT/1stEnergyELRetailEnergy/1stEnergyELRetailEnergy-BusinessChoice-ACT-Evoenergy-20261001.json": {
       "renamed": "2026-12-10",
@@ -723,6 +723,442 @@
       "renamed": "2026-12-02",
       "replaced_by": "plans/AU/Electricity/NSW/Dodo/Dodo-ResidentialStanding-NSW-Ausgrid-20261006.json"
     },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207559MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207559MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207562MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207562MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207563MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207563MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207566MRE3-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207566MRE3-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207571MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207571MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1208511MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1208511MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1208514MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1208514MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207547MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207547MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207548MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207548MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207549MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207549MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207557MRE3-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207557MRE3-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207558MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207558MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207560MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207560MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207561MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207561MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207564MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207564MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207565MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207565MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207567MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207567MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207569MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207569MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207570MRE2-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207570MRE2-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1208504MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1208504MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1208509MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1208509MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1208510MRE3-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1208510MRE3-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1208512MRE3-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1208512MRE3-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1208513MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1208513MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-ENG1207553MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1207553MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-ENG1207555MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1207555MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-ENG1207556MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1207556MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-ENG1208507MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-ENG1208507MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoadd-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoaddemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecdemand-ENG1207554MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecdemand-ENG1207554MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecdemand-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecdemand-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecdemand-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecdemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-ENG1208379MRE3-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-ENG1208379MRE3-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-ENG1208382MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-ENG1208382MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1207270MRE3-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1207270MRE3-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1207271MRE3-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1207271MRE3-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1207272MRE2-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1207272MRE2-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1208372MRE3-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1208372MRE3-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1208377MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1208377MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1208378MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1208378MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1208380MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1208380MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1208381MRE3-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1208381MRE3-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-NSW-Ausgrid-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-NSW-Ausgrid-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoaddem-ENG1208375MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoaddemand-ENG1208375MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoaddem-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoaddemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecdemand-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecdemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1208367MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1208367MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1208370MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1208370MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229792MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229792MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229797MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229797MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229798MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229798MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229799MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229799MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229802MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229802MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229809MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229809MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-ENG1229810MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-ENG1229810MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElec-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElec-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1208360MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1208360MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1208365MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1208365MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1208366MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1208366MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1208368MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1208368MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1208369MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1208369MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229776MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229776MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229777MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229777MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229778MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229778MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229790MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229790MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229791MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229791MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229793MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229793MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229794MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229794MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229795MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229795MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229796MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229796MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229800MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229800MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229801MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229801MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229803MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229803MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229804MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229804MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229805MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229805MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229806MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229806MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229807MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229807MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-ENG1229808MRE1-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-ENG1229808MRE1-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoad-NSW-EssentialEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoad-NSW-EssentialEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-ENG1208363MRE2-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-ENG1208363MRE2-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-ENG1229784MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-ENG1229784MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-ENG1229785MRE1-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-ENG1229785MRE1-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-ENG1229788MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-ENG1229788MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-ENG1229789MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-ENG1229789MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecSingleRateControlledLoadde-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecSingleRateControlledLoaddemand-NSW-EndeavourEnergy-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecdemand-ENG1229787MRE1-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecdemand-ENG1229787MRE1-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecdemand-NSW-Ausgrid-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecdemand-NSW-Ausgrid-20261223.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecdemand-NSW-EndeavourEnergy-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecdemand-NSW-EndeavourEnergy-20261027.json"
+    },
+    "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEPerksElecdemand-NSW-EndeavourEnergy-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-PerksElecdemand-NSW-EndeavourEnergy-20261223.json"
+    },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEEVFlexChargeElec-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
       "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-EVFlexChargeElec-NSW-EssentialEnergy-20261027.json"
@@ -1109,51 +1545,51 @@
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElec-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207547MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207547MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207547MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207549MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207549MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207549MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207550MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207557MRE3-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207557MRE3-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207557MRE3-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207558MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207558MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207558MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207559MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207559MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207559MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207560MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207560MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207560MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207561MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207561MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207561MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207562MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207562MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207562MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207570MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElecSingleRateControlledLoad-ENG1207570MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElecSingleRateControlledLoad-ENG1207570MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoversElecENG1207571MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIEMoversElec-ENG1207571MRE2-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-MoversElec-ENG1207571MRE2-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIEMoviePerksElec-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
@@ -1205,15 +1641,15 @@
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIENRMAElec-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIENRMAElecENG1207271MRE3-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElecSingleRateControlledLoad-ENG1207271MRE3-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElecSingleRateControlledLoad-ENG1207271MRE3-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIENRMAElecENG1207274MRE2-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-ENGIENRMAElec-NSW-EssentialEnergy-20261027.json"
+      "replaced_by": "plans/AU/Electricity/NSW/ENGIE/ENGIE-NRMAElec-NSW-EssentialEnergy-20261027.json"
     },
     "plans/AU/Electricity/NSW/ENGIE/ENGIE-NSWENGIENRMAGreenPowerElec-NSW-EssentialEnergy-20261027.json": {
       "renamed": "2026-12-02",
@@ -5227,13 +5663,61 @@
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/QLD/Dodo/Dodo-ResidentialStanding-DOD14354SRE14-QLD-Energex-20260908.json"
     },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220909MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-ENG1220910MRE1-QLD-Energex-20261201.json"
+    },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220913MRE1-QLD-Energex-20261201.json": {
       "renamed": "2026-12-10",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220909MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220915MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220916MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220916MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220917MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-ENG1220917MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220919MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220919MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220920MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220920MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220921MRE1-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-ENG1220921MRE1-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-QLD-Energex-20261201.json"
+    },
+    "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecdemand-QLD-Energex-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecdemand-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecnocontrolledload-QLD-Energex-20261201.json": {
       "renamed": "2026-12-10",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEEVFlexChargeElec-QLD-Energex-20261027.json": {
       "renamed": "2026-12-02",
@@ -5249,27 +5733,27 @@
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220910MRE1-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220910MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-ENG1220910MRE1-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220913MRE1-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220909MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoaddem-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220920MRE1-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220920MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-ENG1220920MRE1-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRENG1220921MRE1-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-ENG1220921MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-ENG1220921MRE1-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecSingleRateControlle-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoadSin-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/ENGIE/ENGIE-QLDENGIEPerksPlusElecnocontrolledload-QLD-Energex-20261201.json": {
       "renamed": "2026-12-02",
-      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json"
+      "replaced_by": "plans/AU/Electricity/QLD/ENGIE/ENGIE-PerksPlusElec-ENG1220922MRE1-QLD-Energex-20261201.json"
     },
     "plans/AU/Electricity/QLD/EziPower/EziPower-EziPeak-QLD-Energex-20261022.json": {
       "renamed": "2026-12-02",
@@ -6215,6 +6699,46 @@
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/SA/AGL/AGL-ResidentialSmartSaver3rdPartyCL1-SA-SAPowerNetworks-20261001.json"
     },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEGreenPowerElec-ENG1229057MRE2-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229057MRE2-SA-SAPowerNetworks-20261223.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEGreenPowerElec-SA-SAPowerNetworks-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-SA-SAPowerNetworks-20261027.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEGreenPowerElec-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElec-ENG1229056MRE2-SA-SAPowerNetworks-20261223.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEGreenPowerElecSingleRateControlledL-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-GreenPowerElecSingleRateControlledLoad-ENG1229055MRE2-SA-SAPowerNetworks-20261223.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1220963MRE1-SA-SAPowerNetworks-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElec-ENG1220963MRE1-SA-SAPowerNetworks-20261201.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElec-ENG1229130MRE1-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElec-ENG1229130MRE1-SA-SAPowerNetworks-20261223.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElec-SA-SAPowerNetworks-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElec-SA-SAPowerNetworks-20261201.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElec-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElec-SA-SAPowerNetworks-20261223.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-SA-SAPowerNetworks-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-SA-SAPowerNetworks-20261201.json"
+    },
+    "plans/AU/Electricity/SA/ENGIE/ENGIE-ENGIEPerksPlusElecSingleRateControlledLo-SA-SAPowerNetworks-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Electricity/SA/ENGIE/ENGIE-PerksPlusElecSingleRateControlledLoad-SA-SAPowerNetworks-20261223.json"
+    },
     "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-LUM203089MRE22-SA-SAPowerNetworks-20260908.json": {
       "renamed": "2026-12-23",
       "replaced_by": "plans/AU/Electricity/SA/LumoEnergySA/LumoEnergySA-Basic-SA-SAPowerNetworks-20260908.json"
@@ -6410,6 +6934,114 @@
     "plans/AU/Electricity/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOffer-VIC-Powercor-20260930.json": {
       "renamed": "2026-12-10",
       "replaced_by": "plans/AU/Electricity/VIC/TangoEnergy/TangoEnergy-MiddayPowerSaverOfferControlledLoad-VIC-Powercor-20260930.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCapitalRegion-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoversGas-NSW-JemenaCapitalRegion-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCoastalNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoversGas-NSW-JemenaCoastalNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEMoversGas-NSW-JemenaCountryNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-MoversGas-NSW-JemenaCountryNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCapitalRegion-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMAGas-NSW-JemenaCapitalRegion-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCoastalNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMAGas-NSW-JemenaCoastalNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIENRMAGas-NSW-JemenaCountryNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-NRMAGas-NSW-JemenaCountryNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCapitalRegion-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCapitalRegion-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCapitalRegion-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCapitalRegion-20261223.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCoastalNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCoastalNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCoastalNetwork-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCoastalNetwork-20261223.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCountryNetwork-20261027.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCountryNetwork-20261027.json"
+    },
+    "plans/AU/Gas/NSW/ENGIE/ENGIE-ENGIEPerksGas-NSW-JemenaCountryNetwork-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/NSW/ENGIE/ENGIE-PerksGas-NSW-JemenaCountryNetwork-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMetroBarossaPeterborough-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNMetroBarossaPeterborough-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNMountGambier-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNMountGambier-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNPortPirie-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNPortPirie-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNRiverlandMurrayBridge-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNRiverlandMurrayBridge-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEBusinessgas-SA-AGNWhyalla-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-Businessgas-SA-AGNWhyalla-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMetroBarossaPeterborough-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNMetroBarossaPeterborough-20261201.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMetroBarossaPeterborough-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNMetroBarossaPeterborough-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMountGambier-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNMountGambier-20261201.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNMountGambier-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNMountGambier-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNPortPirie-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNPortPirie-20261201.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNPortPirie-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNPortPirie-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNRiverlandMurrayBridge-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNRiverlandMurrayBridge-20261201.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNRiverlandMurrayBridge-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNRiverlandMurrayBridge-20261223.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNWhyalla-20261201.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNWhyalla-20261201.json"
+    },
+    "plans/AU/Gas/SA/ENGIE/ENGIE-ENGIEPerksPlusGas-SA-AGNWhyalla-20261223.json": {
+      "renamed": "2027-01-01",
+      "replaced_by": "plans/AU/Gas/SA/ENGIE/ENGIE-PerksPlusGas-SA-AGNWhyalla-20261223.json"
     }
   }
 }

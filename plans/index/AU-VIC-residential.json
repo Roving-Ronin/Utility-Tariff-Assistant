@@ -11321,12 +11321,342 @@
       "source_checked": "2026-12-04"
     },
     {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814185MR-VIC-AusNetServices-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814185MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814235MR-VIC-AusNetServices-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814235MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814179MR-VIC-CitiPower-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814179MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814229MR-VIC-CitiPower-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814229MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814181MR-VIC-Jemena-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814181MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814231MR-VIC-Jemena-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814231MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814183MR-VIC-Powercor-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814183MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814233MR-VIC-Powercor-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814233MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814237MR-VIC-UnitedEnergy-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814237MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-UnitedEnergy-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec",
+      "plan_id": "ENG814187MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use"
+      ],
+      "source_checked": "2026-12-02"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814186MR-VIC-AusNetServices-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814186MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-AusNetServices-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "AusNet Services",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814236MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814180MR-VIC-CitiPower-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814180MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-CitiPower-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "CitiPower",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814230MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814182MR-VIC-Jemena-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814182MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-Jemena-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Jemena",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814232MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814184MR-VIC-Powercor-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814184MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-Powercor-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "Powercor",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814234MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814238MR-VIC-UnitedEnergy-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814238MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Single Rate",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
+      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-UnitedEnergy-20261109.json",
+      "country": "AU",
+      "region": "VIC",
+      "dnsp": "United Energy",
+      "retailer": "ENGIE",
+      "plan": "VIC - ENGIE Perks Plus Plus Elec (Controlled Load)",
+      "plan_id": "ENG814188MR",
+      "customer_type": "residential",
+      "effective_from": "2026-11-09",
+      "effective_to": "2026-12-24",
+      "plan_types": [
+        "Time of Use",
+        "Controlled Load"
+      ],
+      "source_checked": "2026-12-04"
+    },
+    {
       "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksElec-ENG814205MR-VIC-AusNetServices-20261109.json",
       "country": "AU",
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814205MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11342,7 +11672,7 @@
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814155MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11358,7 +11688,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814199MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11374,7 +11704,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814149MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11390,7 +11720,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814201MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11406,7 +11736,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814151MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11422,7 +11752,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814203MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11438,7 +11768,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814153MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11454,7 +11784,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814207MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11470,7 +11800,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec",
+      "plan": "VIC ENGIE - Perks Elec",
       "plan_id": "ENG814157MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11486,7 +11816,7 @@
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814206MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11503,7 +11833,7 @@
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814156MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11520,7 +11850,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814200MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11537,7 +11867,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814150MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11554,7 +11884,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814202MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11571,7 +11901,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814152MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11588,7 +11918,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814204MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11605,7 +11935,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814154MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11622,7 +11952,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814208MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11639,7 +11969,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "ENGIE",
-      "plan": "VIC ENGIE -Perks Elec (Controlled Load)",
+      "plan": "VIC ENGIE - Perks Elec (Controlled Load)",
       "plan_id": "ENG814158MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
@@ -11971,336 +12301,6 @@
       "retailer": "ENGIE",
       "plan": "VIC ENGIE Perks Plus Elec (Controlled Load)",
       "plan_id": "ENG814148MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814185MR-VIC-AusNetServices-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "AusNet Services",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814185MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814235MR-VIC-AusNetServices-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "AusNet Services",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814235MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814179MR-VIC-CitiPower-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "CitiPower",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814179MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814229MR-VIC-CitiPower-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "CitiPower",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814229MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814181MR-VIC-Jemena-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Jemena",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814181MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814231MR-VIC-Jemena-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Jemena",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814231MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814183MR-VIC-Powercor-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Powercor",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814183MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814233MR-VIC-Powercor-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Powercor",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814233MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-ENG814237MR-VIC-UnitedEnergy-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "United Energy",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814237MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElec-VIC-UnitedEnergy-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "United Energy",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec",
-      "plan_id": "ENG814187MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use"
-      ],
-      "source_checked": "2026-12-02"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814186MR-VIC-AusNetServices-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "AusNet Services",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814186MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-AusNetServices-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "AusNet Services",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814236MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814180MR-VIC-CitiPower-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "CitiPower",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814180MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-CitiPower-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "CitiPower",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814230MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814182MR-VIC-Jemena-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Jemena",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814182MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-Jemena-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Jemena",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814232MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814184MR-VIC-Powercor-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Powercor",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814184MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Time of Use",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-Powercor-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "Powercor",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814234MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-ENG814238MR-VIC-UnitedEnergy-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "United Energy",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814238MR",
-      "customer_type": "residential",
-      "effective_from": "2026-11-09",
-      "effective_to": "2026-12-24",
-      "plan_types": [
-        "Single Rate",
-        "Controlled Load"
-      ],
-      "source_checked": "2026-12-04"
-    },
-    {
-      "file": "plans/AU/Electricity/VIC/ENGIE/ENGIE-PerksPlusPlusElecControlledLoad-VIC-UnitedEnergy-20261109.json",
-      "country": "AU",
-      "region": "VIC",
-      "dnsp": "United Energy",
-      "retailer": "ENGIE",
-      "plan": "VIC-ENGIE Perks Plus Plus Elec (Controlled Load)",
-      "plan_id": "ENG814188MR",
       "customer_type": "residential",
       "effective_from": "2026-11-09",
       "effective_to": "2026-12-24",
@@ -13669,7 +13669,7 @@
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use - Third Party Offer - $200 Credit",
       "plan_id": "TRU810555MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13685,7 +13685,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use - Third Party Offer - $200 Credit",
       "plan_id": "TRU810553MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13701,7 +13701,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use - Third Party Offer - $200 Credit",
       "plan_id": "TRU810559MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13717,7 +13717,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use - Third Party Offer - $200 Credit",
       "plan_id": "TRU810557MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13733,7 +13733,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use - Third Party Offer - $200 Credit",
       "plan_id": "TRU810561MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13749,7 +13749,7 @@
       "region": "VIC",
       "dnsp": "AusNet Services",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use with Controlled Load - Third Party Offer - $200 Credit",
       "plan_id": "TRU810554MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13766,7 +13766,7 @@
       "region": "VIC",
       "dnsp": "CitiPower",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use with Controlled Load - Third Party Offer - $200 Credit",
       "plan_id": "TRU810552MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13783,7 +13783,7 @@
       "region": "VIC",
       "dnsp": "Jemena",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use with Controlled Load - Third Party Offer - $200 Credit",
       "plan_id": "TRU810558MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13800,7 +13800,7 @@
       "region": "VIC",
       "dnsp": "Powercor",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use with Controlled Load - Third Party Offer - $200 Credit",
       "plan_id": "TRU810556MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",
@@ -13817,7 +13817,7 @@
       "region": "VIC",
       "dnsp": "United Energy",
       "retailer": "EnergyAustralia",
-      "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer - $200 Credit",
+      "plan": "Power 365 - Time of Use with Controlled Load - Third Party Offer - $200 Credit",
       "plan_id": "TRU810560MR",
       "customer_type": "residential",
       "effective_from": "2026-10-27",

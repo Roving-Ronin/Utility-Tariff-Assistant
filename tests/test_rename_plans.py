@@ -22,6 +22,8 @@ from engine.plan_names import short_plan_name  # noqa: E402
     ("Origin Energy", "Origin Go Variable", "GoVariable"),
     ("Red Energy", "Qantas Red Saver Bundled Demand", "QantasRedSaverBundledDemand"),
     ("CovaU", "CovaU", "CovaU"),  # nothing left: the whole name
+    ("ENGIE", "NSW - ENGIE - Perks Elec", "PerksElec"),  # state and retailer dropped, dashes spaced
+    ("ENGIE", "SA - ENGIE - Solar Gas", "SolarGas"),
 ])
 def test_file_slug(retailer, name, expected):
     assert importer.file_slug({"retailer": retailer, "plan": name}) == expected

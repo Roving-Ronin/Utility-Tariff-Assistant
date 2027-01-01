@@ -1,0 +1,62 @@
+{
+  "format": "ha_tariff_plan",
+  "version": 2,
+  "fuel": "gas",
+  "unit": "MJ",
+  "country": "AU",
+  "region": "SA",
+  "dnsp": "AGN Whyalla",
+  "retailer": "ENGIE",
+  "plan": "SA ENGIE - Business_gas",
+  "plan_id": "ENG1229237MBG1",
+  "customer_type": "business",
+  "effective_from": "2026-12-23",
+  "effective_to": null,
+  "source": {
+    "type": "EME",
+    "url": "https://www.energymadeeasy.gov.au/plan?id=ENG1229237MBG1",
+    "checked": "2026-12-28"
+  },
+  "currency": "AUD",
+  "timezone": "Australia/Brisbane",
+  "holidays": {
+    "treat_as": "none"
+  },
+  "supply_charge": {
+    "rate": 1.45596,
+    "unit": "per_day"
+  },
+  "import": {
+    "periods": [
+      {
+        "id": "usage",
+        "name": "Usage",
+        "tiers": [
+          {
+            "up_to_mj": 986.0,
+            "rate": 0.05874
+          },
+          {
+            "up_to_mj": 5260.0,
+            "rate": 0.04301
+          },
+          {
+            "up_to_mj": 16438.0,
+            "rate": 0.03256
+          },
+          {
+            "rate": 0.02904
+          }
+        ],
+        "tier_reset": "day",
+        "default": true
+      }
+    ]
+  },
+  "needs_review": true,
+  "notes": "Converted from Energy Made Easy (CDR) plan ENG1229237MBG1@EME; charges include GST (CDR ex GST x1.1). Discount: 19% Guaranteed Discount (guaranteed, percentOfBill 0.19). Incentive: Once Off First Bill $200. Fees: DISCONNECTION, PAPER_BILL, LATE_PAYMENT.",
+  "excluded_postcodes": [
+    "5344",
+    "5609"
+  ]
+}
